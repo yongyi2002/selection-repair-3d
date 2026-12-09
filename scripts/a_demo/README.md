@@ -67,8 +67,8 @@ source .venv-demo/bin/activate
 pip install -r envs/requirements-demo.txt
 ```
 
-The file lists Flask, Pillow, SciPy, NumPy, PyTorch/torchvision, transformers
-and official Segment Anything. The development environment used Python 3.13,
+The file lists Flask, Pillow, SciPy, NumPy, Numba, PyTorch/torchvision,
+transformers and official Segment Anything. The development environment used Python 3.13,
 torch 2.10.0, torchvision 0.25.0 and transformers 5.3.0 on CPU. This is a local
 demo, not a production service.
 

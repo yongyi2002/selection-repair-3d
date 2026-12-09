@@ -1,0 +1,13 @@
+{
+  "complete": true,
+  "synthetic_test": true,
+  "actual_learning_seeds": [
+    0
+  ],
+  "tasks": 8,
+  "tests_passed": 6,
+  "statistics_log_entries": 1,
+  "c_evaluation_log_entries": 2,
+  "summary_sha256": "90795d6c085a4f827c82ff477d670e90a95a29f9b0ed2098d2379816c7f8ded6",
+  "module_sha256": "33d0c26e85861b3bb0573e0791aed654f200da033b8cddd2f4e9265c2d4bdf97"
+}

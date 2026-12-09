@@ -1,0 +1,64 @@
+{
+  "purpose": "Exploratory single-seed training-budget analysis on seen validation only",
+  "seed": 0,
+  "objects": 55,
+  "targets": 460,
+  "steps_4000": {
+    "iou": 0.5455889275843359,
+    "precision": 0.6424442825996494,
+    "recall": 0.7646653750701905
+  },
+  "steps_8000": {
+    "iou": 0.5606788717234505,
+    "precision": 0.6458378887499937,
+    "recall": 0.7909363623273583
+  },
+  "comparison": {
+    "iou": {
+      "difference": 0.015089944139114686,
+      "paired_stratified_object_bootstrap_95_ci": [
+        0.0025529473958915173,
+        0.027912859399758898
+      ]
+    },
+    "precision": {
+      "difference": 0.0033936061503443415,
+      "paired_stratified_object_bootstrap_95_ci": [
+        -0.009142003015125858,
+        0.015865031036283502
+      ]
+    },
+    "recall": {
+      "difference": 0.02627098725716781,
+      "paired_stratified_object_bootstrap_95_ci": [
+        0.012418803999482768,
+        0.03968006152343286
+      ]
+    }
+  },
+  "thresholds": [
+    0.5,
+    0.5
+  ],
+  "reference_replay": {
+    "max_probability_difference": 1.9073486328125e-06,
+    "mean_probability_difference": 1.3910039342590608e-08,
+    "threshold_mask_changed_points": 0,
+    "reference_iou": 0.5572700330883332,
+    "replay_iou": 0.5572700330883332
+  },
+  "limitations": [
+    "Single seed; object bootstrap does not estimate training-seed uncertainty.",
+    "Validation has previously informed model selection; these are exploratory results.",
+    "Original Linux torch 2.5.1 training differs from macOS torch 2.10.0; compare matched local 4000 and 8000 runs.",
+    "No test arrays read; no formal configuration or E7 budget changed."
+  ],
+  "category_iou_differences": {
+    "Bookcase": 0.008293411484395774,
+    "Chair": 0.021502965309624478,
+    "Lamp": 0.06488937201240308,
+    "Mug": 0.002027470185928082,
+    "Sofa": 0.011172689249561774,
+    "Table": -0.017346243407224682
+  }
+}

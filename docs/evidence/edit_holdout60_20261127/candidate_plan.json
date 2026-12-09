@@ -1,0 +1,18 @@
+{
+  "status": "candidate_screening_not_frozen",
+  "seed": "edit-holdout-20261127-v1",
+  "target_per_category": 10,
+  "candidate_pool_per_category": 12,
+  "categories": [
+    "Bookcase",
+    "Chair",
+    "Lamp",
+    "Mug",
+    "Sofa",
+    "Table"
+  ],
+  "order": "SHA256(seed + object_id), per category",
+  "mesh_revision": "62f25b9b9313713f5ff854701b0f0446a096c51f",
+  "annotation_revision": "2723a6430a612203f514e560bfd6e86d47399b12",
+  "rules": "Use existing opaque geometry, <=80000 faces, 2..64 source masks, at least one sampled part of size24..1945. Exclude previously attempted IDs, old exact mesh hashes. No prompt/model quality filtering. Geometric near-duplicate audit pending."
+}

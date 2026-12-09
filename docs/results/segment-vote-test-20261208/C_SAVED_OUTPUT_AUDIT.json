@@ -1,0 +1,35 @@
+{
+  "status": "PASS",
+  "scope": "Independent saved-output audit only; no segmentation, new predictions, model forward, threshold selection, or new test execution. Saved probability masks were rescored against hash-bound frozen GT. Confidence intervals were not independently resampled.",
+  "utc": "2026-12-09T00:37:04.219568+00:00",
+  "checks": {
+    "archive_sha256": "71d308d248d73ac6f6161612a651d6f0ac5086dfee8e82092c5075422053cf20",
+    "output_file_hashes_verified": 1244,
+    "source_hashes_verified": 8,
+    "unique_log_events": [
+      "started",
+      "finished"
+    ],
+    "frozen_input_file_hashes_verified": 1240,
+    "probability_arrays": 620,
+    "probability_values": 7462912,
+    "probability_format": "float32, finite, [0,1]",
+    "point_target_prompt_visibility_bindings": 620,
+    "target_records": {
+      "text/segvote": 674,
+      "text/segvote_oracle": 674,
+      "click/segvote": 1148,
+      "click/segvote_oracle": 1148
+    },
+    "metric_replay_max_abs_difference": 0.0,
+    "mean_reaggregation_max_abs_difference": 0.0,
+    "per_object_mean_max_abs_difference": 0.0,
+    "per_category_mean_max_abs_difference": 0.0,
+    "paired_mean_identity_max_abs_difference": 3.0531133177191805e-16
+  },
+  "limitations": [
+    "Audit checks delivered files, receipt and logs, not a separate inspection of the AWS host.",
+    "NPY column and target order verified through registered original point-file and canonical target-list hashes; no reordering or geometric inference was performed.",
+    "Bootstrap intervals are retained from the AWS batch; audit checks paired mean identities but does not independently recompute bootstrap samples."
+  ]
+}

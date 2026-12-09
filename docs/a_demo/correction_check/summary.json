@@ -1,0 +1,17 @@
+{
+  "baseline": {
+    "mean_iou": 0.535641975154778,
+    "mean_stretch_background_ratio": 0.019783375132593383,
+    "mean_stretch_completion": 0.8099120584646596
+  },
+  "direct": {
+    "mean_iou": 0.5379482517062747,
+    "mean_stretch_background_ratio": 0.019555445225185777,
+    "mean_stretch_completion": 0.8039699249308279
+  },
+  "rerun": {
+    "mean_iou": 0.5382821258814591,
+    "mean_stretch_background_ratio": 0.01908283296452779,
+    "mean_stretch_completion": 0.7825831993398631
+  }
+}

@@ -1,0 +1,272 @@
+Execution Spec: 3D Selection Repair
+Version: frozen 2026-11-24, revision 2. From now on, only changes that would alter the answer to a research question are accepted.
+(In this repo the file interface is defined by src/srepair/io/schema.py, which refines the single-target arrays of section 5 into multi-target arrays; see docs/decisions.md.)
+
+Revision history
+Revision 1:
+1. The click protocol changes from "click in every view" to "C clicks in only V = 1 or 2 views".
+2. Visibility is split into feat_vis (all views) and prompt_vis (views used by the prompt); rank normalization and the network inputs use the prompt_vis of the matching protocol.
+3. Under the click protocol, Point-SAM receives exactly the same clicks.
+4. A DINO feature quality check is added on Day 1.
+Revision 2:
+1. Instance ambiguity removed: the text protocol targets the "same-name part set" and the click protocol targets a "single instance"; they are trained and reported separately.
+2. Soft probability defined: the main definition averages sigmoid(SAM logits) over visible views; the binary vote is the secondary definition. Multi-box fusion and missing detections are specified.
+3. Simulated prompts use the same prompt views and prompt_vis as the matching real protocol; the legacy simulator becomes a supplementary control.
+4. Unseen categories appear only in the final test; tuning and selection use the seen-category val split only.
+5. In E7, PCA is fitted separately on each training subset; subsets are stratified by category and nested.
+6. Freezing rules: extra seeds must be registered in advance; the meaning of "the test split is run once" is stated; Point-SAM dominance is reported as an E4 result, and any rescue experiment is listed separately as exploratory.
+7. Ownership change: B adapts PointNet++, C runs E6; a full evaluation rehearsal on val happens before 11/27.
+8. Invariance guarantees are stated separately: rank normalization and fixed-threshold binarization cover different transforms.
+
+
+1. Title and research questions
+
+Title (working): From incomplete prompts to complete parts: what makes 3D selection repair reliable on real inputs?
+
+Background: Part selections obtained by running 2D models on multiple views and lifting the results to 3D are usually incomplete, noisy and uncalibrated. In a controlled, course-scale setting, we study the effect of three factors on a 3D selection repair network:
+
+Q1 (prompt representation): Is invariance to input confidence better obtained by construction (rank normalization, binarization) or by data augmentation? How much useful prompt information is lost in exchange for that invariance?
+Q2 (2D features): Do lifted DINOv2 features improve part completion, especially on categories that took no part in development?
+Q3 (training source): Under the same visibility conditions, how large is the gap between training on real lifted prompts and training on simulated noise? Is mixed training better?
+
+Positioning: Point-SAM, PartDistill and PartSLIP are related work and baselines. We do not claim a new task; this is a controlled empirical study.
+
+
+2. Task definition
+
+Input: an object point cloud, one part prompt (a soft probability per point), visibility flags, and optional DINOv2 features.
+Output: a complete mask of the target part (the probability that each point belongs to the target).
+
+Ground truth depends on the protocol:
+Text protocol (main protocol): the same-name part set, that is, the union of all instances that share the part name referred to by the text at the frozen granularity, for example all chair legs, or both armrests together.
+Click protocol (interactive protocol): a single instance, that is, the part instance the user clicked on.
+The two protocols are different tasks. They are trained and reported separately and never mixed in one comparison.
+
+Use cases:
+Use case 1: a user clicks or brushes in one view of a 3D tool and can only select the visible side (click protocol).
+Use case 2: a user names a part in text; the system segments it with a 2D model in several rendered views and lifts the result to 3D (text protocol).
+
+
+3. Pipeline and protocols
+
+3.1 Rendering
+Each object is rendered from a fixed set of cameras (K views on a ring with elevation; K is fixed on Day 1 and never changed), producing RGB and depth. Camera parameters and depth maps are saved.
+
+3.2 Visibility (per-view depth test)
+Each point is projected into each view. The point counts as visible in that view only if the difference between its projected depth and the rendered depth at that pixel is below a threshold τ. τ is chosen on 10 objects on Day 1 and then frozen.
+There are two kinds of visibility:
+feat_vis: 1 if the point is visible in at least one of all K views, otherwise 0. Used as the missing flag for DINO features.
+prompt_vis: 1 if the point is visible in at least one of the views used to build this prompt, otherwise 0. Each prompt protocol has its own copy.
+The text protocol uses all K views, so its prompt_vis equals feat_vis. The click protocol uses only V views, so its prompt_vis usually does not cover the back side.
+
+3.3 Definition of the soft probability (both protocols)
+Main definition (logit mean): SAM outputs a logit per pixel; a sigmoid turns it into a continuous value in [0, 1]. For each point, take this value at its projected pixel in every visible prompt view and average.
+Secondary definition (binary vote): binarize the SAM mask in each view, then average over the visible prompt views to get a vote fraction. Kept as a supplementary control; results are interpreted as vote fractions, not as model confidence.
+Multi-box fusion (text protocol): when a view has several detection boxes, each box produces its own SAM pixel values, which are then combined by a per-pixel maximum (a union).
+Missing detection: when a view has no detection box, it contributes 0 to its visible points, and a "not detected in this view" flag is recorded.
+Points with prompt_vis = 0: prompt value set to 0.
+
+3.4 Real prompts: two protocols
+Text protocol (no ground truth): Grounded-SAM. The text is the part name at the frozen granularity. Detection runs on all K views, SAM produces masks, and the results are fused as in 3.3.
+Ground truth must never be used to pick the best-matching detection among several; every detection box is fused as in 3.3.
+
+Click protocol (ground-truth-assisted; simulates a real user clicking a few times in one or two views):
+1. View choice: among the K views, take the top V views by number of visible pixels of the target instance. V is 1 or 2 and is frozen on Day 1. This step uses ground truth and simulates a user turning to a view where the target is clearly visible.
+2. Click choice: each chosen view receives C positive clicks, with C between 1 and 3, frozen on Day 1. The first click goes to the visible pixel of the target instance that is farthest from its 2D boundary. The other clicks are sampled inside the visible region with a fixed random seed, at least d pixels away from the boundary.
+3. Generation and lifting: SAM runs only on these V views, and the prompt is computed as in 3.3.
+The report labels this protocol as "ground-truth-assisted (ground truth is used to choose views and place clicks)".
+
+3.5 Simulated prompts
+Protocol-matched simulator (main): for the same object, target and protocol, use the same prompt views and prompt_vis as the real prompt. Simulated noise is generated only where prompt_vis = 1; where prompt_vis = 0 the value is 0 and marked unknown. The target follows the protocol (same-name set or single instance). Generator rules are frozen on Day 2.
+Legacy simulator (supplementary): the existing generator, which ignores visibility. Used only for supplementary experiments and not for the main conclusion of E3.
+
+3.6 DINOv2 features
+DINOv2 ViT-S/14, 384 dimensions. For each point, sample features only in views where it is visible and average them. Points with no visible view (feat_vis = 0) get zero features, and feat_vis marks them as missing.
+Dimensionality reduction: PCA to 64 dimensions, fitted only on the points of the matching training set (or the matching E7 training subset) and then fixed for every split of that setting.
+
+3.7 Prompt representations (the four used in E1)
+Raw: the prompt values as they are.
+Binarized: threshold chosen on the seen-category val split only.
+Probability augmentation: random monotone transforms applied to the prompt during training.
+Rank normalization: over the points of one prompt with prompt_vis = 1, compute the average rank of the prompt values (ties get their average rank) and map it to (0, 1]. Points with prompt_vis = 0 are set to 0. Points with raw value 0 but prompt_vis = 1 are ranked normally.
+Every channel that uses the prompt (including neighborhood probability statistics) uses the same representation.
+
+Invariance guarantees (stated separately):
+Rank normalization: invariant to "one strictly increasing transform applied to all points with prompt_vis = 1 of the same prompt".
+Fixed-threshold binarization: invariant only to transforms that move no point across the threshold.
+Probability augmentation: no guarantee by construction; it only handles transforms similar to the training augmentations.
+Raw: no invariance.
+Test transforms: p' = 0.5 + 0.8(p − 0.5), the power transform p^γ, and a sigmoid with a changed temperature. All of them are covered by the rank normalization guarantee; whether they hold for binarization depends on whether they cross the threshold, and this is reported case by case.
+Out-of-scope stress tests (invariance not expected): independent calibration shifts per view, local noise, missed or extra selections.
+Note: under the secondary definition (binary vote) with V = 1 in the click protocol, prompts are almost only 0 and 1, so conclusions of E1 can only be drawn under the main definition.
+
+3.8 Repair network
+Backbone: the existing small network (local neighborhoods plus global context).
+Inputs: coordinates, the prompt representation, the prompt_vis of this prompt, feat_vis, and optional 64-dimensional DINO features.
+Control backbone: PointNet++, used only for the final key comparisons (see E6).
+
+3.9 Downstream controlled evaluation (E5)
+The soft mask is used as LBS weights: new position = w × transformed position + (1 − w) × original position. The selected part (the same-name set for the text protocol, the single instance for the click protocol) is stretched or bent, and the result is evaluated quantitatively on the point cloud.
+For poster figures, the weights can be mapped to the vertices of the original mesh and rendered.
+Note: this step only measures target omissions and non-target displacement caused by selection errors. It does not guarantee connectivity, topology or visual plausibility. LBS suffers from the "collapsing elbow" problem under large bends, and the report states this.
+
+
+4. Data
+
+Source: PartNeXt.
+Granularity: on Day 1, fix which annotation level defines a part and the text used for each part name, then freeze both.
+Deduplication: screen for near duplicates using nearest-neighbor distances between normalized point clouds. The rule is frozen before any test result is seen. Near duplicates go to the same split. The number of removed objects and the reasons are recorded.
+Splits:
+1. Split train / val / test by object. All parts and prompts of one object stay in the same split.
+2. Hold out 1 or 2 categories as unseen. They appear only in test, never in train or val.
+3. All tuning, threshold selection and best-config selection use only the seen-category val split.
+Staged scale: on Day 2, freeze the split and the test list for the first 200 objects. Objects added later can only go to the training split, up to 500 objects in total. The test list never changes after freezing, and changes in object count are independent of model performance.
+
+
+5. File interface (one folder per object; all npy files share the same sampled points)
+(In this repo, src/srepair/io/schema.py is authoritative; multi-target arrays have shapes (S, N) and (I, N).)
+
+points.npy (N, 3)
+gt_mask_set.npy: text protocol targets, one same-name set mask per part name
+gt_mask_instance.npy: click protocol targets, one per instance
+raw_prompt_text_logit.npy, raw_prompt_text_vote.npy
+raw_prompt_click_logit.npy, raw_prompt_click_vote.npy
+sim_prompt_text.npy, sim_prompt_click.npy (protocol-matched simulator)
+sim_prompt_legacy_text.npy, sim_prompt_legacy_click.npy (legacy simulator, optional)
+feat_vis.npy (N,)
+prompt_vis_click.npy (the text protocol uses feat_vis directly)
+detections.json: per view, detection boxes, scores, and whether nothing was detected
+clicks.json: chosen view indices, pixel coordinates of each click, matching 3D point indices, random seed
+dino_feat.npy (N, 384); PCA results for each setting are stored separately, together with the training set or subset used to fit them
+cameras.json, plus a depth map for each view
+meta.json: object ID, category, split, seen/unseen, part names and instance IDs, granularity level, protocol name and soft probability definition of each prompt, K, τ, V, C, d, generation parameters and random seeds
+
+
+6. Training rules
+
+1. Within each comparison, use the same split, point count, optimizer, batch size and total number of updates.
+2. Mixed training uses a fixed total number of updates with 50% simulated and 50% real sampling; it never gets extra training.
+3. Hyperparameters and the best config are selected on the seen-category val split only.
+4. Key settings run 3 random seeds.
+5. The two protocols are trained separately and never share a model.
+
+
+7. Experiments
+
+Every experiment is reported separately for both protocols. The click protocol produces many missing back sides and is the main setting for testing completion of whole parts; the text protocol mainly tests noise and calibration. The soft probability uses the main definition by default; results with the secondary definition are supplementary.
+
+Stage 1: single-factor screening
+E1 Prompt representation: raw, binarized, probability augmentation, rank normalization. A preliminary run uses simulated prompts; the final conclusion is based on real prompts. Test conditions: unperturbed, test transforms, out-of-scope stress tests.
+Also report the information lost: the gap between representations when unperturbed, and performance on the subset where the prompt barely covers the target.
+E2 2D features: (a) coordinates + prompt; (b) coordinates + prompt + DINO; (c) a network without DINO with about the same parameter count as (b); (d) coordinates + prompt + DINO shuffled across points. Seen and unseen are reported separately (unseen appears only in the final test).
+E3 Training source: protocol-matched simulator, real, mixed (fixed budget), all tested on real prompts. The legacy simulator is a supplementary control listed separately.
+
+Stage 2: cross checks
+Run the 8 combinations of {simulated training, real training} × {raw, rank} × {no DINO, DINO} with 1 seed each first; the combinations a conclusion depends on are extended to 3 seeds.
+
+Stage 3: positioning and robustness
+E4 Positioning: best config (chosen on the seen-category val split) vs Point-SAM zero-shot vs raw lifted prompt vs neighborhood smoothing, reported separately for both protocols.
+Point-SAM input adaptation:
+Click protocol: each 2D click is back-projected with the depth at its pixel to a 3D point and given to Point-SAM as a positive point prompt; count and positions are identical to ours.
+Text protocol: choose between "the prompt as a mask prompt" and "the top-k ranked prompt points as point prompts" on the seen-category val split on Day 3, freeze the choice, and state it in the report.
+E5 Downstream controlled evaluation: drive LBS edits with the raw prompt, neighborhood smoothing, Point-SAM and our output. Ground-truth masks serve only as a correctness check and should pass 100% by construction.
+E6 Backbone robustness: rerun with PointNet++ on the E4 best config and on the key E2 and E3 combinations a conclusion depends on, to check whether the conclusions hold beyond the small network.
+E7 Data scale: fixed total number of updates, with 25%, 50% and 100% of the training objects. Subsets are stratified by category and nested (25% inside 50%, 50% inside 100%). PCA is fitted separately on each subset.
+
+Exploratory experiment (not a main conclusion)
+E8 (optional): if Point-SAM clearly dominates in E4, use its output as the input and test whether lightweight repair improves it further. Listed separately and labeled as exploratory.
+
+
+8. Evaluation
+
+Metrics: part IoU, precision, recall; edit success rate (completion between 0.8 and 1.2, target displacement NRMSE ≤ 0.5, non-target RMS displacement ≤ 0.002 × object height).
+Grouped reporting: by category, seen/unseen and prompt protocol; report the number of valid objects per category and give the macro average over categories.
+Statistics: object-level bootstrap 95% confidence intervals; spread across seeds reported separately.
+Several parts and several prompts of one object are not independent samples.
+
+
+9. Freezing and registration rules
+
+1. On 11/28, choose all final configs on the seen-category val split and register the list of configs that need 3 seeds (docs/seed_registry.md).
+2. On 11/30, freeze the configs and run the final evaluation on the test split. Afterwards, only seeds on the registered list may be added. Do not decide which methods get extra seeds after seeing test results.
+3. Meaning of "the test split is run once": no change to the plan, configs or thresholds may be based on test results. Fixes for technical errors and registered multi-seed evaluations are allowed, but every test run is written to the run log (docs/test_run_log.jsonl: time, reason, config, commit).
+
+
+10. Failure handling (agreed in advance)
+
+1. Real lifting does not work: E3 is marked incomplete; E1 and E2 may only report preliminary conclusions on simulated prompts, clearly labeled. Simulated prompts must not stand in for E3.
+2. DINO lifting does not work: E2 is marked incomplete.
+3. Point-SAM: on Day 1 only check that the interface runs. Its performance is judged on 11/27 on the seen-category val split. If it clearly dominates under both protocols, report that as an E4 result; any rescue experiment can only be listed as E8.
+4. PointNet++ is not finished in time: listed as a limitation; the main conclusions are worded without it.
+5. DINO features are clearly useless on untextured renders: first try textured rendering; if they are still useless, report it as one of the E2 findings.
+
+
+11. Out of scope
+
+ARAP mesh deformation, Point Transformer, more than 1000 objects, multi-round clicks. If time allows, add only one extra experiment with "one additional positive click".
+
+
+12. Schedule
+
+Internal hard deadline: freeze configs and run the final evaluation on 11/30.
+Course dates follow Canvas (the Lecture 7a slides say the poster is around Dec 2 to 3 with a recorded video, and the report is due Dec 9 to 11).
+
+11/24 (Day 1)
+A: fix granularity, part-name text, K, τ, V, C, d; on 10 objects, get rendering, both visibilities, lifting for both protocols (output both the logit and vote definitions) and DINO lifting working, and write files following the interface.
+B: implement the four prompt representations (applied to every channel), the parameter-matched control network and the shuffled-feature control; start the E1 preliminary run with the legacy simulator to verify the code.
+C: get Point-SAM running on 10 objects; write the shared evaluation script (with bootstrap and the test-run log) and the meta.json format.
+
+11/25 (Day 2)
+A: freeze the split and the test list for the first 200 objects (unseen categories only in test); batch rendering; implement and freeze the protocol-matched simulator.
+B: finish the E1 preliminary run with the protocol-matched simulator (3 seeds); add DINO and PCA (fitted on the training set only).
+C: implement the neighborhood smoothing baseline, the downstream LBS evaluation script, and prompt generation for the click protocol.
+
+11/26 (Day 3)
+A: batch-generate real prompts for both protocols and DINO features; check bad samples; keep adding training objects.
+B: run E1 on real prompts; start E2; begin adapting PointNet++ to the training framework.
+C: evaluate Point-SAM and the non-learned baselines on the seen-category val split (both protocols); freeze the Point-SAM adaptation for the text protocol.
+
+11/27 (Day 4)
+A: data statistics and visualizations; build the stratified nested subsets for E7.
+B: finish E2; start E3 (fixed budget); finish the PointNet++ adapter.
+C: make the Point-SAM decision from the val results; rehearse the whole evaluation pipeline on val (the scripts for E1 to E7 must all run).
+
+11/28 (Day 5)
+A: run E7 (PCA fitted separately on each subset).
+B: finish E3; run the 8 cross combinations with 1 seed each.
+C: start running E6; together with B, choose the best configs on val and register the 3-seed config list.
+
+11/29 (Day 6)
+A: finish E7; write the data manifest and reproduction notes.
+B: extend the key cross combinations to 3 seeds.
+C: finish E6; prepare the final E4 and E5 evaluations; render LBS figures on meshes.
+
+11/30 (Day 7)
+All: run the final evaluation of E1 to E7 on the frozen test split, writing to the run log; compute confidence intervals; make tables; clean up the code README.
+
+12/1 to 12/2: poster and recorded video.
+Until the report deadline: write the report; add only registered seeds; analysis.
+
+
+13. Ownership summary
+
+A: data, granularity and part-name text, rendering, visibility, lifting for both protocols, protocol-matched simulator, DINO features; building and running the E7 subsets.
+B: repair network, four prompt representations, control networks, PointNet++ adapter; E1, E2, E3 and cross experiments.
+C: evaluation scripts, statistics and run log; Point-SAM and non-learned baselines; running E4, E5 and E6; the full rehearsal on val; failure cases and figures.
+
+
+14. Day 1 evening checkpoint
+
+1. All files for the 10 objects follow the interface, and spot checks of both visibilities are correct.
+2. Lifting results for both protocols are visualized: does the text protocol roughly cover the same-name parts? Does the click protocol cover only the side facing the chosen views, with the back side missing?
+3. Under the logit definition, prompts with V = 1 are actually continuous rather than only 0 and 1.
+4. DINO feature quality check: confirm whether the renders have textures; pick a few points, highlight the points with the most similar features, and check that they concentrate on semantically matching parts. If the renders are untextured and the similarities look clearly wrong, decide the next day whether to add textured rendering or to report this as a limitation of E2.
+5. The Point-SAM interface runs (interface check only, no judgment of performance).
+6. The E1 preliminary run has started.
+If any item fails, fix it first the next day before moving downstream.
+
+
+15. Compute and AI usage log
+
+Compute: g5.xlarge (A10G 24GB) costs about 1 USD per hour; check the actual regional price. Stop it when not in use and keep total spending within the credits.
+AI usage: team members record which code and text were generated or edited by AI, for the contributions section of the report (required by Lecture 7a), in docs/ai_usage_log.md.

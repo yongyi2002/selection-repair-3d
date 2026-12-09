@@ -1,0 +1,40 @@
+{
+  "schema": "c_b_handoff_acceptance_v1",
+  "date": "2026-11-26",
+  "b_source_commit": "1d35750",
+  "integration_merge_commit": "540170b292138fef0de9bd3ee8154c7f2bb4cbef",
+  "c_technical_acceptance": true,
+  "b_registry_status": "draft_pending_team_confirmation",
+  "formal_team_freeze": false,
+  "freeze_tag_created": false,
+  "production_test_arrays_read": false,
+  "new_scientific_training": false,
+  "main_merged": false,
+  "registry_counts": {
+    "checkpoints": 57,
+    "arms": 19,
+    "conditions": 249,
+    "e1_checkpoints": 24,
+    "baseline_settings": 6
+  },
+  "model_source_matches_b08cbd0": true,
+  "b_generated_marker_block_preserved_exactly": true,
+  "both_appended_records_preserved_in_merge": true,
+  "integrated_tests_passed": 344,
+  "registry_metadata_discrepancies": 0,
+  "wrapper_actual_val_scope": "One seen-val Chair, original seed0 main models, text5/click8 targets; exact probability/mask/serialized NPY equality",
+  "wrapper_timing_scope": "Cached inputs only, one object on local CPU; not end-to-end realtime",
+  "new_frozen_tag_full57_rehearsal": "pending formal confirmation/tag, not claimed by these checks",
+  "source_and_evidence_sha256": {
+    "docs/seed_registry_b_models.json": "c3e4b5d8d85b534538b20647e1405660e7c116279f9bd605e0cfcc151e48d624",
+    "scripts/audit_c_b_final_registry.py": "55ea7e33951c28fc367bd02a505c788e75ed2ad39174a11071fc19565f32f8bb",
+    "src/srepair/demo/single_object.py": "4969e31be5aa5351b3a9719979a65b48facfa2f93118c6d4c1e4e6343b93dab7",
+    "docs/evidence/c_b_handoff_integration_20261126/registry_audit/audit.json": "5347dc1d30feaf2cd94a3cf4d990a6dbfad096e8d1e203152eeb6d1c4c184986",
+    "docs/evidence/c_b_handoff_integration_20261126/registry_audit/local_registry_mapping.json": "7959d29d726ac8b5c1770640dd4851b8d64d0e1a034b210ad96c028268516174",
+    "docs/evidence/c_b_handoff_integration_20261126/registry_audit/REPORT.md": "a81e2408e9e1c72a34e414f33e431b32d3ade36178675c33eb08134ff229fcf5",
+    "docs/evidence/c_b_handoff_integration_20261126/single_object_review/verification.json": "c123aefe2a2d0353185012e1435d304cf21db8b44008cae78ff6dc49818290d6",
+    "docs/evidence/c_b_handoff_integration_20261126/single_object_review/REPORT.md": "ef8905aefe556f525c6aac1372998c1e99e0befa3ae2525fcd5e22a7366267a8",
+    "docs/evidence/c_b_handoff_integration_20261126/single_object_review/audit_one_val.py": "80714d552735333296b674acb2af27d28271169a18e0f2f6a284ea529c572f1f",
+    "docs/evidence/c_b_handoff_integration_20261126/tests_integrated.log": "0a28153109a714dc9a44c93db4bc85f9c9fac53e211e1781c370c324c08d77f1"
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "status": "complete_real_backend_synthetic_rehearsal",
+  "created_utc": "2026-11-26T06:17:59.402659+00:00",
+  "synthetic_test": true,
+  "real_test_arrays_read": false,
+  "final_test_evaluated": false,
+  "training_performed": false,
+  "official_checkpoint_strictly_loaded": true,
+  "backend_parameters": 311042348,
+  "checkpoint_sha256": "bfe0aa4fee2d3c08251271e597954e6a2d26209d003c724d0ff049f578410ab2",
+  "manifest_sha256": "6fe7a96cadb450dda27b2d37a0cef27ee26fac6c4d586ecfdddd695b6bd68ff9",
+  "protocols": {
+    "text": {
+      "seen_objects": 1,
+      "unseen_objects": 1,
+      "methods": [
+        "raw",
+        "smooth16",
+        "pointsam_mask"
+      ],
+      "edit_cells_per_group": 12,
+      "thresholds": {
+        "raw": 0.5,
+        "smooth16": 0.5,
+        "pointsam_mask": 0.5
+      }
+    },
+    "click": {
+      "seen_objects": 1,
+      "unseen_objects": 1,
+      "methods": [
+        "raw",
+        "smooth16",
+        "pointsam_mask"
+      ],
+      "edit_cells_per_group": 12,
+      "thresholds": {
+        "raw": 0.1,
+        "smooth16": 0.3,
+        "pointsam_mask": 0.7
+      }
+    }
+  },
+  "inference": {
+    "completed_objects": 2,
+    "seconds": 5.079587083309889,
+    "GT_read": false,
+    "text_targets": 10,
+    "click_targets": 17,
+    "status": "complete",
+    "test_split_executed": true,
+    "synthetic_test": true,
+    "real_test_inputs_read": false,
+    "complete_registered_test_split": true,
+    "manifest_sha256": "6fe7a96cadb450dda27b2d37a0cef27ee26fac6c4d586ecfdddd695b6bd68ff9",
+    "groups": {
+      "seen": {
+        "completed_objects": 1,
+        "text_targets": 5,
+        "click_targets": 9
+      },
+      "unseen": {
+        "completed_objects": 1,
+        "text_targets": 5,
+        "click_targets": 8
+      }
+    }
+  },
+  "execution": {
+    "pointsam": {
+      "returncode": 0,
+      "wall_seconds": 6.958342082798481
+    },
+    "c_text": {
+      "returncode": 0,
+      "wall_seconds": 0.3345785001292825
+    },
+    "c_click": {
+      "returncode": 0,
+      "wall_seconds": 0.2775112087838352
+    }
+  },
+  "shared_log_entries": 3,
+  "shared_log_sha256": "5c79519d6c297d39485636a8f15d6f8eacef4d2f3e284a5dc94150d3e33473e7",
+  "prior_rehearsal_unchanged": true,
+  "original_model_source_unchanged": true,
+  "original_assets_unchanged": true,
+  "production_log_unchanged": true,
+  "provenance_sha256": "80a4375b4c68e9f979115c7f689fee0eec88f3cbb2ae32c566578f1360d16010",
+  "scope": "Infrastructure rehearsal on copied seen-val objects. Synthetic unseen is artificial; no final-test evidence."
+}

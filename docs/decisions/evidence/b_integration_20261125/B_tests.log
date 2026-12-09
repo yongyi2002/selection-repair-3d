@@ -1,0 +1,15 @@
+...{"step": 2, "loss": 1.423040747642517, "elapsed_seconds": 0.08748162491247058}
+fatal: not a git repository (or any of the parent directories): .git
+...{"step": 2, "loss": 1.5426256656646729, "elapsed_seconds": 0.00693933293223381}
+fatal: not a git repository (or any of the parent directories): .git
+{"step": 2, "loss": 1.5427532196044922, "elapsed_seconds": 0.005679165944457054}
+fatal: not a git repository (or any of the parent directories): .git
+........{"step": 2, "loss": 1.5426256656646729, "elapsed_seconds": 0.0038090829038992524}
+fatal: not a git repository (or any of the parent directories): .git
+....{"step": 2, "loss": 1.5426256656646729, "elapsed_seconds": 0.004314749967306852}
+fatal: not a git repository (or any of the parent directories): .git
+...
+----------------------------------------------------------------------
+Ran 21 tests in 1.632s
+
+OK

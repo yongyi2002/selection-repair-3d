@@ -1,0 +1,12 @@
+[text] target-seed rows 717; raw better by >0.02 in 22.6%
+  repair (frozen) macro IoU 0.4251; per-target oracle 0.4524 (headroom +2.74 pp, uses GT)
+  gate signal size_ratio       AUC for "raw better" = 0.511 (or 0.489 reversed)
+  gate signal agreement_iou    AUC for "raw better" = 0.484 (or 0.516 reversed)
+  gate signal raw_mean_conf    AUC for "raw better" = 0.541 (or 0.459 reversed)
+  gate signal repair_mean_conf AUC for "raw better" = 0.447 (or 0.553 reversed)
+[click] target-seed rows 1380; raw better by >0.02 in 12.3%
+  repair (frozen) macro IoU 0.5529; per-target oracle 0.5672 (headroom +1.42 pp, uses GT)
+  gate signal size_ratio       AUC for "raw better" = 0.403 (or 0.597 reversed)
+  gate signal agreement_iou    AUC for "raw better" = 0.392 (or 0.608 reversed)
+  gate signal raw_mean_conf    AUC for "raw better" = 0.555 (or 0.445 reversed)
+  gate signal repair_mean_conf AUC for "raw better" = 0.294 (or 0.706 reversed)

@@ -1,0 +1,18 @@
+{
+  "schema": "c_comparator4_seen_val_precompute_recovery_launch_v1",
+  "launched_utc": "2026-11-28T17:31:53.286652+00:00",
+  "registration_sha256": "4b3ec1841157643f589c691a103b85c02283429e99f36d9de27a7bb8602bc4fa",
+  "config_sha256": "959d03782b66b5d9dcc988229faf7eda58cc412db77e37f77f97a95f25807c7d",
+  "session_id": 90792,
+  "source_commit": "1a6454542c22208984288db32b73d6579edff4f5",
+  "device": "cpu",
+  "workers": 6,
+  "numerical_threads_per_worker": 1,
+  "command": "OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 PYTHONPATH=src .venv-replay/bin/python -u -m srepair.edit.b_soft val --config outputs/c_editor_replay_20261128/replay_config.json --freeze <canonical C FREEZE.json> --out outputs/c_editor_replay_20261128/soft_val_recomputed --workers 6",
+  "scope": "Original seen-val only. No train or new-held-out inference. This constructs a fresh comparator-4 cache, not a repeated lambda experiment.",
+  "sandbox_permissions": "require_escalated",
+  "log": "soft_val_recompute_attempt2.log",
+  "recovery_from": "PRECOMPUTE_ATTEMPT1_FAILURE.json",
+  "source_or_settings_change": false,
+  "outputs_before_recovery": 0
+}

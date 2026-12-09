@@ -1,0 +1,907 @@
+{
+  "scope": "Structural array checks only; GT checked only for shape/finiteness/binary values. No model inference, semantic metrics or method selection.",
+  "count": 60,
+  "all_passed": true,
+  "objects": [
+    {
+      "object_id": "978f51947b6e4978a32dfa5f25be40e1",
+      "targets": 4,
+      "input_protocol_version": "post_freeze_click_v2_cpu",
+      "prompt_version": null,
+      "errors": [],
+      "files_sha256": {
+        "points.npy": "e1114ae94fc012eba99f0b892c886ea712b7bb2fe20c2c20642cb5fd5cff60f9",
+        "feat_vis.npy": "45bcfcfe2c7269070570fe63bd946c39ed5e14e562f129ff15fffb1b3991b7ce",
+        "prompt_vis_click.npy": "d8c20534268d0a785e77b787fef80edc0341e4f6d923e1795e278e70d72f5350",
+        "gt_mask_instance.npy": "d85d51b548f682f84439cc11e474d64ceb8b0663c19dffb830c3daca1178d2fb",
+        "raw_prompt_click_logit.npy": "fd9034607c8f206f175aa63fc11e251986a9183b312917f2b894229e8647115c",
+        "dino_feat.npy": "b57ae491808e34ba9d04cc1592f4153ef5b72b40e5340480a4146f0b75cc814d"
+      }
+    },
+    {
+      "object_id": "dd1ef414ea754ffba0c92aec0042348e",
+      "targets": 7,
+      "input_protocol_version": "post_freeze_click_v2_cpu",
+      "prompt_version": null,
+      "errors": [],
+      "files_sha256": {
+        "points.npy": "02befaa8bbf7b908da1071920a5f3447308684b8dc89b07bd4c3b153052e3fbb",
+        "feat_vis.npy": "0144053b9527755adfbc026472648c00c001c5d42a83f7a4bdd04ec2052c3c3c",
+        "prompt_vis_click.npy": "f6a87e541fb69fc6e87b04339309a9a2685e78a8c932775f60ae9cd14dec18f7",
+        "gt_mask_instance.npy": "2fa6be89f2acc0aa2c1d7c3a9153dcd35dc6f5ce723c97a5e7dd9b715de7a2fb",
+        "raw_prompt_click_logit.npy": "2a8d318a0d7d89bf0eaa61fbf190c30b3e49fede7ba6af2ea7a93026a1ad9259",
+        "dino_feat.npy": "6157823e71f07ba597a350e778029fbad664d7a4de8527c2166f7f15071758a9"
+      }
+    },
+    {
+      "object_id": "baac7702b52841899b6796ea57ee7d10",
+      "targets": 12,
+      "input_protocol_version": "post_freeze_click_v2_cpu",
+      "prompt_version": null,
+      "errors": [],
+      "files_sha256": {
+        "points.npy": "4909bf0b881fb7096f269a7b707fce55e8ee10c4a3d4874739d9d40ddd743592",
+        "feat_vis.npy": "be57b0fa2956010b02e854ccadc30e9dbd9f50565b5ef271dada460507dcf93a",
+        "prompt_vis_click.npy": "0d56720e0d9d636434327ed417d0afedf907843ed70318dd92eae6ed2e1c196d",
+        "gt_mask_instance.npy": "bc4c129c9ceaf2cd470633df8738015922f01b62af32673b5e060c9a560fa2fd",
+        "raw_prompt_click_logit.npy": "578b35051c106763890f399bfa8ceb1fe54b9a31f1aa588742840117b95d9eb6",
+        "dino_feat.npy": "3be1398197303bb016ac799b2527ced0095b8d4f918acdcd6edc62b910f77f52"
+      }
+    },
+    {
+      "object_id": "01a77402ee0446c7950aca236bfcc530",
+      "targets": 7,
+      "input_protocol_version": "post_freeze_click_v2_cpu",
+      "prompt_version": null,
+      "errors": [],
+      "files_sha256": {
+        "points.npy": "3224855329356cde0c2d5ff1bae3dcb6d121562ddc1ebc8166f064b99618e355",
+        "feat_vis.npy": "53ce92a14f34fc9ff59f3541c6bbd36cfaa34bad118048debf27daf98e5255d8",
+        "prompt_vis_click.npy": "49c13a9fb650243169e7025310c1391295b3bde508fcfca1ebf94f90b5b97a7a",
+        "gt_mask_instance.npy": "1623cfe1b172862af5173c46c77d3efa459edb180ca1ef6f83db7b5cf9d9ebc9",
+        "raw_prompt_click_logit.npy": "c2ee56d20e35ee7392ea42fd328749b23d356a1ef385ac43080b9778c34dcf53",
+        "dino_feat.npy": "59e13cd1e013e526077d114d73e5c592b03a1ff357fb06265840426d050ff7c0"
+      }
+    },
+    {
+      "object_id": "3605575081e146fbb846eb604f33a604",
+      "targets": 16,
+      "input_protocol_version": "post_freeze_click_v2_cpu",
+      "prompt_version": null,
+      "errors": [],
+      "files_sha256": {
+        "points.npy": "8da4741f70df0e63a68eba01bde5f23519a6279c9eeec7c78506d9b8c54ef437",
+        "feat_vis.npy": "32916c99ad04097e0032de97be099cdacecdf0d0f16ea813f605249584d24f80",
+        "prompt_vis_click.npy": "46f7379af6e66cd78f1a4687e8b25d1d425924f42082e31192a0eb43d0f8883c",
+        "gt_mask_instance.npy": "9e9c0f833200237c9d586767fde7efdc66da3f7c8ece5064a4e9c5536ab3b28b",
+        "raw_prompt_click_logit.npy": "588166027231df1b2543c4cad759ab0b263d573ae61d01cdc0c8311dbea9690b",
+        "dino_feat.npy": "92f75a63d1b1c55e7af680f0ffad40a619857eb6d7524657dd9e18902bd72964"
+      }
+    },
+    {
+      "object_id": "77144eaf411e431a91f8be5ae45e5c00",
+      "targets": 2,
+      "input_protocol_version": "post_freeze_click_v2_cpu",
+      "prompt_version": null,
+      "errors": [],
+      "files_sha256": {
+        "points.npy": "644e1f11524d33ce2fc15a351b28a16171cb7de07df745304167d107c5105fe0",
+        "feat_vis.npy": "0107bbd9cdcb033fd5eb6212a2b09b88c613fd1c8ff1633bcf537e35de4aa706",
+        "prompt_vis_click.npy": "0dd60531bd8965418379e385db70cb0566b2fcaee2d4e832f7efce717e177a2d",
+        "gt_mask_instance.npy": "b54d5e7a48f1c146f6ee52f0e4cd50816c0ee9c8fbb6f2321aa5e82be9a89713",
+        "raw_prompt_click_logit.npy": "cd86ba6c3820014d4b3d8d3e1aebe4e1e7aea00828f513bd64a06de5f2fe82e2",
+        "dino_feat.npy": "ce3d22202c53af8118fa2b56c3beb7ef084a74da718db475849c6e81531c0b84"
+      }
+    },
+    {
+      "object_id": "86c8933e82344b2eb7178e77a30fbb22",
+      "targets": 8,
+      "input_protocol_version": "post_freeze_click_v2_cpu",
+      "prompt_version": null,
+      "errors": [],
+      "files_sha256": {
+        "points.npy": "f8a97c391ecda4b4bd0b44e635086937269043af04933a67a957f2db4d2db790",
+        "feat_vis.npy": "b1d9906c3476db8c1c68a4d715d0ceec433fa2fc004d53eb597484dc2ef022a1",
+        "prompt_vis_click.npy": "227845f9f66acfc515e417daa660b48e7d69e397d59ba882634395e05539df28",
+        "gt_mask_instance.npy": "a3524899d44fd92c3dd363a1b394e1ef9679015c00a9d812a1c18a814a62c1bc",
+        "raw_prompt_click_logit.npy": "fb97fb6ca0da9312f30a7a10ff8d88de88c273e104c64ee18cd5a6ea68c95f3f",
+        "dino_feat.npy": "3d53f8f16672d281e92f3fe90048a6efd45054f0a8148d0daac802cc08e48547"
+      }
+    },
+    {
+      "object_id": "f2388c747c4a4e8ab05932c7eb91cbab",
+      "targets": 22,
+      "input_protocol_version": "post_freeze_click_v2_cpu",
+      "prompt_version": null,
+      "errors": [],
+      "files_sha256": {
+        "points.npy": "d76c20613b25de9b4453f26b32ff530f491952220b66f9d91237960841aa2a6c",
+        "feat_vis.npy": "4ceacd1fe9f413bdc7ba5960a7ad9a43a6500f2f9d3420bbfc8a6c8210d04c13",
+        "prompt_vis_click.npy": "f088e87b1387e8f15b22e6814188096db947ad22666fd8daa4a14ee4dcba6781",
+        "gt_mask_instance.npy": "b56bf06805b07476c6a913cc820a7c0c6db6a8524b5d861ff61fe50a1b744a46",
+        "raw_prompt_click_logit.npy": "d2a19aac64ab8ed2ee1ba03dd9e0f091133bfa7726262bd5f84b034dbb1f6d50",
+        "dino_feat.npy": "89d80be0a9c1612d20e09d910ffe5e158a849aafe9db107ee70dc46520e7547f"
+      }
+    },
+    {
+      "object_id": "74966a27895c488ba9d3e8e31b07fe09",
+      "targets": 8,
+      "input_protocol_version": "post_freeze_click_v2_cpu",
+      "prompt_version": null,
+      "errors": [],
+      "files_sha256": {
+        "points.npy": "416301612085729087fcf1eeadb3606d51ce09f66ae5d5fb5a2219b80d44133d",
+        "feat_vis.npy": "2d041a9decd64ed057a320a03c556e34f6513907d086068714e3bc9872d1817d",
+        "prompt_vis_click.npy": "ec39362286bead229de58773277234814730244897e0bb7f4875b74fae6fa025",
+        "gt_mask_instance.npy": "47f2a0b3761bb10e0cf74eeedeeb52604386b2045daa9486ea5281b1b476fd1c",
+        "raw_prompt_click_logit.npy": "507d4491ae36ea8c663dac9bbb59a057cb49d962ceed961c0933b8054aa0ca51",
+        "dino_feat.npy": "b34ac1fe2d9be4a60118cfa202bcdc4912a07ed358ec938a62f1287b54600e27"
+      }
+    },
+    {
+      "object_id": "b14a0ff9feed48da9f411d952312a174",
+      "targets": 7,
+      "input_protocol_version": "post_freeze_click_v2_cpu",
+      "prompt_version": null,
+      "errors": [],
+      "files_sha256": {
+        "points.npy": "fe7514615ca6be7e4447e14754025db4d9f29b5248ca0a12abec3f3e53453ab2",
+        "feat_vis.npy": "1e45eeb5b5fe50b4cf3064f5d830ff410688f79713f9e6f2ef614096b296b46d",
+        "prompt_vis_click.npy": "a36db2113f8073e77b8e1bf0c47cb1ae98c50566c452882d2f99eb83b09cb6d2",
+        "gt_mask_instance.npy": "ab6b654c062558744f5a27ab364cf11d02ba419581949e7f2c3cbc160cd4a323",
+        "raw_prompt_click_logit.npy": "74001d669c2b9901c18d1f57be13798045e0922cf14be9c4b6caa777b574e7e5",
+        "dino_feat.npy": "2208e44fa4550bb9b69c2825802a66cfa580a67819016d73b84eb9f438f43163"
+      }
+    },
+    {
+      "object_id": "bcd3f4e05ec44902af3b5668b2b831ca",
+      "targets": 25,
+      "input_protocol_version": "post_freeze_click_v2_cpu",
+      "prompt_version": null,
+      "errors": [],
+      "files_sha256": {
+        "points.npy": "9c919c75caaf974bb01501e6fbac05481f5a531b793d786ea88d93d9d61b9891",
+        "feat_vis.npy": "d4311dc0791f052897d27c8a5fda942d5f6bf4a93bd464cbb262b16a8d0720f8",
+        "prompt_vis_click.npy": "48556f00cddcc32b5c6511c69290eadc3edacddaad0645cacef529918c2c8f4c",
+        "gt_mask_instance.npy": "6e2ac87ccfba4e9a165664caeb5470094c6c0c286060628d04ab1070a2feca6e",
+        "raw_prompt_click_logit.npy": "204d407ed3a93ef9a97b5667f34b0683397b1b6082cb6b49db0f045125f95879",
+        "dino_feat.npy": "bfdd904a209bf1455dbb59f4360a10b95ec81a8d91190c0cf8ae37f5269444cf"
+      }
+    },
+    {
+      "object_id": "a7747b0dc3434f34ad0c22835c9c1696",
+      "targets": 6,
+      "input_protocol_version": "post_freeze_click_v2_cpu",
+      "prompt_version": null,
+      "errors": [],
+      "files_sha256": {
+        "points.npy": "cee2aa98640d9deaf0947caaaa4f8806f4bec31b1988c22704c8f28e2ad74d30",
+        "feat_vis.npy": "61b2e00e14f9ddf5dc9d89a21bb9e288d02121d006917ce1f52cd7560f94b1d3",
+        "prompt_vis_click.npy": "433e40b8a30e0876fed7b5df98feb646889cf38daca2963059ce365deedbb692",
+        "gt_mask_instance.npy": "602edfe11bd02a348cc8c4398587b757e789d5a7cb4101a897855d69cb3ff224",
+        "raw_prompt_click_logit.npy": "645b2fb2211608846cdb7e29bec967fdd836519c236827dcaaa275b1c0ea833c",
+        "dino_feat.npy": "839151db47edd4964d808c699d039266810620932e2cdd743b0e2ffd2df3ddeb"
+      }
+    },
+    {
+      "object_id": "3282e56eb139418c8183fa7769d24899",
+      "targets": 6,
+      "input_protocol_version": "post_freeze_click_v2_cpu",
+      "prompt_version": null,
+      "errors": [],
+      "files_sha256": {
+        "points.npy": "42c71abb21f9bdf0acc604c8255dec16fc6384bf2e34efd5948a68b9437a4990",
+        "feat_vis.npy": "1ce35c0d8da0d1749687fca9b758d818448c449ccf2551bd85d18eb18d6e980b",
+        "prompt_vis_click.npy": "1e1f73c620081af2d5f6cf23d5c7a76d33d5321d4e076951b1b4789db5c91a11",
+        "gt_mask_instance.npy": "11a23b36c0fc252f23edd90f993d7ca37284ac82824a0c040c7f9b05067386cb",
+        "raw_prompt_click_logit.npy": "9962897652441756630c8df7c15291ce873ff442c5b32e4dbfcd047af71be33b",
+        "dino_feat.npy": "38bfec8c74fe45ded608acae4da27341ee9501051d9612af9fe728c5bb96e139"
+      }
+    },
+    {
+      "object_id": "c7c401ae933041c69a0801bf7efe933a",
+      "targets": 10,
+      "input_protocol_version": "post_freeze_click_v2_cpu",
+      "prompt_version": null,
+      "errors": [],
+      "files_sha256": {
+        "points.npy": "fcc32371fb5ba31f655e045310e1f8656ba5f89414cf498452e385167998fd8b",
+        "feat_vis.npy": "baf20f1b4d57417ab4508562d02532f081795925b8d5d82072f47bf2a0801213",
+        "prompt_vis_click.npy": "67875095dd28fde0a992df312b5dd05ffa5a8f803f5240e7649bb674199517e2",
+        "gt_mask_instance.npy": "cdfcd18efa6eaf75fbd0562e58cdf296fbf047cc9b1e8d9758d3d05a3c7013a9",
+        "raw_prompt_click_logit.npy": "c4fbd969e791c3e83165c538304f5587b09a0442f73b793bf76e43caf55485a4",
+        "dino_feat.npy": "719996ae4692f9474783ed726598c593a51f23bbd4dff8e8c01dc7f00d6b2893"
+      }
+    },
+    {
+      "object_id": "1a3e67ef178f4144ac6f2abc344953f7",
+      "targets": 17,
+      "input_protocol_version": "post_freeze_click_v2_cpu",
+      "prompt_version": null,
+      "errors": [],
+      "files_sha256": {
+        "points.npy": "49690a8be23542c962d07f927e3ef71d3602c16761841d3ee7005d8eb5b42ab6",
+        "feat_vis.npy": "0096c4ed48ef149b13f0a05439651ce4aac5e0a2f83fb4b2164a2f9aa4f36671",
+        "prompt_vis_click.npy": "b1b048cc05158b21b25caee875a3a97516e13649c9715c920d81f86ca7df5812",
+        "gt_mask_instance.npy": "55e9495624aca0e6c91afc5a6291cbb8675473bc63c6e4b66a103f3c9095139e",
+        "raw_prompt_click_logit.npy": "a069cd3d3549289b58c0242c332d4f126ce82fb3357baa870b78c9d1fc218410",
+        "dino_feat.npy": "9d4b564f231d5848679e8338c1a235db587fb10d21d3ab1f0b5dc5c1fcc1876b"
+      }
+    },
+    {
+      "object_id": "b9a21a13d7d24bf7b3a2a4c2a742bfec",
+      "targets": 12,
+      "input_protocol_version": "post_freeze_click_v2_cpu",
+      "prompt_version": null,
+      "errors": [],
+      "files_sha256": {
+        "points.npy": "a14f95158538c121add8acf5723dbc9dc54e36aaeeefb0ee8b9cc710f999c992",
+        "feat_vis.npy": "964487c45758517fa2cd6168b7f548bc44e3351c7740ac44bd61cb12308bcc37",
+        "prompt_vis_click.npy": "9aefdef33c60abc368089af6691a8a3fb408db6c330bb28c8d16c2d96f23340c",
+        "gt_mask_instance.npy": "4fc820963d78880b25e3e5997f5e08507a817923c7b421a8c3c223d1bd464334",
+        "raw_prompt_click_logit.npy": "65e492fd841af11fe7387e9fbeff7f9f3b5a62c19f0b1b759c9036477a283d04",
+        "dino_feat.npy": "3662b5d9a45d0eae5d16d1d8f51c97c105584c03ddbd8d09226bde19361b22b6"
+      }
+    },
+    {
+      "object_id": "79f8eeb49d8d47aa91ad9ffb3860d29f",
+      "targets": 10,
+      "input_protocol_version": "post_freeze_click_v2_cpu",
+      "prompt_version": null,
+      "errors": [],
+      "files_sha256": {
+        "points.npy": "1d0bcd9b4bcf7fd807c23013f9381bf74b179bb44469e11ac06ffba5656003ab",
+        "feat_vis.npy": "4551a2b6672f3a2f7ac66dc1ba3d136ccee553e8efdba7c1043ab275d2b49686",
+        "prompt_vis_click.npy": "d15f78df974e01cca5876304f04102d1e211e06b39be23336c981fcac847e100",
+        "gt_mask_instance.npy": "01c4ff4c76674e4146e4dfd07b3f1bb0184fa00845e7668dbae763a8e6a47d7b",
+        "raw_prompt_click_logit.npy": "3e7df7d982375de9894d10011f12006656fd8d809a766abcffaf6921d55fba46",
+        "dino_feat.npy": "6fd67fbe17973466c80b43e58e5d725660fc817fd575212b052e4253db413efe"
+      }
+    },
+    {
+      "object_id": "bc74738be82f4e7b835cd8e9d536b819",
+      "targets": 11,
+      "input_protocol_version": "post_freeze_click_v2_cpu",
+      "prompt_version": null,
+      "errors": [],
+      "files_sha256": {
+        "points.npy": "5cb92c374336117d6b06d580995afb4185bf31bff111854110fe39ebe7cd98d5",
+        "feat_vis.npy": "aaf0a0cece5db13fe70251f7e0d9c3d7ac48d4d6df5887a8c713acb5e2699163",
+        "prompt_vis_click.npy": "dd19228d650e4c30ea55941c1c693713e511fec97db46623e24d1f5d8b842e41",
+        "gt_mask_instance.npy": "3b085a2b67dbe5067c512b2e5d7f5513f3563c589b07bbd19c78109b119736c0",
+        "raw_prompt_click_logit.npy": "cdad5403970bb61060880d8c1f41fe41ee1be2e4e83af0debce7338a7317fe6b",
+        "dino_feat.npy": "9aa8c04b9edf045f0fd3360a537ebec1013f6528f0c9fc5907fa8b11f36bf285"
+      }
+    },
+    {
+      "object_id": "12682f54bdc836e6917415cb1c54dfa3",
+      "targets": 9,
+      "input_protocol_version": "post_freeze_click_v2_cpu",
+      "prompt_version": null,
+      "errors": [],
+      "files_sha256": {
+        "points.npy": "dcdc3f23bd2a0520ef4470bd32b4f7054052ca98a7f5160c609523bb536c78a2",
+        "feat_vis.npy": "574236c0e2833337c37c9b9ce74df5eea9128278083f7083b5e556107a0fc2dd",
+        "prompt_vis_click.npy": "fa49f3ad12c58f470e08039670a0e5d388f9c5ab4d312b3a48e3d354b734aaba",
+        "gt_mask_instance.npy": "39a03564178316add64d79ce471cb75fe3b91374be5545eafc1013aff8a9acd5",
+        "raw_prompt_click_logit.npy": "681a90e92009035297f3574bd9cfab4b75f813e491591d3f95795458748532d8",
+        "dino_feat.npy": "333a2cd099f28b611502f3b8ec5e8d8f5cfba3f57c7d83e66f68f2d13df07b4d"
+      }
+    },
+    {
+      "object_id": "1bae26c6c9ac456d81719ea8efb5afd8",
+      "targets": 11,
+      "input_protocol_version": "post_freeze_click_v2_cpu",
+      "prompt_version": null,
+      "errors": [],
+      "files_sha256": {
+        "points.npy": "74e29916f14e4f52da0d380196602bfafd68cb2e483bb5eb074151b46123a3ea",
+        "feat_vis.npy": "a96b55c7600f8a64a39779670c8a6a4228ab6ebcea5decd5c57e73e4cd49406b",
+        "prompt_vis_click.npy": "b54a26418d381edb583aa6e3081387e8cddcac78a599b3fe6baee83177d8d52c",
+        "gt_mask_instance.npy": "790051ab90799bc4368d81d1c6a3b8d25482d1072d5e443350a16a4510376f8b",
+        "raw_prompt_click_logit.npy": "4a91289a07e4f2b4acd96d7198c70e41e4c5cedef0d5932bf2cda4e219682dc8",
+        "dino_feat.npy": "f8945db98a198e1d4344a936aff3f8a77d4f308321093f218a4f961af5cebc0a"
+      }
+    },
+    {
+      "object_id": "b5f454c2d184462d848259aa16eda4e1",
+      "targets": 7,
+      "input_protocol_version": "post_freeze_click_v2_cpu",
+      "prompt_version": null,
+      "errors": [],
+      "files_sha256": {
+        "points.npy": "c698b87b583e3ecbc6e9f8efc4289e2e76bc89af28b47a717d8bc7c82bce3dec",
+        "feat_vis.npy": "93d6a0672d81c6f951c959e4386a398dd003ea825d68555e84dbf5fc6a735b6a",
+        "prompt_vis_click.npy": "a00f6c048b04fa3aae455c8295995175c48f8245b9421488a88b31538f81d11d",
+        "gt_mask_instance.npy": "329ba50eb744fd8372e305357118479a45993aee0f019ef90a56694d857ecba3",
+        "raw_prompt_click_logit.npy": "3546e23fd15b1a1351c88fc2044085b8fb60db995d94aa98e51f0b3cdd0a0bef",
+        "dino_feat.npy": "26b06552c2cac940c7be1f2c122f1ee924d761a50a5e7278e1661fc85f8b7a39"
+      }
+    },
+    {
+      "object_id": "f4865079ed33416b9fa6fab44c46658a",
+      "targets": 3,
+      "input_protocol_version": "post_freeze_click_v2_cpu",
+      "prompt_version": null,
+      "errors": [],
+      "files_sha256": {
+        "points.npy": "e23f9580a5f33ba0712e6d3218e6813199842167821439f145af022b11578099",
+        "feat_vis.npy": "a4e6ff176fbc9208348f097da6be34200337f552e9a55e045fbd22c2792b262d",
+        "prompt_vis_click.npy": "52b996caec45ea211a448a4ee4d7631bc56fb7ef12f24cfcbeb8a04f767740ca",
+        "gt_mask_instance.npy": "419b4e74cacf1ce06c41500a9099cb829ddbba689c1fbb2e1d43361b78565679",
+        "raw_prompt_click_logit.npy": "80658c7e52bc569d522b95e8095d66dd693cf09bb3c3a492d6f87d7848cb3ca2",
+        "dino_feat.npy": "da329efda11041c87f6c34485979e7c507f61e97300a20cd9c702fb9b13ce888"
+      }
+    },
+    {
+      "object_id": "f65611997883426bb7c56336b8fd4c36",
+      "targets": 9,
+      "input_protocol_version": "post_freeze_click_v2_cpu",
+      "prompt_version": null,
+      "errors": [],
+      "files_sha256": {
+        "points.npy": "db628c68ec59e5b1140edcd4df905db6823f23888721d0a6b090a7be87f5961e",
+        "feat_vis.npy": "e3508706d6b366e585f10b0a69aa5d78b558177c957d4b1ac9176b791943c9d9",
+        "prompt_vis_click.npy": "22233adfff968614fb5961386ca05d42794f5ea3f8a707d9ee999cb85470e3da",
+        "gt_mask_instance.npy": "19fed4d7fe1418b9d4229e89ea5e19a12b5ea287771ff8f4156e35f03385c5e4",
+        "raw_prompt_click_logit.npy": "60805bd27378bcb1d163cdbeb30dce3b56a31d2c9fcf00c898230e367d52f4f4",
+        "dino_feat.npy": "91a29a05c01e33e18a50a07d33a54bea46d5e0f3447c6fdaf8e599869e4265c4"
+      }
+    },
+    {
+      "object_id": "f54ecfc9f3bb4033b94f3c2e85f6b32d",
+      "targets": 5,
+      "input_protocol_version": "post_freeze_click_v2_cpu",
+      "prompt_version": null,
+      "errors": [],
+      "files_sha256": {
+        "points.npy": "9ad198c6979f834b65f09fbef082b95fcc50b4fe50de344a3623ae19597ae797",
+        "feat_vis.npy": "847ef1e4360fed1a7ee0758143ff3c806fd3e7a40c37d62b810176d5135fc036",
+        "prompt_vis_click.npy": "47dce55f34d6b9107c246c350751b1f38705a8eaca54c319056ede92f43b70a0",
+        "gt_mask_instance.npy": "6fcdc488e92db8feb0e78dba31c0e43f49a217ac736e6609b06a781d2c41ecb8",
+        "raw_prompt_click_logit.npy": "0c4d5d29659ced1f350ae4ffa00d319f999067bca61c586cf072eb99e8e546f5",
+        "dino_feat.npy": "5112fac40f84bef2a7c62ff33477b06f7d86a60e3a48e56ad5a9c92d2884e0e7"
+      }
+    },
+    {
+      "object_id": "3363c3f9443e4ecb97a0178429ef078f",
+      "targets": 16,
+      "input_protocol_version": "post_freeze_click_v2_cpu",
+      "prompt_version": null,
+      "errors": [],
+      "files_sha256": {
+        "points.npy": "a6c5d69b1e9af98a9617547995c24087aff022d6c8e859136fdbd1cdc3c746f4",
+        "feat_vis.npy": "fbfb034f3d3eeb60b69e94b766b4ef2c91eee2e74d96d33a2591caf7e4e4b801",
+        "prompt_vis_click.npy": "6f177805264c4a2463c87703020a7f7a1da1da58e3410d7c021dbe9da13b638d",
+        "gt_mask_instance.npy": "20f315682f72dd47607219c08a7671b82cd6c095ea3681a3c05c1d40d83df16c",
+        "raw_prompt_click_logit.npy": "48f294975f4c412d129cd0208d4c52c16582b25daaa08040a61290a9bd7283f9",
+        "dino_feat.npy": "c5e7c990c5642c9a06122569408216ffdd8b78c968a086ba9f722e992c795526"
+      }
+    },
+    {
+      "object_id": "00ec4eee6cb2415bab4223b92e077cb6",
+      "targets": 24,
+      "input_protocol_version": "post_freeze_click_v2_cpu",
+      "prompt_version": null,
+      "errors": [],
+      "files_sha256": {
+        "points.npy": "06139bb1c2d1e235e1811d93897cba0328c69108ce079b65ed81e7a7a642817f",
+        "feat_vis.npy": "c29e1e82ed83f1e062b2954ba3125fd6097f9344108827c6c106561970cd3a44",
+        "prompt_vis_click.npy": "83cbaf1cdc52f59385899b7a096ab6d61e09136d007ad5c6cd1428c08fb3067a",
+        "gt_mask_instance.npy": "18cf50025341a8f0b893a73b0e78ad4a475ca37df1da0259d9eb17d91f840323",
+        "raw_prompt_click_logit.npy": "f102fa408c22187e4fc65f67de7906cdfbf8a2708658e9dd83e9b702fa6109ec",
+        "dino_feat.npy": "7d17fc3ac6eafd5aefad49d1b1cada20ba2ea6c8e3753250e3bf18e78f7f45b2"
+      }
+    },
+    {
+      "object_id": "90d719416612470990acac3244be6497",
+      "targets": 5,
+      "input_protocol_version": "post_freeze_click_v2_cpu",
+      "prompt_version": null,
+      "errors": [],
+      "files_sha256": {
+        "points.npy": "27ac918bab9818e6254dce123c3813e6e008725ca9c4de54f7da8c374d20c10d",
+        "feat_vis.npy": "4c9e5fd3f7211af28c1fd4aacab08c51460f6cb36dc4531cd29143b171b14656",
+        "prompt_vis_click.npy": "fd0857d2d0a81cd7ce955c4d1d5c3aef7627424f063a38e71c3623e779b76d29",
+        "gt_mask_instance.npy": "5c75e72efe5b43a9850f0d1b62bb347378436aa332abc0dd3cc33594d846d100",
+        "raw_prompt_click_logit.npy": "b0e30e979ecd7a0b0298c20a7da4190d3dd3ace04040e4473f58708804d3afa2",
+        "dino_feat.npy": "6f1ca604cd63f52184827419a81da3ab8649718a60c65c031d8c6faef612046a"
+      }
+    },
+    {
+      "object_id": "38fe92416c2347519224390028b99cb6",
+      "targets": 13,
+      "input_protocol_version": "post_freeze_click_v2_cpu",
+      "prompt_version": null,
+      "errors": [],
+      "files_sha256": {
+        "points.npy": "4700582b06a104e1c09db5e02741c6f4fb794cf42fc2ca4f083b8c98463831af",
+        "feat_vis.npy": "2038437e6d3a2faaaddf644db97de01c032d362be3f51f482500276ab600dcad",
+        "prompt_vis_click.npy": "d3cda5f91a7f05ed89c1b373ea74e6f534975006c6078ede31ab25c651a89635",
+        "gt_mask_instance.npy": "19ecdee4e91b33ce348fff1e5f862d2fc95903231e4cdc87ba56953cc7f1b04b",
+        "raw_prompt_click_logit.npy": "40ee8e3fea94e59b623b7fad8432df710924ea04922be6ccb872f2580d00c0a6",
+        "dino_feat.npy": "787b3659b02f2ec868e54b029e0b5c5928c6b5a612a7fb3a0ea05d9f9f0b2783"
+      }
+    },
+    {
+      "object_id": "7a5d16e114d54ffebe1502619f9ed22e",
+      "targets": 4,
+      "input_protocol_version": "post_freeze_click_v2_cpu",
+      "prompt_version": null,
+      "errors": [],
+      "files_sha256": {
+        "points.npy": "431342efaaebe0caa7880991095823db494a5e24b3c85d1664a6a69c49727bfa",
+        "feat_vis.npy": "ded0110fd089239b03573451d1841d516f7142d79dd37a14abbca5bf3a311105",
+        "prompt_vis_click.npy": "e01d31b71c64e70a7482a35efda161b06c10c475d88fe8bff4008d840da97126",
+        "gt_mask_instance.npy": "7d3f9f9fb252ca20e60ca296034a362020d323897dea1495d04059330dfcb18b",
+        "raw_prompt_click_logit.npy": "fe4a73fbc69dfaa09db4948d50c21378128cfce8dce846a9f4f98b6bef017be7",
+        "dino_feat.npy": "82fb112512ef6adc09ab02bf47907dbf3609c501198715b3c4a801d1b1e4ca08"
+      }
+    },
+    {
+      "object_id": "a4872807d8124a08a1bfcd958e8c33bb",
+      "targets": 6,
+      "input_protocol_version": "post_freeze_click_v2_cpu",
+      "prompt_version": null,
+      "errors": [],
+      "files_sha256": {
+        "points.npy": "a0eb983db789e96c5aa6fa4356abc8e9e268761e8e7176ff106ec1ee22145356",
+        "feat_vis.npy": "67a6c2ce75055248d9238d5a143376047ffb4a44b73ab3a9a2920df1098bbe05",
+        "prompt_vis_click.npy": "67cb940f5cfaba6c4812aa354e7c5b8bbc4f859a89fcb7e0efbf00c759d6861e",
+        "gt_mask_instance.npy": "3ceef784c2b514dba1e2692240d0caf95bbbbda7c5f31b805027724d50663fef",
+        "raw_prompt_click_logit.npy": "2fc78f72cbee959f35682b81c60aae202f4910e9fd8bd0584c7fd4e885d7594b",
+        "dino_feat.npy": "68e54374335b4d81a261cdc1ecb3cabdad3117a78e15c8a676f581353aba6956"
+      }
+    },
+    {
+      "object_id": "e43216da824a4633acdd292871d659d4",
+      "targets": 1,
+      "input_protocol_version": "post_freeze_click_v2_cpu",
+      "prompt_version": null,
+      "errors": [],
+      "files_sha256": {
+        "points.npy": "e92a6bc16d550945a69afb14fdc7d6730ca2acb28a70266fef2ab9d9a2dd84a8",
+        "feat_vis.npy": "a2550bf8c86361cd7b69e4c026869a682d47de30a761d35fe953d204c3a9657e",
+        "prompt_vis_click.npy": "51ee4ad25c36bc834e6249ccea167247fe086cbf587a2cad1b4c2474cf9858a3",
+        "gt_mask_instance.npy": "0c3c8762c13f31e4dbbce905e2eb47e6100f0408df03f6e9f15fd39b463a5ecb",
+        "raw_prompt_click_logit.npy": "8fc27a22f1d55a27ea113345268c2c3d21d2bde93187c6e4edd60863d3c415e6",
+        "dino_feat.npy": "07c5f58aee684b58652632eb87f13e03ca91d69817324679c06062b1a23ec8dd"
+      }
+    },
+    {
+      "object_id": "50216b5e7bd94e749515dabf0e678afc",
+      "targets": 2,
+      "input_protocol_version": "post_freeze_click_v2_cpu",
+      "prompt_version": null,
+      "errors": [],
+      "files_sha256": {
+        "points.npy": "61e3feab873251916f814117f778db18affa59f5e764bfedab12f9afb343c7eb",
+        "feat_vis.npy": "414f1b1114b5f37a2eba5f559671cc2c6eddc830d3cb7e0f615fbe74ac8793e1",
+        "prompt_vis_click.npy": "268a7aa6387ca8269dce465fdc7b0f5e5f9220b97e40ccab0fb8a9d92e814b8e",
+        "gt_mask_instance.npy": "d4ccff37824879847a11d812a9d4b3ba70fb010fd5b08e592a7945a8ce03dae2",
+        "raw_prompt_click_logit.npy": "2b83bd4d49d7cc86b5ca364c10da4b6426c615765fca608dc8aaef0e7e6baf54",
+        "dino_feat.npy": "8e306319bb44e6cfc34b068e9f470dd9ca60949f6f25681a30aedcf457eade6a"
+      }
+    },
+    {
+      "object_id": "3576b3e274ea486f8ffeeead0259ea8e",
+      "targets": 1,
+      "input_protocol_version": "post_freeze_click_v2_cpu",
+      "prompt_version": null,
+      "errors": [],
+      "files_sha256": {
+        "points.npy": "440d95eb17b76b93661c5c58848bff756a67c6f44812d705cc8637abd8f1b153",
+        "feat_vis.npy": "cb2c13f433543636a8386ef67583a03450a13e63d26cc5ea11fe9a292ddf250b",
+        "prompt_vis_click.npy": "b2cac3b559233df8ae4682afae1159f1e5a8a6cd0c09c39f4576d46328925c28",
+        "gt_mask_instance.npy": "3ddbe8b9f1322918b55600c01584d5bce08bb1ef49730c1f0d3c7acaa205e66c",
+        "raw_prompt_click_logit.npy": "612c3f32791097422f263064825268ffe72993c0357164973b5ff18ffe4aa7a2",
+        "dino_feat.npy": "c947793cbb135aa0cbdda03cbb2316caf25212257484c4ba009b40fa142bb00d"
+      }
+    },
+    {
+      "object_id": "27db913f2a7f483a9f6393a481e28dee",
+      "targets": 2,
+      "input_protocol_version": "post_freeze_click_v2_cpu",
+      "prompt_version": null,
+      "errors": [],
+      "files_sha256": {
+        "points.npy": "7c78d183101d2e7628215f8cf23bc50f33b088497fe4cecfb24bb97d0ad5f5ce",
+        "feat_vis.npy": "c7d48ca8cce52e010b7adc8b2a498b13291f28dcb236428506aaec346db3dfa5",
+        "prompt_vis_click.npy": "b6d93c295715ce77391b31e1068042c5ff9ee151e661693705826b0f27029518",
+        "gt_mask_instance.npy": "6d27f0c88bffcb5e2bfdb3fc846e27f84b59f25a2b4e13bdbd427ca43170f536",
+        "raw_prompt_click_logit.npy": "07e4dbbff086f183a95c3c8b8d2fab86c0bca29b6bea3e81285fb26c49c7bd9f",
+        "dino_feat.npy": "c4439cfce9613789fecd87470e22c25de6a9c84e488f8b33206f6101535188ac"
+      }
+    },
+    {
+      "object_id": "aa096911f0d54cd5b9f785bdca250593",
+      "targets": 3,
+      "input_protocol_version": "post_freeze_click_v2_cpu",
+      "prompt_version": null,
+      "errors": [],
+      "files_sha256": {
+        "points.npy": "98cdb1424f41b7e52579d410c78d4e250887a64e65f3e68168868f1cf6fa726b",
+        "feat_vis.npy": "fe811f5fb0bbfe8be9a9135fe09cc3851907049c0f37696a0d2edd5f7bbf9740",
+        "prompt_vis_click.npy": "2e90e50ffabef67d37b713a7ce0144fb18d023073551691ae8d46dbd7a99950b",
+        "gt_mask_instance.npy": "ef1b37ffbad097c7f9dc8aab152179b3b09642d924b299b0109d93a1ac80ad0c",
+        "raw_prompt_click_logit.npy": "86c1786336df63a623c544afe2f206d9ec188a083ed857163d9f4be857caa574",
+        "dino_feat.npy": "b2026bc7419b2e2826d78772587efe9c93da6fcbb5f56fd70ae2c004a9124124"
+      }
+    },
+    {
+      "object_id": "a7951209d32544ffa943128e2ff91e58",
+      "targets": 2,
+      "input_protocol_version": "post_freeze_click_v2_cpu",
+      "prompt_version": null,
+      "errors": [],
+      "files_sha256": {
+        "points.npy": "5d723294dddf682783b23c3bd0a4967808ecb76bfa9d6983694906bca6fff391",
+        "feat_vis.npy": "1133d8664a72a8dc6937719f7f06990996711a7e21080fae53b53def3989f92f",
+        "prompt_vis_click.npy": "4b9c679821e4d123c95f8f6223d48051a7a6ce8113b46db846c86f825294a0df",
+        "gt_mask_instance.npy": "385ec6ce476f9319e1f4a2e95515ca0f2fd75f30562b585de8c64c4d6d438983",
+        "raw_prompt_click_logit.npy": "eee1214255c64e61776b1022c50b610bda527d26400696e53de842766ee5580f",
+        "dino_feat.npy": "39b44e2391e5f4adde8fbbf5772c22e096d9bbcf1e861e459cf4a5255181097a"
+      }
+    },
+    {
+      "object_id": "4c730d2a84944118a4f3956dadacf705",
+      "targets": 3,
+      "input_protocol_version": "post_freeze_click_v2_cpu",
+      "prompt_version": null,
+      "errors": [],
+      "files_sha256": {
+        "points.npy": "576e5e74496336ddee79a243e0ec93a075605e0c70fe5668669e2e736f18d0f5",
+        "feat_vis.npy": "b52aabeec2ac96c9994b1a29528616fe5aae19007ce00ceaf5d9437884b9780d",
+        "prompt_vis_click.npy": "fad14eed0f19dc018d4dded2992de64ea13b7ca9834612830d52d983035bcc20",
+        "gt_mask_instance.npy": "99d1b12c8fd2f7c6078aa116f2ccba3ad0109b8ca6cd82f8d060aec5bf38fb9e",
+        "raw_prompt_click_logit.npy": "231cbb108088b28160b69dfc1c4c922d4c961bba56eda623a7594d077e380b2a",
+        "dino_feat.npy": "5448a02db9c39b8f565fcf681ed5ae1799f657b817a3f73919400787353e7917"
+      }
+    },
+    {
+      "object_id": "9646813e492b47fcae126b2491554991",
+      "targets": 1,
+      "input_protocol_version": "post_freeze_click_v2_cpu",
+      "prompt_version": null,
+      "errors": [],
+      "files_sha256": {
+        "points.npy": "66ede5becf2452be708774e8343ff219f9d9da260c8654d15df5d1700c81d9bd",
+        "feat_vis.npy": "9b93bdfdc8f5a15c2cedcc30f5c8fdf69e36dde4749b73487b362a4353ae9fab",
+        "prompt_vis_click.npy": "9a100b7a567706395a72099b1d7f9a236f4e91a8d4607a98551d85a62d8f468f",
+        "gt_mask_instance.npy": "d9f3be585a6923ed4af8b153be2c0dfa3f66255bc13360aabd2f2e9be53c7c1e",
+        "raw_prompt_click_logit.npy": "e983a5dff47cc3e5a22f7b4ce09c0e49b85b6f700d9002ac339bb8f03853068c",
+        "dino_feat.npy": "bf6c924f0385cc2cd51bef749d5acc88141c2cd086d689098e9e08f71504e863"
+      }
+    },
+    {
+      "object_id": "6987ca4588fb419e8b50d7702a89c4da",
+      "targets": 1,
+      "input_protocol_version": "post_freeze_click_v2_cpu",
+      "prompt_version": null,
+      "errors": [],
+      "files_sha256": {
+        "points.npy": "60d2d9cec855b8bde1b4b8d4aaa6f779944fae43d853bcc4c833109f69328463",
+        "feat_vis.npy": "5d034b78792266da4429a3bc8407f82e9561d14d7f3ef3181b51593cac5a83c3",
+        "prompt_vis_click.npy": "6573be6894288ba1cc506bb20d65a7f79c691f5f131f3a588cfde4ea69224a11",
+        "gt_mask_instance.npy": "b37f8d63e3967c908d5597066d8ff39a514205ce3691e7ae2d1929f1d7e2f719",
+        "raw_prompt_click_logit.npy": "ce95b6202f115c9f7f3297dd4ad8a7ab227e9819acb6da421aebb7a07564eee4",
+        "dino_feat.npy": "dff6fe1533478163f8ef621d94508108cd7b4c014fddea31b11cb497f806800d"
+      }
+    },
+    {
+      "object_id": "b749196fc6a84a879586f028a7ec9fbb",
+      "targets": 2,
+      "input_protocol_version": "post_freeze_click_v2_cpu",
+      "prompt_version": null,
+      "errors": [],
+      "files_sha256": {
+        "points.npy": "79418aa0c6e36429b82e9c7fefccfc9a55d06ba3153f3ef3d275da45ac21e4af",
+        "feat_vis.npy": "a097974c21947baf487b6614cae69e32f3975d8f4f745d95535e55b8c23d1367",
+        "prompt_vis_click.npy": "0065568fa4871154c79091aa5068a17d925daa833a41279d54212aa4a91424ee",
+        "gt_mask_instance.npy": "a29b9546b16f7657fd92d52e292ee9fba2ea10f891fcc50e743505db1ce74304",
+        "raw_prompt_click_logit.npy": "724720b076793d8b3bbfcbcaaf8e6940a7dd8d2ced64aafa7d796298354a330d",
+        "dino_feat.npy": "e5716993ff084bc0ccae33097a6fff29b9d1dea28da8e0a52b927c0478b401a7"
+      }
+    },
+    {
+      "object_id": "e9abb0c669084bf3b43b0c6d21259612",
+      "targets": 11,
+      "input_protocol_version": "post_freeze_click_v2_cpu",
+      "prompt_version": null,
+      "errors": [],
+      "files_sha256": {
+        "points.npy": "cffcb4df0da62f8a749d53f69818a967d0cca9cf9e47fddb903a5134b5928840",
+        "feat_vis.npy": "397169a5697bbcfd12c55578c127a89cde210cac76acb37d03261ae127ce02db",
+        "prompt_vis_click.npy": "40354ed7731c5ec41fe57ac70cabdfe279b083c03ab7dd7c53ff0ce755a8a72d",
+        "gt_mask_instance.npy": "1304ea3d7f8eb30fd06c2e7804903fbf6991f533e9febc5598b7c72ed073dfa2",
+        "raw_prompt_click_logit.npy": "a5a7892a0f6e951eec2f53f3a22f3dcd54b0a1102884db6768bc39ec33e2701a",
+        "dino_feat.npy": "f225d9bd07a3f86aa366166e2f1568b8c7ef3cdd397d4c8f4c086193c5220813"
+      }
+    },
+    {
+      "object_id": "80d1eb0d3d7f44b684e29a3a4788d006",
+      "targets": 13,
+      "input_protocol_version": "post_freeze_click_v2_cpu",
+      "prompt_version": null,
+      "errors": [],
+      "files_sha256": {
+        "points.npy": "3d26caf075a36bd86d509adc79ebd8de413dd2f34cbb447dc0acc0bf528db624",
+        "feat_vis.npy": "d6f3e2efaa77ceb0219ae0c1f59b8cbb9021dbc7347e23f3f459c8ba061d0314",
+        "prompt_vis_click.npy": "f48699560caf241b3f734a58de28c41279c3d36ba0f624e9c254c376de0d176a",
+        "gt_mask_instance.npy": "7bb658875fe4ecf5f0a0febcfa78f7ff33722c727dd5f41b44df55eae93932dc",
+        "raw_prompt_click_logit.npy": "bd06cb11e2463fba709ab692174820071c0d0cb25b4e08f7a003d2da11233bb8",
+        "dino_feat.npy": "47d2092e11b100bb72de227fc2ed2ef012bafc96cec040f2f7939e5235b2b662"
+      }
+    },
+    {
+      "object_id": "58d54c95c3064d51ab1d90edad0644a4",
+      "targets": 5,
+      "input_protocol_version": "post_freeze_click_v2_cpu",
+      "prompt_version": null,
+      "errors": [],
+      "files_sha256": {
+        "points.npy": "8df03d5849258e47ccf24d3cde8c9517546b87d84ff0656802a02e2f9451c99a",
+        "feat_vis.npy": "d028dd836fd19dbed997ca6bd24b5622e7d69671c9e34a980281293033d71f55",
+        "prompt_vis_click.npy": "3a94c98d19a052bab577c7dc9f18253e629e12b355b392dc637e79f4b3c7dcbe",
+        "gt_mask_instance.npy": "d259d27c1541c86758623fabbb05c48ec07fc1609f380a59f54cf701ac719632",
+        "raw_prompt_click_logit.npy": "405dc4b8141c216f8c93d94d88502dade968cfc48ed94b7fa7035d2e8308dfbc",
+        "dino_feat.npy": "4ed909e413b005acf8517e6e30b79e8e549fee6843be4060868430973f1ccefb"
+      }
+    },
+    {
+      "object_id": "373addd256f1452ca36b10c5e8a6da28",
+      "targets": 12,
+      "input_protocol_version": "post_freeze_click_v2_cpu",
+      "prompt_version": null,
+      "errors": [],
+      "files_sha256": {
+        "points.npy": "9a110e100d456eddc3f51e587780d893fbe569594d7a5307414cdac2a451517a",
+        "feat_vis.npy": "7e7fc12770f20e41ed52710430e8500f93540e3e1d271b1ee797ca4f3faeafc4",
+        "prompt_vis_click.npy": "b14d1ddca923edd8211c2cec7939a21cdfb4786f4b770072bb1937c6afdb074f",
+        "gt_mask_instance.npy": "e1b2289f8155a1d202249a25490eea78b8de88a365f7440118f4322c347fb4d1",
+        "raw_prompt_click_logit.npy": "c9ad1c6643a15296a63ce5f38fdb3da6177178e0da50aa7014614c173451d10f",
+        "dino_feat.npy": "534d02eb99b1d33e0ced189c51468c813f31bf08e796c3f71405d24d2cc81d26"
+      }
+    },
+    {
+      "object_id": "6936d12f6b224b809b88887d722564e9",
+      "targets": 8,
+      "input_protocol_version": "post_freeze_click_v2_cpu",
+      "prompt_version": null,
+      "errors": [],
+      "files_sha256": {
+        "points.npy": "4a4f07710234113d1d594be33a89c5212a81c0ffbe8a2a816a58cb9e3144970b",
+        "feat_vis.npy": "121d4c67ea3a4b14f6d33ed2f081be2ac14a962dde817be62db69538410ec035",
+        "prompt_vis_click.npy": "7109683e2142ba1fc4253cbcbb3c33c008b607b781e607dab0dee75cd58b0db3",
+        "gt_mask_instance.npy": "4f267afeec1d6294cae8859a296704aabbb884ae1c6b2924e3fd208c148d7441",
+        "raw_prompt_click_logit.npy": "b62b435133e77462c83fdd7013d411bb69f5dc99f2669ef2d1860310859818ae",
+        "dino_feat.npy": "5938179100131c902c70ffaa0964c75715620b2f96784956a2025c5305b70b08"
+      }
+    },
+    {
+      "object_id": "609953ece3354f4f813259baf2430518",
+      "targets": 10,
+      "input_protocol_version": "post_freeze_click_v2_cpu",
+      "prompt_version": null,
+      "errors": [],
+      "files_sha256": {
+        "points.npy": "41e3d1ad6a35167bd73fa67806ef5d9f0aeb32567d32a4209629d3c7e65c3420",
+        "feat_vis.npy": "cf5d1b71e34729fb9430d9acd25cf48fb032623c084ce19f7fb3dd1da8d67cec",
+        "prompt_vis_click.npy": "4a261b0f0ebc766714201c1142bbdbda791bf62512a9736fbe074c6cbffb5138",
+        "gt_mask_instance.npy": "25f197ee0ab1b807bf35a1ad6e2e3a0ac28ace90eff2b8d46e4e89ad08224335",
+        "raw_prompt_click_logit.npy": "c65f0d3e0aa1a83410f035fcf60928afe471962df653a0fe6ff765dfd06cc71d",
+        "dino_feat.npy": "e6f520c42eab40ac2f1355037c14656e1e99f8178f82fe2c5dab7f7adf161cd2"
+      }
+    },
+    {
+      "object_id": "020e7a6dd655449fb0489054d00d0994",
+      "targets": 17,
+      "input_protocol_version": "post_freeze_click_v2_cpu",
+      "prompt_version": null,
+      "errors": [],
+      "files_sha256": {
+        "points.npy": "261b573a7c79cd7a26558d4bf34ab20251a3b0b22d7fd12b94c92d8b53fa9da6",
+        "feat_vis.npy": "983add75b4dd19e05581d097cbb26e2c2e8c668925dc896ba160f581c462bbbc",
+        "prompt_vis_click.npy": "afe78fec4bf4b0849e0930ea35fdfe3857f9d3e98d03db019597a2e7286d2dd8",
+        "gt_mask_instance.npy": "095c750e86fa0f1793ffdd2b19b356e126ed211dda1f89e4da6e9883354f77b8",
+        "raw_prompt_click_logit.npy": "3157c30b4df4b1029e392b5ec59763032913b734c233e876b2eefc87e11dde7a",
+        "dino_feat.npy": "e271b9fab18fbb78d24de87e1d8900d0bdebfa0aac4ca6ddaa218461cf5df988"
+      }
+    },
+    {
+      "object_id": "08687b7cbec8449e8d51846bdd587478",
+      "targets": 6,
+      "input_protocol_version": "post_freeze_click_v2_cpu",
+      "prompt_version": null,
+      "errors": [],
+      "files_sha256": {
+        "points.npy": "868f2afaf8682d05721382505db6c80895097e8be442a1a34486fed865dee0dc",
+        "feat_vis.npy": "f71b4e0b76ee2686d08bfd215c32fc33fb1bd35601cf54a64f4638ec7216c573",
+        "prompt_vis_click.npy": "aec2e0d14fce862ee76047a09a4440a5928f4d5fe9c5ca659ed8a0312b7322ed",
+        "gt_mask_instance.npy": "ed9e01b432710ae1e85a28640c780e6ca41433304d22f4edace09463936315d3",
+        "raw_prompt_click_logit.npy": "8450746a8cfc182aa8b018d65cd98d680c9dbc570fafd880efce7c8961ca20b5",
+        "dino_feat.npy": "efc40a16b023f293a471f8d9111223db1c24020362737cd1ccd5b1211ac29a26"
+      }
+    },
+    {
+      "object_id": "601ba51215fa4e0e9230c4b99f0610a1",
+      "targets": 13,
+      "input_protocol_version": "post_freeze_click_v2_cpu",
+      "prompt_version": null,
+      "errors": [],
+      "files_sha256": {
+        "points.npy": "40c909c2cb68f2436cd3662b226e1cdcc67ca43b35d713b97060eb8103c12c1e",
+        "feat_vis.npy": "ac7c003a266be8c222f28b27d2e54b9b85e190f85570e1907644178c2c2df373",
+        "prompt_vis_click.npy": "e32c38efc29e37533f387688921c722548155fd034165a9a276630011d372c74",
+        "gt_mask_instance.npy": "468b8832292f9fcace18ba44897664f18e93372a5bd4b35611056082df40773d",
+        "raw_prompt_click_logit.npy": "34f3c6695ebe79117d1496242f9b40e97934a5beedd2829c80a177d14be6a38d",
+        "dino_feat.npy": "04e7791fe8ec76b4afa8ef19f79601d14242eee51de42acd4a75edc669e0c5f9"
+      }
+    },
+    {
+      "object_id": "6fbc8e89ab8c4a6d8a840846b46d2da0",
+      "targets": 17,
+      "input_protocol_version": "post_freeze_click_v2_cpu",
+      "prompt_version": null,
+      "errors": [],
+      "files_sha256": {
+        "points.npy": "7924dca08b2b9c1d69a4a2dc50360cf611ff9d70fd5b1fd5343093bf9a0849da",
+        "feat_vis.npy": "c790953254ce1f5e2340d67285c3515146e98f6b9b7f9a1d4d7a4117f4fbb37e",
+        "prompt_vis_click.npy": "36b33a898861710ade6efd6c2de380090ea0912bbb530fe6c37d300e3619e9f2",
+        "gt_mask_instance.npy": "c53b814175b3d5de0a8fda79d10f8017c632b7ce02dc5b18e02beb78fe740537",
+        "raw_prompt_click_logit.npy": "ac4d8c1126ef4257905b9aa123a1f6bee1efd80c79677bd6e8563933016a68c2",
+        "dino_feat.npy": "dd0662755c334e0d41dcd3a08a2dcf1ed54f955a06527bae1484aadde5d2adaa"
+      }
+    },
+    {
+      "object_id": "c4a85bcf155a463eb7a0ca430228103a",
+      "targets": 8,
+      "input_protocol_version": "post_freeze_click_v2_cpu",
+      "prompt_version": null,
+      "errors": [],
+      "files_sha256": {
+        "points.npy": "abd0cc2561beddd2107fcac9d8decb2cb9883d92b6d2bd3c5d93f61b82c9046c",
+        "feat_vis.npy": "30e8645eeb76f958a3675f949e09b72302dc7245249907953431b6c49c91a5e4",
+        "prompt_vis_click.npy": "2cefadb3af96378cd080ee63b1d03476e7f68ef68d2cf8cd5cb295774b77edab",
+        "gt_mask_instance.npy": "f9306b85d42afcac806f9fe25849d3090b1f262b6eca98533f4293088c2ac1c3",
+        "raw_prompt_click_logit.npy": "f04cb21d7bbd1b135bbb6df0877a34988af2537e8af98ef794134abc1b1c19c6",
+        "dino_feat.npy": "dd1512ff5e278fbbe39866f2165aaefb9ca43c75653afdce93a00858853dcbb0"
+      }
+    },
+    {
+      "object_id": "d166b0760fe94512ad118fa16e41d184",
+      "targets": 9,
+      "input_protocol_version": "post_freeze_click_v2_cpu",
+      "prompt_version": null,
+      "errors": [],
+      "files_sha256": {
+        "points.npy": "9a68972af42d02d3e68a3c18b999d2e406e4dee5e4aa466669649e4685f773d2",
+        "feat_vis.npy": "a1b357d7b21d551f43d9258e6fb43bf665ad778766539067b5cf794aa4444a8d",
+        "prompt_vis_click.npy": "b2203e29dc0a29ced7297b408678a1b15e55c6cfee078fa6a031c9e4d685da04",
+        "gt_mask_instance.npy": "06cde90a7e4c4b501dd0d1c143c66d3649b147a6139bf8c1b34e19e4e862d3b8",
+        "raw_prompt_click_logit.npy": "7d707ce43a8f1835fa7a166665565d88df6259462904d39146c58362f153f039",
+        "dino_feat.npy": "56cfde241005beebbce9e3a0ed0a0b3c1dddb2873ff9a0012145c57047852144"
+      }
+    },
+    {
+      "object_id": "ed42a4ca48c644b4a9e00fde2501e66e",
+      "targets": 9,
+      "input_protocol_version": "post_freeze_click_v2_cpu",
+      "prompt_version": null,
+      "errors": [],
+      "files_sha256": {
+        "points.npy": "57da19f857315a3ecee3aec588968407e3bc3ac9bbfef196abf04d6704e90c44",
+        "feat_vis.npy": "932f8f6f978c938d7ee3366ac83984d312457ad0465a72b9470241102b511fe9",
+        "prompt_vis_click.npy": "a5ec9cbbc8c934102ebd8e59ee108289758a94330f1eb249b60bac913c3677ce",
+        "gt_mask_instance.npy": "a2214d0a822fe3555d5d6afb706da2a575da5eef60be3e485e840d875fe7388b",
+        "raw_prompt_click_logit.npy": "59c526afb1e4f1b81bad12ea8d57278f5f64c90776c7b53e3d1929702616a7ea",
+        "dino_feat.npy": "fd25c709265536f4b811fb6bcc5b8bec7bb197d2874842ff00069fc15adc3e08"
+      }
+    },
+    {
+      "object_id": "97aede635d1e4368bbec308c9dc271ac",
+      "targets": 10,
+      "input_protocol_version": "post_freeze_click_v2_cpu",
+      "prompt_version": null,
+      "errors": [],
+      "files_sha256": {
+        "points.npy": "87fca59dde0349937b218e14933b1573dfb42aa1e9f7c1289a2d95d9ef6eec42",
+        "feat_vis.npy": "d42b356a2f41cb452e94ba0e500d059b720c0a1af27608c7468a49149d0f4bc9",
+        "prompt_vis_click.npy": "298f6a756fa9e5dd6b24fa17aab36cced4c4dba21a5dc5b9ace41d62f0a1b52c",
+        "gt_mask_instance.npy": "18bad53918235f35b77c5d486807d2ed397d7e98378131fe5b8ce32ba9b95a31",
+        "raw_prompt_click_logit.npy": "6affd835597c30c36738b0112053f2eb1dcd0000c69fd9a06bfbf52cc0ffedd8",
+        "dino_feat.npy": "345f56c7b26e59006a866fb08a0bf0c8c89745bb74d67ad633d464a14ce7bce2"
+      }
+    },
+    {
+      "object_id": "4f5f2d58e412489a95d9cb17cd4a8b7b",
+      "targets": 6,
+      "input_protocol_version": "post_freeze_click_v2_cpu",
+      "prompt_version": null,
+      "errors": [],
+      "files_sha256": {
+        "points.npy": "a1f67fb33b93df3b2918425aaafad5c1a241d6b59a9bd5fee4c70f8f73cf751d",
+        "feat_vis.npy": "b0fd4a03869c942d4a6916ca7740b181301f43989b18d7e2b2836d6dd94ba6ab",
+        "prompt_vis_click.npy": "67ca0509fded39de7802274f288d68d9b45eae487a8c6ef5c51e4fac6c22cea2",
+        "gt_mask_instance.npy": "4ab8761590af4d980ccd5f0e4d33ee1e6cc60e836dffad0da97abfb7a2320775",
+        "raw_prompt_click_logit.npy": "ff46e970dd4f3d15adeff9f786ed9484c145a65a18b3df34a7a10033f8032b59",
+        "dino_feat.npy": "059b746eaf87975803f787eae1d0ea0f0b762c547f9930ed8fb1b0d36985c607"
+      }
+    },
+    {
+      "object_id": "bb7d33c1b375405d856df2c29beb2464",
+      "targets": 3,
+      "input_protocol_version": "post_freeze_click_v2_cpu",
+      "prompt_version": null,
+      "errors": [],
+      "files_sha256": {
+        "points.npy": "ade71b73084ae4b2b4ea5822f0b77fac25f3b0f5622200a902b7ee349f14721d",
+        "feat_vis.npy": "29aacf2567b76e09cce1908f36276cc4ed9ab8185e96792b02b574f99cf153a7",
+        "prompt_vis_click.npy": "812b080de3bee2290555704ef4029e60599f3e8132ca42dbb7c80b807d719012",
+        "gt_mask_instance.npy": "7acfb7b7109c7491cfa1d261f0137564f9cf978341d34ccb5973ca718270243c",
+        "raw_prompt_click_logit.npy": "e8939c4403fa1c091f5499e04ad5ba855283f3d1a0446bca80baf02f323b3ecd",
+        "dino_feat.npy": "54ab113e49f955284240a55d8e404151f39ded6fffaef7ead445147255bb2f64"
+      }
+    },
+    {
+      "object_id": "636a7147660d49dea0b5f20e9cbeec82",
+      "targets": 7,
+      "input_protocol_version": "post_freeze_click_v2_cpu",
+      "prompt_version": null,
+      "errors": [],
+      "files_sha256": {
+        "points.npy": "b8e28c19a26c89e79c91d7b6afd65f1823471864a7a36416fc79b88a3e4c3baa",
+        "feat_vis.npy": "c6b933d11bbeac16307f3fbd59aac627203cf0d2752519dc0dd339abbbc014e0",
+        "prompt_vis_click.npy": "df52b952027fda29abe2b6320748df632a7c637dee0d1a763d0fd79eabe9bbe0",
+        "gt_mask_instance.npy": "7e162160fd9e127d0b7478fb3db83a8639ecf4478ce4bd3e6000eddd1a854514",
+        "raw_prompt_click_logit.npy": "fc41731205a536775c5234ac2779a360d0403527ce5c9420c3a974145f92d368",
+        "dino_feat.npy": "54abb58bf5a28db2a9310e7ec53d85fadc600b976594d70ced08608c3a5deb74"
+      }
+    },
+    {
+      "object_id": "6948a41b1dd449b891bc45179c713617",
+      "targets": 5,
+      "input_protocol_version": "post_freeze_click_v2_cpu",
+      "prompt_version": null,
+      "errors": [],
+      "files_sha256": {
+        "points.npy": "ba46c5a764184fce598566f5b9860ba0fc4fc98fc76e12d85462c1fae7e4c213",
+        "feat_vis.npy": "07b061b5eadbaf445967e079df9ec7bf4bd676a9e35983d6b75286e1b45994f3",
+        "prompt_vis_click.npy": "957fda0a63e54d66a88ca612f85fe6178dcb29f4b9a91dd10531033f65359bca",
+        "gt_mask_instance.npy": "391e608ff53b409119916c49d3a63fc149e93efe0c96bf05d79fe4c750a48136",
+        "raw_prompt_click_logit.npy": "463bd79fabb1314e44eb3598649187f4a6eb3be36975f4936f02a64e9a04d334",
+        "dino_feat.npy": "7fe9c525878c4e7217a714f808d369ffd4ede06b0a3b0ad709ad0c737a5a7797"
+      }
+    },
+    {
+      "object_id": "07052175da964f489f183cda0ef4febc",
+      "targets": 4,
+      "input_protocol_version": "post_freeze_click_v2_cpu",
+      "prompt_version": null,
+      "errors": [],
+      "files_sha256": {
+        "points.npy": "bf1990e5e135c14cf78e76e302ba13d5ea509ed704508d6b18f93b4b3cad5195",
+        "feat_vis.npy": "b5f28799102a964c8739f85191730238543097813704f2c9a6f1dce7c7ee9b2d",
+        "prompt_vis_click.npy": "562fc04dd93e2db3eea731c69812e65b1b33e85edc2143932ee45ec87137765f",
+        "gt_mask_instance.npy": "0cea786eb2b27185fae3628299c6fb7983b7e68a1cf89e6537a69dac31e5d901",
+        "raw_prompt_click_logit.npy": "70a0fc95021b34fda9dd117eba9fcfa5f51d29963b1cf4f2f00a3b0739ec3860",
+        "dino_feat.npy": "57812d8184ba7ebfe0ac61e9e4e5ecd3e5780c9b5b0023432cd68c6148b57842"
+      }
+    },
+    {
+      "object_id": "078dcedc8e904efc8edb8444c58db8af",
+      "targets": 5,
+      "input_protocol_version": "post_freeze_click_v2_cpu",
+      "prompt_version": null,
+      "errors": [],
+      "files_sha256": {
+        "points.npy": "363afe6e633bd4efa82600b9e032182e36e102d0fd255438d7a6407876981494",
+        "feat_vis.npy": "554dfc63e56c7e99e36b52d4695262bff4ac761ffc2161587503dd352322254d",
+        "prompt_vis_click.npy": "b9b0c5fcacf86192a97c92125a8220f43e958d701e29408f1327e7cb558b22fb",
+        "gt_mask_instance.npy": "0fe3bc9581e0d43f9c88e62115a6b1adeaa7c4583a837a290eff1e30b0da7c89",
+        "raw_prompt_click_logit.npy": "e32e85b6dde4aee251f17e62be7bf187fa6b6e84419557ca658d1ba7c2d37581",
+        "dino_feat.npy": "78304ded35281e51b6d68c72daa8c75b238f2562ecd983eabe5fb10d864ec164"
+      }
+    }
+  ]
+}

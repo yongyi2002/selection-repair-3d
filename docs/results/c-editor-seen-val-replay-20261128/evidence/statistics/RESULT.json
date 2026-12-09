@@ -1,0 +1,496 @@
+{
+  "schema": "srepair_c_seen_val_editor_statistics_v1",
+  "complete": true,
+  "created_utc": "2026-11-28T17:31:01.558227+00:00",
+  "registration_sha256": "c6cec4de7d7f06b1faebb4af26f65726cc6829e8a7ce0e793be44e10cf6f6610",
+  "script_sha256": "7c2b4c59a6bdda86a7ab005c3ce800019b1a9313d981561601129acb578dc1a8",
+  "numpy_version": "2.3.5",
+  "input_sha256": {
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-edit-v4-20261127/outputs/c_lambda_selection_20261127/run/FREEZE.json": "e66e32f2795c139fc0c5c03b7d720034226ca0192b0071ea7a7c8bd6e53ae382",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-edit-v4-20261127/outputs/c_lambda_selection_20261127/run/PLAN.json": "bb0a728cbb54000d381477187fff1558651ecf7d4c332172e14422781fc3171d",
+    "outputs/c_editor_replay_20261128/download/FILES_SHA256.json": "3edffc50f0ae7f6d6aa9576874e88d5fe9084aa75ec9d82eb6208867a019716d",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-edit-v4-20261127/outputs/c_lambda_selection_20261127/run/objects/055cacaf382b497699fb000688cbb250.json": "201d37a53e708ef8957457a3c9914b919f3b2901c7640c483f6238afea3e9f07",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-edit-v4-20261127/outputs/c_lambda_selection_20261127/run/objects/093797045da136b49eff3a68424e2d91.json": "f5b506351493fe22fe3089cb55789ea7c1f9133040758d5f7f6a7ba05a9a1213",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-edit-v4-20261127/outputs/c_lambda_selection_20261127/run/objects/0e4747ecac2542a9862d4fc164ac95f1.json": "8a94b8c455a4ea1d069344963cd2536bd462ced421325acbf4174ad6cab74424",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-edit-v4-20261127/outputs/c_lambda_selection_20261127/run/objects/0f59fe0c3bf04ba98bc7d2224417bff6.json": "1cb8fb3956147e605a96153b5703fcd5455361523db55647c4b26c156a43aa94",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-edit-v4-20261127/outputs/c_lambda_selection_20261127/run/objects/12ffb567de914caf9b2c2798ca6fd7a9.json": "7db2394d372940cd395cf9f1c1952c59cd4d87dba8921a4d1ed895a1009fa604",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-edit-v4-20261127/outputs/c_lambda_selection_20261127/run/objects/13c0f1b28b5341338b8a95f09639f65c.json": "878047dbd568eeff6d3b7dab0d25f5dedb39b9508f24d12f67bda4274832bf43",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-edit-v4-20261127/outputs/c_lambda_selection_20261127/run/objects/15da01af95784043880f2ab9107ef76a.json": "02ec2bf8203e7649927fbe2af82103faef4bae069bc9f357600a020c8af454e4",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-edit-v4-20261127/outputs/c_lambda_selection_20261127/run/objects/214242c1de024978a9db5a7c032b9845.json": "90cd308db5e280a7ad1a144106290ea103d97f8426d0f857764a22c6f1ce28c0",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-edit-v4-20261127/outputs/c_lambda_selection_20261127/run/objects/22be1a9e8b774af2b2ef1845ace1a81c.json": "8b830b3d54e95701943b43280e5ef05d92e71e046312f4457022c4da06337add",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-edit-v4-20261127/outputs/c_lambda_selection_20261127/run/objects/23b9a85f8b124a5eb7646188b9052c66.json": "80b1e0dfd23aff07ea3ee2cebafffae6cca3dedcbe0c8f2ff9193a5ccac73c34",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-edit-v4-20261127/outputs/c_lambda_selection_20261127/run/objects/2972c0ae70fd443e9a291cad1c1678b1.json": "766fe11ef4ccc0dc8dc202e8caee0c14833b2dc1e831e34431ddeb74c5beacb2",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-edit-v4-20261127/outputs/c_lambda_selection_20261127/run/objects/2a89f1488de54100a6f4e0019bd6e57b.json": "dbcee3b6d24fb571d20618f72051eb82b586f069285a80425e3a1e931853064a",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-edit-v4-20261127/outputs/c_lambda_selection_20261127/run/objects/2e8a975a64be4831955fd11039ea17ab.json": "faccca6003ef27011a613d19889ade25097a5882380dfea2a6ba70d890300405",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-edit-v4-20261127/outputs/c_lambda_selection_20261127/run/objects/3cedf6c5c7b54bf3a28e74e64897f380.json": "728b798d84403cb96c011c44ce8ebabc903724d07db5f8caddb9888fbd633632",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-edit-v4-20261127/outputs/c_lambda_selection_20261127/run/objects/3e6934e9364f4dafb6874647a37b568a.json": "16038a123d3e1d0299181ce4747d0646d68cdc71e77fb2a8bedc58699defb8e1",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-edit-v4-20261127/outputs/c_lambda_selection_20261127/run/objects/45ff7d0f4fb249e488c6c43d1b3e2d4d.json": "798ef8a571bff1abc4326423b68a25f7681a9c6ddb21b57fbf6f5ad421c61f76",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-edit-v4-20261127/outputs/c_lambda_selection_20261127/run/objects/4ce1fce3c493421aa5f81ece8a21afa7.json": "d1ff93d72acf2e92d7efc7a14318d4a4715b7dfc3571e9da8be60f394a50eb4e",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-edit-v4-20261127/outputs/c_lambda_selection_20261127/run/objects/4e2580ccf4de4967b60c0dc766e8dadd.json": "b6e9860fe6caeeb0c44099cd05daf3259701ae6c3c7a6e5f33065f72f3d69dfd",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-edit-v4-20261127/outputs/c_lambda_selection_20261127/run/objects/50b737da9f19495aa590e48c658e6fd5.json": "3acfadf61d9e4b264288e07f8dbd885dda6d90ee08c95f6b3a00e67a170ab85b",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-edit-v4-20261127/outputs/c_lambda_selection_20261127/run/objects/52f2b488ac2a42739ee84b8c17537536.json": "30aa079505e520c1ce25b2c91897a7542a9ccdc769887b34011bce091bc91288",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-edit-v4-20261127/outputs/c_lambda_selection_20261127/run/objects/5bec38a8fc654dd2ba84da694dbfb2a1.json": "782818b24491de2f4ca3bafebdc397a5c5e0d20a36360bdcdc11a67cc3571275",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-edit-v4-20261127/outputs/c_lambda_selection_20261127/run/objects/5df1b0fc91a44885b6b7fcc12a5b739f.json": "ffbe0dbeb05faf39450c2b2461b6d87ee1d63c954b4d3cf77ff6148edebada46",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-edit-v4-20261127/outputs/c_lambda_selection_20261127/run/objects/64556062aa99333aae2abd214a499099.json": "efe7902be4b4a8adc12c2427e0f6b6cf5beeeaa1eadf3fb3747ea15fc71b52b3",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-edit-v4-20261127/outputs/c_lambda_selection_20261127/run/objects/66cdb93bf6514d76877eb2d472899368.json": "99d535f038bafe2a8810b7515db25b6d877d643c39cc122eb6768ed39ae66780",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-edit-v4-20261127/outputs/c_lambda_selection_20261127/run/objects/6900f81723554b89ad2a2c7b605ae459.json": "aef3f19ab1af3a0387400e9f76d69b5e47f6ae9b032e7e02b44a7b859c723c04",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-edit-v4-20261127/outputs/c_lambda_selection_20261127/run/objects/6bb810f4f5964f348e3c9dbe43d8f194.json": "f950f4ccb170e7a980c04cf19c6fc164b2a5316df4f4a5d2feb5fc76ee1eab64",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-edit-v4-20261127/outputs/c_lambda_selection_20261127/run/objects/6d4d127633d94e859098846360223e6d.json": "a99729f7aaed1c5f98d86757b9f0f62a2b64eba1e14c16b8d0252250dcd96101",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-edit-v4-20261127/outputs/c_lambda_selection_20261127/run/objects/785751798841432886e26f14c8a9ced6.json": "744cdee43671da5adad0bd64c5e1371ba6e437879d6855cc4c17c2bba16c6bd0",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-edit-v4-20261127/outputs/c_lambda_selection_20261127/run/objects/7ad0230242373ce681a726a7a871905c.json": "117a7fb44576fb312ce3217303e06591fdceb37c1c8ef28836e532c4edc839da",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-edit-v4-20261127/outputs/c_lambda_selection_20261127/run/objects/7bff0ce0c1aa4604b7e2cdd4d1fdd80f.json": "322a66908714c77555731a6cbbc8d64eba4897c82c4e83b1851ea23fb34f21c1",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-edit-v4-20261127/outputs/c_lambda_selection_20261127/run/objects/800b983bd8774011bb741d380897319c.json": "5e3ec14d940010f8a85214d74ad2f40a7242473c63182b2f28e3e2130d3b4ae9",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-edit-v4-20261127/outputs/c_lambda_selection_20261127/run/objects/84262ca01f724be08c2368ba829f9f30.json": "5b5818be9f56485619b15f0123f0ab57feff750463f52e0aef153a3b43485551",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-edit-v4-20261127/outputs/c_lambda_selection_20261127/run/objects/852cb1eb6ddc4f8ab25446204f9ea685.json": "b9c92d48fc2188bb1881ab2ab9dd3283e352258fd0442b644e6092a6eebd57c5",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-edit-v4-20261127/outputs/c_lambda_selection_20261127/run/objects/86368620ff8d42b38a610af0c7e143f4.json": "16d780620bd8239be514d113776dd6cc4ed4cd709af463dd94ac7d282e59ba26",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-edit-v4-20261127/outputs/c_lambda_selection_20261127/run/objects/95fe6a8daebb4ea5846ace8c0806d108.json": "6858d3be1b20075a02f39b90c2ecb6b157bee2bebcd29ec6e9add93b38481c73",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-edit-v4-20261127/outputs/c_lambda_selection_20261127/run/objects/97c48abb8c494d31a3fa603a601227e9.json": "a82c0ad42990f87f6eeb55cf6a8ee1a1f0d80cbf9b11bb7c8bd1af4a34a823ed",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-edit-v4-20261127/outputs/c_lambda_selection_20261127/run/objects/9aa1b9199de448f7bcf4e781f0722865.json": "b78aa98f86c64865e94f00254fb58a640b97a3e4c7c86f42dd0006b4d7351022",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-edit-v4-20261127/outputs/c_lambda_selection_20261127/run/objects/a2670fb3a45542a99252517110d5ffb7.json": "936f4379eeb11b7989890e5021830438c929026d95023c1ebadae7dbe21d8fd7",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-edit-v4-20261127/outputs/c_lambda_selection_20261127/run/objects/aa9eea230614467cb0e73d10090a48b2.json": "b5c749748847cd265e418ff9ffdf9e0fad88b18bc19268c2586c6caaf514a88e",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-edit-v4-20261127/outputs/c_lambda_selection_20261127/run/objects/b0537ad1162e4887b638c0c2302035ae.json": "a44f73f2743650aac87b6f3a4ccdc7ff26b275186a6a99bdd25be2ac4bee0a9f",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-edit-v4-20261127/outputs/c_lambda_selection_20261127/run/objects/b638427a661a46c183929f821e720270.json": "1261946154d2e73783f3fabb5a638c935debe32aee040919fc2353b5e6a0dc6d",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-edit-v4-20261127/outputs/c_lambda_selection_20261127/run/objects/bc87c19215c04967a2ceb496ff29c404.json": "1bb88c609e340921657a20203dee315f7a5f87686c3d38dbc7b75cf31ed82158",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-edit-v4-20261127/outputs/c_lambda_selection_20261127/run/objects/c24559223285443f886c73a06874423d.json": "537d3c032c42794a100eaf93fe07a945b0a38acf8477f9c7b76e6f01868a82be",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-edit-v4-20261127/outputs/c_lambda_selection_20261127/run/objects/c85003f990cf4c27a63199be2af22622.json": "ed4b9621fa8d45481b7bceec36d081bd0eb3e773e82f41a8c0b60770c0fb6d5d",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-edit-v4-20261127/outputs/c_lambda_selection_20261127/run/objects/cba81032ee3f4a05aa4a75549719ee14.json": "eea1cccaa3f4d42bb43cde2328ab09c9761d06d6e5f4102542c94f08cc2fdb0e",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-edit-v4-20261127/outputs/c_lambda_selection_20261127/run/objects/d0898c2a5a8e4858a365a4d1bbcbe4ab.json": "20cda2d4b9b1659e80b04d7bc512606b2cc860d74bb20e750cb79c4583a9993d",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-edit-v4-20261127/outputs/c_lambda_selection_20261127/run/objects/d82775c6d7d941d6b84483c2a481ea4b.json": "7145cdb30c4f2e58112ba11db6e7529c7eabe3bf4959f18f4a5a3b242ceb94d2",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-edit-v4-20261127/outputs/c_lambda_selection_20261127/run/objects/da78a50bd6d24973ba76c316a7b1b873.json": "11ade54642e662bfb5ff2f57fdec53748541c43813dfbc31fbf46c4217fed6c7",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-edit-v4-20261127/outputs/c_lambda_selection_20261127/run/objects/dd3bbfa5c90f418da87aa0ecdd2f14e6.json": "aacda3e1a24be6175e64f3ea79106f91320f684e8d8bdb3aaa1bc97bd7af1a64",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-edit-v4-20261127/outputs/c_lambda_selection_20261127/run/objects/e22c75e3e1784cf282d0a521cc4a4679.json": "b56efa721b9b12b4fff9e61c1f47c8a21137eb4750587962b1e7ec4d3ccb3f1b",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-edit-v4-20261127/outputs/c_lambda_selection_20261127/run/objects/e2b0bc9174b3467da5ffaeddc44fca8f.json": "c2134a96a229c6fbee7c2a0e1455073313594a4ae048e2bbf77fcc226ef2d1b8",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-edit-v4-20261127/outputs/c_lambda_selection_20261127/run/objects/e3d4c24f546140e090b94ecae4b98e81.json": "1346de8f54a65fda1036f7e951275e4b6798dc64f12c9da64d5d22dd6c260186",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-edit-v4-20261127/outputs/c_lambda_selection_20261127/run/objects/e4362ba0c0b44dbe8a30664df4aa9008.json": "825e9e11f263ad59907949881302f933da083f0b44d4824a11b20e87bf3baddc",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-edit-v4-20261127/outputs/c_lambda_selection_20261127/run/objects/e4e8e9a7ab654957844fc66a2a29bb51.json": "eaf417fbb89dd5a61b10b654b88b453829ec24dc8b1a01f74b1008e7279f3b30",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-edit-v4-20261127/outputs/c_lambda_selection_20261127/run/objects/f190ec93ac804951bd51f5d4fb4f5101.json": "f2317cfd71a7402ff2b22352a823b97fb49ec284351efce7f30c30438e35c8df",
+    "outputs/c_editor_replay_20261128/extracted/edit_runs/stage1/A_lr3e-4_seed0/updates_20000/val_rows.json": "460fffbe068ff1af829712fb8598b6f2df32fe6bf8c079ce1e7e0bdd1017d00d",
+    "outputs/c_editor_replay_20261128/extracted/edit_runs/stage1/A_lr3e-4_seed0/results.json": "21c69561f7fbaf3a94c41a507ac722e106fc16a0a99dee4a816fbaf9ed329a5b",
+    "outputs/c_editor_replay_20261128/extracted/edit_runs/stage2/A_lr3e-4_20000_seed1/updates_20000/val_rows.json": "544f191109960ce31d9e7928a6ef08a0375de7903876c416da78f3098b3d3725",
+    "outputs/c_editor_replay_20261128/extracted/edit_runs/stage2/A_lr3e-4_20000_seed1/results.json": "29e6453a39e0f18f7d2a33d34bb4e1d4b5c42ad04982c7fc932bb1aa366f6965",
+    "outputs/c_editor_replay_20261128/extracted/edit_runs/stage2/A_lr3e-4_20000_seed2/updates_20000/val_rows.json": "a367287d32427800f20f9cb80c5727698cd9cdfc32023aba28cdcaac5a001b17",
+    "outputs/c_editor_replay_20261128/extracted/edit_runs/stage2/A_lr3e-4_20000_seed2/results.json": "6e38da95c152d2192462d78eb372cb7ac78a4fa3055c4ffe7d3cbed4570fea13",
+    "outputs/c_editor_replay_20261128/extracted/edit_runs/stage1/B_lr3e-4_seed0/updates_20000/val_rows.json": "2ae15c865cff270520e00af188aebf3fb1bc6bc98f1c6ab0946818364ee14929",
+    "outputs/c_editor_replay_20261128/extracted/edit_runs/stage1/B_lr3e-4_seed0/results.json": "0c711a6affdcf66a021737a7049619b665955dee42502c6e9c26e7682415db48",
+    "outputs/c_editor_replay_20261128/extracted/edit_runs/stage2/B_lr3e-4_20000_seed1/updates_20000/val_rows.json": "88ac74eec4d76659f6221a77c010354284a985fd1a0b176e7b84086ecdf5dd4c",
+    "outputs/c_editor_replay_20261128/extracted/edit_runs/stage2/B_lr3e-4_20000_seed1/results.json": "54bcbf8427e2b0481399c91b10aa5b85ea87b64c9504686879d16972648a5c94",
+    "outputs/c_editor_replay_20261128/extracted/edit_runs/stage2/B_lr3e-4_20000_seed2/updates_20000/val_rows.json": "8324f6443abdca610af34f9a7b1d97cce5e530df029289819905dffb7e3c8f73",
+    "outputs/c_editor_replay_20261128/extracted/edit_runs/stage2/B_lr3e-4_20000_seed2/results.json": "c406533f8f214468fc1019fa972ce943061477a4cab7bcda5f582ea7521a2bb5",
+    "outputs/c_editor_replay_20261128/extracted/edit_runs/seen_val_summary.json": "f389cb4d0e2ced8865df668ffb17cc7eb2c104bbf2701210ad5d39a02843e3c4"
+  },
+  "coverage": {
+    "C4": {
+      "rows": 22032,
+      "objects": 55,
+      "targets": 459,
+      "repair_seeds": [
+        0,
+        1,
+        2
+      ],
+      "editing_seeds": [
+        null
+      ],
+      "drags": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "max_post_clamp_control_error": 0.0
+    },
+    "A": {
+      "rows": 66096,
+      "objects": 55,
+      "targets": 459,
+      "repair_seeds": [
+        0,
+        1,
+        2
+      ],
+      "editing_seeds": [
+        0,
+        1,
+        2
+      ],
+      "drags": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "max_post_clamp_control_error": 0.0
+    },
+    "B": {
+      "rows": 66096,
+      "objects": 55,
+      "targets": 459,
+      "repair_seeds": [
+        0,
+        1,
+        2
+      ],
+      "editing_seeds": [
+        0,
+        1,
+        2
+      ],
+      "drags": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "max_post_clamp_control_error": 0.0
+    }
+  },
+  "objects": 55,
+  "valid_targets": 459,
+  "object_counts_by_category": {
+    "Bookcase": 5,
+    "Chair": 14,
+    "Lamp": 10,
+    "Mug": 5,
+    "Sofa": 7,
+    "Table": 14
+  },
+  "aggregation": [
+    "drags within target",
+    "targets within object and seed combination",
+    "repair-input seeds within object and editing seed",
+    "editing seeds within object",
+    "objects within category",
+    "equal categories"
+  ],
+  "bootstrap": {
+    "draws": 5000,
+    "generator": "numpy.random.Generator(PCG64(0))",
+    "seed": 0,
+    "unit": "object, independently within each category",
+    "pairing": "The same sampled object indices for all methods, comparisons and metrics.",
+    "interval": "two-sided percentile 95%, np.quantile method linear",
+    "fixed_conditions": "Drags and repair/editing seeds are averaged, never resampled."
+  },
+  "bootstrap_object_index_sha256": "26c33bedf17a81028ed4794e2d15eff8715b34903c1b18e51308ec3ad9a228eb",
+  "means": {
+    "C4": {
+      "balanced_error": 0.20170237491516446,
+      "target_error": 0.09313829241200633,
+      "far_background_displacement": 0.3088991665382687,
+      "completion_deviation": 0.0567080884063453,
+      "local_distortion": 0.02742874385665292,
+      "completion": 0.9432919116595027,
+      "background_error": 0.3102664574183226
+    },
+    "A": {
+      "balanced_error": 0.17716642958810072,
+      "target_error": 0.1400532341080213,
+      "far_background_displacement": 0.16966439258083393,
+      "completion_deviation": 0.08553631547912292,
+      "local_distortion": 0.0430817377797509,
+      "completion": 0.9180853025030626,
+      "background_error": 0.21427962506818013
+    },
+    "B": {
+      "balanced_error": 0.1779308772264527,
+      "target_error": 0.13978356404290954,
+      "far_background_displacement": 0.17820956173795088,
+      "completion_deviation": 0.08854378288024417,
+      "local_distortion": 0.04554094978231737,
+      "completion": 0.9129653358456084,
+      "background_error": 0.21607819040999587
+    }
+  },
+  "comparisons": [
+    {
+      "comparison": "B-C4",
+      "role": "primary",
+      "metric": "balanced_error",
+      "difference": -0.023771497688711757,
+      "ci95_low": -0.0346957069617745,
+      "ci95_high": -0.012324994120092006,
+      "is_guard": false,
+      "guard_worsening_detected": null
+    },
+    {
+      "comparison": "B-C4",
+      "role": "primary",
+      "metric": "target_error",
+      "difference": 0.04664527163090321,
+      "ci95_low": 0.03368915409698686,
+      "ci95_high": 0.05925325297838782,
+      "is_guard": true,
+      "guard_worsening_detected": true
+    },
+    {
+      "comparison": "B-C4",
+      "role": "primary",
+      "metric": "far_background_displacement",
+      "difference": -0.13068960480031783,
+      "ci95_low": -0.1578146187618671,
+      "ci95_high": -0.10385030623416656,
+      "is_guard": true,
+      "guard_worsening_detected": false
+    },
+    {
+      "comparison": "B-C4",
+      "role": "primary",
+      "metric": "completion_deviation",
+      "difference": 0.03183569447389887,
+      "ci95_low": 0.020999037068006612,
+      "ci95_high": 0.04245047953345398,
+      "is_guard": true,
+      "guard_worsening_detected": true
+    },
+    {
+      "comparison": "B-C4",
+      "role": "primary",
+      "metric": "local_distortion",
+      "difference": 0.018112205925664447,
+      "ci95_low": 0.01562592328796318,
+      "ci95_high": 0.020583924724772867,
+      "is_guard": true,
+      "guard_worsening_detected": true
+    },
+    {
+      "comparison": "B-C4",
+      "role": "primary",
+      "metric": "completion",
+      "difference": -0.030326575813894308,
+      "ci95_low": -0.04104730552104721,
+      "ci95_high": -0.019414233294087056,
+      "is_guard": false,
+      "guard_worsening_detected": null
+    },
+    {
+      "comparison": "B-C4",
+      "role": "primary",
+      "metric": "background_error",
+      "difference": -0.09418826700832672,
+      "ci95_low": -0.11493873112763917,
+      "ci95_high": -0.0737608025826974,
+      "is_guard": false,
+      "guard_worsening_detected": null
+    },
+    {
+      "comparison": "A-C4",
+      "role": "secondary",
+      "metric": "balanced_error",
+      "difference": -0.02453594532706374,
+      "ci95_low": -0.036948362978251714,
+      "ci95_high": -0.012071498401864616,
+      "is_guard": false,
+      "guard_worsening_detected": null
+    },
+    {
+      "comparison": "A-C4",
+      "role": "secondary",
+      "metric": "target_error",
+      "difference": 0.04691494169601498,
+      "ci95_low": 0.034763064828555706,
+      "ci95_high": 0.06006551991242298,
+      "is_guard": true,
+      "guard_worsening_detected": true
+    },
+    {
+      "comparison": "A-C4",
+      "role": "secondary",
+      "metric": "far_background_displacement",
+      "difference": -0.13923477395743478,
+      "ci95_low": -0.16877297081049575,
+      "ci95_high": -0.11067218951050138,
+      "is_guard": true,
+      "guard_worsening_detected": false
+    },
+    {
+      "comparison": "A-C4",
+      "role": "secondary",
+      "metric": "completion_deviation",
+      "difference": 0.028828227072777622,
+      "ci95_low": 0.019027193675664383,
+      "ci95_high": 0.03946127353553809,
+      "is_guard": true,
+      "guard_worsening_detected": true
+    },
+    {
+      "comparison": "A-C4",
+      "role": "secondary",
+      "metric": "local_distortion",
+      "difference": 0.015652993923097977,
+      "ci95_low": 0.012935260926674278,
+      "ci95_high": 0.01850741504748477,
+      "is_guard": true,
+      "guard_worsening_detected": true
+    },
+    {
+      "comparison": "A-C4",
+      "role": "secondary",
+      "metric": "completion",
+      "difference": -0.02520660915644002,
+      "ci95_low": -0.03625789338119268,
+      "ci95_high": -0.015144863520294717,
+      "is_guard": false,
+      "guard_worsening_detected": null
+    },
+    {
+      "comparison": "A-C4",
+      "role": "secondary",
+      "metric": "background_error",
+      "difference": -0.09598683235014246,
+      "ci95_low": -0.11855808939574937,
+      "ci95_high": -0.07358949617777932,
+      "is_guard": false,
+      "guard_worsening_detected": null
+    },
+    {
+      "comparison": "A-B",
+      "role": "descriptive",
+      "metric": "balanced_error",
+      "difference": -0.0007644476383519838,
+      "ci95_low": -0.005623637655106425,
+      "ci95_high": 0.003957677061673731,
+      "is_guard": false,
+      "guard_worsening_detected": null
+    },
+    {
+      "comparison": "A-B",
+      "role": "descriptive",
+      "metric": "target_error",
+      "difference": 0.0002696700651117767,
+      "ci95_low": -0.006852757900111626,
+      "ci95_high": 0.006806603724687753,
+      "is_guard": true,
+      "guard_worsening_detected": false
+    },
+    {
+      "comparison": "A-B",
+      "role": "descriptive",
+      "metric": "far_background_displacement",
+      "difference": -0.00854516915711695,
+      "ci95_low": -0.015065583425432634,
+      "ci95_high": -0.0011722444144162038,
+      "is_guard": true,
+      "guard_worsening_detected": false
+    },
+    {
+      "comparison": "A-B",
+      "role": "descriptive",
+      "metric": "completion_deviation",
+      "difference": -0.003007467401121247,
+      "ci95_low": -0.008997417248265947,
+      "ci95_high": 0.0026986540503082064,
+      "is_guard": true,
+      "guard_worsening_detected": false
+    },
+    {
+      "comparison": "A-B",
+      "role": "descriptive",
+      "metric": "local_distortion",
+      "difference": -0.00245921200256647,
+      "ci95_low": -0.004101170741310911,
+      "ci95_high": -0.0010161259604052231,
+      "is_guard": true,
+      "guard_worsening_detected": false
+    },
+    {
+      "comparison": "A-B",
+      "role": "descriptive",
+      "metric": "completion",
+      "difference": 0.005119966657454289,
+      "ci95_low": -0.0005543449067341777,
+      "ci95_high": 0.011191375718497007,
+      "is_guard": false,
+      "guard_worsening_detected": null
+    },
+    {
+      "comparison": "A-B",
+      "role": "descriptive",
+      "metric": "background_error",
+      "difference": -0.0017985653418157443,
+      "ci95_low": -0.00790552199908279,
+      "ci95_high": 0.005105626228631898,
+      "is_guard": false,
+      "guard_worsening_detected": null
+    }
+  ],
+  "development_patterns": {
+    "B-C4": {
+      "role": "primary",
+      "development_primary_reduction_detected": true,
+      "development_guard_worsening_detected": [
+        "target_error",
+        "completion_deviation",
+        "local_distortion"
+      ],
+      "no_detected_guard_worsening": false,
+      "heldout_success_established": false,
+      "noninferiority_established": false
+    },
+    "A-C4": {
+      "role": "secondary",
+      "development_primary_reduction_detected": true,
+      "development_guard_worsening_detected": [
+        "target_error",
+        "completion_deviation",
+        "local_distortion"
+      ],
+      "no_detected_guard_worsening": false,
+      "heldout_success_established": false,
+      "noninferiority_established": false
+    },
+    "A-B": {
+      "role": "descriptive",
+      "development_primary_reduction_detected": false,
+      "development_guard_worsening_detected": [],
+      "no_detected_guard_worsening": true,
+      "heldout_success_established": false,
+      "noninferiority_established": false
+    }
+  },
+  "maximum_independent_mean_difference_from_AWS_summary": 1.1102230246251565e-16,
+  "output_csv_sha256": {
+    "category_means.csv": "4ce1df58aaa0dd02f8816f303a8f4e80611787bb43e0811488616bd35144ef22",
+    "global_means.csv": "e4e0787f3b94d64bf5f17344ebc863a49c92e6878dad364be353f534e5f0cc05",
+    "object_means.csv": "11a310c8c103f42da232d11ae55a85ab742d810daedd1bc32c782450b10020c9",
+    "paired_intervals.csv": "55b390d9085d6d718764e1a246fc3f02caedddb21e7e6886396008c988518557"
+  },
+  "model_or_solver_or_new_heldout_access": false,
+  "inference_or_original_coordinate_replay_established_by_this_analysis": false,
+  "interpretation": "Report all paired intervals. A primary upper bound below zero plus no guard lower bound above zero is only a development-set pattern. Failure to detect worse is not non-inferiority. No multiplicity correction or held-out claim."
+}

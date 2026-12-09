@@ -1,0 +1,35 @@
+OMP: Error #179: Function Can't open SHM failed:
+OMP: System error #0: Undefined error: 0
+OMP: Error #179: Function Can't open SHM failed:
+OMP: System error #0: Undefined error: 0
+OMP: Error #179: Function Can't open SHM failed:
+OMP: System error #0: Undefined error: 0
+OMP: Error #179: Function Can't open SHM failed:
+OMP: System error #0: Undefined error: 0
+OMP: Error #179: Function Can't open SHM failed:
+OMP: System error #0: Undefined error: 0
+OMP: Error #179: Function Can't open SHM failed:
+OMP: System error #0: Undefined error: 0
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-editor-replay-20261128/src/srepair/edit/b_soft.py", line 126, in <module>
+    main()
+  File "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-editor-replay-20261128/src/srepair/edit/b_soft.py", line 114, in main
+    for i, (oid, written) in enumerate(pool.map(_solve_object, jobs), 1):
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/twentee/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/concurrent/futures/process.py", line 636, in _chain_from_iterable_of_lists
+    for element in iterable:
+                   ^^^^^^^^
+  File "/Users/twentee/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/concurrent/futures/_base.py", line 619, in result_iterator
+    yield _result_or_cancel(fs.pop())
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/twentee/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/concurrent/futures/_base.py", line 317, in _result_or_cancel
+    return fut.result(timeout)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/Users/twentee/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/concurrent/futures/_base.py", line 456, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/Users/twentee/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+concurrent.futures.process.BrokenProcessPool: A process in the process pool was terminated abruptly while the future was running or pending.

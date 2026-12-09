@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "changed_fields_only_authorization": [
+    "A_confirmation",
+    "A_separate_release",
+    "B_review",
+    "confirmed",
+    "release_provenance",
+    "status"
+  ],
+  "numeric_input_source_seed_path_changes": false,
+  "execution_commit": "b53f64680eb9c844545d6a853d216c5099d59274",
+  "registered_source_files": 43,
+  "preflight_sha256": "758388742a4d759d7d2095d61c90b4b05ad303788639b56d536751ebf7da0f3e",
+  "started_utc": "2026-11-29T07:50:56.128134+00:00",
+  "rehearsal": false,
+  "heldout_metric_values_read_for_this_check": false
+}

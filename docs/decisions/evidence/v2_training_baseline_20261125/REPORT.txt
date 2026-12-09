@@ -1,0 +1,52 @@
+V2 LOCAL TRAINING BASELINE — 2026-11-25
+
+18 runs completed in 150.2 seconds. CPU only. No test data.
+Existing ResidualRepairNet, raw inputs, pure Dice, 1500 updates, batch 4, Adam 0.001, seeds 0/1/2.
+290 seen-train objects; 55 seen-val objects. All arms evaluated on REAL v2 prompts.
+The simulator was not retuned. B/C repository modules were not edited.
+Metric order in JSON: IoU, precision, recall. Primary reporting: category macro after object macro.
+Bootstrap intervals are descriptive: val was previously inspected and used in development.
+
+TEXT
+raw: category-macro IoU 35.04%; object-macro IoU 36.37%
+smooth: category-macro IoU 38.53%; object-macro IoU 39.43%
+real: category-macro IoU 38.43%; object-macro IoU 39.71%; seed IoUs [38.07, 38.46, 38.76]
+  Delta vs raw: +3.39 pp; paired object bootstrap 95% interval [+2.42, +4.40] pp
+  Delta vs smooth: -0.10 pp; paired object bootstrap 95% interval [-0.61, +0.38] pp
+sim: category-macro IoU 37.67%; object-macro IoU 38.84%; seed IoUs [37.60, 37.52, 37.90]
+  Delta vs raw: +2.63 pp; paired object bootstrap 95% interval [+1.71, +3.59] pp
+  Delta vs smooth: -0.86 pp; paired object bootstrap 95% interval [-1.63, -0.12] pp
+mixed: category-macro IoU 38.12%; object-macro IoU 39.32%; seed IoUs [38.02, 37.96, 38.38]
+  Delta vs raw: +3.08 pp; paired object bootstrap 95% interval [+2.18, +4.01] pp
+  Delta vs smooth: -0.41 pp; paired object bootstrap 95% interval [-0.94, +0.13] pp
+
+CLICK
+raw: category-macro IoU 30.37%; object-macro IoU 30.45%
+smooth: category-macro IoU 44.87%; object-macro IoU 45.83%
+real: category-macro IoU 46.80%; object-macro IoU 47.70%; seed IoUs [46.36, 47.04, 46.99]
+  Delta vs raw: +16.42 pp; paired object bootstrap 95% interval [+14.43, +18.39] pp
+  Delta vs smooth: +1.93 pp; paired object bootstrap 95% interval [+1.27, +2.70] pp
+sim: category-macro IoU 46.55%; object-macro IoU 47.58%; seed IoUs [46.38, 46.77, 46.49]
+  Delta vs raw: +16.17 pp; paired object bootstrap 95% interval [+14.24, +18.09] pp
+  Delta vs smooth: +1.68 pp; paired object bootstrap 95% interval [+1.14, +2.32] pp
+mixed: category-macro IoU 46.32%; object-macro IoU 47.32%; seed IoUs [45.97, 46.13, 46.85]
+  Delta vs raw: +15.95 pp; paired object bootstrap 95% interval [+13.99, +17.87] pp
+  Delta vs smooth: +1.45 pp; paired object bootstrap 95% interval [+0.87, +2.10] pp
+
+INTERPRETATION LIMITS
+This short fixed-budget study is a development baseline, not the final E3 experiment.
+No convergence claim: 1500 steps over 290 objects can undertrain this architecture.
+The residual-Dice design was chosen in earlier v1 diagnostics, not independently preregistered.
+Do not compare these network scores directly with object-macro simulator-input scores.
+This runner uses the existing model evaluator threshold >=0.5; simulator diagnostics used >0.5.
+Exact 0.5 ties account for small raw object-macro differences between the two reports.
+A low input IoU alone does not imply failure: repair value is measured against raw and smoothing.
+Improvement over raw alone is insufficient if a fixed nonlearning smoother performs similarly.
+Negative results do not establish that a stronger backbone cannot solve the task.
+
+VERIFICATION
+All 18 checkpoints were reloaded and reproduced their complete val evaluations exactly.
+Split checks reject test/unseen inputs; no checkpoints selected by interim val score.
+Metric fixtures and residual identity-at-initialization checks passed.
+Source code snapshots, config hashes, seed traces and per-object/category results are included.
+No cloud bill, model upload or official team experiment registration occurred.

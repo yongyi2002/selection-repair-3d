@@ -1,0 +1,21 @@
+{
+  "frozen_list_sha256": "fad4e6ce5232a58fda63024fb15e0bfbef593d6338bac9b9f3b558e0421e8b4c",
+  "weights": {
+    "sam_vit_h": "a7bf3b02f3ebf1267aba913ff637d9a2d5c33d3173bb679e46d9f338c26f262e",
+    "dinov2_vits14": "b938bf1bc15cd2ec0feacfe3a1bb553fe8ea9ca46a7e1d8d00217f29aef60cd9"
+  },
+  "source": {
+    "work/edit_holdout_preprocess/run.py": "c497f05051aa4b228827757e5fd9667eaf442317341e012290b74f739246ece4",
+    "work/edit_holdout_preprocess/prepare.py": "263608868100baeb34eb7bac0fb68b8a120b5b353f646b4e9bc06ec8cb94d614",
+    "work/a-edit-teacher-evidence/src/srepair/preprocess/render.py": "f5ce801dc6c590080eeb89f3c818313a272e4ab88516c965a52f5d37e6c06a46",
+    "work/a-edit-teacher-evidence/src/srepair/preprocess/visibility.py": "6ee2effbfbe9658e06fb501e4532c0c512757741c085f38529ff71a4b766aa21",
+    "work/a-edit-teacher-evidence/src/srepair/preprocess/prompts_click.py": "173ff7f7e878f4890d98f901fd3cbe922eaa0b25a395b2848023c6ff5e019b81",
+    "work/a-edit-teacher-evidence/src/srepair/preprocess/prompts_text.py": "4814d015f671af899959808ff8cdd6ab09d929c4e3fec9d685d50f9e6830a972",
+    "work/a-edit-teacher-evidence/src/srepair/preprocess/dino.py": "124669e706d1d4e6985ebc7c0a828c7a53879f809ebb64ccb44e972ba080f7dd",
+    "work/a-edit-teacher-evidence/src/srepair/preprocess/lift.py": "429b0b790336d4803ba01686d69f78719177a6275067523a26ba8a174b5146df"
+  },
+  "torch": "2.10.0",
+  "device": "cpu",
+  "threads": 4,
+  "protocol": "click only; SAM quality argmax; float32 points for prompt lift; original float64 sample coordinates for frozen DINO projection; no metrics"
+}

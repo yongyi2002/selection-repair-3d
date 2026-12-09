@@ -1,0 +1,7 @@
+{
+  "stage": "dedup_complete",
+  "candidates": 72,
+  "rejected_against_original": 1,
+  "selected": 60,
+  "seconds": 9.249243974685669
+}

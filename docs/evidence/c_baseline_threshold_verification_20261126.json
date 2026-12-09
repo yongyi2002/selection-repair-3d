@@ -1,0 +1,292 @@
+{
+  "schema": "c_baseline_threshold_independent_verification_v1",
+  "verification_date": "2026-11-26",
+  "purpose": "Read-only verification of existing validation threshold selections; not a threshold search extension, formal test registry, or approval to open test.",
+  "verification_completed": true,
+  "test_arrays_read": false,
+  "test_log_modified": false,
+  "source_arrays_or_original_results_modified": false,
+  "new_training_or_inference_performed": false,
+  "threshold_grid_extended": false,
+  "new_selection_made": false,
+  "admitted_population": {
+    "split": "val",
+    "seen": true,
+    "objects": 55,
+    "points_per_object": 2048,
+    "text_targets": 239,
+    "click_targets": 460,
+    "objects_root": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-yunxiang-e6/data/v21_release/simulator_v21/objects",
+    "manifest_sha256": "70121e9222201eb76cdb7e464b6a202d841cb58b6e7f95564aa7cd420b0c788b",
+    "ids_source": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-yunxiang-e6/outputs/c_threshold_audit/plan.json#/object_ids"
+  },
+  "procedure": {
+    "implementation": "Independent inline NumPy calculation; no production metric helper used.",
+    "metadata_gate": "Every admitted object's metadata was checked for split=val and seen=true before opening its arrays.",
+    "thresholds": [
+      0.1,
+      0.2,
+      0.3,
+      0.4,
+      0.5,
+      0.6,
+      0.7
+    ],
+    "threshold_rule": ">=",
+    "objective": "Compute each target intersection/union, mean targets within object, mean objects within category, then equal mean over categories.",
+    "empty_union_iou": 1,
+    "unique_definition": "Exact np.unique over all target-by-point scores of the 55 admitted objects for each protocol/method; no rounding.",
+    "score_statistics_include": "All scores, including visibility-zero entries; counts are target-point entries, not unique surface points.",
+    "score_hash_map_encoding": "SHA256 of UTF-8 json.dumps({object_id:npy_sha256},sort_keys=True,separators=(',',':')); each per-object hash is also bound by the referenced original input_hashes.json.",
+    "tie_rule": "Original B rule: maximize category-macro IoU; exact ties prefer closest to 0.5, then smaller threshold. No method encountered a maximum tie."
+  },
+  "source_integrity": {
+    "all_original_scan_input_hashes_verified": true,
+    "prediction_arrays_checked": 330,
+    "prediction_sidecars_checked": 330,
+    "raw_exports_equal_original_prompts": true,
+    "pointsam_native_exports_byte_equal_to_calibration_copies": 110,
+    "pointsam_native_export_root": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-yunxiang/outputs/pointsam_seen_val_55_official_color/predictions/mask",
+    "pointsam_native_config_sha256": "19585919079ec2bc7faefca99e9b6b6459220e88be96c7134ffec45e14dc33da",
+    "scan_files": [
+      {
+        "path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-yunxiang-e6/outputs/c_threshold_audit/plan.json",
+        "sha256": "0e42e3354e6b9038381f4bbf7e534bc35462756b1784e3fa22f6456048709246"
+      },
+      {
+        "path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-yunxiang-e6/outputs/c_threshold_audit/input_hashes.json",
+        "sha256": "c85ff33023730b246efad2f4cc2ac8bcda7f79dea31dad3de799101fdd73c8ba"
+      },
+      {
+        "path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-yunxiang-e6/outputs/c_threshold_audit/selection.json",
+        "sha256": "632d5a5ea45ea9c475cd5e01044bb74e277ee38ca20c0674e08e09f743f46f7a"
+      },
+      {
+        "path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-yunxiang-e6/outputs/c_threshold_audit/text/candidate_summaries.json",
+        "sha256": "02d4a236786bd28ca399e81bd7d4ab0b05d8fa67bef4f2940613024f0bd42a3e"
+      },
+      {
+        "path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-yunxiang-e6/outputs/c_threshold_audit/click/candidate_summaries.json",
+        "sha256": "5fa5d7f03fc8314c8aac7f956e95a75d03334b117984f91f1e8984e2deedfca4"
+      }
+    ],
+    "main_evaluation_summary": {
+      "path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-yunxiang-e6/outputs/c_main_val_20261125/main_summary.json",
+      "sha256": "148aef01976e229c27eee9ee2749a918e80d7c12f50e03309681b725defa2c8e"
+    }
+  },
+  "methods": [
+    {
+      "protocol": "text",
+      "method": "raw",
+      "score_count": 489472,
+      "exact_unique_score_count": 275205,
+      "minimum_score": 0,
+      "maximum_score": 1,
+      "exact_zero_count": 103488,
+      "exact_one_count": 4945,
+      "nonbinary_count": 381039,
+      "strictly_between_zero_and_one_count": 381039,
+      "all_scores_binary": false,
+      "category_macro_iou": [
+        0.3235898133528398,
+        0.32583621563218057,
+        0.3333447122895899,
+        0.33620928504362313,
+        0.35044912638427045,
+        0.34496008364330066,
+        0.33593937648337174
+      ],
+      "saved_selected_threshold": 0.5,
+      "maximizing_thresholds": [
+        0.5
+      ],
+      "unique_val_max": true,
+      "selection_tied": false,
+      "all_seven_scores_equal": false,
+      "selected_at_grid_boundary": null,
+      "point_mask_disagreements_threshold_0_1_vs_0_7": 114385,
+      "max_absolute_recomputed_vs_saved_iou_error": 5.551115123125783e-17,
+      "prediction_root": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-yunxiang/outputs/yunxiang/v2_val_e4_e5_official_color/predictions/raw/text",
+      "prediction_hash_map_sha256": "21d82a2e06a1b1b211181ad42cebb9937cb9c815d105cd72785d1188bc503a9a"
+    },
+    {
+      "protocol": "text",
+      "method": "smooth16",
+      "score_count": 489472,
+      "exact_unique_score_count": 387771,
+      "minimum_score": 0,
+      "maximum_score": 1,
+      "exact_zero_count": 17057,
+      "exact_one_count": 577,
+      "nonbinary_count": 471838,
+      "strictly_between_zero_and_one_count": 471838,
+      "all_scores_binary": false,
+      "category_macro_iou": [
+        0.3437791958655278,
+        0.35941182172796854,
+        0.36927645931020425,
+        0.373106734705978,
+        0.38532998959707493,
+        0.37947716824390926,
+        0.36379230630419684
+      ],
+      "saved_selected_threshold": 0.5,
+      "maximizing_thresholds": [
+        0.5
+      ],
+      "unique_val_max": true,
+      "selection_tied": false,
+      "all_seven_scores_equal": false,
+      "selected_at_grid_boundary": null,
+      "point_mask_disagreements_threshold_0_1_vs_0_7": 183213,
+      "max_absolute_recomputed_vs_saved_iou_error": 0,
+      "prediction_root": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-yunxiang/outputs/yunxiang/v2_val_e4_e5_official_color/predictions/smooth16/text",
+      "prediction_hash_map_sha256": "3b4f70c8fba6cbc403c12bb57c259cf67500acfdec1667748616334392777954"
+    },
+    {
+      "protocol": "text",
+      "method": "pointsam_mask",
+      "score_count": 489472,
+      "exact_unique_score_count": 484360,
+      "minimum_score": 3.2729088883520774e-10,
+      "maximum_score": 0.9988484382629395,
+      "exact_zero_count": 0,
+      "exact_one_count": 0,
+      "nonbinary_count": 489472,
+      "strictly_between_zero_and_one_count": 489472,
+      "all_scores_binary": false,
+      "category_macro_iou": [
+        0.3046405866555771,
+        0.3227707550414826,
+        0.3366218938320468,
+        0.34667589208226723,
+        0.34747099249545504,
+        0.3273917022208095,
+        0.26618743852747206
+      ],
+      "saved_selected_threshold": 0.5,
+      "maximizing_thresholds": [
+        0.5
+      ],
+      "unique_val_max": true,
+      "selection_tied": false,
+      "all_seven_scores_equal": false,
+      "selected_at_grid_boundary": null,
+      "point_mask_disagreements_threshold_0_1_vs_0_7": 315519,
+      "max_absolute_recomputed_vs_saved_iou_error": 5.551115123125783e-17,
+      "prediction_root": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-yunxiang/outputs/yunxiang/v2_val_e4_e5_official_color/predictions/pointsam_mask/text",
+      "prediction_hash_map_sha256": "12fb95fe4df63fce16d94ebe07f66c11ad978bc3ead4d0d20f9df2e432457985"
+    },
+    {
+      "protocol": "click",
+      "method": "raw",
+      "score_count": 942080,
+      "exact_unique_score_count": 250766,
+      "minimum_score": 0,
+      "maximum_score": 1,
+      "exact_zero_count": 651553,
+      "exact_one_count": 3650,
+      "nonbinary_count": 286877,
+      "strictly_between_zero_and_one_count": 286877,
+      "all_scores_binary": false,
+      "category_macro_iou": [
+        0.3115387573514326,
+        0.3113995454647454,
+        0.31008424740791346,
+        0.3070210021953481,
+        0.3037225518263894,
+        0.2989242981253582,
+        0.294795385671839
+      ],
+      "saved_selected_threshold": 0.1,
+      "maximizing_thresholds": [
+        0.1
+      ],
+      "unique_val_max": true,
+      "selection_tied": false,
+      "all_seven_scores_equal": false,
+      "selected_at_grid_boundary": "lower",
+      "point_mask_disagreements_threshold_0_1_vs_0_7": 10393,
+      "max_absolute_recomputed_vs_saved_iou_error": 5.551115123125783e-17,
+      "prediction_root": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-yunxiang/outputs/yunxiang/v2_val_e4_e5_official_color/predictions/raw/click",
+      "prediction_hash_map_sha256": "cfaf04522cd7787d0b10bae0d07faec5153dd14b5a0ad816d6fbc5bd8e5e2b4e"
+    },
+    {
+      "protocol": "click",
+      "method": "smooth16",
+      "score_count": 942080,
+      "exact_unique_score_count": 436166,
+      "minimum_score": 0,
+      "maximum_score": 1,
+      "exact_zero_count": 313465,
+      "exact_one_count": 4906,
+      "nonbinary_count": 623709,
+      "strictly_between_zero_and_one_count": 623709,
+      "all_scores_binary": false,
+      "category_macro_iou": [
+        0.4432083032220677,
+        0.4576462285314473,
+        0.46248008602198887,
+        0.45858350779586937,
+        0.4486574437113797,
+        0.4350909450977068,
+        0.4111015500631316
+      ],
+      "saved_selected_threshold": 0.3,
+      "maximizing_thresholds": [
+        0.3
+      ],
+      "unique_val_max": true,
+      "selection_tied": false,
+      "all_seven_scores_equal": false,
+      "selected_at_grid_boundary": null,
+      "point_mask_disagreements_threshold_0_1_vs_0_7": 37544,
+      "max_absolute_recomputed_vs_saved_iou_error": 5.551115123125783e-17,
+      "prediction_root": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-yunxiang/outputs/yunxiang/v2_val_e4_e5_official_color/predictions/smooth16/click",
+      "prediction_hash_map_sha256": "249a300e1c99a95a52619e94b774a1b10d8520dbb9c5880f2c5afab4e255e18e"
+    },
+    {
+      "protocol": "click",
+      "method": "pointsam_mask",
+      "score_count": 942080,
+      "exact_unique_score_count": 921453,
+      "minimum_score": 3.752918420474316e-9,
+      "maximum_score": 1,
+      "exact_zero_count": 0,
+      "exact_one_count": 44,
+      "nonbinary_count": 942036,
+      "strictly_between_zero_and_one_count": 942036,
+      "all_scores_binary": false,
+      "category_macro_iou": [
+        0.42534103695055386,
+        0.4577745196561502,
+        0.4785818233429173,
+        0.4954177734097684,
+        0.5085775191144751,
+        0.5164706296761474,
+        0.5224379163335039
+      ],
+      "saved_selected_threshold": 0.7,
+      "maximizing_thresholds": [
+        0.7
+      ],
+      "unique_val_max": true,
+      "selection_tied": false,
+      "all_seven_scores_equal": false,
+      "selected_at_grid_boundary": "upper",
+      "point_mask_disagreements_threshold_0_1_vs_0_7": 210935,
+      "max_absolute_recomputed_vs_saved_iou_error": 1.1102230246251565e-16,
+      "prediction_root": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-yunxiang/outputs/yunxiang/v2_val_e4_e5_official_color/predictions/pointsam_mask/click",
+      "prediction_hash_map_sha256": "0f508960440cbda78e67349fc0aed64304c89c6678ac90563fefe89ec0d25a3c"
+    }
+  ],
+  "maximum_absolute_recomputed_vs_saved_iou_error": 1.1102230246251565e-16,
+  "interpretation": [
+    "All three text baselines have nonbinary probability outputs and a unique maximum at 0.5 among the original seven thresholds. Their common choice is not an all-threshold tie or binary-output artifact.",
+    "Point-SAM click IoU increases strictly over the seven candidates and selects their upper endpoint 0.7. This only identifies the best tested threshold; performance above 0.7 was not evaluated.",
+    "Raw click selects the lower endpoint 0.1; disclose this boundary as well.",
+    "Point-SAM text 0.5 exceeds 0.4 by only about 0.07951 percentage points, but the saved objective values are not tied.",
+    "Selections and scores use the same repeatedly inspected seen-validation population. Do not interpret this verification as held-out generalization, calibration quality, or authorization to tune thresholds on test."
+  ]
+}

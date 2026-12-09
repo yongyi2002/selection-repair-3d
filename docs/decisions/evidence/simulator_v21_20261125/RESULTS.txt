@@ -1,0 +1,22 @@
+SIMULATOR V2.1 FROZEN RESULTS
+No further changes after this single descriptive validation pass.
+Prior v2 validation was previously inspected; no untouched-validation claim.
+
+Train text, target-macro FN / FP rates (real vs v2.1):
+small: n=258; FN 44.6638% vs 43.6828%; FP 22.5112% vs 19.9025%
+medium: n=633; FN 33.7959% vs 30.7075%; FP 27.7018% vs 26.8874%
+large: n=386; FN 22.1132% vs 20.0538%; FP 35.5542% vs 39.3960%
+
+Size-conditioned sampling substantially reduces the requested text size bias.
+Residual mismatches remain; object-uniform donor sampling does not guarantee
+exact target-weighted marginal matching. No reroll or calibration adjustment.
+Validation remains descriptive: medium text FN 33.93% vs 27.18%, FP 23.46%
+vs 32.15%; large click FP 36.64% vs 17.12%. These are limitations, not tuning signals.
+The optional click distance fit was not implemented.
+Cross-part confusion and whole-view failures are not modeled.
+
+Calibration SHA-256: 629079c179477bd4ac530475f82e9b5288151de664cb534ebc889dd487d30471
+
+Train click FP also remains underestimated: large targets 29.0% real vs 18.9%
+simulated, medium 38.0% vs 31.9%. These are existing frozen diagnostics.
+No further simulator revision is made.

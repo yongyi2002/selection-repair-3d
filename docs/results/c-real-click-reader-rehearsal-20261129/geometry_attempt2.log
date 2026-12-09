@@ -1,0 +1,21 @@
+OMP: Error #179: Function Can't open SHM failed:
+OMP: System error #0: Undefined error: 0
+OMP: Error #179: Function Can't open SHM failed:
+OMP: System error #0: Undefined error: 0
+OMP: Error #179: Function Can't open SHM failed:
+OMP: System error #0: Undefined error: 0
+OMP: Error #179: Function Can't open SHM failed:
+OMP: System error #0: Undefined error: 0
+OMP: Error #179: Function Can't open SHM failed:
+OMP: System error #0: Undefined error: 0
+OMP: Error #179: Function Can't open SHM failed:
+OMP: System error #0: Undefined error: 0
+Traceback (most recent call last):
+  File "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-coordinate-compare-20261128/scripts/c_edit/rehearse_read_adapter.py", line 100, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-coordinate-compare-20261128/scripts/c_edit/rehearse_read_adapter.py", line 99, in main
+    geo.run(a.config,PLAN,a.out,workers=6)
+  File "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-coordinate-compare-20261128/src/srepair/edit/c_editor_geometric_val.py", line 246, in run
+    raise RuntimeError('Geometric comparator batch incomplete; preserved failures, no aggregation')
+RuntimeError: Geometric comparator batch incomplete; preserved failures, no aggregation

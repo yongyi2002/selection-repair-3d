@@ -1,0 +1,22 @@
+{
+  "input_file_sha256": {
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-yunxiang-e6/outputs/c_e6_e5_followup_20261125/summary.json": "1d00af5f0f968c6ccc3cc88de304f3de72423311044de2a69c3f1271e54c5fd5",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-yunxiang-e6/outputs/c_main_val_20261125/main_summary.json": "148aef01976e229c27eee9ee2749a918e80d7c12f50e03309681b725defa2c8e",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-yunxiang-e6/outputs/c_main_val_20261125/runs/calibrated/text/seed0/text/edit_records.json": "faf154c7ca5f3dbb00c1e0ec96ea0f8b9e803ccab7847f32ec0f9136357b5705",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-yunxiang-e6/outputs/c_e6_e5_followup_20261125/text/seed0/edit_records.json": "8bb3a3779b31c705ac3f23aab8594b10fe93690979d23870c127c159ac3e377f",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-yunxiang-e6/outputs/c_main_val_20261125/runs/calibrated/text/seed1/text/edit_records.json": "be0a69f510d32ce2c21227c549776869587fbee003e7e90e9f9f750a5a75d5af",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-yunxiang-e6/outputs/c_e6_e5_followup_20261125/text/seed1/edit_records.json": "346956ec8212c08790610d5c573e90fddcf2c90b9d641abaadef6733bdb36da4",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-yunxiang-e6/outputs/c_main_val_20261125/runs/calibrated/text/seed2/text/edit_records.json": "bc477932a7dec9b52155184c829d6906a407802d67c5e63b68c2524701f01876",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-yunxiang-e6/outputs/c_e6_e5_followup_20261125/text/seed2/edit_records.json": "1d1cade3198f5fb67f6e90e99abea3ab3e076942513a76fd5eaee9508895eae2",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-yunxiang-e6/outputs/c_main_val_20261125/runs/calibrated/click/seed0/click/edit_records.json": "e3ffc2e1f1f77a966ea89a7a875b39d6566b1535d7ba8665f6a177e8a3645aef",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-yunxiang-e6/outputs/c_e6_e5_followup_20261125/click/seed0/edit_records.json": "110c0d3b60d4164450824e48054ebae2cc5f3e1efc5fb02730fc36c8b8901a27",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-yunxiang-e6/outputs/c_main_val_20261125/runs/calibrated/click/seed1/click/edit_records.json": "6b031c913720c2bd0e23a3bfedc14b0f0a05644113c32ed5947d312400163149",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-yunxiang-e6/outputs/c_e6_e5_followup_20261125/click/seed1/edit_records.json": "093896b7acb8fdff0ea337eb7d7763592f042e59441f36d6612c7a97cba89727",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-yunxiang-e6/outputs/c_main_val_20261125/runs/calibrated/click/seed2/click/edit_records.json": "4fe1b8ac7a6a546a62d1b82f2b484e67324cf584611aa9574db465080888502e",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-yunxiang-e6/outputs/c_e6_e5_followup_20261125/click/seed2/edit_records.json": "8f2b40d032ee8b9f9598051db646a4c2f105847ff27f0a475ae636dd98fb7f42"
+  },
+  "script_sha256": "230d8cf1d1ffc5162bd53ff18a45f9ec58331e02f5e7764a5b761ff350a3432f",
+  "stats_module_sha256": "02fad5ec37a7efd91aaf4247ea6055c9e67744a081f04127ae5994b15fd343f2",
+  "numpy_version": "2.3.5",
+  "source_data_access": "Saved seen-val JSON records only; no original dataset or checkpoint arrays opened."
+}

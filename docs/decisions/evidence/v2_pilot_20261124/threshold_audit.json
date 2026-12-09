@@ -1,0 +1,2836 @@
+{
+  "selected_threshold": 0.25,
+  "confirmation_passed": true,
+  "checks": {
+    "confirmation_iou": true,
+    "confirmation_hard_count": true,
+    "confirmation_near_count": true,
+    "hard_collision_ceiling": true,
+    "empty_B_confirmation_only": true,
+    "original_30_gates": true
+  },
+  "supplementary_analysis": {
+    "empty_A": {
+      "scope": "confirmation",
+      "objects": 24,
+      "targets": 95,
+      "observed_count": 0,
+      "reference_count": 0,
+      "allowed_count": 2,
+      "passed": true,
+      "participates_in_decision": false
+    }
+  },
+  "reference_tuning": {
+    "objects": 6,
+    "targets": 27,
+    "hard_targets": 4,
+    "near_targets": 4,
+    "empty_targets": 0,
+    "iou": 0.3571697733844,
+    "hard": 0.14814814814814814,
+    "near": 0.14814814814814814,
+    "empty": 0.0
+  },
+  "reference_confirmation": {
+    "objects": 24,
+    "targets": 95,
+    "hard_targets": 7,
+    "near_targets": 7,
+    "empty_targets": 0,
+    "iou": 0.41021806960844825,
+    "hard": 0.07368421052631578,
+    "near": 0.07368421052631578,
+    "empty": 0.0
+  },
+  "candidates": {
+    "0.25": {
+      "tuning": {
+        "objects": 6,
+        "targets": 27,
+        "hard_targets": 0,
+        "near_targets": 4,
+        "empty_targets": 0,
+        "iou": 0.385125793165552,
+        "hard": 0.0,
+        "near": 0.14814814814814814,
+        "empty": 0.0
+      },
+      "eligible": true,
+      "score": 0.385125793165552,
+      "confirmation": {
+        "objects": 24,
+        "targets": 95,
+        "hard_targets": 3,
+        "near_targets": 3,
+        "empty_targets": 0,
+        "iou": 0.4561463584585521,
+        "hard": 0.031578947368421054,
+        "near": 0.031578947368421054,
+        "empty": 0.0
+      },
+      "all_objects": {
+        "objects": 30,
+        "targets": 122,
+        "hard_targets": 3,
+        "near_targets": 7,
+        "empty_targets": 0,
+        "iou": 0.44194224539995197,
+        "hard": 0.02459016393442623,
+        "near": 0.05737704918032787,
+        "empty": 0.0
+      }
+    },
+    "0.3": {
+      "tuning": {
+        "objects": 6,
+        "targets": 27,
+        "hard_targets": 0,
+        "near_targets": 4,
+        "empty_targets": 0,
+        "iou": 0.3865788880235829,
+        "hard": 0.0,
+        "near": 0.14814814814814814,
+        "empty": 0.0
+      },
+      "eligible": true,
+      "score": 0.3865788880235829
+    },
+    "0.35": {
+      "tuning": {
+        "objects": 6,
+        "targets": 27,
+        "hard_targets": 6,
+        "near_targets": 7,
+        "empty_targets": 0,
+        "iou": 0.3042204264525666,
+        "hard": 0.2222222222222222,
+        "near": 0.25925925925925924,
+        "empty": 0.0
+      },
+      "eligible": false,
+      "score": 0.08199820423034437
+    }
+  },
+  "outcome": "v2_pilot_passed",
+  "fallback_configuration": null,
+  "no_fallback_after_confirmation": true,
+  "bulk_authorized": false,
+  "rules": {
+    "frozen": true,
+    "candidate_thresholds": [
+      0.25,
+      0.3,
+      0.35
+    ],
+    "ranking": "iou_minus_weighted_hard_collision",
+    "collision_weight": 1.0,
+    "tie_tolerance": 0.005,
+    "tie_break": "lower_threshold",
+    "max_tuning_iou_drop": 0.01,
+    "max_tuning_hard_increase_count": 0,
+    "max_confirmation_iou_drop": 0.01,
+    "max_confirmation_hard_increase_count": 2,
+    "max_confirmation_near_increase_count": 2,
+    "hard_collision_ceiling": 0.5,
+    "confirmation_object_count": 24,
+    "confirmation_target_count": 95,
+    "empty_B": {
+      "scope": "confirmation",
+      "max_count": 1,
+      "participates_in_decision": true
+    },
+    "empty_A": {
+      "scope": "confirmation",
+      "max_increase_count": 2,
+      "participates_in_decision": false
+    },
+    "failure_action": "retain_complete_v1",
+    "pilot_ids": [
+      "bed1a8dcee254e7d86774d3d5858a119",
+      "5d59c748ed7f4809ba97f82f2005961e",
+      "902ba8dad363458b8df115082f4b1446",
+      "0c0d1ef46bc54af68585343ec35b0f94",
+      "fe8ad77ef3c946e19dea7e541981d557",
+      "63ecc2ab01cc482d8c92fc51e1d3d871",
+      "3e76f7646a7b4c7babcdbff639d75018",
+      "7360a05ccf814288a9a7ba34624746bd",
+      "9e56cdd3d1584ffbafed094c7b26afae",
+      "ae3079ea24a6489d9defbf4622daa943",
+      "4a2a6bb347894816aaaa3e77244a8da5",
+      "84e8c22660304a8fb4d73784e949428c",
+      "974a7e2baeff4b74a673947b2fec4221",
+      "e94e66553d02432eb69233d1936d7f8e",
+      "06579eef87e949efacfc795eadab03ed",
+      "7f6292b4511d44d1a30eff3050f7643f",
+      "93adf1b335604f2caf05d2355fd1e536",
+      "f6c6e00b954e48bd939567f705f11618",
+      "65c6b2a568fa46879110348e0f16e383",
+      "703632b5b137449ab0fb736580e5d5f4",
+      "7aa0bc6b99b04a7490be96c0fd766f87",
+      "7bc2b14a48d1413e9375c32a53e3ee6f",
+      "2d97a5e775a342d6ba9f545d15ac7a0c",
+      "408eb682fb584be8ae034ef613f8699d",
+      "4f8b5dea8b5942f391563725cfc45d54",
+      "02302fca239e4d7a9d26ce5cc46225e5",
+      "03e6f9553e6b4b59811cadbbc38b046a",
+      "0bd2788e6e4e4080a341c1cb9ccd9977",
+      "3eea6d450c124323adb827f46266c1cc",
+      "b98c6e01d57646398a9f68b1fc8ac124"
+    ],
+    "tuning_ids": [
+      "bed1a8dcee254e7d86774d3d5858a119",
+      "5d59c748ed7f4809ba97f82f2005961e",
+      "902ba8dad363458b8df115082f4b1446",
+      "0c0d1ef46bc54af68585343ec35b0f94",
+      "fe8ad77ef3c946e19dea7e541981d557",
+      "63ecc2ab01cc482d8c92fc51e1d3d871"
+    ],
+    "confirmation_ids": [
+      "3e76f7646a7b4c7babcdbff639d75018",
+      "7360a05ccf814288a9a7ba34624746bd",
+      "9e56cdd3d1584ffbafed094c7b26afae",
+      "ae3079ea24a6489d9defbf4622daa943",
+      "4a2a6bb347894816aaaa3e77244a8da5",
+      "84e8c22660304a8fb4d73784e949428c",
+      "974a7e2baeff4b74a673947b2fec4221",
+      "e94e66553d02432eb69233d1936d7f8e",
+      "06579eef87e949efacfc795eadab03ed",
+      "7f6292b4511d44d1a30eff3050f7643f",
+      "93adf1b335604f2caf05d2355fd1e536",
+      "f6c6e00b954e48bd939567f705f11618",
+      "65c6b2a568fa46879110348e0f16e383",
+      "703632b5b137449ab0fb736580e5d5f4",
+      "7aa0bc6b99b04a7490be96c0fd766f87",
+      "7bc2b14a48d1413e9375c32a53e3ee6f",
+      "2d97a5e775a342d6ba9f545d15ac7a0c",
+      "408eb682fb584be8ae034ef613f8699d",
+      "4f8b5dea8b5942f391563725cfc45d54",
+      "02302fca239e4d7a9d26ce5cc46225e5",
+      "03e6f9553e6b4b59811cadbbc38b046a",
+      "0bd2788e6e4e4080a341c1cb9ccd9977",
+      "3eea6d450c124323adb827f46266c1cc",
+      "b98c6e01d57646398a9f68b1fc8ac124"
+    ],
+    "reference_label": "Released v1 GPU bulk500: tiny + ViT-B + original queries",
+    "reference_hashes_sha256": "734a635d14b94a8010d33d61226683f64cf9bd96940b29b694c360830aa9d044",
+    "decision_record_sha256": "201a8583aca92c27bac46cd4ca6cd3b4110157d28f9263ea680bd60c1f33789b",
+    "original_pilot_plan_sha256": "5a6284698d292820b1ac771ab42f616f964a9a91987d7a4aa0f8b8efc1955651"
+  },
+  "rules_sha256": "4af403dea97aea4bf77d30b621b4f17dcd5e09f0b886674fd9a510755645bb00",
+  "input_configs": {
+    "0.25": {
+      "sha256": "b9121d5ffaa2d4f3cbb3265e5e05f8e66cf38d02aae38d457fb178f1a1b4689f",
+      "config": {
+        "mode": "v2-pilot",
+        "prompt_version": "v2",
+        "models": {
+          "detector": "IDEA-Research/grounding-dino-base",
+          "detector_revision": "12bdfa3120f3e7ec7b434d90674b3396eccf88eb",
+          "detector_files_sha256": {
+            "config.json": "eda416dae6f49419ff831b1c190ec430a060b19aae688dbaf2425a075b650608",
+            "model.safetensors": "5548f844c928c4b6f411fa8cbcc2bfa8dbbba437cb1d513975519f93c2a9ed21",
+            "preprocessor_config.json": "8454179ba95e2ad22947835aad7b45862a601fc0055ab88bf1ee70892d3aea60",
+            "special_tokens_map.json": "b6d346be366a7d1d48332dbc9fdf3bf8960b5d879522b7799ddba59e76237ee3",
+            "tokenizer.json": "d241a60d5e8f04cc1b2b3e9ef7a4921b27bf526d9f6050ab90f9267a1f9e5c66",
+            "tokenizer_config.json": "d40ab645b68211910b9170d22433d43186a6ec8ee6fd10ba170524b25bf4fb56",
+            "vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3"
+          },
+          "detector_revision_verification": {
+            "method": "hf_local_dir_metadata",
+            "revision": "12bdfa3120f3e7ec7b434d90674b3396eccf88eb",
+            "verified_files": [
+              "config.json",
+              "model.safetensors",
+              "preprocessor_config.json",
+              "special_tokens_map.json",
+              "tokenizer.json",
+              "tokenizer_config.json",
+              "vocab.txt"
+            ]
+          },
+          "sam": "vit_h",
+          "sam_sha256": "a7bf3b02f3ebf1267aba913ff637d9a2d5c33d3173bb679e46d9f338c26f262e",
+          "device": "cuda",
+          "box_threshold": 0.25,
+          "text_threshold": 0.25,
+          "versions": {
+            "torch": "2.10.0+cu128",
+            "transformers": "5.3.0",
+            "numpy": "2.5.4",
+            "scipy": "1.18.1",
+            "segment-anything": "not-installed-as-distribution"
+          },
+          "python": "3.13.18"
+        },
+        "text_policy": "context__non_enclosing__quality",
+        "box_filter": {
+          "containment": 0.9,
+          "area_ratio": 0.5
+        },
+        "selection_rules_sha256": "4af403dea97aea4bf77d30b621b4f17dcd5e09f0b886674fd9a510755645bb00",
+        "query_sha256": "2ff1d6107379dd741ed85941314983eb303019dcb1796388a74ab07cd7c2da05",
+        "manifest_sha256": "70121e9222201eb76cdb7e464b6a202d841cb58b6e7f95564aa7cd420b0c788b",
+        "object_ids": [
+          "bed1a8dcee254e7d86774d3d5858a119",
+          "5d59c748ed7f4809ba97f82f2005961e",
+          "902ba8dad363458b8df115082f4b1446",
+          "0c0d1ef46bc54af68585343ec35b0f94",
+          "fe8ad77ef3c946e19dea7e541981d557",
+          "63ecc2ab01cc482d8c92fc51e1d3d871",
+          "3e76f7646a7b4c7babcdbff639d75018",
+          "7360a05ccf814288a9a7ba34624746bd",
+          "9e56cdd3d1584ffbafed094c7b26afae",
+          "ae3079ea24a6489d9defbf4622daa943",
+          "4a2a6bb347894816aaaa3e77244a8da5",
+          "84e8c22660304a8fb4d73784e949428c",
+          "974a7e2baeff4b74a673947b2fec4221",
+          "e94e66553d02432eb69233d1936d7f8e",
+          "06579eef87e949efacfc795eadab03ed",
+          "7f6292b4511d44d1a30eff3050f7643f",
+          "93adf1b335604f2caf05d2355fd1e536",
+          "f6c6e00b954e48bd939567f705f11618",
+          "65c6b2a568fa46879110348e0f16e383",
+          "703632b5b137449ab0fb736580e5d5f4",
+          "7aa0bc6b99b04a7490be96c0fd766f87",
+          "7bc2b14a48d1413e9375c32a53e3ee6f",
+          "2d97a5e775a342d6ba9f545d15ac7a0c",
+          "408eb682fb584be8ae034ef613f8699d",
+          "4f8b5dea8b5942f391563725cfc45d54",
+          "02302fca239e4d7a9d26ce5cc46225e5",
+          "03e6f9553e6b4b59811cadbbc38b046a",
+          "0bd2788e6e4e4080a341c1cb9ccd9977",
+          "3eea6d450c124323adb827f46266c1cc",
+          "b98c6e01d57646398a9f68b1fc8ac124"
+        ],
+        "approval_sha256": "923337ffdd9a8421aee6579b3f23d47ca22c88c8e5e47af6072e59840380c6d1",
+        "code_sha256": {
+          "scripts/rerun_prompts_v2.py": "a6f6af3d8a926ca1f182ad33e79df3f9bfe24f3a078b20c7e28665eb4cdf26cf",
+          "src/srepair/preprocess/prompt_rerun.py": "afca531fb319e24d4aff32e4142a31e267a24a1d66ca36a39e65c884da51b01a",
+          "src/srepair/preprocess/prompts_text.py": "4814d015f671af899959808ff8cdd6ab09d929c4e3fec9d685d50f9e6830a972",
+          "src/srepair/preprocess/lift.py": "429b0b790336d4803ba01686d69f78719177a6275067523a26ba8a174b5146df",
+          "src/srepair/preprocess/visibility.py": "6ee2effbfbe9658e06fb501e4532c0c512757741c085f38529ff71a4b766aa21",
+          "src/srepair/preprocess/text_candidates.py": "cbf96f72d757862beeb1b9eb07f72e8af848eb4b804226e9a88fc5a6689ed3b5",
+          "src/srepair/preprocess/threshold_selection.py": "bd5f6300ba63359ea0e13db9d47b1322be2e1b6f387a2b97d73f5904686bbd50"
+        }
+      }
+    },
+    "0.3": {
+      "sha256": "f5854aa58330fc80f0f9e0decde02eea37a74ba56b341b9f27c5f8d7426e43ea",
+      "config": {
+        "mode": "v2-pilot",
+        "prompt_version": "v2",
+        "models": {
+          "detector": "IDEA-Research/grounding-dino-base",
+          "detector_revision": "12bdfa3120f3e7ec7b434d90674b3396eccf88eb",
+          "detector_files_sha256": {
+            "config.json": "eda416dae6f49419ff831b1c190ec430a060b19aae688dbaf2425a075b650608",
+            "model.safetensors": "5548f844c928c4b6f411fa8cbcc2bfa8dbbba437cb1d513975519f93c2a9ed21",
+            "preprocessor_config.json": "8454179ba95e2ad22947835aad7b45862a601fc0055ab88bf1ee70892d3aea60",
+            "special_tokens_map.json": "b6d346be366a7d1d48332dbc9fdf3bf8960b5d879522b7799ddba59e76237ee3",
+            "tokenizer.json": "d241a60d5e8f04cc1b2b3e9ef7a4921b27bf526d9f6050ab90f9267a1f9e5c66",
+            "tokenizer_config.json": "d40ab645b68211910b9170d22433d43186a6ec8ee6fd10ba170524b25bf4fb56",
+            "vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3"
+          },
+          "detector_revision_verification": {
+            "method": "hf_local_dir_metadata",
+            "revision": "12bdfa3120f3e7ec7b434d90674b3396eccf88eb",
+            "verified_files": [
+              "config.json",
+              "model.safetensors",
+              "preprocessor_config.json",
+              "special_tokens_map.json",
+              "tokenizer.json",
+              "tokenizer_config.json",
+              "vocab.txt"
+            ]
+          },
+          "sam": "vit_h",
+          "sam_sha256": "a7bf3b02f3ebf1267aba913ff637d9a2d5c33d3173bb679e46d9f338c26f262e",
+          "device": "cuda",
+          "box_threshold": 0.3,
+          "text_threshold": 0.3,
+          "versions": {
+            "torch": "2.10.0+cu128",
+            "transformers": "5.3.0",
+            "numpy": "2.5.4",
+            "scipy": "1.18.1",
+            "segment-anything": "not-installed-as-distribution"
+          },
+          "python": "3.13.18"
+        },
+        "text_policy": "context__non_enclosing__quality",
+        "box_filter": {
+          "containment": 0.9,
+          "area_ratio": 0.5
+        },
+        "selection_rules_sha256": "4af403dea97aea4bf77d30b621b4f17dcd5e09f0b886674fd9a510755645bb00",
+        "query_sha256": "2ff1d6107379dd741ed85941314983eb303019dcb1796388a74ab07cd7c2da05",
+        "manifest_sha256": "70121e9222201eb76cdb7e464b6a202d841cb58b6e7f95564aa7cd420b0c788b",
+        "object_ids": [
+          "bed1a8dcee254e7d86774d3d5858a119",
+          "5d59c748ed7f4809ba97f82f2005961e",
+          "902ba8dad363458b8df115082f4b1446",
+          "0c0d1ef46bc54af68585343ec35b0f94",
+          "fe8ad77ef3c946e19dea7e541981d557",
+          "63ecc2ab01cc482d8c92fc51e1d3d871",
+          "3e76f7646a7b4c7babcdbff639d75018",
+          "7360a05ccf814288a9a7ba34624746bd",
+          "9e56cdd3d1584ffbafed094c7b26afae",
+          "ae3079ea24a6489d9defbf4622daa943",
+          "4a2a6bb347894816aaaa3e77244a8da5",
+          "84e8c22660304a8fb4d73784e949428c",
+          "974a7e2baeff4b74a673947b2fec4221",
+          "e94e66553d02432eb69233d1936d7f8e",
+          "06579eef87e949efacfc795eadab03ed",
+          "7f6292b4511d44d1a30eff3050f7643f",
+          "93adf1b335604f2caf05d2355fd1e536",
+          "f6c6e00b954e48bd939567f705f11618",
+          "65c6b2a568fa46879110348e0f16e383",
+          "703632b5b137449ab0fb736580e5d5f4",
+          "7aa0bc6b99b04a7490be96c0fd766f87",
+          "7bc2b14a48d1413e9375c32a53e3ee6f",
+          "2d97a5e775a342d6ba9f545d15ac7a0c",
+          "408eb682fb584be8ae034ef613f8699d",
+          "4f8b5dea8b5942f391563725cfc45d54",
+          "02302fca239e4d7a9d26ce5cc46225e5",
+          "03e6f9553e6b4b59811cadbbc38b046a",
+          "0bd2788e6e4e4080a341c1cb9ccd9977",
+          "3eea6d450c124323adb827f46266c1cc",
+          "b98c6e01d57646398a9f68b1fc8ac124"
+        ],
+        "approval_sha256": "923337ffdd9a8421aee6579b3f23d47ca22c88c8e5e47af6072e59840380c6d1",
+        "code_sha256": {
+          "scripts/rerun_prompts_v2.py": "a6f6af3d8a926ca1f182ad33e79df3f9bfe24f3a078b20c7e28665eb4cdf26cf",
+          "src/srepair/preprocess/prompt_rerun.py": "afca531fb319e24d4aff32e4142a31e267a24a1d66ca36a39e65c884da51b01a",
+          "src/srepair/preprocess/prompts_text.py": "4814d015f671af899959808ff8cdd6ab09d929c4e3fec9d685d50f9e6830a972",
+          "src/srepair/preprocess/lift.py": "429b0b790336d4803ba01686d69f78719177a6275067523a26ba8a174b5146df",
+          "src/srepair/preprocess/visibility.py": "6ee2effbfbe9658e06fb501e4532c0c512757741c085f38529ff71a4b766aa21",
+          "src/srepair/preprocess/text_candidates.py": "cbf96f72d757862beeb1b9eb07f72e8af848eb4b804226e9a88fc5a6689ed3b5",
+          "src/srepair/preprocess/threshold_selection.py": "bd5f6300ba63359ea0e13db9d47b1322be2e1b6f387a2b97d73f5904686bbd50"
+        }
+      }
+    },
+    "0.35": {
+      "sha256": "a635a37aad4e465693b80a9a35a84d576c283d2faaddaf2b696c95b6b5c07a01",
+      "config": {
+        "mode": "v2-pilot",
+        "prompt_version": "v2",
+        "models": {
+          "detector": "IDEA-Research/grounding-dino-base",
+          "detector_revision": "12bdfa3120f3e7ec7b434d90674b3396eccf88eb",
+          "detector_files_sha256": {
+            "config.json": "eda416dae6f49419ff831b1c190ec430a060b19aae688dbaf2425a075b650608",
+            "model.safetensors": "5548f844c928c4b6f411fa8cbcc2bfa8dbbba437cb1d513975519f93c2a9ed21",
+            "preprocessor_config.json": "8454179ba95e2ad22947835aad7b45862a601fc0055ab88bf1ee70892d3aea60",
+            "special_tokens_map.json": "b6d346be366a7d1d48332dbc9fdf3bf8960b5d879522b7799ddba59e76237ee3",
+            "tokenizer.json": "d241a60d5e8f04cc1b2b3e9ef7a4921b27bf526d9f6050ab90f9267a1f9e5c66",
+            "tokenizer_config.json": "d40ab645b68211910b9170d22433d43186a6ec8ee6fd10ba170524b25bf4fb56",
+            "vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3"
+          },
+          "detector_revision_verification": {
+            "method": "hf_local_dir_metadata",
+            "revision": "12bdfa3120f3e7ec7b434d90674b3396eccf88eb",
+            "verified_files": [
+              "config.json",
+              "model.safetensors",
+              "preprocessor_config.json",
+              "special_tokens_map.json",
+              "tokenizer.json",
+              "tokenizer_config.json",
+              "vocab.txt"
+            ]
+          },
+          "sam": "vit_h",
+          "sam_sha256": "a7bf3b02f3ebf1267aba913ff637d9a2d5c33d3173bb679e46d9f338c26f262e",
+          "device": "cuda",
+          "box_threshold": 0.35,
+          "text_threshold": 0.35,
+          "versions": {
+            "torch": "2.10.0+cu128",
+            "transformers": "5.3.0",
+            "numpy": "2.5.4",
+            "scipy": "1.18.1",
+            "segment-anything": "not-installed-as-distribution"
+          },
+          "python": "3.13.18"
+        },
+        "text_policy": "context__non_enclosing__quality",
+        "box_filter": {
+          "containment": 0.9,
+          "area_ratio": 0.5
+        },
+        "selection_rules_sha256": "4af403dea97aea4bf77d30b621b4f17dcd5e09f0b886674fd9a510755645bb00",
+        "query_sha256": "2ff1d6107379dd741ed85941314983eb303019dcb1796388a74ab07cd7c2da05",
+        "manifest_sha256": "70121e9222201eb76cdb7e464b6a202d841cb58b6e7f95564aa7cd420b0c788b",
+        "object_ids": [
+          "bed1a8dcee254e7d86774d3d5858a119",
+          "5d59c748ed7f4809ba97f82f2005961e",
+          "902ba8dad363458b8df115082f4b1446",
+          "0c0d1ef46bc54af68585343ec35b0f94",
+          "fe8ad77ef3c946e19dea7e541981d557",
+          "63ecc2ab01cc482d8c92fc51e1d3d871",
+          "3e76f7646a7b4c7babcdbff639d75018",
+          "7360a05ccf814288a9a7ba34624746bd",
+          "9e56cdd3d1584ffbafed094c7b26afae",
+          "ae3079ea24a6489d9defbf4622daa943",
+          "4a2a6bb347894816aaaa3e77244a8da5",
+          "84e8c22660304a8fb4d73784e949428c",
+          "974a7e2baeff4b74a673947b2fec4221",
+          "e94e66553d02432eb69233d1936d7f8e",
+          "06579eef87e949efacfc795eadab03ed",
+          "7f6292b4511d44d1a30eff3050f7643f",
+          "93adf1b335604f2caf05d2355fd1e536",
+          "f6c6e00b954e48bd939567f705f11618",
+          "65c6b2a568fa46879110348e0f16e383",
+          "703632b5b137449ab0fb736580e5d5f4",
+          "7aa0bc6b99b04a7490be96c0fd766f87",
+          "7bc2b14a48d1413e9375c32a53e3ee6f",
+          "2d97a5e775a342d6ba9f545d15ac7a0c",
+          "408eb682fb584be8ae034ef613f8699d",
+          "4f8b5dea8b5942f391563725cfc45d54",
+          "02302fca239e4d7a9d26ce5cc46225e5",
+          "03e6f9553e6b4b59811cadbbc38b046a",
+          "0bd2788e6e4e4080a341c1cb9ccd9977",
+          "3eea6d450c124323adb827f46266c1cc",
+          "b98c6e01d57646398a9f68b1fc8ac124"
+        ],
+        "approval_sha256": "923337ffdd9a8421aee6579b3f23d47ca22c88c8e5e47af6072e59840380c6d1",
+        "code_sha256": {
+          "scripts/rerun_prompts_v2.py": "a6f6af3d8a926ca1f182ad33e79df3f9bfe24f3a078b20c7e28665eb4cdf26cf",
+          "src/srepair/preprocess/prompt_rerun.py": "afca531fb319e24d4aff32e4142a31e267a24a1d66ca36a39e65c884da51b01a",
+          "src/srepair/preprocess/prompts_text.py": "4814d015f671af899959808ff8cdd6ab09d929c4e3fec9d685d50f9e6830a972",
+          "src/srepair/preprocess/lift.py": "429b0b790336d4803ba01686d69f78719177a6275067523a26ba8a174b5146df",
+          "src/srepair/preprocess/visibility.py": "6ee2effbfbe9658e06fb501e4532c0c512757741c085f38529ff71a4b766aa21",
+          "src/srepair/preprocess/text_candidates.py": "cbf96f72d757862beeb1b9eb07f72e8af848eb4b804226e9a88fc5a6689ed3b5",
+          "src/srepair/preprocess/threshold_selection.py": "bd5f6300ba63359ea0e13db9d47b1322be2e1b6f387a2b97d73f5904686bbd50"
+        }
+      }
+    }
+  },
+  "reference": {
+    "bed1a8dcee254e7d86774d3d5858a119": {
+      "targets": 5,
+      "hard_targets": 2,
+      "near_targets": 2,
+      "empty_targets": 0,
+      "object_iou": 0.2403533685658033,
+      "target_ious": [
+        0.2711402073104201,
+        0.1670103092783505,
+        0.2540291634689179,
+        0.21842250413678985,
+        0.29116465863453816
+      ],
+      "pairs": [
+        {
+          "targets": [
+            0,
+            3
+          ],
+          "hard": true,
+          "near": true,
+          "mask_iou": 1.0,
+          "soft_mae": 0.0001487877211429535
+        }
+      ]
+    },
+    "5d59c748ed7f4809ba97f82f2005961e": {
+      "targets": 9,
+      "hard_targets": 0,
+      "near_targets": 0,
+      "empty_targets": 0,
+      "object_iou": 0.2905045531337699,
+      "target_ious": [
+        0.823076923076923,
+        0.07024793388429752,
+        0.5196261682242991,
+        0.0,
+        0.0,
+        0.5723684210526315,
+        0.05887939221272555,
+        0.5252293577981652,
+        0.045112781954887216
+      ],
+      "pairs": []
+    },
+    "902ba8dad363458b8df115082f4b1446": {
+      "targets": 4,
+      "hard_targets": 0,
+      "near_targets": 0,
+      "empty_targets": 0,
+      "object_iou": 0.286866844598773,
+      "target_ious": [
+        0.0,
+        0.12043795620437957,
+        0.38186813186813184,
+        0.6451612903225806
+      ],
+      "pairs": []
+    },
+    "0c0d1ef46bc54af68585343ec35b0f94": {
+      "targets": 3,
+      "hard_targets": 2,
+      "near_targets": 2,
+      "empty_targets": 0,
+      "object_iou": 0.3589785285010603,
+      "target_ious": [
+        0.0,
+        0.8494623655913979,
+        0.22747321991178324
+      ],
+      "pairs": [
+        {
+          "targets": [
+            0,
+            1
+          ],
+          "hard": true,
+          "near": true,
+          "mask_iou": 1.0,
+          "soft_mae": 0.00012151044808537822
+        }
+      ]
+    },
+    "fe8ad77ef3c946e19dea7e541981d557": {
+      "targets": 4,
+      "hard_targets": 0,
+      "near_targets": 0,
+      "empty_targets": 0,
+      "object_iou": 0.30749820986814863,
+      "target_ious": [
+        0.3872318158032444,
+        0.35714285714285715,
+        0.45975609756097563,
+        0.02586206896551724
+      ],
+      "pairs": []
+    },
+    "63ecc2ab01cc482d8c92fc51e1d3d871": {
+      "targets": 2,
+      "hard_targets": 0,
+      "near_targets": 0,
+      "empty_targets": 0,
+      "object_iou": 0.6588171356388448,
+      "target_ious": [
+        0.6209048361934477,
+        0.6967294350842418
+      ],
+      "pairs": []
+    },
+    "3e76f7646a7b4c7babcdbff639d75018": {
+      "targets": 5,
+      "hard_targets": 2,
+      "near_targets": 2,
+      "empty_targets": 0,
+      "object_iou": 0.2035477682262948,
+      "target_ious": [
+        0.2134502923976608,
+        0.08771929824561403,
+        0.25245441795231416,
+        0.13078149920255183,
+        0.3333333333333333
+      ],
+      "pairs": [
+        {
+          "targets": [
+            1,
+            2
+          ],
+          "hard": true,
+          "near": true,
+          "mask_iou": 1.0,
+          "soft_mae": 0.0006227408842104174
+        }
+      ]
+    },
+    "7360a05ccf814288a9a7ba34624746bd": {
+      "targets": 4,
+      "hard_targets": 0,
+      "near_targets": 0,
+      "empty_targets": 0,
+      "object_iou": 0.41730596750123705,
+      "target_ious": [
+        0.10595514307811292,
+        0.2,
+        0.5453267744202389,
+        0.8179419525065963
+      ],
+      "pairs": []
+    },
+    "9e56cdd3d1584ffbafed094c7b26afae": {
+      "targets": 2,
+      "hard_targets": 0,
+      "near_targets": 0,
+      "empty_targets": 0,
+      "object_iou": 0.2737513631406761,
+      "target_ious": [
+        0.18,
+        0.3675027262813522
+      ],
+      "pairs": []
+    },
+    "ae3079ea24a6489d9defbf4622daa943": {
+      "targets": 4,
+      "hard_targets": 3,
+      "near_targets": 3,
+      "empty_targets": 0,
+      "object_iou": 0.31102667293285075,
+      "target_ious": [
+        0.3832923832923833,
+        0.23772915434654052,
+        0.24248813916710596,
+        0.3805970149253731
+      ],
+      "pairs": [
+        {
+          "targets": [
+            0,
+            1
+          ],
+          "hard": true,
+          "near": true,
+          "mask_iou": 1.0,
+          "soft_mae": 0.0003650423757095433
+        },
+        {
+          "targets": [
+            0,
+            2
+          ],
+          "hard": true,
+          "near": true,
+          "mask_iou": 1.0,
+          "soft_mae": 2.9837366324573305e-05
+        },
+        {
+          "targets": [
+            1,
+            2
+          ],
+          "hard": true,
+          "near": true,
+          "mask_iou": 1.0,
+          "soft_mae": 0.00036783102693869243
+        }
+      ]
+    },
+    "4a2a6bb347894816aaaa3e77244a8da5": {
+      "targets": 4,
+      "hard_targets": 0,
+      "near_targets": 0,
+      "empty_targets": 0,
+      "object_iou": 0.22382014667955968,
+      "target_ious": [
+        0.043731778425655975,
+        0.24199288256227758,
+        0.5797546012269938,
+        0.029801324503311258
+      ],
+      "pairs": []
+    },
+    "84e8c22660304a8fb4d73784e949428c": {
+      "targets": 6,
+      "hard_targets": 0,
+      "near_targets": 0,
+      "empty_targets": 0,
+      "object_iou": 0.28181648640375173,
+      "target_ious": [
+        0.017412935323383085,
+        0.4046288906624102,
+        0.6191860465116279,
+        0.1436241610738255,
+        0.3972602739726027,
+        0.1087866108786611
+      ],
+      "pairs": []
+    },
+    "974a7e2baeff4b74a673947b2fec4221": {
+      "targets": 7,
+      "hard_targets": 0,
+      "near_targets": 0,
+      "empty_targets": 0,
+      "object_iou": 0.31034493651854617,
+      "target_ious": [
+        0.35611510791366907,
+        0.48514851485148514,
+        0.0927536231884058,
+        0.33958333333333335,
+        0.249597423510467,
+        0.5229007633587787,
+        0.12631578947368421
+      ],
+      "pairs": []
+    },
+    "e94e66553d02432eb69233d1936d7f8e": {
+      "targets": 6,
+      "hard_targets": 0,
+      "near_targets": 0,
+      "empty_targets": 0,
+      "object_iou": 0.37567347856295763,
+      "target_ious": [
+        0.2247191011235955,
+        0.07743362831858407,
+        0.7094535993061578,
+        0.006191950464396285,
+        0.36065573770491804,
+        0.8755868544600939
+      ],
+      "pairs": []
+    },
+    "06579eef87e949efacfc795eadab03ed": {
+      "targets": 5,
+      "hard_targets": 0,
+      "near_targets": 0,
+      "empty_targets": 0,
+      "object_iou": 0.35244389921453256,
+      "target_ious": [
+        0.5441176470588235,
+        0.26993865030674846,
+        0.0,
+        0.8927444794952681,
+        0.05541871921182266
+      ],
+      "pairs": []
+    },
+    "7f6292b4511d44d1a30eff3050f7643f": {
+      "targets": 4,
+      "hard_targets": 0,
+      "near_targets": 0,
+      "empty_targets": 0,
+      "object_iou": 0.603673456357078,
+      "target_ious": [
+        0.8325,
+        0.39865996649916247,
+        0.7848761408083442,
+        0.39865771812080536
+      ],
+      "pairs": []
+    },
+    "93adf1b335604f2caf05d2355fd1e536": {
+      "targets": 5,
+      "hard_targets": 0,
+      "near_targets": 0,
+      "empty_targets": 0,
+      "object_iou": 0.5198015299838372,
+      "target_ious": [
+        0.6203319502074689,
+        0.022727272727272728,
+        0.48,
+        0.5423340961098398,
+        0.9336143308746049
+      ],
+      "pairs": []
+    },
+    "f6c6e00b954e48bd939567f705f11618": {
+      "targets": 4,
+      "hard_targets": 0,
+      "near_targets": 0,
+      "empty_targets": 0,
+      "object_iou": 0.47358068903022066,
+      "target_ious": [
+        0.016877637130801686,
+        0.8177538668459986,
+        0.6415094339622641,
+        0.41818181818181815
+      ],
+      "pairs": []
+    },
+    "65c6b2a568fa46879110348e0f16e383": {
+      "targets": 2,
+      "hard_targets": 0,
+      "near_targets": 0,
+      "empty_targets": 0,
+      "object_iou": 0.5173704751445729,
+      "target_ious": [
+        0.4092526690391459,
+        0.62548828125
+      ],
+      "pairs": []
+    },
+    "703632b5b137449ab0fb736580e5d5f4": {
+      "targets": 2,
+      "hard_targets": 0,
+      "near_targets": 0,
+      "empty_targets": 0,
+      "object_iou": 0.5317652220045707,
+      "target_ious": [
+        0.4895833333333333,
+        0.5739471106758081
+      ],
+      "pairs": []
+    },
+    "7aa0bc6b99b04a7490be96c0fd766f87": {
+      "targets": 3,
+      "hard_targets": 0,
+      "near_targets": 0,
+      "empty_targets": 0,
+      "object_iou": 0.48243135244017515,
+      "target_ious": [
+        0.6272189349112426,
+        0.47058823529411764,
+        0.34948688711516535
+      ],
+      "pairs": []
+    },
+    "7bc2b14a48d1413e9375c32a53e3ee6f": {
+      "targets": 2,
+      "hard_targets": 0,
+      "near_targets": 0,
+      "empty_targets": 0,
+      "object_iou": 0.3710380829417932,
+      "target_ious": [
+        0.11057692307692307,
+        0.6314992428066633
+      ],
+      "pairs": []
+    },
+    "2d97a5e775a342d6ba9f545d15ac7a0c": {
+      "targets": 3,
+      "hard_targets": 0,
+      "near_targets": 0,
+      "empty_targets": 0,
+      "object_iou": 0.34270233713680476,
+      "target_ious": [
+        0.4901587301587302,
+        0.3694581280788177,
+        0.16849015317286653
+      ],
+      "pairs": []
+    },
+    "408eb682fb584be8ae034ef613f8699d": {
+      "targets": 8,
+      "hard_targets": 0,
+      "near_targets": 0,
+      "empty_targets": 0,
+      "object_iou": 0.20644467204445638,
+      "target_ious": [
+        0.25862068965517243,
+        0.21956769055745165,
+        0.13157894736842105,
+        0.20759962928637626,
+        0.2022346368715084,
+        0.2233972240581626,
+        0.16756756756756758,
+        0.240990990990991
+      ],
+      "pairs": []
+    },
+    "4f8b5dea8b5942f391563725cfc45d54": {
+      "targets": 6,
+      "hard_targets": 0,
+      "near_targets": 0,
+      "empty_targets": 0,
+      "object_iou": 0.12489014023852855,
+      "target_ious": [
+        0.07180156657963446,
+        0.12658227848101267,
+        0.029768467475192944,
+        0.22076502732240438,
+        0.025451559934318555,
+        0.27497194163860833
+      ],
+      "pairs": []
+    },
+    "02302fca239e4d7a9d26ce5cc46225e5": {
+      "targets": 4,
+      "hard_targets": 0,
+      "near_targets": 0,
+      "empty_targets": 0,
+      "object_iou": 0.5030989776358499,
+      "target_ious": [
+        0.7619047619047619,
+        0.1299638989169675,
+        0.5109489051094891,
+        0.6095783446121812
+      ],
+      "pairs": []
+    },
+    "03e6f9553e6b4b59811cadbbc38b046a": {
+      "targets": 2,
+      "hard_targets": 0,
+      "near_targets": 0,
+      "empty_targets": 0,
+      "object_iou": 0.7908539159105786,
+      "target_ious": [
+        0.884080370942813,
+        0.6976274608783443
+      ],
+      "pairs": []
+    },
+    "0bd2788e6e4e4080a341c1cb9ccd9977": {
+      "targets": 2,
+      "hard_targets": 0,
+      "near_targets": 0,
+      "empty_targets": 0,
+      "object_iou": 0.5809441861851123,
+      "target_ious": [
+        0.46307884856070086,
+        0.6988095238095238
+      ],
+      "pairs": []
+    },
+    "3eea6d450c124323adb827f46266c1cc": {
+      "targets": 3,
+      "hard_targets": 2,
+      "near_targets": 2,
+      "empty_targets": 0,
+      "object_iou": 0.3784655090548327,
+      "target_ious": [
+        0.5513866231647635,
+        0.550561797752809,
+        0.03344810624692573
+      ],
+      "pairs": [
+        {
+          "targets": [
+            1,
+            2
+          ],
+          "hard": true,
+          "near": true,
+          "mask_iou": 1.0,
+          "soft_mae": 0.0008877051509778546
+        }
+      ]
+    },
+    "b98c6e01d57646398a9f68b1fc8ac124": {
+      "targets": 2,
+      "hard_targets": 0,
+      "near_targets": 0,
+      "empty_targets": 0,
+      "object_iou": 0.6684424053139402,
+      "target_ious": [
+        0.5414746543778802,
+        0.79541015625
+      ],
+      "pairs": []
+    }
+  },
+  "per_object_candidates": {
+    "0.25": {
+      "bed1a8dcee254e7d86774d3d5858a119": {
+        "targets": 5,
+        "hard_targets": 0,
+        "near_targets": 2,
+        "empty_targets": 0,
+        "object_iou": 0.29082969269706105,
+        "target_ious": [
+          0.3114241001564945,
+          0.16881720430107527,
+          0.2914127423822715,
+          0.2177508269018743,
+          0.46474358974358976
+        ],
+        "pairs": [
+          {
+            "targets": [
+              2,
+              3
+            ],
+            "hard": false,
+            "near": true,
+            "mask_iou": 0.9994269340974212,
+            "soft_mae": 9.323115161448242e-05
+          }
+        ]
+      },
+      "5d59c748ed7f4809ba97f82f2005961e": {
+        "targets": 9,
+        "hard_targets": 0,
+        "near_targets": 0,
+        "empty_targets": 0,
+        "object_iou": 0.276907222594017,
+        "target_ious": [
+          0.6229508196721312,
+          0.06451612903225806,
+          0.4903339191564148,
+          0.0528169014084507,
+          0.19224555735056542,
+          0.43950617283950616,
+          0.11374045801526718,
+          0.5160550458715596,
+          0.0
+        ],
+        "pairs": []
+      },
+      "902ba8dad363458b8df115082f4b1446": {
+        "targets": 4,
+        "hard_targets": 0,
+        "near_targets": 0,
+        "empty_targets": 0,
+        "object_iou": 0.3150966511687689,
+        "target_ious": [
+          0.0,
+          0.1377245508982036,
+          0.5350609756097561,
+          0.5876010781671159
+        ],
+        "pairs": []
+      },
+      "0c0d1ef46bc54af68585343ec35b0f94": {
+        "targets": 3,
+        "hard_targets": 0,
+        "near_targets": 2,
+        "empty_targets": 0,
+        "object_iou": 0.35911786839206195,
+        "target_ious": [
+          0.0035714285714285713,
+          0.8458781362007168,
+          0.22790404040404041
+        ],
+        "pairs": [
+          {
+            "targets": [
+              0,
+              1
+            ],
+            "hard": false,
+            "near": true,
+            "mask_iou": 0.9794238683127572,
+            "soft_mae": 0.00751859394036437
+          }
+        ]
+      },
+      "fe8ad77ef3c946e19dea7e541981d557": {
+        "targets": 4,
+        "hard_targets": 0,
+        "near_targets": 0,
+        "empty_targets": 0,
+        "object_iou": 0.2646052596844199,
+        "target_ious": [
+          0.24404416037187682,
+          0.2079207920792079,
+          0.583728813559322,
+          0.022727272727272728
+        ],
+        "pairs": []
+      },
+      "63ecc2ab01cc482d8c92fc51e1d3d871": {
+        "targets": 2,
+        "hard_targets": 0,
+        "near_targets": 0,
+        "empty_targets": 0,
+        "object_iou": 0.804198064456983,
+        "target_ious": [
+          0.9017160686427457,
+          0.7066800602712205
+        ],
+        "pairs": []
+      },
+      "3e76f7646a7b4c7babcdbff639d75018": {
+        "targets": 5,
+        "hard_targets": 0,
+        "near_targets": 0,
+        "empty_targets": 0,
+        "object_iou": 0.2596198321845432,
+        "target_ious": [
+          0.2510460251046025,
+          0.16341463414634147,
+          0.25246132208157523,
+          0.0982824427480916,
+          0.5328947368421053
+        ],
+        "pairs": []
+      },
+      "7360a05ccf814288a9a7ba34624746bd": {
+        "targets": 4,
+        "hard_targets": 0,
+        "near_targets": 0,
+        "empty_targets": 0,
+        "object_iou": 0.4063831149433424,
+        "target_ious": [
+          0.1187363834422658,
+          0.15458937198067632,
+          0.5382532159783344,
+          0.813953488372093
+        ],
+        "pairs": []
+      },
+      "9e56cdd3d1584ffbafed094c7b26afae": {
+        "targets": 2,
+        "hard_targets": 0,
+        "near_targets": 0,
+        "empty_targets": 0,
+        "object_iou": 0.4259279798876072,
+        "target_ious": [
+          0.3945578231292517,
+          0.45729813664596275
+        ],
+        "pairs": []
+      },
+      "ae3079ea24a6489d9defbf4622daa943": {
+        "targets": 4,
+        "hard_targets": 3,
+        "near_targets": 3,
+        "empty_targets": 0,
+        "object_iou": 0.40608950469234006,
+        "target_ious": [
+          0.38267813267813267,
+          0.2378698224852071,
+          0.24261603375527427,
+          0.7611940298507462
+        ],
+        "pairs": [
+          {
+            "targets": [
+              0,
+              1
+            ],
+            "hard": true,
+            "near": true,
+            "mask_iou": 1.0,
+            "soft_mae": 7.81511429266714e-05
+          },
+          {
+            "targets": [
+              0,
+              2
+            ],
+            "hard": true,
+            "near": true,
+            "mask_iou": 1.0,
+            "soft_mae": 0.00013124272601688328
+          },
+          {
+            "targets": [
+              1,
+              2
+            ],
+            "hard": true,
+            "near": true,
+            "mask_iou": 1.0,
+            "soft_mae": 9.481674387826393e-05
+          }
+        ]
+      },
+      "4a2a6bb347894816aaaa3e77244a8da5": {
+        "targets": 4,
+        "hard_targets": 0,
+        "near_targets": 0,
+        "empty_targets": 0,
+        "object_iou": 0.26941253222269246,
+        "target_ious": [
+          0.037,
+          0.5465045592705167,
+          0.4625,
+          0.03164556962025317
+        ],
+        "pairs": []
+      },
+      "84e8c22660304a8fb4d73784e949428c": {
+        "targets": 6,
+        "hard_targets": 0,
+        "near_targets": 0,
+        "empty_targets": 0,
+        "object_iou": 0.38970567881905205,
+        "target_ious": [
+          0.17010309278350516,
+          0.5717488789237668,
+          0.5117056856187291,
+          0.1465076660988075,
+          0.7044025157232704,
+          0.23376623376623376
+        ],
+        "pairs": []
+      },
+      "974a7e2baeff4b74a673947b2fec4221": {
+        "targets": 7,
+        "hard_targets": 0,
+        "near_targets": 0,
+        "empty_targets": 0,
+        "object_iou": 0.3210490398751232,
+        "target_ious": [
+          0.41596638655462187,
+          0.30333333333333334,
+          0.1437908496732026,
+          0.35343035343035345,
+          0.25556544968833483,
+          0.7244094488188977,
+          0.05084745762711865
+        ],
+        "pairs": []
+      },
+      "e94e66553d02432eb69233d1936d7f8e": {
+        "targets": 6,
+        "hard_targets": 0,
+        "near_targets": 0,
+        "empty_targets": 0,
+        "object_iou": 0.3296959356068922,
+        "target_ious": [
+          0.2675438596491228,
+          0.04154302670623145,
+          0.781563126252505,
+          0.0,
+          0.3006711409395973,
+          0.5868544600938967
+        ],
+        "pairs": []
+      },
+      "06579eef87e949efacfc795eadab03ed": {
+        "targets": 5,
+        "hard_targets": 0,
+        "near_targets": 0,
+        "empty_targets": 0,
+        "object_iou": 0.42098999675961213,
+        "target_ious": [
+          0.5441176470588235,
+          0.3894899536321484,
+          0.0,
+          0.8923076923076924,
+          0.2790346907993967
+        ],
+        "pairs": []
+      },
+      "7f6292b4511d44d1a30eff3050f7643f": {
+        "targets": 4,
+        "hard_targets": 0,
+        "near_targets": 0,
+        "empty_targets": 0,
+        "object_iou": 0.540790890080088,
+        "target_ious": [
+          0.985,
+          0.2621359223300971,
+          0.6147455867082036,
+          0.30128205128205127
+        ],
+        "pairs": []
+      },
+      "93adf1b335604f2caf05d2355fd1e536": {
+        "targets": 5,
+        "hard_targets": 0,
+        "near_targets": 0,
+        "empty_targets": 0,
+        "object_iou": 0.4765658423889792,
+        "target_ious": [
+          0.6028225806451613,
+          0.0,
+          0.36923076923076925,
+          0.5107758620689655,
+          0.9
+        ],
+        "pairs": []
+      },
+      "f6c6e00b954e48bd939567f705f11618": {
+        "targets": 4,
+        "hard_targets": 0,
+        "near_targets": 0,
+        "empty_targets": 0,
+        "object_iou": 0.46850795754105296,
+        "target_ious": [
+          0.0,
+          0.7858533419857235,
+          0.6476190476190476,
+          0.4405594405594406
+        ],
+        "pairs": []
+      },
+      "65c6b2a568fa46879110348e0f16e383": {
+        "targets": 2,
+        "hard_targets": 0,
+        "near_targets": 0,
+        "empty_targets": 0,
+        "object_iou": 0.3705734131879799,
+        "target_ious": [
+          0.1162079510703364,
+          0.6249388753056234
+        ],
+        "pairs": []
+      },
+      "703632b5b137449ab0fb736580e5d5f4": {
+        "targets": 2,
+        "hard_targets": 0,
+        "near_targets": 0,
+        "empty_targets": 0,
+        "object_iou": 0.7042217047949572,
+        "target_ious": [
+          0.8303571428571429,
+          0.5780862667327714
+        ],
+        "pairs": []
+      },
+      "7aa0bc6b99b04a7490be96c0fd766f87": {
+        "targets": 3,
+        "hard_targets": 0,
+        "near_targets": 0,
+        "empty_targets": 0,
+        "object_iou": 0.47846172446985497,
+        "target_ious": [
+          0.6235294117647059,
+          0.4686907020872865,
+          0.3431650595575723
+        ],
+        "pairs": []
+      },
+      "7bc2b14a48d1413e9375c32a53e3ee6f": {
+        "targets": 2,
+        "hard_targets": 0,
+        "near_targets": 0,
+        "empty_targets": 0,
+        "object_iou": 0.5408932160804021,
+        "target_ious": [
+          0.457286432160804,
+          0.6245
+        ],
+        "pairs": []
+      },
+      "2d97a5e775a342d6ba9f545d15ac7a0c": {
+        "targets": 3,
+        "hard_targets": 0,
+        "near_targets": 0,
+        "empty_targets": 0,
+        "object_iou": 0.3145889197167286,
+        "target_ious": [
+          0.25483178239083754,
+          0.3752620545073375,
+          0.3136729222520107
+        ],
+        "pairs": []
+      },
+      "408eb682fb584be8ae034ef613f8699d": {
+        "targets": 8,
+        "hard_targets": 0,
+        "near_targets": 0,
+        "empty_targets": 0,
+        "object_iou": 0.11081498981513774,
+        "target_ious": [
+          0.01048951048951049,
+          0.011004126547455296,
+          0.023423423423423424,
+          0.17572892040977148,
+          0.0,
+          0.003401360544217687,
+          0.1016260162601626,
+          0.5608465608465608
+        ],
+        "pairs": []
+      },
+      "4f8b5dea8b5942f391563725cfc45d54": {
+        "targets": 6,
+        "hard_targets": 0,
+        "near_targets": 0,
+        "empty_targets": 0,
+        "object_iou": 0.15834588431894955,
+        "target_ious": [
+          0.035789473684210524,
+          0.005797101449275362,
+          0.27184466019417475,
+          0.1988255033557047,
+          0.06844919786096257,
+          0.36936936936936937
+        ],
+        "pairs": []
+      },
+      "02302fca239e4d7a9d26ce5cc46225e5": {
+        "targets": 4,
+        "hard_targets": 0,
+        "near_targets": 0,
+        "empty_targets": 0,
+        "object_iou": 0.5894863878929095,
+        "target_ious": [
+          0.7899408284023669,
+          0.10036496350364964,
+          0.6278409090909091,
+          0.8397988505747126
+        ],
+        "pairs": []
+      },
+      "03e6f9553e6b4b59811cadbbc38b046a": {
+        "targets": 2,
+        "hard_targets": 0,
+        "near_targets": 0,
+        "empty_targets": 0,
+        "object_iou": 0.7997225053799977,
+        "target_ious": [
+          0.8950617283950617,
+          0.7043832823649337
+        ],
+        "pairs": []
+      },
+      "0bd2788e6e4e4080a341c1cb9ccd9977": {
+        "targets": 2,
+        "hard_targets": 0,
+        "near_targets": 0,
+        "empty_targets": 0,
+        "object_iou": 0.7753523357086303,
+        "target_ious": [
+          0.58,
+          0.9707046714172605
+        ],
+        "pairs": []
+      },
+      "3eea6d450c124323adb827f46266c1cc": {
+        "targets": 3,
+        "hard_targets": 0,
+        "near_targets": 0,
+        "empty_targets": 0,
+        "object_iou": 0.42721032067103043,
+        "target_ious": [
+          0.6540983606557377,
+          0.5966101694915255,
+          0.030922431865828093
+        ],
+        "pairs": []
+      },
+      "b98c6e01d57646398a9f68b1fc8ac124": {
+        "targets": 2,
+        "hard_targets": 0,
+        "near_targets": 0,
+        "empty_targets": 0,
+        "object_iou": 0.9631028959673461,
+        "target_ious": [
+          0.9927536231884058,
+          0.9334521687462864
+        ],
+        "pairs": []
+      }
+    },
+    "0.3": {
+      "bed1a8dcee254e7d86774d3d5858a119": {
+        "targets": 5,
+        "hard_targets": 0,
+        "near_targets": 2,
+        "empty_targets": 0,
+        "object_iou": 0.2612223687363112,
+        "target_ious": [
+          0.2910662824207493,
+          0.16146393972012918,
+          0.2914127423822715,
+          0.2177508269018743,
+          0.34441805225653205
+        ],
+        "pairs": [
+          {
+            "targets": [
+              2,
+              3
+            ],
+            "hard": false,
+            "near": true,
+            "mask_iou": 0.9994269340974212,
+            "soft_mae": 9.323030302899303e-05
+          }
+        ]
+      },
+      "5d59c748ed7f4809ba97f82f2005961e": {
+        "targets": 9,
+        "hard_targets": 0,
+        "near_targets": 0,
+        "empty_targets": 0,
+        "object_iou": 0.30299781089541256,
+        "target_ious": [
+          0.5982905982905983,
+          0.08620689655172414,
+          0.6118421052631579,
+          0.04582210242587601,
+          0.16920731707317074,
+          0.5644171779141104,
+          0.13949671772428884,
+          0.4215686274509804,
+          0.09012875536480687
+        ],
+        "pairs": []
+      },
+      "902ba8dad363458b8df115082f4b1446": {
+        "targets": 4,
+        "hard_targets": 0,
+        "near_targets": 0,
+        "empty_targets": 0,
+        "object_iou": 0.29678739859659553,
+        "target_ious": [
+          0.0,
+          0.10675808031341821,
+          0.5282442748091603,
+          0.5521472392638037
+        ],
+        "pairs": []
+      },
+      "0c0d1ef46bc54af68585343ec35b0f94": {
+        "targets": 3,
+        "hard_targets": 0,
+        "near_targets": 2,
+        "empty_targets": 0,
+        "object_iou": 0.35911786839206195,
+        "target_ious": [
+          0.0035714285714285713,
+          0.8458781362007168,
+          0.22790404040404041
+        ],
+        "pairs": [
+          {
+            "targets": [
+              0,
+              1
+            ],
+            "hard": false,
+            "near": true,
+            "mask_iou": 0.9794238683127572,
+            "soft_mae": 0.0075072630864695
+          }
+        ]
+      },
+      "fe8ad77ef3c946e19dea7e541981d557": {
+        "targets": 4,
+        "hard_targets": 0,
+        "near_targets": 0,
+        "empty_targets": 0,
+        "object_iou": 0.3021700978753652,
+        "target_ious": [
+          0.24985835694050992,
+          0.29365079365079366,
+          0.6235045742434905,
+          0.041666666666666664
+        ],
+        "pairs": []
+      },
+      "63ecc2ab01cc482d8c92fc51e1d3d871": {
+        "targets": 2,
+        "hard_targets": 0,
+        "near_targets": 0,
+        "empty_targets": 0,
+        "object_iou": 0.7971777836457508,
+        "target_ious": [
+          0.8876755070202809,
+          0.7066800602712205
+        ],
+        "pairs": []
+      },
+      "3e76f7646a7b4c7babcdbff639d75018": {
+        "targets": 5,
+        "hard_targets": 3,
+        "near_targets": 3,
+        "empty_targets": 0,
+        "object_iou": 0.2784600625450969,
+        "target_ious": [
+          0.2510460251046025,
+          0.0880410858400587,
+          0.25246132208157523,
+          0.26785714285714285,
+          0.5328947368421053
+        ],
+        "pairs": [
+          {
+            "targets": [
+              1,
+              2
+            ],
+            "hard": true,
+            "near": true,
+            "mask_iou": 1.0,
+            "soft_mae": 0.00023379704630266266
+          },
+          {
+            "targets": [
+              1,
+              3
+            ],
+            "hard": true,
+            "near": true,
+            "mask_iou": 1.0,
+            "soft_mae": 6.923588130132364e-05
+          },
+          {
+            "targets": [
+              2,
+              3
+            ],
+            "hard": true,
+            "near": true,
+            "mask_iou": 1.0,
+            "soft_mae": 0.0002450928178422196
+          }
+        ]
+      },
+      "7360a05ccf814288a9a7ba34624746bd": {
+        "targets": 4,
+        "hard_targets": 2,
+        "near_targets": 2,
+        "empty_targets": 0,
+        "object_iou": 0.39395448989753573,
+        "target_ious": [
+          0.1377497371188223,
+          0.05,
+          0.5320899616017554,
+          0.8559782608695652
+        ],
+        "pairs": [
+          {
+            "targets": [
+              0,
+              2
+            ],
+            "hard": true,
+            "near": true,
+            "mask_iou": 1.0,
+            "soft_mae": 0.00016842752252053096
+          }
+        ]
+      },
+      "9e56cdd3d1584ffbafed094c7b26afae": {
+        "targets": 2,
+        "hard_targets": 0,
+        "near_targets": 0,
+        "empty_targets": 0,
+        "object_iou": 0.36979020946412255,
+        "target_ious": [
+          0.2822822822822823,
+          0.45729813664596275
+        ],
+        "pairs": []
+      },
+      "ae3079ea24a6489d9defbf4622daa943": {
+        "targets": 4,
+        "hard_targets": 3,
+        "near_targets": 3,
+        "empty_targets": 0,
+        "object_iou": 0.2528808688416364,
+        "target_ious": [
+          0.38267813267813267,
+          0.2378698224852071,
+          0.24261603375527427,
+          0.14835948644793154
+        ],
+        "pairs": [
+          {
+            "targets": [
+              0,
+              1
+            ],
+            "hard": true,
+            "near": true,
+            "mask_iou": 1.0,
+            "soft_mae": 5.627985126409099e-05
+          },
+          {
+            "targets": [
+              0,
+              2
+            ],
+            "hard": true,
+            "near": true,
+            "mask_iou": 1.0,
+            "soft_mae": 5.5808967082344705e-05
+          },
+          {
+            "targets": [
+              1,
+              2
+            ],
+            "hard": true,
+            "near": true,
+            "mask_iou": 1.0,
+            "soft_mae": 1.8418172196527222e-05
+          }
+        ]
+      },
+      "4a2a6bb347894816aaaa3e77244a8da5": {
+        "targets": 4,
+        "hard_targets": 0,
+        "near_targets": 0,
+        "empty_targets": 0,
+        "object_iou": 0.254222759000477,
+        "target_ious": [
+          0.03627450980392157,
+          0.543859649122807,
+          0.4012539184952978,
+          0.03550295857988166
+        ],
+        "pairs": []
+      },
+      "84e8c22660304a8fb4d73784e949428c": {
+        "targets": 6,
+        "hard_targets": 0,
+        "near_targets": 0,
+        "empty_targets": 0,
+        "object_iou": 0.3152191110007391,
+        "target_ious": [
+          0.0,
+          0.5754504504504504,
+          0.48468848996832103,
+          0.1575091575091575,
+          0.3741496598639456,
+          0.2995169082125604
+        ],
+        "pairs": []
+      },
+      "974a7e2baeff4b74a673947b2fec4221": {
+        "targets": 7,
+        "hard_targets": 2,
+        "near_targets": 2,
+        "empty_targets": 0,
+        "object_iou": 0.28421505233416966,
+        "target_ious": [
+          0.2391304347826087,
+          0.34844868735083534,
+          0.17663817663817663,
+          0.35343035343035345,
+          0.23759153783563874,
+          0.5811688311688312,
+          0.05309734513274336
+        ],
+        "pairs": [
+          {
+            "targets": [
+              0,
+              1
+            ],
+            "hard": true,
+            "near": true,
+            "mask_iou": 1.0,
+            "soft_mae": 0.0026580841655169866
+          }
+        ]
+      },
+      "e94e66553d02432eb69233d1936d7f8e": {
+        "targets": 6,
+        "hard_targets": 0,
+        "near_targets": 0,
+        "empty_targets": 0,
+        "object_iou": 0.2992130579366698,
+        "target_ious": [
+          0.08490566037735849,
+          0.014218009478672985,
+          0.7981462409886715,
+          0.01511879049676026,
+          0.25407608695652173,
+          0.6288135593220339
+        ],
+        "pairs": []
+      },
+      "06579eef87e949efacfc795eadab03ed": {
+        "targets": 5,
+        "hard_targets": 0,
+        "near_targets": 0,
+        "empty_targets": 0,
+        "object_iou": 0.3848749238374184,
+        "target_ious": [
+          0.5441176470588235,
+          0.2797527047913447,
+          0.02295918367346939,
+          0.8861538461538462,
+          0.191391237509608
+        ],
+        "pairs": []
+      },
+      "7f6292b4511d44d1a30eff3050f7643f": {
+        "targets": 4,
+        "hard_targets": 0,
+        "near_targets": 0,
+        "empty_targets": 0,
+        "object_iou": 0.46384856897151383,
+        "target_ious": [
+          0.985,
+          0.19369894982497082,
+          0.44341637010676155,
+          0.233278955954323
+        ],
+        "pairs": []
+      },
+      "93adf1b335604f2caf05d2355fd1e536": {
+        "targets": 5,
+        "hard_targets": 0,
+        "near_targets": 0,
+        "empty_targets": 0,
+        "object_iou": 0.4950273808505177,
+        "target_ious": [
+          0.6028225806451613,
+          0.0,
+          0.46153846153846156,
+          0.5107758620689655,
+          0.9
+        ],
+        "pairs": []
+      },
+      "f6c6e00b954e48bd939567f705f11618": {
+        "targets": 4,
+        "hard_targets": 0,
+        "near_targets": 0,
+        "empty_targets": 0,
+        "object_iou": 0.4017744419591091,
+        "target_ious": [
+          0.17411402157164868,
+          0.6295774647887324,
+          0.6766169154228856,
+          0.12678936605316973
+        ],
+        "pairs": []
+      },
+      "65c6b2a568fa46879110348e0f16e383": {
+        "targets": 2,
+        "hard_targets": 0,
+        "near_targets": 2,
+        "empty_targets": 0,
+        "object_iou": 0.35297122976750706,
+        "target_ious": [
+          0.08100358422939068,
+          0.6249388753056234
+        ],
+        "pairs": [
+          {
+            "targets": [
+              0,
+              1
+            ],
+            "hard": false,
+            "near": true,
+            "mask_iou": 0.9992816091954023,
+            "soft_mae": 0.0022120378490166743
+          }
+        ]
+      },
+      "703632b5b137449ab0fb736580e5d5f4": {
+        "targets": 2,
+        "hard_targets": 0,
+        "near_targets": 0,
+        "empty_targets": 0,
+        "object_iou": 0.4414240857473381,
+        "target_ious": [
+          0.3047619047619048,
+          0.5780862667327714
+        ],
+        "pairs": []
+      },
+      "7aa0bc6b99b04a7490be96c0fd766f87": {
+        "targets": 3,
+        "hard_targets": 0,
+        "near_targets": 0,
+        "empty_targets": 0,
+        "object_iou": 0.47846172446985497,
+        "target_ious": [
+          0.6235294117647059,
+          0.4686907020872865,
+          0.3431650595575723
+        ],
+        "pairs": []
+      },
+      "7bc2b14a48d1413e9375c32a53e3ee6f": {
+        "targets": 2,
+        "hard_targets": 0,
+        "near_targets": 0,
+        "empty_targets": 0,
+        "object_iou": 0.3481781437125749,
+        "target_ious": [
+          0.0718562874251497,
+          0.6245
+        ],
+        "pairs": []
+      },
+      "2d97a5e775a342d6ba9f545d15ac7a0c": {
+        "targets": 3,
+        "hard_targets": 0,
+        "near_targets": 0,
+        "empty_targets": 0,
+        "object_iou": 0.29395756095977793,
+        "target_ious": [
+          0.13966101694915253,
+          0.5325342465753424,
+          0.20967741935483872
+        ],
+        "pairs": []
+      },
+      "408eb682fb584be8ae034ef613f8699d": {
+        "targets": 8,
+        "hard_targets": 0,
+        "near_targets": 0,
+        "empty_targets": 0,
+        "object_iou": 0.07565965164842417,
+        "target_ious": [
+          0.00909090909090909,
+          0.056397816858702245,
+          0.023593466424682397,
+          0.12927536231884057,
+          0.0,
+          0.19281045751633988,
+          0.0708215297450425,
+          0.1232876712328767
+        ],
+        "pairs": []
+      },
+      "4f8b5dea8b5942f391563725cfc45d54": {
+        "targets": 6,
+        "hard_targets": 0,
+        "near_targets": 0,
+        "empty_targets": 0,
+        "object_iou": 0.13440229506220902,
+        "target_ious": [
+          0.10873440285204991,
+          0.019830028328611898,
+          0.14214876033057852,
+          0.18161434977578475,
+          0.07142857142857142,
+          0.28265765765765766
+        ],
+        "pairs": []
+      },
+      "02302fca239e4d7a9d26ce5cc46225e5": {
+        "targets": 4,
+        "hard_targets": 0,
+        "near_targets": 0,
+        "empty_targets": 0,
+        "object_iou": 0.5257035302997728,
+        "target_ious": [
+          0.7366666666666667,
+          0.11290322580645161,
+          0.4134453781512605,
+          0.8397988505747126
+        ],
+        "pairs": []
+      },
+      "03e6f9553e6b4b59811cadbbc38b046a": {
+        "targets": 2,
+        "hard_targets": 0,
+        "near_targets": 0,
+        "empty_targets": 0,
+        "object_iou": 0.7993102796674225,
+        "target_ious": [
+          0.8935185185185185,
+          0.7051020408163265
+        ],
+        "pairs": []
+      },
+      "0bd2788e6e4e4080a341c1cb9ccd9977": {
+        "targets": 2,
+        "hard_targets": 0,
+        "near_targets": 0,
+        "empty_targets": 0,
+        "object_iou": 0.634223823167389,
+        "target_ious": [
+          0.4192740926157697,
+          0.8491735537190083
+        ],
+        "pairs": []
+      },
+      "3eea6d450c124323adb827f46266c1cc": {
+        "targets": 3,
+        "hard_targets": 0,
+        "near_targets": 0,
+        "empty_targets": 0,
+        "object_iou": 0.43379427965455636,
+        "target_ious": [
+          0.692722371967655,
+          0.5785667324128863,
+          0.030093734583127776
+        ],
+        "pairs": []
+      },
+      "b98c6e01d57646398a9f68b1fc8ac124": {
+        "targets": 2,
+        "hard_targets": 0,
+        "near_targets": 0,
+        "empty_targets": 0,
+        "object_iou": 0.8490418329768232,
+        "target_ious": [
+          0.878345498783455,
+          0.8197381671701913
+        ],
+        "pairs": []
+      }
+    },
+    "0.35": {
+      "bed1a8dcee254e7d86774d3d5858a119": {
+        "targets": 5,
+        "hard_targets": 2,
+        "near_targets": 3,
+        "empty_targets": 0,
+        "object_iou": 0.20518972348119774,
+        "target_ious": [
+          0.2711402073104201,
+          0.1249018067556952,
+          0.2914127423822715,
+          0.2177508269018743,
+          0.12074303405572756
+        ],
+        "pairs": [
+          {
+            "targets": [
+              0,
+              2
+            ],
+            "hard": false,
+            "near": true,
+            "mask_iou": 0.9994269340974212,
+            "soft_mae": 0.0002446621571559298
+          },
+          {
+            "targets": [
+              0,
+              3
+            ],
+            "hard": true,
+            "near": true,
+            "mask_iou": 1.0,
+            "soft_mae": 0.00018896260097249492
+          },
+          {
+            "targets": [
+              2,
+              3
+            ],
+            "hard": false,
+            "near": true,
+            "mask_iou": 0.9994269340974212,
+            "soft_mae": 8.894574397788776e-05
+          }
+        ]
+      },
+      "5d59c748ed7f4809ba97f82f2005961e": {
+        "targets": 9,
+        "hard_targets": 0,
+        "near_targets": 0,
+        "empty_targets": 0,
+        "object_iou": 0.2741630944375994,
+        "target_ious": [
+          0.3597560975609756,
+          0.07784431137724551,
+          0.6118421052631579,
+          0.038461538461538464,
+          0.18429003021148035,
+          0.5615141955835962,
+          0.13949671772428884,
+          0.36705882352941177,
+          0.12720403022670027
+        ],
+        "pairs": []
+      },
+      "902ba8dad363458b8df115082f4b1446": {
+        "targets": 4,
+        "hard_targets": 2,
+        "near_targets": 2,
+        "empty_targets": 0,
+        "object_iou": 0.21211593063154177,
+        "target_ious": [
+          0.0,
+          0.10101010101010101,
+          0.49236641221374045,
+          0.2550872093023256
+        ],
+        "pairs": [
+          {
+            "targets": [
+              1,
+              3
+            ],
+            "hard": true,
+            "near": true,
+            "mask_iou": 1.0,
+            "soft_mae": 0.00011395364352832137
+          }
+        ]
+      },
+      "0c0d1ef46bc54af68585343ec35b0f94": {
+        "targets": 3,
+        "hard_targets": 2,
+        "near_targets": 2,
+        "empty_targets": 0,
+        "object_iou": 0.35792739220158576,
+        "target_ious": [
+          0.0,
+          0.8458781362007168,
+          0.22790404040404041
+        ],
+        "pairs": [
+          {
+            "targets": [
+              0,
+              1
+            ],
+            "hard": true,
+            "near": true,
+            "mask_iou": 1.0,
+            "soft_mae": 0.00012039527017091642
+          }
+        ]
+      },
+      "fe8ad77ef3c946e19dea7e541981d557": {
+        "targets": 4,
+        "hard_targets": 0,
+        "near_targets": 0,
+        "empty_targets": 0,
+        "object_iou": 0.26350571207600604,
+        "target_ious": [
+          0.38264738598442716,
+          0.06500956022944551,
+          0.5484045429962142,
+          0.057961359093937376
+        ],
+        "pairs": []
+      },
+      "63ecc2ab01cc482d8c92fc51e1d3d871": {
+        "targets": 2,
+        "hard_targets": 0,
+        "near_targets": 0,
+        "empty_targets": 0,
+        "object_iou": 0.512420705887469,
+        "target_ious": [
+          0.3244929797191888,
+          0.7003484320557491
+        ],
+        "pairs": []
+      },
+      "3e76f7646a7b4c7babcdbff639d75018": {
+        "targets": 5,
+        "hard_targets": 3,
+        "near_targets": 3,
+        "empty_targets": 0,
+        "object_iou": 0.2389333501057788,
+        "target_ious": [
+          0.05341246290801187,
+          0.0880410858400587,
+          0.25246132208157523,
+          0.26785714285714285,
+          0.5328947368421053
+        ],
+        "pairs": [
+          {
+            "targets": [
+              1,
+              2
+            ],
+            "hard": true,
+            "near": true,
+            "mask_iou": 1.0,
+            "soft_mae": 0.00022216801714482342
+          },
+          {
+            "targets": [
+              1,
+              3
+            ],
+            "hard": true,
+            "near": true,
+            "mask_iou": 1.0,
+            "soft_mae": 7.38778831352354e-05
+          },
+          {
+            "targets": [
+              2,
+              3
+            ],
+            "hard": true,
+            "near": true,
+            "mask_iou": 1.0,
+            "soft_mae": 0.000238023223023624
+          }
+        ]
+      },
+      "7360a05ccf814288a9a7ba34624746bd": {
+        "targets": 4,
+        "hard_targets": 3,
+        "near_targets": 3,
+        "empty_targets": 0,
+        "object_iou": 0.40677057855071463,
+        "target_ious": [
+          0.1377497371188223,
+          0.10478359908883828,
+          0.5320899616017554,
+          0.8524590163934426
+        ],
+        "pairs": [
+          {
+            "targets": [
+              0,
+              1
+            ],
+            "hard": true,
+            "near": true,
+            "mask_iou": 1.0,
+            "soft_mae": 0.00017336053532010967
+          },
+          {
+            "targets": [
+              0,
+              2
+            ],
+            "hard": true,
+            "near": true,
+            "mask_iou": 1.0,
+            "soft_mae": 0.00019493336981538366
+          },
+          {
+            "targets": [
+              1,
+              2
+            ],
+            "hard": true,
+            "near": true,
+            "mask_iou": 1.0,
+            "soft_mae": 0.00018832488800199322
+          }
+        ]
+      },
+      "9e56cdd3d1584ffbafed094c7b26afae": {
+        "targets": 2,
+        "hard_targets": 0,
+        "near_targets": 0,
+        "empty_targets": 0,
+        "object_iou": 0.3481984543842628,
+        "target_ious": [
+          0.2300469483568075,
+          0.4663499604117181
+        ],
+        "pairs": []
+      },
+      "ae3079ea24a6489d9defbf4622daa943": {
+        "targets": 4,
+        "hard_targets": 3,
+        "near_targets": 3,
+        "empty_targets": 0,
+        "object_iou": 0.23784358416773663,
+        "target_ious": [
+          0.38267813267813267,
+          0.2378698224852071,
+          0.24261603375527427,
+          0.08821034775233248
+        ],
+        "pairs": [
+          {
+            "targets": [
+              0,
+              1
+            ],
+            "hard": true,
+            "near": true,
+            "mask_iou": 1.0,
+            "soft_mae": 4.571232589045961e-05
+          },
+          {
+            "targets": [
+              0,
+              2
+            ],
+            "hard": true,
+            "near": true,
+            "mask_iou": 1.0,
+            "soft_mae": 4.64163683167654e-05
+          },
+          {
+            "targets": [
+              1,
+              2
+            ],
+            "hard": true,
+            "near": true,
+            "mask_iou": 1.0,
+            "soft_mae": 1.730958945188091e-05
+          }
+        ]
+      },
+      "4a2a6bb347894816aaaa3e77244a8da5": {
+        "targets": 4,
+        "hard_targets": 0,
+        "near_targets": 2,
+        "empty_targets": 0,
+        "object_iou": 0.29829856016351936,
+        "target_ious": [
+          0.03627450980392157,
+          0.5022026431718062,
+          0.6014851485148515,
+          0.053231939163498096
+        ],
+        "pairs": [
+          {
+            "targets": [
+              0,
+              2
+            ],
+            "hard": false,
+            "near": true,
+            "mask_iou": 0.9648093841642229,
+            "soft_mae": 0.003063500842396986
+          }
+        ]
+      },
+      "84e8c22660304a8fb4d73784e949428c": {
+        "targets": 6,
+        "hard_targets": 0,
+        "near_targets": 0,
+        "empty_targets": 0,
+        "object_iou": 0.2525930654271581,
+        "target_ious": [
+          0.0,
+          0.5378947368421053,
+          0.48468848996832103,
+          0.14273858921161825,
+          0.2616387337057728,
+          0.08859784283513097
+        ],
+        "pairs": []
+      },
+      "974a7e2baeff4b74a673947b2fec4221": {
+        "targets": 7,
+        "hard_targets": 2,
+        "near_targets": 2,
+        "empty_targets": 0,
+        "object_iou": 0.23376473549461513,
+        "target_ious": [
+          0.2391304347826087,
+          0.34844868735083534,
+          0.19789473684210526,
+          0.3459915611814346,
+          0.1972002434570907,
+          0.2611036339165545,
+          0.046583850931677016
+        ],
+        "pairs": [
+          {
+            "targets": [
+              0,
+              1
+            ],
+            "hard": true,
+            "near": true,
+            "mask_iou": 1.0,
+            "soft_mae": 0.002658099386615836
+          }
+        ]
+      },
+      "e94e66553d02432eb69233d1936d7f8e": {
+        "targets": 6,
+        "hard_targets": 0,
+        "near_targets": 0,
+        "empty_targets": 0,
+        "object_iou": 0.29319557969828863,
+        "target_ious": [
+          0.09049773755656108,
+          0.014263074484944533,
+          0.7862137862137862,
+          0.016785022595222725,
+          0.25407608695652173,
+          0.5973377703826955
+        ],
+        "pairs": []
+      },
+      "06579eef87e949efacfc795eadab03ed": {
+        "targets": 5,
+        "hard_targets": 0,
+        "near_targets": 2,
+        "empty_targets": 0,
+        "object_iou": 0.24863378557182197,
+        "target_ious": [
+          0.5441176470588235,
+          0.22937853107344633,
+          0.03900414937759336,
+          0.24414715719063546,
+          0.1865214431586113
+        ],
+        "pairs": [
+          {
+            "targets": [
+              3,
+              4
+            ],
+            "hard": false,
+            "near": true,
+            "mask_iou": 0.9991511035653651,
+            "soft_mae": 0.001622663968555223
+          }
+        ]
+      },
+      "7f6292b4511d44d1a30eff3050f7643f": {
+        "targets": 4,
+        "hard_targets": 0,
+        "near_targets": 0,
+        "empty_targets": 0,
+        "object_iou": 0.42626100089851005,
+        "target_ious": [
+          0.9625,
+          0.12752452394691285,
+          0.39416058394160586,
+          0.22085889570552147
+        ],
+        "pairs": []
+      },
+      "93adf1b335604f2caf05d2355fd1e536": {
+        "targets": 5,
+        "hard_targets": 0,
+        "near_targets": 0,
+        "empty_targets": 0,
+        "object_iou": 0.4612117172435338,
+        "target_ious": [
+          0.6164948453608248,
+          0.0,
+          0.2787878787878788,
+          0.5107758620689655,
+          0.9
+        ],
+        "pairs": []
+      },
+      "f6c6e00b954e48bd939567f705f11618": {
+        "targets": 4,
+        "hard_targets": 0,
+        "near_targets": 0,
+        "empty_targets": 0,
+        "object_iou": 0.4033187350922127,
+        "target_ious": [
+          0.23035019455252917,
+          0.583974358974359,
+          0.6732673267326733,
+          0.12568306010928962
+        ],
+        "pairs": []
+      },
+      "65c6b2a568fa46879110348e0f16e383": {
+        "targets": 2,
+        "hard_targets": 0,
+        "near_targets": 2,
+        "empty_targets": 0,
+        "object_iou": 0.35297122976750706,
+        "target_ious": [
+          0.08100358422939068,
+          0.6249388753056234
+        ],
+        "pairs": [
+          {
+            "targets": [
+              0,
+              1
+            ],
+            "hard": false,
+            "near": true,
+            "mask_iou": 0.9992816091954023,
+            "soft_mae": 0.0022120378490166743
+          }
+        ]
+      },
+      "703632b5b137449ab0fb736580e5d5f4": {
+        "targets": 2,
+        "hard_targets": 2,
+        "near_targets": 2,
+        "empty_targets": 0,
+        "object_iou": 0.3174119276926268,
+        "target_ious": [
+          0.05673758865248227,
+          0.5780862667327714
+        ],
+        "pairs": [
+          {
+            "targets": [
+              0,
+              1
+            ],
+            "hard": true,
+            "near": true,
+            "mask_iou": 1.0,
+            "soft_mae": 0.001090164343733851
+          }
+        ]
+      },
+      "7aa0bc6b99b04a7490be96c0fd766f87": {
+        "targets": 3,
+        "hard_targets": 0,
+        "near_targets": 0,
+        "empty_targets": 0,
+        "object_iou": 0.3454773442770998,
+        "target_ious": [
+          0.2245762711864407,
+          0.4686907020872865,
+          0.3431650595575723
+        ],
+        "pairs": []
+      },
+      "7bc2b14a48d1413e9375c32a53e3ee6f": {
+        "targets": 2,
+        "hard_targets": 0,
+        "near_targets": 2,
+        "empty_targets": 0,
+        "object_iou": 0.3416617647058824,
+        "target_ious": [
+          0.058823529411764705,
+          0.6245
+        ],
+        "pairs": [
+          {
+            "targets": [
+              0,
+              1
+            ],
+            "hard": false,
+            "near": true,
+            "mask_iou": 0.9992481203007518,
+            "soft_mae": 0.0011178901167185134
+          }
+        ]
+      },
+      "2d97a5e775a342d6ba9f545d15ac7a0c": {
+        "targets": 3,
+        "hard_targets": 0,
+        "near_targets": 0,
+        "empty_targets": 0,
+        "object_iou": 0.3306885963834751,
+        "target_ious": [
+          0.1812117843246248,
+          0.5969868173258004,
+          0.2138671875
+        ],
+        "pairs": []
+      },
+      "408eb682fb584be8ae034ef613f8699d": {
+        "targets": 8,
+        "hard_targets": 3,
+        "near_targets": 3,
+        "empty_targets": 0,
+        "object_iou": 0.110115596048722,
+        "target_ious": [
+          0.045746388443017656,
+          0.11600928074245939,
+          0.015822784810126583,
+          0.12927536231884057,
+          0.14707655213984328,
+          0.21709006928406466,
+          0.12763596004439512,
+          0.08226837060702875
+        ],
+        "pairs": [
+          {
+            "targets": [
+              1,
+              3
+            ],
+            "hard": true,
+            "near": true,
+            "mask_iou": 1.0,
+            "soft_mae": 0.00021848309848268154
+          },
+          {
+            "targets": [
+              1,
+              5
+            ],
+            "hard": true,
+            "near": true,
+            "mask_iou": 1.0,
+            "soft_mae": 0.00015255827990141198
+          },
+          {
+            "targets": [
+              3,
+              5
+            ],
+            "hard": true,
+            "near": true,
+            "mask_iou": 1.0,
+            "soft_mae": 0.00019459675481485247
+          }
+        ]
+      },
+      "4f8b5dea8b5942f391563725cfc45d54": {
+        "targets": 6,
+        "hard_targets": 0,
+        "near_targets": 2,
+        "empty_targets": 0,
+        "object_iou": 0.15303343987836993,
+        "target_ious": [
+          0.09568733153638814,
+          0.15671641791044777,
+          0.10289017341040463,
+          0.18161434977578475,
+          0.1700854700854701,
+          0.21120689655172414
+        ],
+        "pairs": [
+          {
+            "targets": [
+              1,
+              3
+            ],
+            "hard": false,
+            "near": true,
+            "mask_iou": 0.9975550122249389,
+            "soft_mae": 0.0012835346480258613
+          }
+        ]
+      },
+      "02302fca239e4d7a9d26ce5cc46225e5": {
+        "targets": 4,
+        "hard_targets": 0,
+        "near_targets": 0,
+        "empty_targets": 0,
+        "object_iou": 0.36679154413007004,
+        "target_ious": [
+          0.6165919282511211,
+          0.10672268907563025,
+          0.1338411316648531,
+          0.6100104275286757
+        ],
+        "pairs": []
+      },
+      "03e6f9553e6b4b59811cadbbc38b046a": {
+        "targets": 2,
+        "hard_targets": 0,
+        "near_targets": 0,
+        "empty_targets": 0,
+        "object_iou": 0.5414045820960847,
+        "target_ious": [
+          0.3802163833075734,
+          0.7025927808845959
+        ],
+        "pairs": []
+      },
+      "0bd2788e6e4e4080a341c1cb9ccd9977": {
+        "targets": 2,
+        "hard_targets": 0,
+        "near_targets": 0,
+        "empty_targets": 0,
+        "object_iou": 0.5190047005229439,
+        "target_ious": [
+          0.3700787401574803,
+          0.6679306608884074
+        ],
+        "pairs": []
+      },
+      "3eea6d450c124323adb827f46266c1cc": {
+        "targets": 3,
+        "hard_targets": 0,
+        "near_targets": 0,
+        "empty_targets": 0,
+        "object_iou": 0.4133761351380743,
+        "target_ious": [
+          0.6442873969375736,
+          0.5657472738935215,
+          0.030093734583127776
+        ],
+        "pairs": []
+      },
+      "b98c6e01d57646398a9f68b1fc8ac124": {
+        "targets": 2,
+        "hard_targets": 0,
+        "near_targets": 0,
+        "empty_targets": 0,
+        "object_iou": 0.6079241561893737,
+        "target_ious": [
+          0.41849148418491483,
+          0.7973568281938326
+        ],
+        "pairs": []
+      }
+    }
+  },
+  "original_gates": {
+    "0.25": {
+      "pass": true,
+      "gates": {
+        "30_complete": true,
+        "at_least_6_categories": true,
+        "no_category_below_4_objects": true,
+        "runtime_success_at_least_80pct": true,
+        "median_coverage_at_least_70pct": true,
+        "p95_processing_below_10min": true,
+        "projected_500_processing_below_24h": true,
+        "text_at_least_half_targets_iou_01": true,
+        "text_Bookcase_median_iou_at_least_005": true,
+        "text_Chair_median_iou_at_least_005": true,
+        "text_Lamp_median_iou_at_least_005": true,
+        "text_Mug_median_iou_at_least_005": true,
+        "text_Sofa_median_iou_at_least_005": true,
+        "text_Table_median_iou_at_least_005": true,
+        "click_at_least_half_targets_iou_01": true,
+        "click_Bookcase_median_iou_at_least_005": true,
+        "click_Chair_median_iou_at_least_005": true,
+        "click_Lamp_median_iou_at_least_005": true,
+        "click_Mug_median_iou_at_least_005": true,
+        "click_Sofa_median_iou_at_least_005": true,
+        "click_Table_median_iou_at_least_005": true,
+        "no_more_than_half_text_targets_collide": true
+      },
+      "prompt_stats": {
+        "text": {
+          "targets": 122,
+          "median_iou": 0.34829770649396286,
+          "fraction_iou_at_least_01": 0.8032786885245902
+        },
+        "click": {
+          "targets": 252,
+          "median_iou": 0.3086080586080586,
+          "fraction_iou_at_least_01": 0.7976190476190477
+        }
+      },
+      "collision_target_fraction": 0.02459016393442623,
+      "estimated_500_processing_hours": 1.4611330805462965,
+      "scope": "Predeclared engineering go/no-go. Not a significance test or proof of learning/scaling benefit. Do not discard individual poor prompts."
+    },
+    "0.3": {
+      "pass": true,
+      "gates": {
+        "30_complete": true,
+        "at_least_6_categories": true,
+        "no_category_below_4_objects": true,
+        "runtime_success_at_least_80pct": true,
+        "median_coverage_at_least_70pct": true,
+        "p95_processing_below_10min": true,
+        "projected_500_processing_below_24h": true,
+        "text_at_least_half_targets_iou_01": true,
+        "text_Bookcase_median_iou_at_least_005": true,
+        "text_Chair_median_iou_at_least_005": true,
+        "text_Lamp_median_iou_at_least_005": true,
+        "text_Mug_median_iou_at_least_005": true,
+        "text_Sofa_median_iou_at_least_005": true,
+        "text_Table_median_iou_at_least_005": true,
+        "click_at_least_half_targets_iou_01": true,
+        "click_Bookcase_median_iou_at_least_005": true,
+        "click_Chair_median_iou_at_least_005": true,
+        "click_Lamp_median_iou_at_least_005": true,
+        "click_Mug_median_iou_at_least_005": true,
+        "click_Sofa_median_iou_at_least_005": true,
+        "click_Table_median_iou_at_least_005": true,
+        "no_more_than_half_text_targets_collide": true
+      },
+      "prompt_stats": {
+        "text": {
+          "targets": 122,
+          "median_iou": 0.2810174935368135,
+          "fraction_iou_at_least_01": 0.7786885245901639
+        },
+        "click": {
+          "targets": 252,
+          "median_iou": 0.3086080586080586,
+          "fraction_iou_at_least_01": 0.7976190476190477
+        }
+      },
+      "collision_target_fraction": 0.08196721311475409,
+      "estimated_500_processing_hours": 1.4330713501203722,
+      "scope": "Predeclared engineering go/no-go. Not a significance test or proof of learning/scaling benefit. Do not discard individual poor prompts."
+    },
+    "0.35": {
+      "pass": true,
+      "gates": {
+        "30_complete": true,
+        "at_least_6_categories": true,
+        "no_category_below_4_objects": true,
+        "runtime_success_at_least_80pct": true,
+        "median_coverage_at_least_70pct": true,
+        "p95_processing_below_10min": true,
+        "projected_500_processing_below_24h": true,
+        "text_at_least_half_targets_iou_01": true,
+        "text_Bookcase_median_iou_at_least_005": true,
+        "text_Chair_median_iou_at_least_005": true,
+        "text_Lamp_median_iou_at_least_005": true,
+        "text_Mug_median_iou_at_least_005": true,
+        "text_Sofa_median_iou_at_least_005": true,
+        "text_Table_median_iou_at_least_005": true,
+        "click_at_least_half_targets_iou_01": true,
+        "click_Bookcase_median_iou_at_least_005": true,
+        "click_Chair_median_iou_at_least_005": true,
+        "click_Lamp_median_iou_at_least_005": true,
+        "click_Mug_median_iou_at_least_005": true,
+        "click_Sofa_median_iou_at_least_005": true,
+        "click_Table_median_iou_at_least_005": true,
+        "no_more_than_half_text_targets_collide": true
+      },
+      "prompt_stats": {
+        "text": {
+          "targets": 122,
+          "median_iou": 0.23019857145466832,
+          "fraction_iou_at_least_01": 0.7786885245901639
+        },
+        "click": {
+          "targets": 252,
+          "median_iou": 0.3086080586080586,
+          "fraction_iou_at_least_01": 0.7976190476190477
+        }
+      },
+      "collision_target_fraction": 0.18032786885245902,
+      "estimated_500_processing_hours": 1.4259036924861128,
+      "scope": "Predeclared engineering go/no-go. Not a significance test or proof of learning/scaling benefit. Do not discard individual poor prompts."
+    }
+  }
+}

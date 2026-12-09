@@ -1,0 +1,11 @@
+# C local comparator-4 seen-val cache
+
+**Complete and audited.** The unchanged B source at `1a64545` constructed a new local comparator-4 cache, with C's frozen lambda_h=100/lambda_a=1, 20 local/global iterations, canonical original point order, three B02 probability inputs and the original 55 seen-val objects. All 459 common-valid targets are included: 1,377 absolute float64 NPZ files, 22,032 drags, each array shape `(16,2048,3)`. These are absolute positions, not displacement.
+
+The pinned local environment is Torch2.5.1, NumPy1.26.4, SciPy1.15.3; six workers each have numerical thread counts set to one. The successful batch completed in 619 seconds. This is batch cache-generation time, not an interactive/network-B latency or a speedup claim. No lambda choice, neural training or inference, original-test array or fresh-held-out array was involved.
+
+The first sandboxed attempt failed during OpenMP shared-memory initialization (OMP error179), leaving zero output files. Its log and failure receipt are preserved. The identical command/source/config then completed with a local sandbox override allowing shared memory. Numerical settings, inputs and worker count were unchanged; no result was silently overwritten.
+
+`C4_CACHE_VALIDATION.json` binds every local output SHA, exact file inventory, shape/dtype/finiteness, exact hard controls (maximum absolute error0), source/freeze identities and all 1,148 previously bound inputs before/after computation. Registration, launches, logs and completion receipt are retained separately. No target or method failure was dropped.
+
+All 1,377 local NPZ file hashes differ from the hashes declared in the original AWS cache metadata. The old coordinate files were not delivered. Those file-hash differences may reflect numerical or serialization differences; they do not determine a coordinate maximum/RMS discrepancy or prove a particular cause. The cache is a new same-method local regeneration, not a claim to have recovered the original AWS bytes. C's checkpoint replay should disclose this and compare the archived metrics with its newly recomputed metrics; original AWS pre/post-coordinate comparison remains separately limited by missing exports.

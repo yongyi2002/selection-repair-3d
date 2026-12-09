@@ -1,0 +1,47 @@
+Text candidate ablation, 2026-11-24
+
+Development only, no original artifacts overwritten. 30-object pilot failed its
+predeclared text collision gate. Test 2x2x3 GT-free candidate policies using the
+same original cameras, points, visibility, checkpoints and detection threshold.
+
+Factors: original query vs original part phrase plus "of the <object category>";
+all-box union vs removing boxes enclosing >=90% of a box <=50% their area;
+SAM predicted-quality argmax vs quality minus .5 foreground spill outside box
+vs clipping the original quality-selected mask to its detection box.
+
+The six tuning objects (one per category) are fixed by SHA256('text-ablation'+id)
+before results. Select by the preregistered score only on those six, then require
+confirmation on the other 24, all original gates, and an additional near-collision
+audit to prevent passing through tiny binary-edge changes. These are development
+confirmation objects, not an independent final test set. No GT is used to choose
+individual boxes or SAM candidates. Original predictions are recomputed and must
+match stored probabilities within 1e-4. Vote arrays are also regenerated.
+
+Current runner: work/text_repair_exp/run.py from workspace root. Reproducible copy:
+python work/selection-repair-git/scripts/diagnose_text_candidates.py
+After it completes:
+python work/selection-repair-git/scripts/audit_text_near_collisions.py
+Both commands expect the existing workspace layout and installed local packages.
+Do not launch while the original runner is active (exclusive lock). Official
+checkpoint downloads are not needed. All exact choices and object lists are in
+outputs/text_repair_exp/plan.json. Supplementary near-collision thresholds were
+saved before the first completed object in near_collision_preregistration.json.
+
+No strategy is integrated into the default preprocessing path yet. Even if the
+analysis passes, integrate explicitly, preserve baseline provenance, regenerate
+consistent metadata/detections/probability definitions, run full validation, and
+only then consider the conditional 500-object stage. Never mix strategies across
+pilot and bulk objects. No unseen Bed/Guitar semantic diagnostics are used.
+
+Integration and continuation:
+The frozen chosen strategy is context__non_enclosing__quality. All original
+outputs remain unchanged. Set manifest text_policy explicitly, or launch the
+controller with SREPAIR_TEXT_POLICY=context__non_enclosing__quality and
+SREPAIR_SCALE_OUTPUT=outputs/scale_cpu_v2. It rejects existing outputs with a
+different text policy. The original run lock is shared to prevent two workers.
+Materialize selected pilot arrays with scripts/materialize_text_candidate.py
+from the original workspace; it checks both preregistered analyses, full schema,
+and bytewise preservation of non-text arrays. All geometry inventory and
+object-level train/val/test assignments must be frozen before bulk inference.
+Bulk semantic diagnostics remain disabled. No per-object output-quality
+filtering or replacement is allowed after freezing.

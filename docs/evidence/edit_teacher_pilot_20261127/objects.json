@@ -1,0 +1,128 @@
+[
+  {
+    "category": "Bookcase",
+    "object_id": "04309bc2e3674b80a81b85de516a00cb",
+    "graph_seconds": 0.013359999982640147,
+    "graph_components": 1,
+    "height": 0.9999999403953552
+  },
+  {
+    "category": "Bookcase",
+    "object_id": "04424177a85045d7907a0ca26d1b05fa",
+    "graph_seconds": 0.010768541018478572,
+    "graph_components": 1,
+    "height": 1.0
+  },
+  {
+    "category": "Bookcase",
+    "object_id": "08fa0400ebad48b8913bf9c0902d9df7",
+    "graph_seconds": 0.011101208976469934,
+    "graph_components": 1,
+    "height": 0.891624391078949
+  },
+  {
+    "category": "Chair",
+    "object_id": "02585eec86ad4c1c9a6e33a41bda89f5",
+    "graph_seconds": 0.01038529200013727,
+    "graph_components": 1,
+    "height": 0.996597558259964
+  },
+  {
+    "category": "Chair",
+    "object_id": "07f9f0e5c32541bf9a1e22ed4b46b535",
+    "graph_seconds": 0.010086916969157755,
+    "graph_components": 1,
+    "height": 0.9971007704734802
+  },
+  {
+    "category": "Chair",
+    "object_id": "0a10028c97e14f769978603ba84e7a52",
+    "graph_seconds": 0.01050287508405745,
+    "graph_components": 1,
+    "height": 0.9903347790241241
+  },
+  {
+    "category": "Lamp",
+    "object_id": "06579eef87e949efacfc795eadab03ed",
+    "graph_seconds": 0.012483916012570262,
+    "graph_components": 2,
+    "height": 0.9993184506893158
+  },
+  {
+    "category": "Lamp",
+    "object_id": "0ad968e0816444f8b03383f117c59c1e",
+    "graph_seconds": 0.011113665997982025,
+    "graph_components": 2,
+    "height": 0.9867867827415466
+  },
+  {
+    "category": "Lamp",
+    "object_id": "0ae39f4bee8c481b9f3b87b16431b772",
+    "graph_seconds": 0.014760583057068288,
+    "graph_components": 1,
+    "height": 0.9999916553497314
+  },
+  {
+    "category": "Mug",
+    "object_id": "0c0d1ef46bc54af68585343ec35b0f94",
+    "graph_seconds": 0.011924208025448024,
+    "graph_components": 1,
+    "height": 0.9995737671852112
+  },
+  {
+    "category": "Mug",
+    "object_id": "10918bcb33234e84addda63db1a29ea9",
+    "graph_seconds": 0.01090604206547141,
+    "graph_components": 1,
+    "height": 0.8457383215427399
+  },
+  {
+    "category": "Mug",
+    "object_id": "10df3910c4744e48afa7d536615c5777",
+    "graph_seconds": 0.012048667063936591,
+    "graph_components": 1,
+    "height": 1.0
+  },
+  {
+    "category": "Sofa",
+    "object_id": "1a06af059dec4e14b09e3e9def0f4ad3",
+    "graph_seconds": 0.012637458043172956,
+    "graph_components": 1,
+    "height": 0.2825625389814377
+  },
+  {
+    "category": "Sofa",
+    "object_id": "1b626ff2bc4d3f08834bcd739bba2251",
+    "graph_seconds": 0.009987208060920238,
+    "graph_components": 1,
+    "height": 0.665988564491272
+  },
+  {
+    "category": "Sofa",
+    "object_id": "1d1b823c3f534cab81b83a4b4f67b820",
+    "graph_seconds": 0.010581084061414003,
+    "graph_components": 1,
+    "height": 0.9970599710941315
+  },
+  {
+    "category": "Table",
+    "object_id": "01ba3527d9b44f18bd6aa68111f56832",
+    "graph_seconds": 0.010577374952845275,
+    "graph_components": 1,
+    "height": 0.7170551419258118
+  },
+  {
+    "category": "Table",
+    "object_id": "020cd6ada05249d988368376959878e7",
+    "graph_seconds": 0.010206333012320101,
+    "graph_components": 1,
+    "height": 0.4687500298023224
+  },
+  {
+    "category": "Table",
+    "object_id": "02302fca239e4d7a9d26ce5cc46225e5",
+    "graph_seconds": 0.013975834008306265,
+    "graph_components": 1,
+    "height": 0.30175384879112244
+  }
+]

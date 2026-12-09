@@ -1,0 +1,745 @@
+{
+  "version": "v2",
+  "frozen": true,
+  "frozen_on": "2026-11-24",
+  "source": "docs/proposals/query_text_v2_draft.csv at commit ca36df1 (PR #1), confirmed by the team",
+  "rules": [
+    "A query names the same part as the annotation name; it never widens, narrows or replaces the target.",
+    "Seen categories were checked on seen-train previews only; unseen categories from annotation terms only.",
+    "No val or test results were used. Not edited after the v2 rerun starts."
+  ],
+  "queries": [
+    {
+      "category": "Bed",
+      "annotation_name": "bed curtain",
+      "query": "bed curtains",
+      "note": ""
+    },
+    {
+      "category": "Bed",
+      "annotation_name": "bed platform",
+      "query": "bed platform",
+      "note": ""
+    },
+    {
+      "category": "Bed",
+      "annotation_name": "bed scarf",
+      "query": "bed runner",
+      "note": "bed scarf and bed runner are synonyms"
+    },
+    {
+      "category": "Bed",
+      "annotation_name": "bed skirt",
+      "query": "bed skirt",
+      "note": ""
+    },
+    {
+      "category": "Bed",
+      "annotation_name": "blanket",
+      "query": "blanket",
+      "note": ""
+    },
+    {
+      "category": "Bed",
+      "annotation_name": "bottom panel",
+      "query": "bottom panel",
+      "note": "'bed base' could include legs"
+    },
+    {
+      "category": "Bed",
+      "annotation_name": "box spring",
+      "query": "box spring",
+      "note": ""
+    },
+    {
+      "category": "Bed",
+      "annotation_name": "canopy rod",
+      "query": "canopy rods",
+      "note": ""
+    },
+    {
+      "category": "Bed",
+      "annotation_name": "canopy top",
+      "query": "canopy top",
+      "note": "'canopy' could include rods and curtains"
+    },
+    {
+      "category": "Bed",
+      "annotation_name": "hard surface",
+      "query": "hard surface",
+      "note": "covers headboard and/or footboard; 'headboard' would narrow it"
+    },
+    {
+      "category": "Bed",
+      "annotation_name": "hard surface platform",
+      "query": "hard surface platform",
+      "note": "'bed platform' could include support bars"
+    },
+    {
+      "category": "Bed",
+      "annotation_name": "horizontal frame bar",
+      "query": "horizontal frame bar",
+      "note": "headboard and footboard frame; 'headboard rails' would narrow it"
+    },
+    {
+      "category": "Bed",
+      "annotation_name": "horizontal slat",
+      "query": "headboard slats",
+      "note": "all annotated instances are in the headboard surface"
+    },
+    {
+      "category": "Bed",
+      "annotation_name": "horizontal support bar",
+      "query": "horizontal support bar",
+      "note": "under the platform or in the leg base"
+    },
+    {
+      "category": "Bed",
+      "annotation_name": "leg",
+      "query": "legs",
+      "note": "already mapped in v1"
+    },
+    {
+      "category": "Bed",
+      "annotation_name": "mattress",
+      "query": "mattress",
+      "note": ""
+    },
+    {
+      "category": "Bed",
+      "annotation_name": "overall frame",
+      "query": "overall frame",
+      "note": "headboard and footboard frame; 'headboard frame' would narrow it"
+    },
+    {
+      "category": "Bed",
+      "annotation_name": "pillow",
+      "query": "pillows",
+      "note": ""
+    },
+    {
+      "category": "Bed",
+      "annotation_name": "side horizontal bar",
+      "query": "side rail",
+      "note": "horizontal bar on the bed side"
+    },
+    {
+      "category": "Bed",
+      "annotation_name": "side panel",
+      "query": "side panels",
+      "note": ""
+    },
+    {
+      "category": "Bed",
+      "annotation_name": "soft surface",
+      "query": "soft surface",
+      "note": "covers headboard and/or footboard; 'padded headboard' would narrow it"
+    },
+    {
+      "category": "Bed",
+      "annotation_name": "vertical frame bar",
+      "query": "vertical frame bar",
+      "note": "headboard and footboard frame; 'headboard posts' would narrow it"
+    },
+    {
+      "category": "Bookcase",
+      "annotation_name": "back panel",
+      "query": "back panel",
+      "note": ""
+    },
+    {
+      "category": "Bookcase",
+      "annotation_name": "base cabinet frame",
+      "query": "base cabinet frame",
+      "note": "'cabinet' could include doors and drawers"
+    },
+    {
+      "category": "Bookcase",
+      "annotation_name": "bottom panel",
+      "query": "bottom panel",
+      "note": "'base' could include legs"
+    },
+    {
+      "category": "Bookcase",
+      "annotation_name": "crossbeam",
+      "query": "crossbars",
+      "note": ""
+    },
+    {
+      "category": "Bookcase",
+      "annotation_name": "door frame",
+      "query": "doors",
+      "note": "annotated part is the whole door panel, not only its frame; 'doors' instead of 'cabinet doors' because some doors are full height; checked on 4 seen-train previews (docs/proposals/query_review_train_previews.json)"
+    },
+    {
+      "category": "Bookcase",
+      "annotation_name": "drawer back panel",
+      "query": "drawer back",
+      "note": "hidden part; kept and reported separately"
+    },
+    {
+      "category": "Bookcase",
+      "annotation_name": "drawer bottom panel",
+      "query": "drawer bottom",
+      "note": "hidden part; kept and reported separately"
+    },
+    {
+      "category": "Bookcase",
+      "annotation_name": "drawer front panel",
+      "query": "drawer fronts",
+      "note": ""
+    },
+    {
+      "category": "Bookcase",
+      "annotation_name": "drawer side panel",
+      "query": "drawer sides",
+      "note": "hidden part; kept and reported separately"
+    },
+    {
+      "category": "Bookcase",
+      "annotation_name": "partition",
+      "query": "dividers",
+      "note": ""
+    },
+    {
+      "category": "Bookcase",
+      "annotation_name": "post",
+      "query": "posts",
+      "note": "'corner posts' would narrow it"
+    },
+    {
+      "category": "Bookcase",
+      "annotation_name": "shelf",
+      "query": "shelves",
+      "note": ""
+    },
+    {
+      "category": "Bookcase",
+      "annotation_name": "shelf body",
+      "query": "shelves",
+      "note": "never in the same object as 'shelf'"
+    },
+    {
+      "category": "Bookcase",
+      "annotation_name": "side panel",
+      "query": "side panels",
+      "note": ""
+    },
+    {
+      "category": "Bookcase",
+      "annotation_name": "support legs",
+      "query": "legs",
+      "note": ""
+    },
+    {
+      "category": "Bookcase",
+      "annotation_name": "top panel",
+      "query": "top panel",
+      "note": ""
+    },
+    {
+      "category": "Chair",
+      "annotation_name": "armrest",
+      "query": "armrests",
+      "note": ""
+    },
+    {
+      "category": "Chair",
+      "annotation_name": "armrest connecting rod",
+      "query": "armrest connecting rod",
+      "note": ""
+    },
+    {
+      "category": "Chair",
+      "annotation_name": "armrest horizontal rod",
+      "query": "armrest horizontal rod",
+      "note": "'armrests' would widen it to the whole arm"
+    },
+    {
+      "category": "Chair",
+      "annotation_name": "armrest vertical rod",
+      "query": "armrest supports",
+      "note": "vertical members or side panels under the armrest; checked on 4 seen-train previews (docs/proposals/query_review_train_previews.json)"
+    },
+    {
+      "category": "Chair",
+      "annotation_name": "armrest writing pad",
+      "query": "writing tablet",
+      "note": ""
+    },
+    {
+      "category": "Chair",
+      "annotation_name": "back cushion",
+      "query": "back cushion",
+      "note": ""
+    },
+    {
+      "category": "Chair",
+      "annotation_name": "back frame horizontal rod",
+      "query": "back frame horizontal rod",
+      "note": "'top rail' would narrow it"
+    },
+    {
+      "category": "Chair",
+      "annotation_name": "back frame vertical rod",
+      "query": "backrest posts",
+      "note": "side uprights of the backrest frame; checked on 4 seen-train previews (docs/proposals/query_review_train_previews.json)"
+    },
+    {
+      "category": "Chair",
+      "annotation_name": "back horizontal rod",
+      "query": "back horizontal rod",
+      "note": "includes curved top rails and rails under the back shell, not only slats; checked on 4 seen-train previews (docs/proposals/query_review_train_previews.json)"
+    },
+    {
+      "category": "Chair",
+      "annotation_name": "back vertical rod",
+      "query": "back vertical rod",
+      "note": "spindles in some objects, a wide central splat in others; checked on 4 seen-train previews (docs/proposals/query_review_train_previews.json)"
+    },
+    {
+      "category": "Chair",
+      "annotation_name": "backrest",
+      "query": "backrest",
+      "note": ""
+    },
+    {
+      "category": "Chair",
+      "annotation_name": "base",
+      "query": "pedestal base",
+      "note": "annotation path is Pedestal Base"
+    },
+    {
+      "category": "Chair",
+      "annotation_name": "central connector",
+      "query": "central connector",
+      "note": ""
+    },
+    {
+      "category": "Chair",
+      "annotation_name": "central support column",
+      "query": "center column",
+      "note": ""
+    },
+    {
+      "category": "Chair",
+      "annotation_name": "connecting rod",
+      "query": "connecting rod",
+      "note": "meaning unclear"
+    },
+    {
+      "category": "Chair",
+      "annotation_name": "curved rod",
+      "query": "rockers",
+      "note": "annotation path is Rocking Chair Base"
+    },
+    {
+      "category": "Chair",
+      "annotation_name": "cushion",
+      "query": "cushion",
+      "note": "some sets include headrest or lumbar cushions; 'seat cushion' would narrow it"
+    },
+    {
+      "category": "Chair",
+      "annotation_name": "foot pad",
+      "query": "foot pads",
+      "note": ""
+    },
+    {
+      "category": "Chair",
+      "annotation_name": "footrest frame",
+      "query": "footrest frame",
+      "note": "'footrest' could include a cushion"
+    },
+    {
+      "category": "Chair",
+      "annotation_name": "frame",
+      "query": "frame",
+      "note": "some sets include headrest frames; 'seat frame' would narrow it"
+    },
+    {
+      "category": "Chair",
+      "annotation_name": "ground contact rod",
+      "query": "ground contact rod",
+      "note": ""
+    },
+    {
+      "category": "Chair",
+      "annotation_name": "integrated frame",
+      "query": "backrest frame",
+      "note": "annotation path is Backrest/Frame"
+    },
+    {
+      "category": "Chair",
+      "annotation_name": "leg",
+      "query": "legs",
+      "note": "already mapped in v1"
+    },
+    {
+      "category": "Chair",
+      "annotation_name": "support rod",
+      "query": "support rod",
+      "note": "leg stretchers in some objects, seat-support and base rods in others; checked on 4 seen-train previews (docs/proposals/query_review_train_previews.json)"
+    },
+    {
+      "category": "Chair",
+      "annotation_name": "support structure",
+      "query": "support structure",
+      "note": ""
+    },
+    {
+      "category": "Chair",
+      "annotation_name": "vertical rod",
+      "query": "vertical rod",
+      "note": ""
+    },
+    {
+      "category": "Chair",
+      "annotation_name": "wheel",
+      "query": "wheels",
+      "note": ""
+    },
+    {
+      "category": "Guitar",
+      "annotation_name": "body frame",
+      "query": "body frame",
+      "note": "'guitar body' could include pickguard and pickups"
+    },
+    {
+      "category": "Guitar",
+      "annotation_name": "bridge",
+      "query": "bridge",
+      "note": ""
+    },
+    {
+      "category": "Guitar",
+      "annotation_name": "bridge plate",
+      "query": "bridge plate",
+      "note": "'bridge' could include the saddle"
+    },
+    {
+      "category": "Guitar",
+      "annotation_name": "fret",
+      "query": "frets",
+      "note": ""
+    },
+    {
+      "category": "Guitar",
+      "annotation_name": "headstock body",
+      "query": "headstock body",
+      "note": "'headstock' could include tuning pegs"
+    },
+    {
+      "category": "Guitar",
+      "annotation_name": "knob base",
+      "query": "knob base",
+      "note": "distinct from 'knob dial'; distinct text does not guarantee distinct detections"
+    },
+    {
+      "category": "Guitar",
+      "annotation_name": "knob dial",
+      "query": "knob dial",
+      "note": "distinct from 'knob base'; distinct text does not guarantee distinct detections"
+    },
+    {
+      "category": "Guitar",
+      "annotation_name": "neck body",
+      "query": "neck body",
+      "note": "'neck' could include frets"
+    },
+    {
+      "category": "Guitar",
+      "annotation_name": "pickguard",
+      "query": "pickguard",
+      "note": ""
+    },
+    {
+      "category": "Guitar",
+      "annotation_name": "pickup",
+      "query": "pickups",
+      "note": ""
+    },
+    {
+      "category": "Guitar",
+      "annotation_name": "saddle",
+      "query": "saddle",
+      "note": ""
+    },
+    {
+      "category": "Guitar",
+      "annotation_name": "slider",
+      "query": "slider",
+      "note": "meaning unclear; unseen category, so no previews"
+    },
+    {
+      "category": "Guitar",
+      "annotation_name": "strings",
+      "query": "strings",
+      "note": ""
+    },
+    {
+      "category": "Guitar",
+      "annotation_name": "tremolo arm",
+      "query": "tremolo arm",
+      "note": ""
+    },
+    {
+      "category": "Lamp",
+      "annotation_name": "base",
+      "query": "base",
+      "note": ""
+    },
+    {
+      "category": "Lamp",
+      "annotation_name": "bulb",
+      "query": "light bulb",
+      "note": "already mapped in v1"
+    },
+    {
+      "category": "Lamp",
+      "annotation_name": "connection part",
+      "query": "connection part",
+      "note": "meaning unclear"
+    },
+    {
+      "category": "Lamp",
+      "annotation_name": "pole",
+      "query": "pole",
+      "note": ""
+    },
+    {
+      "category": "Lamp",
+      "annotation_name": "shade connection rod",
+      "query": "shade connection rod",
+      "note": "'lampshade frame' could widen it"
+    },
+    {
+      "category": "Lamp",
+      "annotation_name": "shade cover",
+      "query": "lampshade",
+      "note": "already mapped in v1"
+    },
+    {
+      "category": "Lamp",
+      "annotation_name": "socket",
+      "query": "light socket",
+      "note": "already mapped in v1"
+    },
+    {
+      "category": "Lamp",
+      "annotation_name": "straight arm",
+      "query": "straight arm",
+      "note": "already everyday wording; 'lamp arm' could include curved arms"
+    },
+    {
+      "category": "Lamp",
+      "annotation_name": "wire",
+      "query": "power cord",
+      "note": "annotation path is Power Cord"
+    },
+    {
+      "category": "Mug",
+      "annotation_name": "contents",
+      "query": "contents",
+      "note": "contents are not always coffee"
+    },
+    {
+      "category": "Mug",
+      "annotation_name": "handle",
+      "query": "handle",
+      "note": ""
+    },
+    {
+      "category": "Mug",
+      "annotation_name": "heat ring",
+      "query": "heat ring",
+      "note": ""
+    },
+    {
+      "category": "Mug",
+      "annotation_name": "lid",
+      "query": "lid",
+      "note": ""
+    },
+    {
+      "category": "Mug",
+      "annotation_name": "main body",
+      "query": "main body",
+      "note": "already everyday wording"
+    },
+    {
+      "category": "Mug",
+      "annotation_name": "straw",
+      "query": "straw",
+      "note": ""
+    },
+    {
+      "category": "Sofa",
+      "annotation_name": "armrest",
+      "query": "armrests",
+      "note": ""
+    },
+    {
+      "category": "Sofa",
+      "annotation_name": "armrest cushion",
+      "query": "arm cushions",
+      "note": ""
+    },
+    {
+      "category": "Sofa",
+      "annotation_name": "armrest support box",
+      "query": "armrest support box",
+      "note": "'armrests' would include arm cushions"
+    },
+    {
+      "category": "Sofa",
+      "annotation_name": "backrest cushion",
+      "query": "back cushions",
+      "note": ""
+    },
+    {
+      "category": "Sofa",
+      "annotation_name": "backrest frame",
+      "query": "backrest frame",
+      "note": "'sofa back' would include back cushions"
+    },
+    {
+      "category": "Sofa",
+      "annotation_name": "leg",
+      "query": "legs",
+      "note": "already mapped in v1"
+    },
+    {
+      "category": "Sofa",
+      "annotation_name": "seat cushion",
+      "query": "seat cushions",
+      "note": ""
+    },
+    {
+      "category": "Sofa",
+      "annotation_name": "seat cushion support box",
+      "query": "seat cushion support box",
+      "note": "'sofa base' could include legs"
+    },
+    {
+      "category": "Sofa",
+      "annotation_name": "support rod",
+      "query": "support rod",
+      "note": ""
+    },
+    {
+      "category": "Sofa",
+      "annotation_name": "throw pillow",
+      "query": "throw pillows",
+      "note": ""
+    },
+    {
+      "category": "Table",
+      "annotation_name": "back panel",
+      "query": "back panel",
+      "note": "drawer back in some objects, cabinet back in others"
+    },
+    {
+      "category": "Table",
+      "annotation_name": "base",
+      "query": "pedestal base",
+      "note": "annotation path is Pedestal Base"
+    },
+    {
+      "category": "Table",
+      "annotation_name": "bottom panel",
+      "query": "bottom panel",
+      "note": "drawer bottom in some objects, cabinet bottom in others"
+    },
+    {
+      "category": "Table",
+      "annotation_name": "central support column",
+      "query": "center column",
+      "note": "pedestal or star base column"
+    },
+    {
+      "category": "Table",
+      "annotation_name": "door panel",
+      "query": "cabinet doors",
+      "note": "annotation path is Cabinet Door"
+    },
+    {
+      "category": "Table",
+      "annotation_name": "foot",
+      "query": "feet",
+      "note": "already mapped in v1"
+    },
+    {
+      "category": "Table",
+      "annotation_name": "front panel",
+      "query": "drawer fronts",
+      "note": "annotation path is Drawer Box"
+    },
+    {
+      "category": "Table",
+      "annotation_name": "leg",
+      "query": "legs",
+      "note": "already mapped in v1"
+    },
+    {
+      "category": "Table",
+      "annotation_name": "shelf board",
+      "query": "shelves",
+      "note": ""
+    },
+    {
+      "category": "Table",
+      "annotation_name": "shelf frame",
+      "query": "shelf frame",
+      "note": ""
+    },
+    {
+      "category": "Table",
+      "annotation_name": "shelf support",
+      "query": "shelf supports",
+      "note": ""
+    },
+    {
+      "category": "Table",
+      "annotation_name": "side panel",
+      "query": "side panel",
+      "note": "drawer side in some objects, cabinet side in others"
+    },
+    {
+      "category": "Table",
+      "annotation_name": "support plate",
+      "query": "support plate",
+      "note": "meaning unclear"
+    },
+    {
+      "category": "Table",
+      "annotation_name": "support rod",
+      "query": "support rod",
+      "note": "in some objects the target also includes ground-contact base loops, not only bars between legs (e.g. eaf6efd86a7145929b2bde26402abb75); kept after independent second review"
+    },
+    {
+      "category": "Table",
+      "annotation_name": "support structure",
+      "query": "support structure",
+      "note": "varies by object"
+    },
+    {
+      "category": "Table",
+      "annotation_name": "surface panel",
+      "query": "tabletop",
+      "note": "already mapped in v1"
+    },
+    {
+      "category": "Table",
+      "annotation_name": "table frame",
+      "query": "table frame",
+      "note": "in some objects the target is a broad rear panel under the desktop, not clearly an apron (e.g. 64752e70fb3d44b38083189bdc487189); kept after independent second review"
+    },
+    {
+      "category": "Table",
+      "annotation_name": "top panel",
+      "query": "cabinet top",
+      "note": "annotation path is Cabinet Frame"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "schema": "srepair_final_downstream_summary_v1",
+  "complete": true,
+  "mode": "test",
+  "task_count": 12,
+  "execution_tag": "freeze-2026-11-28",
+  "execution_commit": "07b031e83a675adf337401a0747d82f27971b0bd",
+  "execution_config_sha256": "9b5ead3ae520c5217acfc1216a8bf920cc267dd0e621f494271d37d90e65703c",
+  "native_summary": {
+    "path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-final-20261126/outputs/final_freeze_20261126/test/native/SUMMARY.json",
+    "sha256": "9227c79f4f861502fe75885c1b1dd9758f90cb6d1992f0fda43dc53e702854ff"
+  },
+  "manifest": {
+    "path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-yunxiang-e6/data/v21_release/simulator_v21/bulk500.json",
+    "sha256": "70121e9222201eb76cdb7e464b6a202d841cb58b6e7f95564aa7cd420b0c788b"
+  },
+  "objects": 155,
+  "bootstrap_resamples": 5000,
+  "baseline_reference_comparison": null,
+  "fresh_pointsam_inference": true,
+  "valid_gt_controls_all_pass": true,
+  "original_tau_recordwise_exact": true,
+  "deterministic_repetitions_verified_before_collapse": true,
+  "registered_pointsam_adapter": "text mask and exact clicks only; no topk computation or export",
+  "test_evaluated": true,
+  "synthetic_test": false,
+  "training_performed": false,
+  "thresholds_refitted": false,
+  "aggregate_sha256": "f004902d0522a3f631ff91cce6eb3dc4ccb1d74c139628395bf21feb01bcca66",
+  "sensitivity_sha256": "8154f844cce7a44823a4035610a483ff48341af26da3e59772a21094d2612f4a",
+  "batch_sha256": "2d6f337f6eb9fb716cf06dbe359996ae59a32918bed85566986bb0683865eba3",
+  "source_sha256": {
+    "scripts/run_final_downstream.py": "d8f95c4186b6d38803b73264b3b85e9d2a8a3bba9994f87ebce17fe9d8b0050f",
+    "src/srepair/eval/evaluate.py": "4845dfb93349200a0917081f44b4da54a376a84897c7f91214d67858c57cf380",
+    "src/srepair/eval/summarize_test_batch.py": "33d0c26e85861b3bb0573e0791aed654f200da033b8cddd2f4e9265c2d4bdf97",
+    "src/srepair/eval/summarize_test_sensitivity.py": "3a338dca74fd0506c91ec34eb4febe496174a39aadf791bc7e5662ff768aa05a"
+  }
+}

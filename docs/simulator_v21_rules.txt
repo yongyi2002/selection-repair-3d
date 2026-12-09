@@ -1,0 +1,28 @@
+SIMULATOR V2.1 RULES — fixed before generation, 2026-11-25
+
+Authorized change: size-conditioned train donor sampling for each protocol.
+The previous v2 val diagnostics have already been inspected once. This is a
+train-motivated revision, not an untouched-validation experiment.
+
+Visible target size is count(GT AND protocol visibility): feat_vis for text,
+prompt_vis_click for clicks. Fixed bins: small [0,100), medium [100,400),
+large [400,infinity). Boundaries come from the requested train analysis, not
+validation. Calibration pools are separate for text and click.
+For each recipient target, restrict train donor targets to the SAME size bin,
+exclude the entire recipient object, sample eligible donor objects uniformly,
+then sample eligible targets uniformly within that object. If no independent
+same-bin donor exists, stop with an error; never silently cross bins.
+Record donor object, donor target index, donor size and recipient size/bin.
+No recipient real prompt is read for generation. All other v2 geometry,
+confidence, seeds, error quotas and visibility rules remain unchanged.
+Optional click false-positive distance fitting is NOT included.
+
+Fit only frozen seen-train data. Freeze calibration/code hashes before generation.
+Preserve v2 and original prompts; output a separate 500-object version from the
+immutable prompt intermediate. Validate schema, hashes, donor bin/isolation and
+visibility. Inspect train and val descriptively in a SINGLE report pass after
+all generation and validation, including target-weighted size-bin FN/FP metrics
+and existing object-macro metrics. Never inspect test semantic quality.
+Do not tune after this report; freeze v2.1 even if residual bias is observed.
+Cross-part semantic confusion, whole-view failures and concentrated FN patches
+remain limitations. No training, AWS use or B/C code changes.

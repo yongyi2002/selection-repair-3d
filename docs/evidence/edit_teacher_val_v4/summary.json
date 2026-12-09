@@ -1,0 +1,35 @@
+{
+  "objects": 55,
+  "targets": 460,
+  "valid_targets": 459,
+  "invalid_targets": 1,
+  "solves_exported": 7344,
+  "elapsed_seconds": 380.9263498750515,
+  "parallel_solves_per_second": 19.279317386179564,
+  "max_control_error": 5.551115123125783e-17,
+  "max_anchor_displacement": 0.0,
+  "invalid": [
+    {
+      "object_id": "6d4d127633d94e859098846360223e6d",
+      "distinct_controls": [
+        192,
+        281
+      ],
+      "controls_outside_gt": 0,
+      "anchor_count": 827,
+      "unconstrained_components": [
+        2
+      ],
+      "valid": false,
+      "reasons": [
+        "unconstrained_component"
+      ],
+      "target_index": 4,
+      "instance_id": 3,
+      "snapping_distances_over_height": [
+        0.0024798267405660114,
+        0.003181861806768074
+      ]
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "schema": "srepair_c_lambda_handoff_notes_copy_v1",
+  "complete": true,
+  "unchanged_files": [
+    {
+      "file": "ENVIRONMENT.json",
+      "sha256": "2a6aa2288872d1ffbc0c6930e02e6ec600e8af5a9c1d925c95466e2fd1cfdffe",
+      "bytes": 705
+    },
+    {
+      "file": "clarification_1_c_confirmation.json",
+      "sha256": "522ed7b16f71d4bf786ca34f41157ec4dfa3b35b5096d87203813d03bb611bee",
+      "bytes": 891
+    },
+    {
+      "file": "b_edit_network_choices_c_confirmation.json",
+      "sha256": "0cc8f816ab973a967a311b5fabe726582cc9d081f705d106761db90636330a5b",
+      "bytes": 1308
+    },
+    {
+      "file": "b_crossfit_contract_review.md",
+      "sha256": "0f8d12cb5e20194ed156919f403f439e7e53d160c0e3d3753aa0d6e38211d9d8",
+      "bytes": 6648
+    },
+    {
+      "file": "b_edit_networks_choices_review.md",
+      "sha256": "dd5e3cf2bdc48904be953be587cf95cb3cd2448d17f94ff221d6d0260699d78f",
+      "bytes": 7869
+    },
+    {
+      "file": "c_heldout_stage2_metadata_review.md",
+      "sha256": "a553a728359baec8ea386a5c454456ba0c1c070374571b79ca4deede827aae1f",
+      "bytes": 5605
+    },
+    {
+      "file": "c_heldout_stage2_metadata_review.json",
+      "sha256": "6d0bd081a69c27a6c4ae84b118838a1b8b943325fe1044f5f109f26ce44d1840",
+      "bytes": 6407
+    }
+  ],
+  "scope": "Display-only copies and explanatory text; held-out metadata review separated from selection; no array access or inference",
+  "freeze_sha256": "e66e32f2795c139fc0c5c03b7d720034226ca0192b0071ea7a7c8bd6e53ae382",
+  "readme_sha256": "20b88df969d90a4ef88660dbbd0ebed693a0e94a93c4b8c3039f4051aa897836"
+}

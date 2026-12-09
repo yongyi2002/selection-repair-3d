@@ -1,0 +1,45 @@
+{
+  "created_utc": "2026-11-26T03:49:58.508580+00:00",
+  "completed_utc": "2026-11-26T03:50:56.970089+00:00",
+  "status": "complete",
+  "environment": {
+    "python": "3.12.14",
+    "platform": "macOS-26.5.1-arm64-arm-64bit",
+    "machine": "arm64",
+    "torch": "2.15.0",
+    "numpy": "2.3.5",
+    "scipy": "1.18.1",
+    "device": "cpu",
+    "threads": 4
+  },
+  "replayed_runs": 36,
+  "replayed_arrays": 1980,
+  "original_objects": 55,
+  "elapsed_seconds": 58.479852040763944,
+  "checkpoint_loads_strict": 36,
+  "exact_equal_arrays": 990,
+  "array_bytes_equal_arrays": 990,
+  "file_bytes_equal_arrays": 990,
+  "max_absolute_error": 1.9073486328125e-06,
+  "mean_absolute_error": 6.7287019671014475e-09,
+  "frozen_threshold_mask_differences": 1,
+  "max_absolute_macro_metric_delta": {
+    "iou": 9.30281334021732e-07,
+    "precision": 1.1772058697845367e-06,
+    "recall": 0.0
+  },
+  "max_absolute_target_metric_delta": {
+    "iou": 0.00023443089616539958,
+    "precision": 0.0002966558791801521,
+    "recall": 0.0
+  },
+  "input_files_verified": 496,
+  "model_source_files_verified": 19,
+  "preflight_sha256": "f940b64a06b50d762f9067c2755c4e61e019423f84dfba0bf16436873910abcc",
+  "checkpoint_inference_performed": true,
+  "training_performed": false,
+  "test_arrays_read": false,
+  "threshold_refitted": false,
+  "pca_refitted": false,
+  "original_predictions_overwritten": false
+}

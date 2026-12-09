@@ -1,0 +1,63 @@
+{
+  "status": "passed",
+  "execution_commit": "b29efd3c857aa053e2db801492c79d5eaeb5cf4f",
+  "git_status_porcelain": "",
+  "clean_checkout": true,
+  "plan_sha256": "dceb8e93bd29b42b581d26875cd910f550e526cadffd98e328567462b36819e1",
+  "receipt_sha256": "c3ca9bf3fd3bd58007750d7f7b4a92958ec33514960c4cefa50a5189c9b2b21f",
+  "output_manifest_sha256": "5d2b7977805499ab769b42127253522dda50726d7d687698663e262c3ae6b048",
+  "batch_log_sha256": "7368dda2f85ae915fa98728c76fd2d1307a6436d13411220b1e0e7f5c7d63473",
+  "counts": {
+    "objects": 55,
+    "seen": 55,
+    "unseen": 0
+  },
+  "targets": {
+    "text": 239,
+    "click": 460
+  },
+  "probability_files": 220,
+  "probability_parity": "all 220 equal C independent registered NPY SHA-256 values; checked by runner",
+  "means": {
+    "text": {
+      "segvote": 0.3840075767750592,
+      "segvote_oracle": 0.493302818623271
+    },
+    "click": {
+      "segvote": 0.42844932749427406,
+      "segvote_oracle": 0.6596628916218285
+    }
+  },
+  "difference_from_B_saved_val_iou": {
+    "text/segvote": 0.0,
+    "text/segvote_oracle": 0.0,
+    "click/segvote": 0.0,
+    "click/segvote_oracle": 0.0
+  },
+  "max_abs_iou_difference": 0.0,
+  "runtime": {
+    "python": "3.12.14 (main, Aug 25 2026, 13:50:33) [Clang 22.1.3 ]",
+    "numpy": "1.26.4",
+    "scipy": "1.15.3",
+    "thread_environment": {
+      "MKL_NUM_THREADS": "1",
+      "NUMEXPR_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1"
+    },
+    "seconds": 1.9182494999840856
+  },
+  "test_arrays_decoded": false,
+  "formal_aws_batch_started": false,
+  "source_sha256": {
+    "scripts/run_segment_vote_supplement.py": "c7cf5348373457b1d4991a60a359e5930d3e6f1f9d620bcaa1336dc29bc36ea3",
+    "src/srepair/__init__.py": "33fee2ef6d4dd91f43e559b2d902f7655aaefd1b2db10b02feed5bff54ae44ff",
+    "src/srepair/baselines/__init__.py": "4aaeb73813b6ff0ca7d2a71da0c43aee4ddbbcd30738775a09f31d29b228efdf",
+    "src/srepair/baselines/segment_vote.py": "1742c9e56ad1bbdcee6a6408d9ac6d1786b4f344ddc6b4a71fc1cd6563fee4bb",
+    "src/srepair/eval/__init__.py": "c5057175f300b4ac98d79cfefc83b622951e2eb50990ab6fd070111cb984ab69",
+    "src/srepair/eval/metrics.py": "f7e68259ca2bc77ddf8263ae4b8a119023e32886a8950e5004710e3dff5cacb9",
+    "src/srepair/eval/predictions.py": "b1a8c0d1eab436da39dbc9aed792641a564242800de8c8a7037ded94f98f3dce",
+    "src/srepair/eval/stats.py": "02fad5ec37a7efd91aaf4247ea6055c9e67744a081f04127ae5994b15fd343f2"
+  },
+  "note": "Local complete rehearsal on a clean committed checkout. AWS full-val rehearsal still required by separate-release gate."
+}

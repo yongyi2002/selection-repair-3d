@@ -1,0 +1,7 @@
+{
+  "revision": 4,
+  "confirmed_commit": "e8d0b5ad0a122e045c5662857e255edbc63544a2",
+  "confirmed_decisions_sha256": "8f8844c45b8fbcca3c96f9ffcaf64dc2bae3322b302ca23f23fb6e659da8b02d",
+  "scope": "290 frozen train objects only; reference labels, no model training or held-out evaluation",
+  "basis": "All-team confirmation recorded in repository; user directed stage 1 execution."
+}

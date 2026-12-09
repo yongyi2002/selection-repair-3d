@@ -1,0 +1,51 @@
+{
+  "manifest": "/Users/seraaaaa/Documents/Codex/2026-11-21/ban/outputs/simulator_v21/data/bulk500.json",
+  "objects": "/Users/seraaaaa/Documents/Codex/2026-11-21/ban/outputs/simulator_v21/data/objects",
+  "output": "/Users/seraaaaa/Documents/Codex/2026-11-21/ban/outputs/training_budget_review/click_dino_seed0_4000",
+  "prompt_version": "v2",
+  "protocol": "click",
+  "source": "real",
+  "representation": "raw",
+  "dino": "pca64",
+  "backbone": "pointnet2",
+  "head": "direct",
+  "parameter_matched": false,
+  "seed": 0,
+  "steps": 4000,
+  "batch_size": 4,
+  "lr": 0.001,
+  "optimizer": "adam",
+  "weight_decay": 0.0,
+  "bce_weight": 1.0,
+  "dice_weight": 1.0,
+  "points": 2048,
+  "neighbors": 16,
+  "binary_threshold": 0.5,
+  "output_thresholds": [
+    0.1,
+    0.2,
+    0.3,
+    0.4,
+    0.5,
+    0.6,
+    0.7
+  ],
+  "coverage_threshold": 0.1,
+  "transforms": [
+    "identity"
+  ],
+  "train_ids": null,
+  "pca": "/Users/seraaaaa/Documents/Codex/2026-11-21/ban/work/training_budget_reference/E6_pointnet2/click/b_dino/seed0/pca.npz",
+  "device": "cpu",
+  "threads": 4,
+  "log_every": 1000,
+  "pn_centroids": [
+    256,
+    64
+  ],
+  "pn_radii": [
+    0.2,
+    0.4
+  ],
+  "pn_neighbors": 32
+}

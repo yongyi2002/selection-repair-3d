@@ -1,0 +1,3661 @@
+[
+  {
+    "object_id": "0f59fe0c3bf04ba98bc7d2224417bff6",
+    "category": "Bookcase",
+    "view": 5,
+    "original_clicks": [
+      [
+        118.0,
+        341.0
+      ],
+      [
+        102.0,
+        337.0
+      ]
+    ],
+    "extra": {
+      "pixel_xy": [
+        220.10924588660063,
+        347.8763166156201
+      ],
+      "label": 1,
+      "point_index": 1075,
+      "GT_assisted": true
+    },
+    "baseline_replay_max_abs": {
+      "raw": 0.0,
+      "repaired": 0.0
+    },
+    "original_sam": {
+      "SAM_quality": [
+        0.9727817177772522,
+        0.9484937191009521,
+        0.9842913150787354
+      ],
+      "candidate": 2,
+      "decode_lift_seconds": 0.07006787497084588
+    },
+    "corrected_sam": {
+      "SAM_quality": [
+        0.9821895956993103,
+        0.9472123384475708,
+        0.987086296081543
+      ],
+      "candidate": 2,
+      "decode_lift_seconds": 0.07299362495541573
+    },
+    "times": {
+      "sam_image_encode": 18.70162566693034,
+      "repair_seconds": 0.041409666067920625,
+      "total_case": 18.959211584064178
+    },
+    "metrics": {
+      "original_raw": {
+        "iou": 0.13085234093637454,
+        "precision": 0.138676844783715,
+        "recall": 0.6987179487179487,
+        "edits": {
+          "hard_stretch": {
+            "valid": true,
+            "success": false,
+            "invalid_reason": null,
+            "completion": 0.7090185292182313,
+            "target_nrmse": 0.5394269837353048,
+            "non_target_rms": 0.0314915630546516,
+            "non_target_rms_over_height": 0.0314915630546516,
+            "reference_target_rms": 0.09899538500136722,
+            "object_height": 1.0,
+            "height_axis": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "height_source": "points",
+            "n_target": 156,
+            "n_non_target": 1892,
+            "checks": {
+              "completion": false,
+              "target_nrmse": false,
+              "non_target_rms": false
+            },
+            "thresholds": {
+              "completion_range": [
+                0.8,
+                1.2
+              ],
+              "max_target_nrmse": 0.5,
+              "max_non_target_rms_ratio": 0.002,
+              "min_target_rms_ratio": 1e-08
+            }
+          },
+          "hard_bend": {
+            "valid": true,
+            "success": false,
+            "invalid_reason": null,
+            "completion": 0.7086795505869676,
+            "target_nrmse": 0.539741094797341,
+            "non_target_rms": 0.02107189595045059,
+            "non_target_rms_over_height": 0.02107189595045059,
+            "reference_target_rms": 0.08819456316667734,
+            "object_height": 1.0,
+            "height_axis": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "height_source": "points",
+            "n_target": 156,
+            "n_non_target": 1892,
+            "checks": {
+              "completion": false,
+              "target_nrmse": false,
+              "non_target_rms": false
+            },
+            "thresholds": {
+              "completion_range": [
+                0.8,
+                1.2
+              ],
+              "max_target_nrmse": 0.5,
+              "max_non_target_rms_ratio": 0.002,
+              "min_target_rms_ratio": 1e-08
+            }
+          },
+          "soft_stretch": {
+            "valid": true,
+            "success": false,
+            "invalid_reason": null,
+            "completion": 0.7241482602242131,
+            "target_nrmse": 0.4818859380586363,
+            "non_target_rms": 0.031227980843374515,
+            "non_target_rms_over_height": 0.031227980843374515,
+            "reference_target_rms": 0.09899538500136722,
+            "object_height": 1.0,
+            "height_axis": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "height_source": "points",
+            "n_target": 156,
+            "n_non_target": 1892,
+            "checks": {
+              "completion": false,
+              "target_nrmse": true,
+              "non_target_rms": false
+            },
+            "thresholds": {
+              "completion_range": [
+                0.8,
+                1.2
+              ],
+              "max_target_nrmse": 0.5,
+              "max_non_target_rms_ratio": 0.002,
+              "min_target_rms_ratio": 1e-08
+            }
+          },
+          "soft_bend": {
+            "valid": true,
+            "success": false,
+            "invalid_reason": null,
+            "completion": 0.7253379010075972,
+            "target_nrmse": 0.4788002687956424,
+            "non_target_rms": 0.020859999417410034,
+            "non_target_rms_over_height": 0.020859999417410034,
+            "reference_target_rms": 0.08819456316667734,
+            "object_height": 1.0,
+            "height_axis": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "height_source": "points",
+            "n_target": 156,
+            "n_non_target": 1892,
+            "checks": {
+              "completion": false,
+              "target_nrmse": true,
+              "non_target_rms": false
+            },
+            "thresholds": {
+              "completion_range": [
+                0.8,
+                1.2
+              ],
+              "max_target_nrmse": 0.5,
+              "max_non_target_rms_ratio": 0.002,
+              "min_target_rms_ratio": 1e-08
+            }
+          }
+        },
+        "obeys_extra_click_at_sampled_point": true
+      },
+      "original_repaired": {
+        "iou": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "edits": {
+          "hard_stretch": {
+            "valid": true,
+            "success": false,
+            "invalid_reason": null,
+            "completion": 0.0,
+            "target_nrmse": 1.0,
+            "non_target_rms": 0.01593161127744055,
+            "non_target_rms_over_height": 0.01593161127744055,
+            "reference_target_rms": 0.09899538500136722,
+            "object_height": 1.0,
+            "height_axis": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "height_source": "points",
+            "n_target": 156,
+            "n_non_target": 1892,
+            "checks": {
+              "completion": false,
+              "target_nrmse": false,
+              "non_target_rms": false
+            },
+            "thresholds": {
+              "completion_range": [
+                0.8,
+                1.2
+              ],
+              "max_target_nrmse": 0.5,
+              "max_non_target_rms_ratio": 0.002,
+              "min_target_rms_ratio": 1e-08
+            }
+          },
+          "hard_bend": {
+            "valid": true,
+            "success": false,
+            "invalid_reason": null,
+            "completion": 0.0,
+            "target_nrmse": 1.0,
+            "non_target_rms": 0.010333348990304558,
+            "non_target_rms_over_height": 0.010333348990304558,
+            "reference_target_rms": 0.08819456316667734,
+            "object_height": 1.0,
+            "height_axis": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "height_source": "points",
+            "n_target": 156,
+            "n_non_target": 1892,
+            "checks": {
+              "completion": false,
+              "target_nrmse": false,
+              "non_target_rms": false
+            },
+            "thresholds": {
+              "completion_range": [
+                0.8,
+                1.2
+              ],
+              "max_target_nrmse": 0.5,
+              "max_non_target_rms_ratio": 0.002,
+              "min_target_rms_ratio": 1e-08
+            }
+          },
+          "soft_stretch": {
+            "valid": true,
+            "success": false,
+            "invalid_reason": null,
+            "completion": 0.10034606730318395,
+            "target_nrmse": 0.9025045611797952,
+            "non_target_rms": 0.012286446454539472,
+            "non_target_rms_over_height": 0.012286446454539472,
+            "reference_target_rms": 0.09899538500136722,
+            "object_height": 1.0,
+            "height_axis": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "height_source": "points",
+            "n_target": 156,
+            "n_non_target": 1892,
+            "checks": {
+              "completion": false,
+              "target_nrmse": false,
+              "non_target_rms": false
+            },
+            "thresholds": {
+              "completion_range": [
+                0.8,
+                1.2
+              ],
+              "max_target_nrmse": 0.5,
+              "max_non_target_rms_ratio": 0.002,
+              "min_target_rms_ratio": 1e-08
+            }
+          },
+          "soft_bend": {
+            "valid": true,
+            "success": false,
+            "invalid_reason": null,
+            "completion": 0.10017740058300549,
+            "target_nrmse": 0.9026811443451531,
+            "non_target_rms": 0.008446999576876712,
+            "non_target_rms_over_height": 0.008446999576876712,
+            "reference_target_rms": 0.08819456316667734,
+            "object_height": 1.0,
+            "height_axis": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "height_source": "points",
+            "n_target": 156,
+            "n_non_target": 1892,
+            "checks": {
+              "completion": false,
+              "target_nrmse": false,
+              "non_target_rms": false
+            },
+            "thresholds": {
+              "completion_range": [
+                0.8,
+                1.2
+              ],
+              "max_target_nrmse": 0.5,
+              "max_non_target_rms_ratio": 0.002,
+              "min_target_rms_ratio": 1e-08
+            }
+          }
+        },
+        "obeys_extra_click_at_sampled_point": false
+      },
+      "signed_sam": {
+        "iou": 0.13085234093637454,
+        "precision": 0.138676844783715,
+        "recall": 0.6987179487179487,
+        "edits": {
+          "hard_stretch": {
+            "valid": true,
+            "success": false,
+            "invalid_reason": null,
+            "completion": 0.7090185292182313,
+            "target_nrmse": 0.5394269837353048,
+            "non_target_rms": 0.0314915630546516,
+            "non_target_rms_over_height": 0.0314915630546516,
+            "reference_target_rms": 0.09899538500136722,
+            "object_height": 1.0,
+            "height_axis": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "height_source": "points",
+            "n_target": 156,
+            "n_non_target": 1892,
+            "checks": {
+              "completion": false,
+              "target_nrmse": false,
+              "non_target_rms": false
+            },
+            "thresholds": {
+              "completion_range": [
+                0.8,
+                1.2
+              ],
+              "max_target_nrmse": 0.5,
+              "max_non_target_rms_ratio": 0.002,
+              "min_target_rms_ratio": 1e-08
+            }
+          },
+          "hard_bend": {
+            "valid": true,
+            "success": false,
+            "invalid_reason": null,
+            "completion": 0.7086795505869676,
+            "target_nrmse": 0.539741094797341,
+            "non_target_rms": 0.02107189595045059,
+            "non_target_rms_over_height": 0.02107189595045059,
+            "reference_target_rms": 0.08819456316667734,
+            "object_height": 1.0,
+            "height_axis": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "height_source": "points",
+            "n_target": 156,
+            "n_non_target": 1892,
+            "checks": {
+              "completion": false,
+              "target_nrmse": false,
+              "non_target_rms": false
+            },
+            "thresholds": {
+              "completion_range": [
+                0.8,
+                1.2
+              ],
+              "max_target_nrmse": 0.5,
+              "max_non_target_rms_ratio": 0.002,
+              "min_target_rms_ratio": 1e-08
+            }
+          },
+          "soft_stretch": {
+            "valid": true,
+            "success": false,
+            "invalid_reason": null,
+            "completion": 0.7175996197032585,
+            "target_nrmse": 0.48933097690919475,
+            "non_target_rms": 0.03114084604701451,
+            "non_target_rms_over_height": 0.03114084604701451,
+            "reference_target_rms": 0.09899538500136722,
+            "object_height": 1.0,
+            "height_axis": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "height_source": "points",
+            "n_target": 156,
+            "n_non_target": 1892,
+            "checks": {
+              "completion": false,
+              "target_nrmse": true,
+              "non_target_rms": false
+            },
+            "thresholds": {
+              "completion_range": [
+                0.8,
+                1.2
+              ],
+              "max_target_nrmse": 0.5,
+              "max_non_target_rms_ratio": 0.002,
+              "min_target_rms_ratio": 1e-08
+            }
+          },
+          "soft_bend": {
+            "valid": true,
+            "success": false,
+            "invalid_reason": null,
+            "completion": 0.7184934450528856,
+            "target_nrmse": 0.4867218164770083,
+            "non_target_rms": 0.020796706947847982,
+            "non_target_rms_over_height": 0.020796706947847982,
+            "reference_target_rms": 0.08819456316667734,
+            "object_height": 1.0,
+            "height_axis": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "height_source": "points",
+            "n_target": 156,
+            "n_non_target": 1892,
+            "checks": {
+              "completion": false,
+              "target_nrmse": true,
+              "non_target_rms": false
+            },
+            "thresholds": {
+              "completion_range": [
+                0.8,
+                1.2
+              ],
+              "max_target_nrmse": 0.5,
+              "max_non_target_rms_ratio": 0.002,
+              "min_target_rms_ratio": 1e-08
+            }
+          }
+        },
+        "obeys_extra_click_at_sampled_point": true
+      },
+      "signed_sam_repaired": {
+        "iou": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "edits": {
+          "hard_stretch": {
+            "valid": true,
+            "success": false,
+            "invalid_reason": null,
+            "completion": 0.0,
+            "target_nrmse": 1.0,
+            "non_target_rms": 0.015858476674521872,
+            "non_target_rms_over_height": 0.015858476674521872,
+            "reference_target_rms": 0.09899538500136722,
+            "object_height": 1.0,
+            "height_axis": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "height_source": "points",
+            "n_target": 156,
+            "n_non_target": 1892,
+            "checks": {
+              "completion": false,
+              "target_nrmse": false,
+              "non_target_rms": false
+            },
+            "thresholds": {
+              "completion_range": [
+                0.8,
+                1.2
+              ],
+              "max_target_nrmse": 0.5,
+              "max_non_target_rms_ratio": 0.002,
+              "min_target_rms_ratio": 1e-08
+            }
+          },
+          "hard_bend": {
+            "valid": true,
+            "success": false,
+            "invalid_reason": null,
+            "completion": 0.0,
+            "target_nrmse": 1.0,
+            "non_target_rms": 0.010319988886210133,
+            "non_target_rms_over_height": 0.010319988886210133,
+            "reference_target_rms": 0.08819456316667734,
+            "object_height": 1.0,
+            "height_axis": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "height_source": "points",
+            "n_target": 156,
+            "n_non_target": 1892,
+            "checks": {
+              "completion": false,
+              "target_nrmse": false,
+              "non_target_rms": false
+            },
+            "thresholds": {
+              "completion_range": [
+                0.8,
+                1.2
+              ],
+              "max_target_nrmse": 0.5,
+              "max_non_target_rms_ratio": 0.002,
+              "min_target_rms_ratio": 1e-08
+            }
+          },
+          "soft_stretch": {
+            "valid": true,
+            "success": false,
+            "invalid_reason": null,
+            "completion": 0.1002089880311498,
+            "target_nrmse": 0.9026814045471888,
+            "non_target_rms": 0.012205586680570844,
+            "non_target_rms_over_height": 0.012205586680570844,
+            "reference_target_rms": 0.09899538500136722,
+            "object_height": 1.0,
+            "height_axis": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "height_source": "points",
+            "n_target": 156,
+            "n_non_target": 1892,
+            "checks": {
+              "completion": false,
+              "target_nrmse": false,
+              "non_target_rms": false
+            },
+            "thresholds": {
+              "completion_range": [
+                0.8,
+                1.2
+              ],
+              "max_target_nrmse": 0.5,
+              "max_non_target_rms_ratio": 0.002,
+              "min_target_rms_ratio": 1e-08
+            }
+          },
+          "soft_bend": {
+            "valid": true,
+            "success": false,
+            "invalid_reason": null,
+            "completion": 0.1000222291574294,
+            "target_nrmse": 0.9028768902083505,
+            "non_target_rms": 0.008388868093690138,
+            "non_target_rms_over_height": 0.008388868093690138,
+            "reference_target_rms": 0.08819456316667734,
+            "object_height": 1.0,
+            "height_axis": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "height_source": "points",
+            "n_target": 156,
+            "n_non_target": 1892,
+            "checks": {
+              "completion": false,
+              "target_nrmse": false,
+              "non_target_rms": false
+            },
+            "thresholds": {
+              "completion_range": [
+                0.8,
+                1.2
+              ],
+              "max_target_nrmse": 0.5,
+              "max_non_target_rms_ratio": 0.002,
+              "min_target_rms_ratio": 1e-08
+            }
+          }
+        },
+        "obeys_extra_click_at_sampled_point": false
+      }
+    }
+  },
+  {
+    "object_id": "22be1a9e8b774af2b2ef1845ace1a81c",
+    "category": "Chair",
+    "view": 2,
+    "original_clicks": [
+      [
+        223.0,
+        130.0
+      ],
+      [
+        260.0,
+        90.0
+      ]
+    ],
+    "extra": {
+      "pixel_xy": [
+        227.032938653229,
+        200.38564221602712
+      ],
+      "label": 0,
+      "point_index": 746,
+      "GT_assisted": true
+    },
+    "baseline_replay_max_abs": {
+      "raw": 0.0,
+      "repaired": 0.0
+    },
+    "original_sam": {
+      "SAM_quality": [
+        1.0084320306777954,
+        0.9898461103439331,
+        0.9753614664077759
+      ],
+      "candidate": 0,
+      "decode_lift_seconds": 0.04305708396714181
+    },
+    "corrected_sam": {
+      "SAM_quality": [
+        0.977870523929596,
+        1.0022259950637817,
+        0.9151841402053833
+      ],
+      "candidate": 1,
+      "decode_lift_seconds": 0.06796912499703467
+    },
+    "times": {
+      "sam_image_encode": 20.89961579197552,
+      "repair_seconds": 0.03788829199038446,
+      "total_case": 21.105828458908945
+    },
+    "metrics": {
+      "original_raw": {
+        "iou": 0.3609865470852018,
+        "precision": 0.7030567685589519,
+        "recall": 0.42592592592592593,
+        "edits": {
+          "hard_stretch": {
+            "valid": true,
+            "success": false,
+            "invalid_reason": null,
+            "completion": 0.39961509585704,
+            "target_nrmse": 0.774845083963859,
+            "non_target_rms": 0.006879258672114323,
+            "non_target_rms_over_height": 0.006889472017599397,
+            "reference_target_rms": 0.07259507281745828,
+            "object_height": 0.9985175430774689,
+            "height_axis": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "height_source": "points",
+            "n_target": 378,
+            "n_non_target": 1670,
+            "checks": {
+              "completion": false,
+              "target_nrmse": false,
+              "non_target_rms": false
+            },
+            "thresholds": {
+              "completion_range": [
+                0.8,
+                1.2
+              ],
+              "max_target_nrmse": 0.5,
+              "max_non_target_rms_ratio": 0.002,
+              "min_target_rms_ratio": 1e-08
+            }
+          },
+          "hard_bend": {
+            "valid": true,
+            "success": false,
+            "invalid_reason": null,
+            "completion": 0.3725261583231137,
+            "target_nrmse": 0.792132464728524,
+            "non_target_rms": 0.0025322273610522044,
+            "non_target_rms_over_height": 0.0025359868523168695,
+            "reference_target_rms": 0.053075215985424425,
+            "object_height": 0.9985175430774689,
+            "height_axis": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "height_source": "points",
+            "n_target": 378,
+            "n_non_target": 1670,
+            "checks": {
+              "completion": false,
+              "target_nrmse": false,
+              "non_target_rms": false
+            },
+            "thresholds": {
+              "completion_range": [
+                0.8,
+                1.2
+              ],
+              "max_target_nrmse": 0.5,
+              "max_non_target_rms_ratio": 0.002,
+              "min_target_rms_ratio": 1e-08
+            }
+          },
+          "soft_stretch": {
+            "valid": true,
+            "success": false,
+            "invalid_reason": null,
+            "completion": 0.39768600796817655,
+            "target_nrmse": 0.7734321258385259,
+            "non_target_rms": 0.006623749562538442,
+            "non_target_rms_over_height": 0.0066335835644146975,
+            "reference_target_rms": 0.07259507281745828,
+            "object_height": 0.9985175430774689,
+            "height_axis": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "height_source": "points",
+            "n_target": 378,
+            "n_non_target": 1670,
+            "checks": {
+              "completion": false,
+              "target_nrmse": false,
+              "non_target_rms": false
+            },
+            "thresholds": {
+              "completion_range": [
+                0.8,
+                1.2
+              ],
+              "max_target_nrmse": 0.5,
+              "max_non_target_rms_ratio": 0.002,
+              "min_target_rms_ratio": 1e-08
+            }
+          },
+          "soft_bend": {
+            "valid": true,
+            "success": false,
+            "invalid_reason": null,
+            "completion": 0.3700485901977362,
+            "target_nrmse": 0.7905510770310988,
+            "non_target_rms": 0.0024326128030628374,
+            "non_target_rms_over_height": 0.002436224400790629,
+            "reference_target_rms": 0.053075215985424425,
+            "object_height": 0.9985175430774689,
+            "height_axis": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "height_source": "points",
+            "n_target": 378,
+            "n_non_target": 1670,
+            "checks": {
+              "completion": false,
+              "target_nrmse": false,
+              "non_target_rms": false
+            },
+            "thresholds": {
+              "completion_range": [
+                0.8,
+                1.2
+              ],
+              "max_target_nrmse": 0.5,
+              "max_non_target_rms_ratio": 0.002,
+              "min_target_rms_ratio": 1e-08
+            }
+          }
+        },
+        "obeys_extra_click_at_sampled_point": false
+      },
+      "original_repaired": {
+        "iou": 0.5087483176312247,
+        "precision": 0.5087483176312247,
+        "recall": 1.0,
+        "edits": {
+          "hard_stretch": {
+            "valid": true,
+            "success": false,
+            "invalid_reason": null,
+            "completion": 1.0,
+            "target_nrmse": 0.0,
+            "non_target_rms": 0.015231899194212745,
+            "non_target_rms_over_height": 0.01525451335313294,
+            "reference_target_rms": 0.07259507281745828,
+            "object_height": 0.9985175430774689,
+            "height_axis": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "height_source": "points",
+            "n_target": 378,
+            "n_non_target": 1670,
+            "checks": {
+              "completion": true,
+              "target_nrmse": true,
+              "non_target_rms": false
+            },
+            "thresholds": {
+              "completion_range": [
+                0.8,
+                1.2
+              ],
+              "max_target_nrmse": 0.5,
+              "max_non_target_rms_ratio": 0.002,
+              "min_target_rms_ratio": 1e-08
+            }
+          },
+          "hard_bend": {
+            "valid": true,
+            "success": false,
+            "invalid_reason": null,
+            "completion": 1.0,
+            "target_nrmse": 0.0,
+            "non_target_rms": 0.005804729940822554,
+            "non_target_rms_over_height": 0.005813347978776774,
+            "reference_target_rms": 0.053075215985424425,
+            "object_height": 0.9985175430774689,
+            "height_axis": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "height_source": "points",
+            "n_target": 378,
+            "n_non_target": 1670,
+            "checks": {
+              "completion": true,
+              "target_nrmse": true,
+              "non_target_rms": false
+            },
+            "thresholds": {
+              "completion_range": [
+                0.8,
+                1.2
+              ],
+              "max_target_nrmse": 0.5,
+              "max_non_target_rms_ratio": 0.002,
+              "min_target_rms_ratio": 1e-08
+            }
+          },
+          "soft_stretch": {
+            "valid": true,
+            "success": false,
+            "invalid_reason": null,
+            "completion": 0.994343314620904,
+            "target_nrmse": 0.009194508932900846,
+            "non_target_rms": 0.012576640733759291,
+            "non_target_rms_over_height": 0.012595312742325596,
+            "reference_target_rms": 0.07259507281745828,
+            "object_height": 0.9985175430774689,
+            "height_axis": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "height_source": "points",
+            "n_target": 378,
+            "n_non_target": 1670,
+            "checks": {
+              "completion": true,
+              "target_nrmse": true,
+              "non_target_rms": false
+            },
+            "thresholds": {
+              "completion_range": [
+                0.8,
+                1.2
+              ],
+              "max_target_nrmse": 0.5,
+              "max_non_target_rms_ratio": 0.002,
+              "min_target_rms_ratio": 1e-08
+            }
+          },
+          "soft_bend": {
+            "valid": true,
+            "success": false,
+            "invalid_reason": null,
+            "completion": 0.9956570125971994,
+            "target_nrmse": 0.006597676936330092,
+            "non_target_rms": 0.004761063243197737,
+            "non_target_rms_over_height": 0.004768131793182081,
+            "reference_target_rms": 0.053075215985424425,
+            "object_height": 0.9985175430774689,
+            "height_axis": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "height_source": "points",
+            "n_target": 378,
+            "n_non_target": 1670,
+            "checks": {
+              "completion": true,
+              "target_nrmse": true,
+              "non_target_rms": false
+            },
+            "thresholds": {
+              "completion_range": [
+                0.8,
+                1.2
+              ],
+              "max_target_nrmse": 0.5,
+              "max_non_target_rms_ratio": 0.002,
+              "min_target_rms_ratio": 1e-08
+            }
+          }
+        },
+        "obeys_extra_click_at_sampled_point": false
+      },
+      "signed_sam": {
+        "iou": 0.359375,
+        "precision": 0.696969696969697,
+        "recall": 0.42592592592592593,
+        "edits": {
+          "hard_stretch": {
+            "valid": true,
+            "success": false,
+            "invalid_reason": null,
+            "completion": 0.39961509585704,
+            "target_nrmse": 0.774845083963859,
+            "non_target_rms": 0.006959196766411856,
+            "non_target_rms_over_height": 0.006969528792617251,
+            "reference_target_rms": 0.07259507281745828,
+            "object_height": 0.9985175430774689,
+            "height_axis": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "height_source": "points",
+            "n_target": 378,
+            "n_non_target": 1670,
+            "checks": {
+              "completion": false,
+              "target_nrmse": false,
+              "non_target_rms": false
+            },
+            "thresholds": {
+              "completion_range": [
+                0.8,
+                1.2
+              ],
+              "max_target_nrmse": 0.5,
+              "max_non_target_rms_ratio": 0.002,
+              "min_target_rms_ratio": 1e-08
+            }
+          },
+          "hard_bend": {
+            "valid": true,
+            "success": false,
+            "invalid_reason": null,
+            "completion": 0.3725261583231137,
+            "target_nrmse": 0.792132464728524,
+            "non_target_rms": 0.0025641411779634585,
+            "non_target_rms_over_height": 0.0025679480503273664,
+            "reference_target_rms": 0.053075215985424425,
+            "object_height": 0.9985175430774689,
+            "height_axis": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "height_source": "points",
+            "n_target": 378,
+            "n_non_target": 1670,
+            "checks": {
+              "completion": false,
+              "target_nrmse": false,
+              "non_target_rms": false
+            },
+            "thresholds": {
+              "completion_range": [
+                0.8,
+                1.2
+              ],
+              "max_target_nrmse": 0.5,
+              "max_non_target_rms_ratio": 0.002,
+              "min_target_rms_ratio": 1e-08
+            }
+          },
+          "soft_stretch": {
+            "valid": true,
+            "success": false,
+            "invalid_reason": null,
+            "completion": 0.4002118268242976,
+            "target_nrmse": 0.7723381768495674,
+            "non_target_rms": 0.0066795577381529025,
+            "non_target_rms_over_height": 0.0066894745960759516,
+            "reference_target_rms": 0.07259507281745828,
+            "object_height": 0.9985175430774689,
+            "height_axis": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "height_source": "points",
+            "n_target": 378,
+            "n_non_target": 1670,
+            "checks": {
+              "completion": false,
+              "target_nrmse": false,
+              "non_target_rms": false
+            },
+            "thresholds": {
+              "completion_range": [
+                0.8,
+                1.2
+              ],
+              "max_target_nrmse": 0.5,
+              "max_non_target_rms_ratio": 0.002,
+              "min_target_rms_ratio": 1e-08
+            }
+          },
+          "soft_bend": {
+            "valid": true,
+            "success": false,
+            "invalid_reason": null,
+            "completion": 0.3728998951858,
+            "target_nrmse": 0.7894958259570352,
+            "non_target_rms": 0.002461527151852561,
+            "non_target_rms_over_height": 0.0024651816774956615,
+            "reference_target_rms": 0.053075215985424425,
+            "object_height": 0.9985175430774689,
+            "height_axis": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "height_source": "points",
+            "n_target": 378,
+            "n_non_target": 1670,
+            "checks": {
+              "completion": false,
+              "target_nrmse": false,
+              "non_target_rms": false
+            },
+            "thresholds": {
+              "completion_range": [
+                0.8,
+                1.2
+              ],
+              "max_target_nrmse": 0.5,
+              "max_non_target_rms_ratio": 0.002,
+              "min_target_rms_ratio": 1e-08
+            }
+          }
+        },
+        "obeys_extra_click_at_sampled_point": false
+      },
+      "signed_sam_repaired": {
+        "iou": 0.5170998632010944,
+        "precision": 0.5170998632010944,
+        "recall": 1.0,
+        "edits": {
+          "hard_stretch": {
+            "valid": true,
+            "success": false,
+            "invalid_reason": null,
+            "completion": 1.0,
+            "target_nrmse": 0.0,
+            "non_target_rms": 0.015028828249549774,
+            "non_target_rms_over_height": 0.015051140917595055,
+            "reference_target_rms": 0.07259507281745828,
+            "object_height": 0.9985175430774689,
+            "height_axis": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "height_source": "points",
+            "n_target": 378,
+            "n_non_target": 1670,
+            "checks": {
+              "completion": true,
+              "target_nrmse": true,
+              "non_target_rms": false
+            },
+            "thresholds": {
+              "completion_range": [
+                0.8,
+                1.2
+              ],
+              "max_target_nrmse": 0.5,
+              "max_non_target_rms_ratio": 0.002,
+              "min_target_rms_ratio": 1e-08
+            }
+          },
+          "hard_bend": {
+            "valid": true,
+            "success": false,
+            "invalid_reason": null,
+            "completion": 1.0,
+            "target_nrmse": 0.0,
+            "non_target_rms": 0.005723840949671941,
+            "non_target_rms_over_height": 0.00573233889514935,
+            "reference_target_rms": 0.053075215985424425,
+            "object_height": 0.9985175430774689,
+            "height_axis": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "height_source": "points",
+            "n_target": 378,
+            "n_non_target": 1670,
+            "checks": {
+              "completion": true,
+              "target_nrmse": true,
+              "non_target_rms": false
+            },
+            "thresholds": {
+              "completion_range": [
+                0.8,
+                1.2
+              ],
+              "max_target_nrmse": 0.5,
+              "max_non_target_rms_ratio": 0.002,
+              "min_target_rms_ratio": 1e-08
+            }
+          },
+          "soft_stretch": {
+            "valid": true,
+            "success": false,
+            "invalid_reason": null,
+            "completion": 0.9943307736069152,
+            "target_nrmse": 0.008953527161937388,
+            "non_target_rms": 0.012466153377832606,
+            "non_target_rms_over_height": 0.012484661350477077,
+            "reference_target_rms": 0.07259507281745828,
+            "object_height": 0.9985175430774689,
+            "height_axis": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "height_source": "points",
+            "n_target": 378,
+            "n_non_target": 1670,
+            "checks": {
+              "completion": true,
+              "target_nrmse": true,
+              "non_target_rms": false
+            },
+            "thresholds": {
+              "completion_range": [
+                0.8,
+                1.2
+              ],
+              "max_target_nrmse": 0.5,
+              "max_non_target_rms_ratio": 0.002,
+              "min_target_rms_ratio": 1e-08
+            }
+          },
+          "soft_bend": {
+            "valid": true,
+            "success": false,
+            "invalid_reason": null,
+            "completion": 0.9956267147153907,
+            "target_nrmse": 0.006417925279722221,
+            "non_target_rms": 0.004718645883888111,
+            "non_target_rms_over_height": 0.004725651458606391,
+            "reference_target_rms": 0.053075215985424425,
+            "object_height": 0.9985175430774689,
+            "height_axis": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "height_source": "points",
+            "n_target": 378,
+            "n_non_target": 1670,
+            "checks": {
+              "completion": true,
+              "target_nrmse": true,
+              "non_target_rms": false
+            },
+            "thresholds": {
+              "completion_range": [
+                0.8,
+                1.2
+              ],
+              "max_target_nrmse": 0.5,
+              "max_non_target_rms_ratio": 0.002,
+              "min_target_rms_ratio": 1e-08
+            }
+          }
+        },
+        "obeys_extra_click_at_sampled_point": false
+      }
+    }
+  },
+  {
+    "object_id": "055cacaf382b497699fb000688cbb250",
+    "category": "Lamp",
+    "view": 0,
+    "original_clicks": [
+      [
+        223.0,
+        68.0
+      ],
+      [
+        223.0,
+        97.0
+      ]
+    ],
+    "extra": {
+      "pixel_xy": [
+        227.77562542612313,
+        128.42158520912008
+      ],
+      "label": 0,
+      "point_index": 745,
+      "GT_assisted": true
+    },
+    "baseline_replay_max_abs": {
+      "raw": 0.0,
+      "repaired": 0.0
+    },
+    "original_sam": {
+      "SAM_quality": [
+        0.8551520705223083,
+        0.8843677043914795,
+        0.843858003616333
+      ],
+      "candidate": 1,
+      "decode_lift_seconds": 0.04787424998357892
+    },
+    "corrected_sam": {
+      "SAM_quality": [
+        0.9238453507423401,
+        0.9341791868209839,
+        0.8410488367080688
+      ],
+      "candidate": 1,
+      "decode_lift_seconds": 0.07084783399477601
+    },
+    "times": {
+      "sam_image_encode": 17.796246791956946,
+      "repair_seconds": 0.03790933301206678,
+      "total_case": 18.012207042076625
+    },
+    "metrics": {
+      "original_raw": {
+        "iou": 0.3004484304932735,
+        "precision": 0.7282608695652174,
+        "recall": 0.3383838383838384,
+        "edits": {
+          "hard_stretch": {
+            "valid": true,
+            "success": false,
+            "invalid_reason": null,
+            "completion": 0.32053922390246276,
+            "target_nrmse": 0.8242941077658734,
+            "non_target_rms": 0.006095736349593951,
+            "non_target_rms_over_height": 0.006100275591413524,
+            "reference_target_rms": 0.051786623573071566,
+            "object_height": 0.999255895614624,
+            "height_axis": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "height_source": "points",
+            "n_target": 198,
+            "n_non_target": 1850,
+            "checks": {
+              "completion": false,
+              "target_nrmse": false,
+              "non_target_rms": false
+            },
+            "thresholds": {
+              "completion_range": [
+                0.8,
+                1.2
+              ],
+              "max_target_nrmse": 0.5,
+              "max_non_target_rms_ratio": 0.002,
+              "min_target_rms_ratio": 1e-08
+            }
+          },
+          "hard_bend": {
+            "valid": true,
+            "success": false,
+            "invalid_reason": null,
+            "completion": 0.3409482796992838,
+            "target_nrmse": 0.8118200048660515,
+            "non_target_rms": 0.003808796861376371,
+            "non_target_rms_over_height": 0.00381163311429216,
+            "reference_target_rms": 0.03384208073648935,
+            "object_height": 0.999255895614624,
+            "height_axis": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "height_source": "points",
+            "n_target": 198,
+            "n_non_target": 1850,
+            "checks": {
+              "completion": false,
+              "target_nrmse": false,
+              "non_target_rms": false
+            },
+            "thresholds": {
+              "completion_range": [
+                0.8,
+                1.2
+              ],
+              "max_target_nrmse": 0.5,
+              "max_non_target_rms_ratio": 0.002,
+              "min_target_rms_ratio": 1e-08
+            }
+          },
+          "soft_stretch": {
+            "valid": true,
+            "success": false,
+            "invalid_reason": null,
+            "completion": 0.33652834242777646,
+            "target_nrmse": 0.8061943776244077,
+            "non_target_rms": 0.005754759894256309,
+            "non_target_rms_over_height": 0.005759045225063857,
+            "reference_target_rms": 0.051786623573071566,
+            "object_height": 0.999255895614624,
+            "height_axis": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "height_source": "points",
+            "n_target": 198,
+            "n_non_target": 1850,
+            "checks": {
+              "completion": false,
+              "target_nrmse": false,
+              "non_target_rms": false
+            },
+            "thresholds": {
+              "completion_range": [
+                0.8,
+                1.2
+              ],
+              "max_target_nrmse": 0.5,
+              "max_non_target_rms_ratio": 0.002,
+              "min_target_rms_ratio": 1e-08
+            }
+          },
+          "soft_bend": {
+            "valid": true,
+            "success": false,
+            "invalid_reason": null,
+            "completion": 0.3611468093657464,
+            "target_nrmse": 0.7897741380829705,
+            "non_target_rms": 0.0035235737282406855,
+            "non_target_rms_over_height": 0.0035261975873291194,
+            "reference_target_rms": 0.03384208073648935,
+            "object_height": 0.999255895614624,
+            "height_axis": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "height_source": "points",
+            "n_target": 198,
+            "n_non_target": 1850,
+            "checks": {
+              "completion": false,
+              "target_nrmse": false,
+              "non_target_rms": false
+            },
+            "thresholds": {
+              "completion_range": [
+                0.8,
+                1.2
+              ],
+              "max_target_nrmse": 0.5,
+              "max_non_target_rms_ratio": 0.002,
+              "min_target_rms_ratio": 1e-08
+            }
+          }
+        },
+        "obeys_extra_click_at_sampled_point": false
+      },
+      "original_repaired": {
+        "iou": 0.7153284671532847,
+        "precision": 0.7205882352941176,
+        "recall": 0.98989898989899,
+        "edits": {
+          "hard_stretch": {
+            "valid": true,
+            "success": false,
+            "invalid_reason": null,
+            "completion": 0.9937955149771395,
+            "target_nrmse": 0.07876855351509628,
+            "non_target_rms": 0.009371530677186959,
+            "non_target_rms_over_height": 0.009378509267060868,
+            "reference_target_rms": 0.051786623573071566,
+            "object_height": 0.999255895614624,
+            "height_axis": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "height_source": "points",
+            "n_target": 198,
+            "n_non_target": 1850,
+            "checks": {
+              "completion": true,
+              "target_nrmse": true,
+              "non_target_rms": false
+            },
+            "thresholds": {
+              "completion_range": [
+                0.8,
+                1.2
+              ],
+              "max_target_nrmse": 0.5,
+              "max_non_target_rms_ratio": 0.002,
+              "min_target_rms_ratio": 1e-08
+            }
+          },
+          "hard_bend": {
+            "valid": true,
+            "success": false,
+            "invalid_reason": null,
+            "completion": 0.9981730560015519,
+            "target_nrmse": 0.042742765451572046,
+            "non_target_rms": 0.005426924385740174,
+            "non_target_rms_over_height": 0.005430965591053303,
+            "reference_target_rms": 0.03384208073648935,
+            "object_height": 0.999255895614624,
+            "height_axis": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "height_source": "points",
+            "n_target": 198,
+            "n_non_target": 1850,
+            "checks": {
+              "completion": true,
+              "target_nrmse": true,
+              "non_target_rms": false
+            },
+            "thresholds": {
+              "completion_range": [
+                0.8,
+                1.2
+              ],
+              "max_target_nrmse": 0.5,
+              "max_non_target_rms_ratio": 0.002,
+              "min_target_rms_ratio": 1e-08
+            }
+          },
+          "soft_stretch": {
+            "valid": true,
+            "success": false,
+            "invalid_reason": null,
+            "completion": 0.9426361545619967,
+            "target_nrmse": 0.1149190779059473,
+            "non_target_rms": 0.007901453787514867,
+            "non_target_rms_over_height": 0.007907337672153365,
+            "reference_target_rms": 0.051786623573071566,
+            "object_height": 0.999255895614624,
+            "height_axis": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "height_source": "points",
+            "n_target": 198,
+            "n_non_target": 1850,
+            "checks": {
+              "completion": true,
+              "target_nrmse": true,
+              "non_target_rms": false
+            },
+            "thresholds": {
+              "completion_range": [
+                0.8,
+                1.2
+              ],
+              "max_target_nrmse": 0.5,
+              "max_non_target_rms_ratio": 0.002,
+              "min_target_rms_ratio": 1e-08
+            }
+          },
+          "soft_bend": {
+            "valid": true,
+            "success": false,
+            "invalid_reason": null,
+            "completion": 0.960359480900551,
+            "target_nrmse": 0.08425906921406742,
+            "non_target_rms": 0.004562538489842776,
+            "non_target_rms_over_height": 0.004565936022860733,
+            "reference_target_rms": 0.03384208073648935,
+            "object_height": 0.999255895614624,
+            "height_axis": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "height_source": "points",
+            "n_target": 198,
+            "n_non_target": 1850,
+            "checks": {
+              "completion": true,
+              "target_nrmse": true,
+              "non_target_rms": false
+            },
+            "thresholds": {
+              "completion_range": [
+                0.8,
+                1.2
+              ],
+              "max_target_nrmse": 0.5,
+              "max_non_target_rms_ratio": 0.002,
+              "min_target_rms_ratio": 1e-08
+            }
+          }
+        },
+        "obeys_extra_click_at_sampled_point": false
+      },
+      "signed_sam": {
+        "iou": 0.29515418502202645,
+        "precision": 0.6979166666666666,
+        "recall": 0.3383838383838384,
+        "edits": {
+          "hard_stretch": {
+            "valid": true,
+            "success": false,
+            "invalid_reason": null,
+            "completion": 0.32053922390246276,
+            "target_nrmse": 0.8242941077658734,
+            "non_target_rms": 0.007051770621414369,
+            "non_target_rms_over_height": 0.0070570217822702504,
+            "reference_target_rms": 0.051786623573071566,
+            "object_height": 0.999255895614624,
+            "height_axis": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "height_source": "points",
+            "n_target": 198,
+            "n_non_target": 1850,
+            "checks": {
+              "completion": false,
+              "target_nrmse": false,
+              "non_target_rms": false
+            },
+            "thresholds": {
+              "completion_range": [
+                0.8,
+                1.2
+              ],
+              "max_target_nrmse": 0.5,
+              "max_non_target_rms_ratio": 0.002,
+              "min_target_rms_ratio": 1e-08
+            }
+          },
+          "hard_bend": {
+            "valid": true,
+            "success": false,
+            "invalid_reason": null,
+            "completion": 0.3409482796992838,
+            "target_nrmse": 0.8118200048660515,
+            "non_target_rms": 0.004489783490364463,
+            "non_target_rms_over_height": 0.00449312684575444,
+            "reference_target_rms": 0.03384208073648935,
+            "object_height": 0.999255895614624,
+            "height_axis": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "height_source": "points",
+            "n_target": 198,
+            "n_non_target": 1850,
+            "checks": {
+              "completion": false,
+              "target_nrmse": false,
+              "non_target_rms": false
+            },
+            "thresholds": {
+              "completion_range": [
+                0.8,
+                1.2
+              ],
+              "max_target_nrmse": 0.5,
+              "max_non_target_rms_ratio": 0.002,
+              "min_target_rms_ratio": 1e-08
+            }
+          },
+          "soft_stretch": {
+            "valid": true,
+            "success": false,
+            "invalid_reason": null,
+            "completion": 0.33354342425090355,
+            "target_nrmse": 0.8080642784667833,
+            "non_target_rms": 0.006247101541103984,
+            "non_target_rms_over_height": 0.006251753498298358,
+            "reference_target_rms": 0.051786623573071566,
+            "object_height": 0.999255895614624,
+            "height_axis": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "height_source": "points",
+            "n_target": 198,
+            "n_non_target": 1850,
+            "checks": {
+              "completion": false,
+              "target_nrmse": false,
+              "non_target_rms": false
+            },
+            "thresholds": {
+              "completion_range": [
+                0.8,
+                1.2
+              ],
+              "max_target_nrmse": 0.5,
+              "max_non_target_rms_ratio": 0.002,
+              "min_target_rms_ratio": 1e-08
+            }
+          },
+          "soft_bend": {
+            "valid": true,
+            "success": false,
+            "invalid_reason": null,
+            "completion": 0.3556908473362703,
+            "target_nrmse": 0.7930689949652548,
+            "non_target_rms": 0.003820980207001101,
+            "non_target_rms_over_height": 0.0038238255323486342,
+            "reference_target_rms": 0.03384208073648935,
+            "object_height": 0.999255895614624,
+            "height_axis": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "height_source": "points",
+            "n_target": 198,
+            "n_non_target": 1850,
+            "checks": {
+              "completion": false,
+              "target_nrmse": false,
+              "non_target_rms": false
+            },
+            "thresholds": {
+              "completion_range": [
+                0.8,
+                1.2
+              ],
+              "max_target_nrmse": 0.5,
+              "max_non_target_rms_ratio": 0.002,
+              "min_target_rms_ratio": 1e-08
+            }
+          }
+        },
+        "obeys_extra_click_at_sampled_point": false
+      },
+      "signed_sam_repaired": {
+        "iou": 0.7101449275362319,
+        "precision": 0.7153284671532847,
+        "recall": 0.98989898989899,
+        "edits": {
+          "hard_stretch": {
+            "valid": true,
+            "success": false,
+            "invalid_reason": null,
+            "completion": 0.9937955149771395,
+            "target_nrmse": 0.07876855351509628,
+            "non_target_rms": 0.009408780350197921,
+            "non_target_rms_over_height": 0.009415786678357052,
+            "reference_target_rms": 0.051786623573071566,
+            "object_height": 0.999255895614624,
+            "height_axis": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "height_source": "points",
+            "n_target": 198,
+            "n_non_target": 1850,
+            "checks": {
+              "completion": true,
+              "target_nrmse": true,
+              "non_target_rms": false
+            },
+            "thresholds": {
+              "completion_range": [
+                0.8,
+                1.2
+              ],
+              "max_target_nrmse": 0.5,
+              "max_non_target_rms_ratio": 0.002,
+              "min_target_rms_ratio": 1e-08
+            }
+          },
+          "hard_bend": {
+            "valid": true,
+            "success": false,
+            "invalid_reason": null,
+            "completion": 0.9981730560015519,
+            "target_nrmse": 0.042742765451572046,
+            "non_target_rms": 0.005405097791382404,
+            "non_target_rms_over_height": 0.005409122743336758,
+            "reference_target_rms": 0.03384208073648935,
+            "object_height": 0.999255895614624,
+            "height_axis": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "height_source": "points",
+            "n_target": 198,
+            "n_non_target": 1850,
+            "checks": {
+              "completion": true,
+              "target_nrmse": true,
+              "non_target_rms": false
+            },
+            "thresholds": {
+              "completion_range": [
+                0.8,
+                1.2
+              ],
+              "max_target_nrmse": 0.5,
+              "max_non_target_rms_ratio": 0.002,
+              "min_target_rms_ratio": 1e-08
+            }
+          },
+          "soft_stretch": {
+            "valid": true,
+            "success": false,
+            "invalid_reason": null,
+            "completion": 0.9399682741232163,
+            "target_nrmse": 0.11655319536920333,
+            "non_target_rms": 0.007754198449816549,
+            "non_target_rms_over_height": 0.007759972679517776,
+            "reference_target_rms": 0.051786623573071566,
+            "object_height": 0.999255895614624,
+            "height_axis": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "height_source": "points",
+            "n_target": 198,
+            "n_non_target": 1850,
+            "checks": {
+              "completion": true,
+              "target_nrmse": true,
+              "non_target_rms": false
+            },
+            "thresholds": {
+              "completion_range": [
+                0.8,
+                1.2
+              ],
+              "max_target_nrmse": 0.5,
+              "max_non_target_rms_ratio": 0.002,
+              "min_target_rms_ratio": 1e-08
+            }
+          },
+          "soft_bend": {
+            "valid": true,
+            "success": false,
+            "invalid_reason": null,
+            "completion": 0.9577398547449547,
+            "target_nrmse": 0.08838263616104507,
+            "non_target_rms": 0.004472723718473143,
+            "non_target_rms_over_height": 0.0044760543701591595,
+            "reference_target_rms": 0.03384208073648935,
+            "object_height": 0.999255895614624,
+            "height_axis": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "height_source": "points",
+            "n_target": 198,
+            "n_non_target": 1850,
+            "checks": {
+              "completion": true,
+              "target_nrmse": true,
+              "non_target_rms": false
+            },
+            "thresholds": {
+              "completion_range": [
+                0.8,
+                1.2
+              ],
+              "max_target_nrmse": 0.5,
+              "max_non_target_rms_ratio": 0.002,
+              "min_target_rms_ratio": 1e-08
+            }
+          }
+        },
+        "obeys_extra_click_at_sampled_point": false
+      }
+    }
+  },
+  {
+    "object_id": "13c0f1b28b5341338b8a95f09639f65c",
+    "category": "Mug",
+    "view": 3,
+    "original_clicks": [
+      [
+        223.0,
+        252.0
+      ],
+      [
+        103.0,
+        264.0
+      ]
+    ],
+    "extra": null,
+    "baseline_replay_max_abs": {
+      "raw": 0.0,
+      "repaired": 0.0
+    },
+    "original_sam": {
+      "SAM_quality": [
+        0.7405771613121033,
+        0.9911329746246338,
+        1.0019810199737549
+      ],
+      "candidate": 2,
+      "decode_lift_seconds": 0.05244854197371751
+    },
+    "corrected_sam": {
+      "skipped": "No eligible visible error"
+    },
+    "times": {
+      "sam_image_encode": 20.286917291930877,
+      "total_case": 20.40372133301571
+    },
+    "metrics": {
+      "original_raw": {
+        "iou": 0.23001038421599168,
+        "precision": 1.0,
+        "recall": 0.23001038421599168,
+        "edits": {
+          "hard_stretch": {
+            "valid": true,
+            "success": false,
+            "invalid_reason": null,
+            "completion": 0.22461658226130468,
+            "target_nrmse": 0.8805585827977008,
+            "non_target_rms": 0.0,
+            "non_target_rms_over_height": 0.0,
+            "reference_target_rms": 0.03627698835480759,
+            "object_height": 0.5699068605899811,
+            "height_axis": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "height_source": "points",
+            "n_target": 1926,
+            "n_non_target": 122,
+            "checks": {
+              "completion": false,
+              "target_nrmse": false,
+              "non_target_rms": true
+            },
+            "thresholds": {
+              "completion_range": [
+                0.8,
+                1.2
+              ],
+              "max_target_nrmse": 0.5,
+              "max_non_target_rms_ratio": 0.002,
+              "min_target_rms_ratio": 1e-08
+            }
+          },
+          "hard_bend": {
+            "valid": true,
+            "success": false,
+            "invalid_reason": null,
+            "completion": 0.3023993040149785,
+            "target_nrmse": 0.8352249373582075,
+            "non_target_rms": 0.0,
+            "non_target_rms_over_height": 0.0,
+            "reference_target_rms": 0.037273220186613436,
+            "object_height": 0.5699068605899811,
+            "height_axis": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "height_source": "points",
+            "n_target": 1926,
+            "n_non_target": 122,
+            "checks": {
+              "completion": false,
+              "target_nrmse": false,
+              "non_target_rms": true
+            },
+            "thresholds": {
+              "completion_range": [
+                0.8,
+                1.2
+              ],
+              "max_target_nrmse": 0.5,
+              "max_non_target_rms_ratio": 0.002,
+              "min_target_rms_ratio": 1e-08
+            }
+          },
+          "soft_stretch": {
+            "valid": true,
+            "success": false,
+            "invalid_reason": null,
+            "completion": 0.22588575683001663,
+            "target_nrmse": 0.8761120404351797,
+            "non_target_rms": 0.0,
+            "non_target_rms_over_height": 0.0,
+            "reference_target_rms": 0.03627698835480759,
+            "object_height": 0.5699068605899811,
+            "height_axis": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "height_source": "points",
+            "n_target": 1926,
+            "n_non_target": 122,
+            "checks": {
+              "completion": false,
+              "target_nrmse": false,
+              "non_target_rms": true
+            },
+            "thresholds": {
+              "completion_range": [
+                0.8,
+                1.2
+              ],
+              "max_target_nrmse": 0.5,
+              "max_non_target_rms_ratio": 0.002,
+              "min_target_rms_ratio": 1e-08
+            }
+          },
+          "soft_bend": {
+            "valid": true,
+            "success": false,
+            "invalid_reason": null,
+            "completion": 0.3057059133286885,
+            "target_nrmse": 0.8275319552246817,
+            "non_target_rms": 0.0,
+            "non_target_rms_over_height": 0.0,
+            "reference_target_rms": 0.037273220186613436,
+            "object_height": 0.5699068605899811,
+            "height_axis": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "height_source": "points",
+            "n_target": 1926,
+            "n_non_target": 122,
+            "checks": {
+              "completion": false,
+              "target_nrmse": false,
+              "non_target_rms": true
+            },
+            "thresholds": {
+              "completion_range": [
+                0.8,
+                1.2
+              ],
+              "max_target_nrmse": 0.5,
+              "max_non_target_rms_ratio": 0.002,
+              "min_target_rms_ratio": 1e-08
+            }
+          }
+        }
+      },
+      "original_repaired": {
+        "iou": 0.9348837209302325,
+        "precision": 0.995049504950495,
+        "recall": 0.9392523364485982,
+        "edits": {
+          "hard_stretch": {
+            "valid": true,
+            "success": false,
+            "invalid_reason": null,
+            "completion": 0.921524429210064,
+            "target_nrmse": 0.28013491533533613,
+            "non_target_rms": 0.01084763713733889,
+            "non_target_rms_over_height": 0.019034052557481338,
+            "reference_target_rms": 0.03627698835480759,
+            "object_height": 0.5699068605899811,
+            "height_axis": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "height_source": "points",
+            "n_target": 1926,
+            "n_non_target": 122,
+            "checks": {
+              "completion": true,
+              "target_nrmse": true,
+              "non_target_rms": false
+            },
+            "thresholds": {
+              "completion_range": [
+                0.8,
+                1.2
+              ],
+              "max_target_nrmse": 0.5,
+              "max_non_target_rms_ratio": 0.002,
+              "min_target_rms_ratio": 1e-08
+            }
+          },
+          "hard_bend": {
+            "valid": true,
+            "success": false,
+            "invalid_reason": null,
+            "completion": 0.9497478056200999,
+            "target_nrmse": 0.2241700122226434,
+            "non_target_rms": 0.011130495801721738,
+            "non_target_rms_over_height": 0.019530376928958506,
+            "reference_target_rms": 0.037273220186613436,
+            "object_height": 0.5699068605899811,
+            "height_axis": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "height_source": "points",
+            "n_target": 1926,
+            "n_non_target": 122,
+            "checks": {
+              "completion": true,
+              "target_nrmse": true,
+              "non_target_rms": false
+            },
+            "thresholds": {
+              "completion_range": [
+                0.8,
+                1.2
+              ],
+              "max_target_nrmse": 0.5,
+              "max_non_target_rms_ratio": 0.002,
+              "min_target_rms_ratio": 1e-08
+            }
+          },
+          "soft_stretch": {
+            "valid": true,
+            "success": false,
+            "invalid_reason": null,
+            "completion": 0.8712286788875577,
+            "target_nrmse": 0.239066787837058,
+            "non_target_rms": 0.007437568218885408,
+            "non_target_rms_over_height": 0.01305049777991067,
+            "reference_target_rms": 0.03627698835480759,
+            "object_height": 0.5699068605899811,
+            "height_axis": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "height_source": "points",
+            "n_target": 1926,
+            "n_non_target": 122,
+            "checks": {
+              "completion": true,
+              "target_nrmse": true,
+              "non_target_rms": false
+            },
+            "thresholds": {
+              "completion_range": [
+                0.8,
+                1.2
+              ],
+              "max_target_nrmse": 0.5,
+              "max_non_target_rms_ratio": 0.002,
+              "min_target_rms_ratio": 1e-08
+            }
+          },
+          "soft_bend": {
+            "valid": true,
+            "success": false,
+            "invalid_reason": null,
+            "completion": 0.9021124271682962,
+            "target_nrmse": 0.19973675150826486,
+            "non_target_rms": 0.007678493786861444,
+            "non_target_rms_over_height": 0.013473243292618876,
+            "reference_target_rms": 0.037273220186613436,
+            "object_height": 0.5699068605899811,
+            "height_axis": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "height_source": "points",
+            "n_target": 1926,
+            "n_non_target": 122,
+            "checks": {
+              "completion": true,
+              "target_nrmse": true,
+              "non_target_rms": false
+            },
+            "thresholds": {
+              "completion_range": [
+                0.8,
+                1.2
+              ],
+              "max_target_nrmse": 0.5,
+              "max_non_target_rms_ratio": 0.002,
+              "min_target_rms_ratio": 1e-08
+            }
+          }
+        }
+      },
+      "signed_sam": {
+        "iou": 0.23001038421599168,
+        "precision": 1.0,
+        "recall": 0.23001038421599168,
+        "edits": {
+          "hard_stretch": {
+            "valid": true,
+            "success": false,
+            "invalid_reason": null,
+            "completion": 0.22461658226130468,
+            "target_nrmse": 0.8805585827977008,
+            "non_target_rms": 0.0,
+            "non_target_rms_over_height": 0.0,
+            "reference_target_rms": 0.03627698835480759,
+            "object_height": 0.5699068605899811,
+            "height_axis": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "height_source": "points",
+            "n_target": 1926,
+            "n_non_target": 122,
+            "checks": {
+              "completion": false,
+              "target_nrmse": false,
+              "non_target_rms": true
+            },
+            "thresholds": {
+              "completion_range": [
+                0.8,
+                1.2
+              ],
+              "max_target_nrmse": 0.5,
+              "max_non_target_rms_ratio": 0.002,
+              "min_target_rms_ratio": 1e-08
+            }
+          },
+          "hard_bend": {
+            "valid": true,
+            "success": false,
+            "invalid_reason": null,
+            "completion": 0.3023993040149785,
+            "target_nrmse": 0.8352249373582075,
+            "non_target_rms": 0.0,
+            "non_target_rms_over_height": 0.0,
+            "reference_target_rms": 0.037273220186613436,
+            "object_height": 0.5699068605899811,
+            "height_axis": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "height_source": "points",
+            "n_target": 1926,
+            "n_non_target": 122,
+            "checks": {
+              "completion": false,
+              "target_nrmse": false,
+              "non_target_rms": true
+            },
+            "thresholds": {
+              "completion_range": [
+                0.8,
+                1.2
+              ],
+              "max_target_nrmse": 0.5,
+              "max_non_target_rms_ratio": 0.002,
+              "min_target_rms_ratio": 1e-08
+            }
+          },
+          "soft_stretch": {
+            "valid": true,
+            "success": false,
+            "invalid_reason": null,
+            "completion": 0.22588575683001663,
+            "target_nrmse": 0.8761120404351797,
+            "non_target_rms": 0.0,
+            "non_target_rms_over_height": 0.0,
+            "reference_target_rms": 0.03627698835480759,
+            "object_height": 0.5699068605899811,
+            "height_axis": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "height_source": "points",
+            "n_target": 1926,
+            "n_non_target": 122,
+            "checks": {
+              "completion": false,
+              "target_nrmse": false,
+              "non_target_rms": true
+            },
+            "thresholds": {
+              "completion_range": [
+                0.8,
+                1.2
+              ],
+              "max_target_nrmse": 0.5,
+              "max_non_target_rms_ratio": 0.002,
+              "min_target_rms_ratio": 1e-08
+            }
+          },
+          "soft_bend": {
+            "valid": true,
+            "success": false,
+            "invalid_reason": null,
+            "completion": 0.3057059133286885,
+            "target_nrmse": 0.8275319552246817,
+            "non_target_rms": 0.0,
+            "non_target_rms_over_height": 0.0,
+            "reference_target_rms": 0.037273220186613436,
+            "object_height": 0.5699068605899811,
+            "height_axis": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "height_source": "points",
+            "n_target": 1926,
+            "n_non_target": 122,
+            "checks": {
+              "completion": false,
+              "target_nrmse": false,
+              "non_target_rms": true
+            },
+            "thresholds": {
+              "completion_range": [
+                0.8,
+                1.2
+              ],
+              "max_target_nrmse": 0.5,
+              "max_non_target_rms_ratio": 0.002,
+              "min_target_rms_ratio": 1e-08
+            }
+          }
+        }
+      },
+      "signed_sam_repaired": {
+        "iou": 0.9348837209302325,
+        "precision": 0.995049504950495,
+        "recall": 0.9392523364485982,
+        "edits": {
+          "hard_stretch": {
+            "valid": true,
+            "success": false,
+            "invalid_reason": null,
+            "completion": 0.921524429210064,
+            "target_nrmse": 0.28013491533533613,
+            "non_target_rms": 0.01084763713733889,
+            "non_target_rms_over_height": 0.019034052557481338,
+            "reference_target_rms": 0.03627698835480759,
+            "object_height": 0.5699068605899811,
+            "height_axis": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "height_source": "points",
+            "n_target": 1926,
+            "n_non_target": 122,
+            "checks": {
+              "completion": true,
+              "target_nrmse": true,
+              "non_target_rms": false
+            },
+            "thresholds": {
+              "completion_range": [
+                0.8,
+                1.2
+              ],
+              "max_target_nrmse": 0.5,
+              "max_non_target_rms_ratio": 0.002,
+              "min_target_rms_ratio": 1e-08
+            }
+          },
+          "hard_bend": {
+            "valid": true,
+            "success": false,
+            "invalid_reason": null,
+            "completion": 0.9497478056200999,
+            "target_nrmse": 0.2241700122226434,
+            "non_target_rms": 0.011130495801721738,
+            "non_target_rms_over_height": 0.019530376928958506,
+            "reference_target_rms": 0.037273220186613436,
+            "object_height": 0.5699068605899811,
+            "height_axis": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "height_source": "points",
+            "n_target": 1926,
+            "n_non_target": 122,
+            "checks": {
+              "completion": true,
+              "target_nrmse": true,
+              "non_target_rms": false
+            },
+            "thresholds": {
+              "completion_range": [
+                0.8,
+                1.2
+              ],
+              "max_target_nrmse": 0.5,
+              "max_non_target_rms_ratio": 0.002,
+              "min_target_rms_ratio": 1e-08
+            }
+          },
+          "soft_stretch": {
+            "valid": true,
+            "success": false,
+            "invalid_reason": null,
+            "completion": 0.8712286788875577,
+            "target_nrmse": 0.239066787837058,
+            "non_target_rms": 0.007437568218885408,
+            "non_target_rms_over_height": 0.01305049777991067,
+            "reference_target_rms": 0.03627698835480759,
+            "object_height": 0.5699068605899811,
+            "height_axis": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "height_source": "points",
+            "n_target": 1926,
+            "n_non_target": 122,
+            "checks": {
+              "completion": true,
+              "target_nrmse": true,
+              "non_target_rms": false
+            },
+            "thresholds": {
+              "completion_range": [
+                0.8,
+                1.2
+              ],
+              "max_target_nrmse": 0.5,
+              "max_non_target_rms_ratio": 0.002,
+              "min_target_rms_ratio": 1e-08
+            }
+          },
+          "soft_bend": {
+            "valid": true,
+            "success": false,
+            "invalid_reason": null,
+            "completion": 0.9021124271682962,
+            "target_nrmse": 0.19973675150826486,
+            "non_target_rms": 0.007678493786861444,
+            "non_target_rms_over_height": 0.013473243292618876,
+            "reference_target_rms": 0.037273220186613436,
+            "object_height": 0.5699068605899811,
+            "height_axis": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "height_source": "points",
+            "n_target": 1926,
+            "n_non_target": 122,
+            "checks": {
+              "completion": true,
+              "target_nrmse": true,
+              "non_target_rms": false
+            },
+            "thresholds": {
+              "completion_range": [
+                0.8,
+                1.2
+              ],
+              "max_target_nrmse": 0.5,
+              "max_non_target_rms_ratio": 0.002,
+              "min_target_rms_ratio": 1e-08
+            }
+          }
+        }
+      }
+    }
+  },
+  {
+    "object_id": "15da01af95784043880f2ab9107ef76a",
+    "category": "Sofa",
+    "view": 2,
+    "original_clicks": [
+      [
+        103.0,
+        207.0
+      ],
+      [
+        167.0,
+        228.0
+      ]
+    ],
+    "extra": {
+      "pixel_xy": [
+        254.9071900613064,
+        243.26772780133822
+      ],
+      "label": 0,
+      "point_index": 722,
+      "GT_assisted": true
+    },
+    "baseline_replay_max_abs": {
+      "raw": 0.0,
+      "repaired": 0.0
+    },
+    "original_sam": {
+      "SAM_quality": [
+        0.9357485771179199,
+        0.9404287338256836,
+        0.9532674551010132
+      ],
+      "candidate": 2,
+      "decode_lift_seconds": 0.04619020805694163
+    },
+    "corrected_sam": {
+      "SAM_quality": [
+        0.9477410316467285,
+        0.9685113430023193,
+        0.8918014764785767
+      ],
+      "candidate": 1,
+      "decode_lift_seconds": 0.06596224999520928
+    },
+    "times": {
+      "sam_image_encode": 21.73845720803365,
+      "repair_seconds": 0.03700029104948044,
+      "total_case": 21.945103334030136
+    },
+    "metrics": {
+      "original_raw": {
+        "iou": 0.15945330296127563,
+        "precision": 0.2028985507246377,
+        "recall": 0.4268292682926829,
+        "edits": {
+          "hard_stretch": {
+            "valid": true,
+            "success": false,
+            "invalid_reason": null,
+            "completion": 0.6213089105509415,
+            "target_nrmse": 0.6153788178423583,
+            "non_target_rms": 0.008953441558413452,
+            "non_target_rms_over_height": 0.021147776228951493,
+            "reference_target_rms": 0.0253492170289058,
+            "object_height": 0.42337508499622345,
+            "height_axis": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "height_source": "points",
+            "n_target": 164,
+            "n_non_target": 1884,
+            "checks": {
+              "completion": false,
+              "target_nrmse": false,
+              "non_target_rms": false
+            },
+            "thresholds": {
+              "completion_range": [
+                0.8,
+                1.2
+              ],
+              "max_target_nrmse": 0.5,
+              "max_non_target_rms_ratio": 0.002,
+              "min_target_rms_ratio": 1e-08
+            }
+          },
+          "hard_bend": {
+            "valid": true,
+            "success": false,
+            "invalid_reason": null,
+            "completion": 0.6035581764062415,
+            "target_nrmse": 0.6296362629278578,
+            "non_target_rms": 0.011323556188655373,
+            "non_target_rms_over_height": 0.026745920083503214,
+            "reference_target_rms": 0.03827477712236959,
+            "object_height": 0.42337508499622345,
+            "height_axis": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "height_source": "points",
+            "n_target": 164,
+            "n_non_target": 1884,
+            "checks": {
+              "completion": false,
+              "target_nrmse": false,
+              "non_target_rms": false
+            },
+            "thresholds": {
+              "completion_range": [
+                0.8,
+                1.2
+              ],
+              "max_target_nrmse": 0.5,
+              "max_non_target_rms_ratio": 0.002,
+              "min_target_rms_ratio": 1e-08
+            }
+          },
+          "soft_stretch": {
+            "valid": true,
+            "success": false,
+            "invalid_reason": null,
+            "completion": 0.6327699834896106,
+            "target_nrmse": 0.5944467998855165,
+            "non_target_rms": 0.008229833478647683,
+            "non_target_rms_over_height": 0.019438634370090753,
+            "reference_target_rms": 0.0253492170289058,
+            "object_height": 0.42337508499622345,
+            "height_axis": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "height_source": "points",
+            "n_target": 164,
+            "n_non_target": 1884,
+            "checks": {
+              "completion": false,
+              "target_nrmse": false,
+              "non_target_rms": false
+            },
+            "thresholds": {
+              "completion_range": [
+                0.8,
+                1.2
+              ],
+              "max_target_nrmse": 0.5,
+              "max_non_target_rms_ratio": 0.002,
+              "min_target_rms_ratio": 1e-08
+            }
+          },
+          "soft_bend": {
+            "valid": true,
+            "success": false,
+            "invalid_reason": null,
+            "completion": 0.614990550600657,
+            "target_nrmse": 0.608933623857835,
+            "non_target_rms": 0.010420956875127453,
+            "non_target_rms_over_height": 0.024614005982946326,
+            "reference_target_rms": 0.03827477712236959,
+            "object_height": 0.42337508499622345,
+            "height_axis": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "height_source": "points",
+            "n_target": 164,
+            "n_non_target": 1884,
+            "checks": {
+              "completion": false,
+              "target_nrmse": false,
+              "non_target_rms": false
+            },
+            "thresholds": {
+              "completion_range": [
+                0.8,
+                1.2
+              ],
+              "max_target_nrmse": 0.5,
+              "max_non_target_rms_ratio": 0.002,
+              "min_target_rms_ratio": 1e-08
+            }
+          }
+        },
+        "obeys_extra_click_at_sampled_point": false
+      },
+      "original_repaired": {
+        "iou": 0.18475073313782991,
+        "precision": 0.1956521739130435,
+        "recall": 0.7682926829268293,
+        "edits": {
+          "hard_stretch": {
+            "valid": true,
+            "success": false,
+            "invalid_reason": null,
+            "completion": 0.9730103883462584,
+            "target_nrmse": 0.1642851534793739,
+            "non_target_rms": 0.011985271701426622,
+            "non_target_rms_over_height": 0.028308873446186687,
+            "reference_target_rms": 0.0253492170289058,
+            "object_height": 0.42337508499622345,
+            "height_axis": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "height_source": "points",
+            "n_target": 164,
+            "n_non_target": 1884,
+            "checks": {
+              "completion": true,
+              "target_nrmse": true,
+              "non_target_rms": false
+            },
+            "thresholds": {
+              "completion_range": [
+                0.8,
+                1.2
+              ],
+              "max_target_nrmse": 0.5,
+              "max_non_target_rms_ratio": 0.002,
+              "min_target_rms_ratio": 1e-08
+            }
+          },
+          "hard_bend": {
+            "valid": true,
+            "success": false,
+            "invalid_reason": null,
+            "completion": 0.9631736271038971,
+            "target_nrmse": 0.19190198773359005,
+            "non_target_rms": 0.014700803079036885,
+            "non_target_rms_over_height": 0.03472288190781944,
+            "reference_target_rms": 0.03827477712236959,
+            "object_height": 0.42337508499622345,
+            "height_axis": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "height_source": "points",
+            "n_target": 164,
+            "n_non_target": 1884,
+            "checks": {
+              "completion": true,
+              "target_nrmse": true,
+              "non_target_rms": false
+            },
+            "thresholds": {
+              "completion_range": [
+                0.8,
+                1.2
+              ],
+              "max_target_nrmse": 0.5,
+              "max_non_target_rms_ratio": 0.002,
+              "min_target_rms_ratio": 1e-08
+            }
+          },
+          "soft_stretch": {
+            "valid": true,
+            "success": false,
+            "invalid_reason": null,
+            "completion": 0.8883579792014112,
+            "target_nrmse": 0.18848788021247564,
+            "non_target_rms": 0.009911881497644132,
+            "non_target_rms_over_height": 0.023411584311184837,
+            "reference_target_rms": 0.0253492170289058,
+            "object_height": 0.42337508499622345,
+            "height_axis": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "height_source": "points",
+            "n_target": 164,
+            "n_non_target": 1884,
+            "checks": {
+              "completion": true,
+              "target_nrmse": true,
+              "non_target_rms": false
+            },
+            "thresholds": {
+              "completion_range": [
+                0.8,
+                1.2
+              ],
+              "max_target_nrmse": 0.5,
+              "max_non_target_rms_ratio": 0.002,
+              "min_target_rms_ratio": 1e-08
+            }
+          },
+          "soft_bend": {
+            "valid": true,
+            "success": false,
+            "invalid_reason": null,
+            "completion": 0.8879461841422501,
+            "target_nrmse": 0.20169764774776283,
+            "non_target_rms": 0.012510961937960197,
+            "non_target_rms_over_height": 0.02955053894603126,
+            "reference_target_rms": 0.03827477712236959,
+            "object_height": 0.42337508499622345,
+            "height_axis": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "height_source": "points",
+            "n_target": 164,
+            "n_non_target": 1884,
+            "checks": {
+              "completion": true,
+              "target_nrmse": true,
+              "non_target_rms": false
+            },
+            "thresholds": {
+              "completion_range": [
+                0.8,
+                1.2
+              ],
+              "max_target_nrmse": 0.5,
+              "max_non_target_rms_ratio": 0.002,
+              "min_target_rms_ratio": 1e-08
+            }
+          }
+        },
+        "obeys_extra_click_at_sampled_point": false
+      },
+      "signed_sam": {
+        "iou": 0.24822695035460993,
+        "precision": 0.3723404255319149,
+        "recall": 0.4268292682926829,
+        "edits": {
+          "hard_stretch": {
+            "valid": true,
+            "success": false,
+            "invalid_reason": null,
+            "completion": 0.6213089105509415,
+            "target_nrmse": 0.6153788178423583,
+            "non_target_rms": 0.007257472209403086,
+            "non_target_rms_over_height": 0.017141944499326933,
+            "reference_target_rms": 0.0253492170289058,
+            "object_height": 0.42337508499622345,
+            "height_axis": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "height_source": "points",
+            "n_target": 164,
+            "n_non_target": 1884,
+            "checks": {
+              "completion": false,
+              "target_nrmse": false,
+              "non_target_rms": false
+            },
+            "thresholds": {
+              "completion_range": [
+                0.8,
+                1.2
+              ],
+              "max_target_nrmse": 0.5,
+              "max_non_target_rms_ratio": 0.002,
+              "min_target_rms_ratio": 1e-08
+            }
+          },
+          "hard_bend": {
+            "valid": true,
+            "success": false,
+            "invalid_reason": null,
+            "completion": 0.6035581764062415,
+            "target_nrmse": 0.6296362629278578,
+            "non_target_rms": 0.009357692094364446,
+            "non_target_rms_over_height": 0.022102604583942198,
+            "reference_target_rms": 0.03827477712236959,
+            "object_height": 0.42337508499622345,
+            "height_axis": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "height_source": "points",
+            "n_target": 164,
+            "n_non_target": 1884,
+            "checks": {
+              "completion": false,
+              "target_nrmse": false,
+              "non_target_rms": false
+            },
+            "thresholds": {
+              "completion_range": [
+                0.8,
+                1.2
+              ],
+              "max_target_nrmse": 0.5,
+              "max_non_target_rms_ratio": 0.002,
+              "min_target_rms_ratio": 1e-08
+            }
+          },
+          "soft_stretch": {
+            "valid": true,
+            "success": false,
+            "invalid_reason": null,
+            "completion": 0.635252738550815,
+            "target_nrmse": 0.5936957673063031,
+            "non_target_rms": 0.007040458566448003,
+            "non_target_rms_over_height": 0.016629364400389327,
+            "reference_target_rms": 0.0253492170289058,
+            "object_height": 0.42337508499622345,
+            "height_axis": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "height_source": "points",
+            "n_target": 164,
+            "n_non_target": 1884,
+            "checks": {
+              "completion": false,
+              "target_nrmse": false,
+              "non_target_rms": false
+            },
+            "thresholds": {
+              "completion_range": [
+                0.8,
+                1.2
+              ],
+              "max_target_nrmse": 0.5,
+              "max_non_target_rms_ratio": 0.002,
+              "min_target_rms_ratio": 1e-08
+            }
+          },
+          "soft_bend": {
+            "valid": true,
+            "success": false,
+            "invalid_reason": null,
+            "completion": 0.6180464032144298,
+            "target_nrmse": 0.6075855319348372,
+            "non_target_rms": 0.009085553260608696,
+            "non_target_rms_over_height": 0.021459820340372037,
+            "reference_target_rms": 0.03827477712236959,
+            "object_height": 0.42337508499622345,
+            "height_axis": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "height_source": "points",
+            "n_target": 164,
+            "n_non_target": 1884,
+            "checks": {
+              "completion": false,
+              "target_nrmse": false,
+              "non_target_rms": false
+            },
+            "thresholds": {
+              "completion_range": [
+                0.8,
+                1.2
+              ],
+              "max_target_nrmse": 0.5,
+              "max_non_target_rms_ratio": 0.002,
+              "min_target_rms_ratio": 1e-08
+            }
+          }
+        },
+        "obeys_extra_click_at_sampled_point": true
+      },
+      "signed_sam_repaired": {
+        "iou": 0.288265306122449,
+        "precision": 0.3313782991202346,
+        "recall": 0.6890243902439024,
+        "edits": {
+          "hard_stretch": {
+            "valid": true,
+            "success": false,
+            "invalid_reason": null,
+            "completion": 0.942718583311013,
+            "target_nrmse": 0.239335364476266,
+            "non_target_rms": 0.009249924728287649,
+            "non_target_rms_over_height": 0.021848061107257077,
+            "reference_target_rms": 0.0253492170289058,
+            "object_height": 0.42337508499622345,
+            "height_axis": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "height_source": "points",
+            "n_target": 164,
+            "n_non_target": 1884,
+            "checks": {
+              "completion": true,
+              "target_nrmse": true,
+              "non_target_rms": false
+            },
+            "thresholds": {
+              "completion_range": [
+                0.8,
+                1.2
+              ],
+              "max_target_nrmse": 0.5,
+              "max_non_target_rms_ratio": 0.002,
+              "min_target_rms_ratio": 1e-08
+            }
+          },
+          "hard_bend": {
+            "valid": true,
+            "success": false,
+            "invalid_reason": null,
+            "completion": 0.9384776709586831,
+            "target_nrmse": 0.24803695095956338,
+            "non_target_rms": 0.011835230787593829,
+            "non_target_rms_over_height": 0.02795448104297257,
+            "reference_target_rms": 0.03827477712236959,
+            "object_height": 0.42337508499622345,
+            "height_axis": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "height_source": "points",
+            "n_target": 164,
+            "n_non_target": 1884,
+            "checks": {
+              "completion": true,
+              "target_nrmse": true,
+              "non_target_rms": false
+            },
+            "thresholds": {
+              "completion_range": [
+                0.8,
+                1.2
+              ],
+              "max_target_nrmse": 0.5,
+              "max_non_target_rms_ratio": 0.002,
+              "min_target_rms_ratio": 1e-08
+            }
+          },
+          "soft_stretch": {
+            "valid": true,
+            "success": false,
+            "invalid_reason": null,
+            "completion": 0.9252133317924556,
+            "target_nrmse": 0.23016649965329608,
+            "non_target_rms": 0.008909372350329297,
+            "non_target_rms_over_height": 0.021043686003414136,
+            "reference_target_rms": 0.0253492170289058,
+            "object_height": 0.42337508499622345,
+            "height_axis": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "height_source": "points",
+            "n_target": 164,
+            "n_non_target": 1884,
+            "checks": {
+              "completion": true,
+              "target_nrmse": true,
+              "non_target_rms": false
+            },
+            "thresholds": {
+              "completion_range": [
+                0.8,
+                1.2
+              ],
+              "max_target_nrmse": 0.5,
+              "max_non_target_rms_ratio": 0.002,
+              "min_target_rms_ratio": 1e-08
+            }
+          },
+          "soft_bend": {
+            "valid": true,
+            "success": false,
+            "invalid_reason": null,
+            "completion": 0.9228836234067264,
+            "target_nrmse": 0.2380064225021534,
+            "non_target_rms": 0.011393669759875949,
+            "non_target_rms_over_height": 0.026911526359605177,
+            "reference_target_rms": 0.03827477712236959,
+            "object_height": 0.42337508499622345,
+            "height_axis": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "height_source": "points",
+            "n_target": 164,
+            "n_non_target": 1884,
+            "checks": {
+              "completion": true,
+              "target_nrmse": true,
+              "non_target_rms": false
+            },
+            "thresholds": {
+              "completion_range": [
+                0.8,
+                1.2
+              ],
+              "max_target_nrmse": 0.5,
+              "max_non_target_rms_ratio": 0.002,
+              "min_target_rms_ratio": 1e-08
+            }
+          }
+        },
+        "obeys_extra_click_at_sampled_point": true
+      }
+    }
+  },
+  {
+    "object_id": "093797045da136b49eff3a68424e2d91",
+    "category": "Table",
+    "view": 3,
+    "original_clicks": [
+      [
+        220.0,
+        203.0
+      ],
+      [
+        165.0,
+        216.0
+      ]
+    ],
+    "extra": {
+      "pixel_xy": [
+        294.1250190503944,
+        262.4364463576821
+      ],
+      "label": 0,
+      "point_index": 437,
+      "GT_assisted": true
+    },
+    "baseline_replay_max_abs": {
+      "raw": 0.0,
+      "repaired": 0.0
+    },
+    "original_sam": {
+      "SAM_quality": [
+        1.0076942443847656,
+        0.960472583770752,
+        0.9968748092651367
+      ],
+      "candidate": 0,
+      "decode_lift_seconds": 0.04191999998874962
+    },
+    "corrected_sam": {
+      "SAM_quality": [
+        1.0059787034988403,
+        0.9296725988388062,
+        0.9834028482437134
+      ],
+      "candidate": 0,
+      "decode_lift_seconds": 0.06913970899768174
+    },
+    "times": {
+      "sam_image_encode": 23.122318624984473,
+      "repair_seconds": 0.0439540829975158,
+      "total_case": 23.329253874951974
+    },
+    "metrics": {
+      "original_raw": {
+        "iou": 0.39760147601476015,
+        "precision": 1.0,
+        "recall": 0.39760147601476015,
+        "edits": {
+          "hard_stretch": {
+            "valid": true,
+            "success": false,
+            "invalid_reason": null,
+            "completion": 0.4307622231431941,
+            "target_nrmse": 0.7544784800488388,
+            "non_target_rms": 0.0,
+            "non_target_rms_over_height": 0.0,
+            "reference_target_rms": 0.02479765218180745,
+            "object_height": 0.2582073211669922,
+            "height_axis": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "height_source": "points",
+            "n_target": 1084,
+            "n_non_target": 964,
+            "checks": {
+              "completion": false,
+              "target_nrmse": false,
+              "non_target_rms": true
+            },
+            "thresholds": {
+              "completion_range": [
+                0.8,
+                1.2
+              ],
+              "max_target_nrmse": 0.5,
+              "max_non_target_rms_ratio": 0.002,
+              "min_target_rms_ratio": 1e-08
+            }
+          },
+          "hard_bend": {
+            "valid": true,
+            "success": false,
+            "invalid_reason": null,
+            "completion": 0.40936347565304554,
+            "target_nrmse": 0.7685288051510849,
+            "non_target_rms": 0.0,
+            "non_target_rms_over_height": 0.0,
+            "reference_target_rms": 0.04702538244837364,
+            "object_height": 0.2582073211669922,
+            "height_axis": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "height_source": "points",
+            "n_target": 1084,
+            "n_non_target": 964,
+            "checks": {
+              "completion": false,
+              "target_nrmse": false,
+              "non_target_rms": true
+            },
+            "thresholds": {
+              "completion_range": [
+                0.8,
+                1.2
+              ],
+              "max_target_nrmse": 0.5,
+              "max_non_target_rms_ratio": 0.002,
+              "min_target_rms_ratio": 1e-08
+            }
+          },
+          "soft_stretch": {
+            "valid": true,
+            "success": false,
+            "invalid_reason": null,
+            "completion": 0.43072877378877,
+            "target_nrmse": 0.7521413608249397,
+            "non_target_rms": 0.0001928174009140393,
+            "non_target_rms_over_height": 0.0007467541975284936,
+            "reference_target_rms": 0.02479765218180745,
+            "object_height": 0.2582073211669922,
+            "height_axis": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "height_source": "points",
+            "n_target": 1084,
+            "n_non_target": 964,
+            "checks": {
+              "completion": false,
+              "target_nrmse": false,
+              "non_target_rms": true
+            },
+            "thresholds": {
+              "completion_range": [
+                0.8,
+                1.2
+              ],
+              "max_target_nrmse": 0.5,
+              "max_non_target_rms_ratio": 0.002,
+              "min_target_rms_ratio": 1e-08
+            }
+          },
+          "soft_bend": {
+            "valid": true,
+            "success": false,
+            "invalid_reason": null,
+            "completion": 0.41126157105006556,
+            "target_nrmse": 0.7628150566307413,
+            "non_target_rms": 0.00017188420239750858,
+            "non_target_rms_over_height": 0.0006656829156534439,
+            "reference_target_rms": 0.04702538244837364,
+            "object_height": 0.2582073211669922,
+            "height_axis": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "height_source": "points",
+            "n_target": 1084,
+            "n_non_target": 964,
+            "checks": {
+              "completion": false,
+              "target_nrmse": false,
+              "non_target_rms": true
+            },
+            "thresholds": {
+              "completion_range": [
+                0.8,
+                1.2
+              ],
+              "max_target_nrmse": 0.5,
+              "max_non_target_rms_ratio": 0.002,
+              "min_target_rms_ratio": 1e-08
+            }
+          }
+        },
+        "obeys_extra_click_at_sampled_point": true
+      },
+      "original_repaired": {
+        "iou": 0.8701406120760959,
+        "precision": 0.8937977909940527,
+        "recall": 0.9704797047970479,
+        "edits": {
+          "hard_stretch": {
+            "valid": true,
+            "success": false,
+            "invalid_reason": null,
+            "completion": 0.9711420182544958,
+            "target_nrmse": 0.16987637194590743,
+            "non_target_rms": 0.007950898227329573,
+            "non_target_rms_over_height": 0.03079269089425793,
+            "reference_target_rms": 0.02479765218180745,
+            "object_height": 0.2582073211669922,
+            "height_axis": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "height_source": "points",
+            "n_target": 1084,
+            "n_non_target": 964,
+            "checks": {
+              "completion": true,
+              "target_nrmse": true,
+              "non_target_rms": false
+            },
+            "thresholds": {
+              "completion_range": [
+                0.8,
+                1.2
+              ],
+              "max_target_nrmse": 0.5,
+              "max_non_target_rms_ratio": 0.002,
+              "min_target_rms_ratio": 1e-08
+            }
+          },
+          "hard_bend": {
+            "valid": true,
+            "success": false,
+            "invalid_reason": null,
+            "completion": 0.9434183329025201,
+            "target_nrmse": 0.23786901247846462,
+            "non_target_rms": 0.01723683886308638,
+            "non_target_rms_over_height": 0.06675580996380301,
+            "reference_target_rms": 0.04702538244837364,
+            "object_height": 0.2582073211669922,
+            "height_axis": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "height_source": "points",
+            "n_target": 1084,
+            "n_non_target": 964,
+            "checks": {
+              "completion": true,
+              "target_nrmse": true,
+              "non_target_rms": false
+            },
+            "thresholds": {
+              "completion_range": [
+                0.8,
+                1.2
+              ],
+              "max_target_nrmse": 0.5,
+              "max_non_target_rms_ratio": 0.002,
+              "min_target_rms_ratio": 1e-08
+            }
+          },
+          "soft_stretch": {
+            "valid": true,
+            "success": false,
+            "invalid_reason": null,
+            "completion": 0.9120138712784239,
+            "target_nrmse": 0.17069414113871145,
+            "non_target_rms": 0.006216699474502563,
+            "non_target_rms_over_height": 0.024076387324749766,
+            "reference_target_rms": 0.02479765218180745,
+            "object_height": 0.2582073211669922,
+            "height_axis": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "height_source": "points",
+            "n_target": 1084,
+            "n_non_target": 964,
+            "checks": {
+              "completion": true,
+              "target_nrmse": true,
+              "non_target_rms": false
+            },
+            "thresholds": {
+              "completion_range": [
+                0.8,
+                1.2
+              ],
+              "max_target_nrmse": 0.5,
+              "max_non_target_rms_ratio": 0.002,
+              "min_target_rms_ratio": 1e-08
+            }
+          },
+          "soft_bend": {
+            "valid": true,
+            "success": false,
+            "invalid_reason": null,
+            "completion": 0.869610882424387,
+            "target_nrmse": 0.22915979150010699,
+            "non_target_rms": 0.012675706340245152,
+            "non_target_rms_over_height": 0.04909119649650563,
+            "reference_target_rms": 0.04702538244837364,
+            "object_height": 0.2582073211669922,
+            "height_axis": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "height_source": "points",
+            "n_target": 1084,
+            "n_non_target": 964,
+            "checks": {
+              "completion": true,
+              "target_nrmse": true,
+              "non_target_rms": false
+            },
+            "thresholds": {
+              "completion_range": [
+                0.8,
+                1.2
+              ],
+              "max_target_nrmse": 0.5,
+              "max_non_target_rms_ratio": 0.002,
+              "min_target_rms_ratio": 1e-08
+            }
+          }
+        },
+        "obeys_extra_click_at_sampled_point": false
+      },
+      "signed_sam": {
+        "iou": 0.3966789667896679,
+        "precision": 1.0,
+        "recall": 0.3966789667896679,
+        "edits": {
+          "hard_stretch": {
+            "valid": true,
+            "success": false,
+            "invalid_reason": null,
+            "completion": 0.4297620235041836,
+            "target_nrmse": 0.7551410308649745,
+            "non_target_rms": 0.0,
+            "non_target_rms_over_height": 0.0,
+            "reference_target_rms": 0.02479765218180745,
+            "object_height": 0.2582073211669922,
+            "height_axis": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "height_source": "points",
+            "n_target": 1084,
+            "n_non_target": 964,
+            "checks": {
+              "completion": false,
+              "target_nrmse": false,
+              "non_target_rms": true
+            },
+            "thresholds": {
+              "completion_range": [
+                0.8,
+                1.2
+              ],
+              "max_target_nrmse": 0.5,
+              "max_non_target_rms_ratio": 0.002,
+              "min_target_rms_ratio": 1e-08
+            }
+          },
+          "hard_bend": {
+            "valid": true,
+            "success": false,
+            "invalid_reason": null,
+            "completion": 0.409137141348902,
+            "target_nrmse": 0.7686760427196219,
+            "non_target_rms": 0.0,
+            "non_target_rms_over_height": 0.0,
+            "reference_target_rms": 0.04702538244837364,
+            "object_height": 0.2582073211669922,
+            "height_axis": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "height_source": "points",
+            "n_target": 1084,
+            "n_non_target": 964,
+            "checks": {
+              "completion": false,
+              "target_nrmse": false,
+              "non_target_rms": true
+            },
+            "thresholds": {
+              "completion_range": [
+                0.8,
+                1.2
+              ],
+              "max_target_nrmse": 0.5,
+              "max_non_target_rms_ratio": 0.002,
+              "min_target_rms_ratio": 1e-08
+            }
+          },
+          "soft_stretch": {
+            "valid": true,
+            "success": false,
+            "invalid_reason": null,
+            "completion": 0.4302280938535055,
+            "target_nrmse": 0.7524491960139967,
+            "non_target_rms": 0.000180089574319675,
+            "non_target_rms_over_height": 0.0006974611467472854,
+            "reference_target_rms": 0.02479765218180745,
+            "object_height": 0.2582073211669922,
+            "height_axis": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "height_source": "points",
+            "n_target": 1084,
+            "n_non_target": 964,
+            "checks": {
+              "completion": false,
+              "target_nrmse": false,
+              "non_target_rms": true
+            },
+            "thresholds": {
+              "completion_range": [
+                0.8,
+                1.2
+              ],
+              "max_target_nrmse": 0.5,
+              "max_non_target_rms_ratio": 0.002,
+              "min_target_rms_ratio": 1e-08
+            }
+          },
+          "soft_bend": {
+            "valid": true,
+            "success": false,
+            "invalid_reason": null,
+            "completion": 0.41045217093986835,
+            "target_nrmse": 0.7633100563158024,
+            "non_target_rms": 0.00015794294055934086,
+            "non_target_rms_over_height": 0.0006116904038410024,
+            "reference_target_rms": 0.04702538244837364,
+            "object_height": 0.2582073211669922,
+            "height_axis": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "height_source": "points",
+            "n_target": 1084,
+            "n_non_target": 964,
+            "checks": {
+              "completion": false,
+              "target_nrmse": false,
+              "non_target_rms": true
+            },
+            "thresholds": {
+              "completion_range": [
+                0.8,
+                1.2
+              ],
+              "max_target_nrmse": 0.5,
+              "max_non_target_rms_ratio": 0.002,
+              "min_target_rms_ratio": 1e-08
+            }
+          }
+        },
+        "obeys_extra_click_at_sampled_point": true
+      },
+      "signed_sam_repaired": {
+        "iou": 0.8701406120760959,
+        "precision": 0.8937977909940527,
+        "recall": 0.9704797047970479,
+        "edits": {
+          "hard_stretch": {
+            "valid": true,
+            "success": false,
+            "invalid_reason": null,
+            "completion": 0.9711420182544958,
+            "target_nrmse": 0.16987637194590743,
+            "non_target_rms": 0.007950898227329573,
+            "non_target_rms_over_height": 0.03079269089425793,
+            "reference_target_rms": 0.02479765218180745,
+            "object_height": 0.2582073211669922,
+            "height_axis": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "height_source": "points",
+            "n_target": 1084,
+            "n_non_target": 964,
+            "checks": {
+              "completion": true,
+              "target_nrmse": true,
+              "non_target_rms": false
+            },
+            "thresholds": {
+              "completion_range": [
+                0.8,
+                1.2
+              ],
+              "max_target_nrmse": 0.5,
+              "max_non_target_rms_ratio": 0.002,
+              "min_target_rms_ratio": 1e-08
+            }
+          },
+          "hard_bend": {
+            "valid": true,
+            "success": false,
+            "invalid_reason": null,
+            "completion": 0.9434183329025201,
+            "target_nrmse": 0.23786901247846462,
+            "non_target_rms": 0.01723683886308638,
+            "non_target_rms_over_height": 0.06675580996380301,
+            "reference_target_rms": 0.04702538244837364,
+            "object_height": 0.2582073211669922,
+            "height_axis": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "height_source": "points",
+            "n_target": 1084,
+            "n_non_target": 964,
+            "checks": {
+              "completion": true,
+              "target_nrmse": true,
+              "non_target_rms": false
+            },
+            "thresholds": {
+              "completion_range": [
+                0.8,
+                1.2
+              ],
+              "max_target_nrmse": 0.5,
+              "max_non_target_rms_ratio": 0.002,
+              "min_target_rms_ratio": 1e-08
+            }
+          },
+          "soft_stretch": {
+            "valid": true,
+            "success": false,
+            "invalid_reason": null,
+            "completion": 0.9121009119580551,
+            "target_nrmse": 0.17058040731694377,
+            "non_target_rms": 0.006221991627318177,
+            "non_target_rms_over_height": 0.024096883075186648,
+            "reference_target_rms": 0.02479765218180745,
+            "object_height": 0.2582073211669922,
+            "height_axis": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "height_source": "points",
+            "n_target": 1084,
+            "n_non_target": 964,
+            "checks": {
+              "completion": true,
+              "target_nrmse": true,
+              "non_target_rms": false
+            },
+            "thresholds": {
+              "completion_range": [
+                0.8,
+                1.2
+              ],
+              "max_target_nrmse": 0.5,
+              "max_non_target_rms_ratio": 0.002,
+              "min_target_rms_ratio": 1e-08
+            }
+          },
+          "soft_bend": {
+            "valid": true,
+            "success": false,
+            "invalid_reason": null,
+            "completion": 0.869530919409942,
+            "target_nrmse": 0.22910273200445436,
+            "non_target_rms": 0.012682486104109762,
+            "non_target_rms_over_height": 0.04911745355162696,
+            "reference_target_rms": 0.04702538244837364,
+            "object_height": 0.2582073211669922,
+            "height_axis": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "height_source": "points",
+            "n_target": 1084,
+            "n_non_target": 964,
+            "checks": {
+              "completion": true,
+              "target_nrmse": true,
+              "non_target_rms": false
+            },
+            "thresholds": {
+              "completion_range": [
+                0.8,
+                1.2
+              ],
+              "max_target_nrmse": 0.5,
+              "max_non_target_rms_ratio": 0.002,
+              "min_target_rms_ratio": 1e-08
+            }
+          }
+        },
+        "obeys_extra_click_at_sampled_point": false
+      }
+    }
+  }
+]

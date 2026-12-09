@@ -1,0 +1,55 @@
+{
+  "purpose": "Exploratory demo integration, not formal test",
+  "selection": "First lexicographically sorted object ID in each seen-val category; no selection by scores",
+  "objects": [
+    {
+      "object_id": "0f59fe0c3bf04ba98bc7d2224417bff6",
+      "category": "Bookcase",
+      "split": "val",
+      "seen": true
+    },
+    {
+      "object_id": "22be1a9e8b774af2b2ef1845ace1a81c",
+      "category": "Chair",
+      "split": "val",
+      "seen": true
+    },
+    {
+      "object_id": "055cacaf382b497699fb000688cbb250",
+      "category": "Lamp",
+      "split": "val",
+      "seen": true
+    },
+    {
+      "object_id": "13c0f1b28b5341338b8a95f09639f65c",
+      "category": "Mug",
+      "split": "val",
+      "seen": true
+    },
+    {
+      "object_id": "15da01af95784043880f2ab9107ef76a",
+      "category": "Sofa",
+      "split": "val",
+      "seen": true
+    },
+    {
+      "object_id": "093797045da136b49eff3a68424e2d91",
+      "category": "Table",
+      "split": "val",
+      "seen": true
+    }
+  ],
+  "seed": 0,
+  "protocols": [
+    "text",
+    "click"
+  ],
+  "initial_prompts": "All cached targets in original order for batch equivalence; target index 0 for single-target timing",
+  "timing": "Model load, cached input loading, wrapper preparation and forward inference measured separately. No rendering/SAM/DINO extraction/lifting performed in this initial check.",
+  "test_arrays_read": false,
+  "checkpoint_sha256": {
+    "text": "37843d1b70930e63b9d9018b4479002470db3d285d7c5f00f41a2c5fcea8bd8c",
+    "click": "96531e6b7230dbae0eed40758ac98863f5fc0458e879e2a6ce995072cc50f287"
+  },
+  "scope": "Exploratory fixed seen-val demo. No formal test access."
+}

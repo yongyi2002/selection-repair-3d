@@ -1,0 +1,15 @@
+{
+  "scope": "delivery_metadata_only",
+  "reason": "Initial uploader observed checksum-file path while packager was still writing it; master entry was computed before flush. Corrected after packaging completed.",
+  "changed_entries": [
+    {
+      "name": "SHA256SUMS",
+      "initial_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "correct_sha256": "4ed428797040857abba25a0ae5618be457744d49fb3a4554afe4222c5445349e"
+    }
+  ],
+  "initial_master_sha256": "8c77530812c37af2dbd2d3306e4970385e8ceb1a74ca2144ba4649a4071a95f4",
+  "corrected_master_sha256": "8a52bc9efc4bebf374f735872c6652e99c8b965c2bc39372661695e913fc8047",
+  "scientific_outputs_archives_and_statistics_unchanged": true,
+  "model_or_solver_runs": 0
+}

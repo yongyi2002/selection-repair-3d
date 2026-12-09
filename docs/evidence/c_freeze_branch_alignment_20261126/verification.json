@@ -1,0 +1,42 @@
+{
+  "schema": "c_freeze_branch_alignment_v1",
+  "date": "2026-11-26",
+  "canonical_branch": "yunxiang/c-final-integration-20261126",
+  "b_commit": "ca5b32b10d4fea66c187fd86e976d95916af9f2c",
+  "merge_commit": "690644aa595a63ebe4b95dad4d1f9946a9f77cf9",
+  "future_tag": "freeze-2026-11-28",
+  "a_section_confirmation_received": false,
+  "b_official_frozen_status_received": false,
+  "tag_created_by_this_update": false,
+  "production_test_run": false,
+  "production_log_appended": false,
+  "new_scientific_training": false,
+  "new_scientific_inference": false,
+  "registered_model_source_matches_b08cbd0": true,
+  "inference_class_ast_identical_to_pre_guard_version": true,
+  "demo_cached_loader_accepts_only_val": true,
+  "integrated_tests_passed": 344,
+  "logger_supports_explicit_tag_in_extra": true,
+  "future_logger_metadata": {
+    "execution_tag": "freeze-2026-11-28",
+    "tag_commit": "resolve freeze-2026-11-28^{commit} and verify equals execution HEAD",
+    "tag_object": "optional separate field for annotated tag object"
+  },
+  "historical_refs_not_synchronized": [
+    "yunxiang/e6-integration",
+    "yunxiang/e6-results-20261125"
+  ],
+  "existing_pr2_role": "historical draft, not final merge source",
+  "main_merged": false,
+  "cloud_operations": false,
+  "source_sha256": {
+    "src/srepair/demo/single_object.py": "3a1332c6483f9ad5b9f8c2594161fe6a9de8c5a8154ffe3009e991b38dee5674",
+    "src/srepair/demo/README.md": "d847aa072bbc552515922c9952a79eed6d6e9e57eb5fc4283e83eb88ef128fa8",
+    "tests/test_single_object.py": "ee5da70fafeb3c1a0c011cd2e8be5fec891e8480237880ee6d97f754435ef879",
+    "src/srepair/eval/run_log.py": "3e1d7590f4f4b758f3ba3826263c398c63a8446781b2294ec9d06dce2e552352",
+    "docs/final_execution_source.md": "aca725576d59b6d6af0603888b12bd9c7c279e4f40559a9b90701faaff42e56b",
+    "docs/seed_registry_b_models.json": "c3e4b5d8d85b534538b20647e1405660e7c116279f9bd605e0cfcc151e48d624",
+    "docs/evidence/c_freeze_branch_alignment_20261126/tests_integrated.log": "e2a610b4f1ffae5c12fa60037bd81b21bb41b99727b78883e02eff3a12199888"
+  },
+  "scope": "B-reported full55-val click equivalence is not independently rerun in this update. C verifies unchanged inference class and current val-only guard tests."
+}

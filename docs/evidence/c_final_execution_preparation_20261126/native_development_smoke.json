@@ -1,0 +1,81 @@
+{
+  "complete": true,
+  "development_before_tag": true,
+  "official_rehearsal": false,
+  "real_test_arrays_read": false,
+  "scientific_training_performed": false,
+  "models_checked": 2,
+  "results": [
+    {
+      "arm": "B01",
+      "original_checkpoint_sha256": "37843d1b70930e63b9d9018b4479002470db3d285d7c5f00f41a2c5fcea8bd8c",
+      "actual_derivative_sha256": "264849a5fa56c0633921ebe8f35ade4f093c2d681dcbe547c7a1115b214c6cae",
+      "objects": 2,
+      "target_records": 10,
+      "input_release_verified": true,
+      "source_tensor_unchanged": true
+    },
+    {
+      "arm": "B02",
+      "original_checkpoint_sha256": "96531e6b7230dbae0eed40758ac98863f5fc0458e879e2a6ce995072cc50f287",
+      "actual_derivative_sha256": "8850f968e4e16f60b5c4c0aaef89a584853a82997e6cdb0367695209c627251c",
+      "objects": 2,
+      "target_records": 17,
+      "input_release_verified": true,
+      "source_tensor_unchanged": true
+    }
+  ],
+  "pointsam_assets": {
+    "0f59fe0c3bf04ba98bc7d2224417bff6": {
+      "clicks.json": "c8d75da080d31d81e19bd10cc5151684aab874c671d31edb4c82c9cd3e7ee4f5",
+      "cameras.json": "b4cb968617916e6a09027a8e5ca778c3b29bebc2dd82862c28976161dc51049e",
+      "visibility_by_view.npy": "5a3b4d8e5461f7b7d46a470071a879077ec72a36d13ee266e0955a91b29199a2",
+      "rgb/view_00.png": "84d02a54c8df8c65abcdc3ee0edd215b21c3987a71ee263aee8cac2576b4c953",
+      "rgb/view_01.png": "2b9241d5aa3386c4635fd952442f0899175f45ffa40619c1021851bf4604ac50",
+      "rgb/view_02.png": "5c1d5c7189c9ccec5d964833fdac23b5ac0578c8bd8327243a368df73fa221eb",
+      "rgb/view_03.png": "0e0129e34a2d4d76e3be59df945f084b2fa5f6343b7e6b27c55864bfaf65a9cc",
+      "rgb/view_04.png": "45470e3f611d40cc032343b794bd1b06c0f7bb4868663c7f0f79e64984d0a5a9",
+      "rgb/view_05.png": "d1b10cce08221c212bac40d661816b33271c2c9dc61dd00bd6eaa9ff68791a01",
+      "rgb/view_06.png": "ed1d03fef1b131430bf37670d8a44e4fd423b76e1497d2184586fc4b05826912",
+      "rgb/view_07.png": "ed92ce4cb9656f9420388e67700802af715ff96ccbf603abfe6e900250c1be62"
+    },
+    "22be1a9e8b774af2b2ef1845ace1a81c": {
+      "clicks.json": "047a9191ba9dd552dfaa897b65472c1236cb0b8db7427ceaadb308e22c458916",
+      "cameras.json": "55ce035e197bd7dcabef76e35d8f6122620527b00efb23999923b05bdb12439e",
+      "visibility_by_view.npy": "ee7b86e1818144cc4b2bb9ecfee6746e2b7620e8a532a47d84819e1e2b80eaac",
+      "rgb/view_00.png": "f3a4b735909ff3ae164482d900e561b5fc2e36789a9deb3acbcdf44d830ec04d",
+      "rgb/view_01.png": "18bef13b06cb2a73a04c8520cbb9c9414bd9a27184847702ee50b072bf42e9f4",
+      "rgb/view_02.png": "13fb66715dab18a6186b0aafad7a6e76689979079e1a252858b4507709e0f7da",
+      "rgb/view_03.png": "85342f4a13f60155107d12d265afd5de63465c2bfd1a3e069ee3be7513643e76",
+      "rgb/view_04.png": "343f17b155b40d4b95145e369a5268852570cd33962f5aab9d8693b5675159d0",
+      "rgb/view_05.png": "10637891a8595d9d16002d146ecbadb056968b84b645f2def455707a4691625f",
+      "rgb/view_06.png": "9f5150a4e6df0db5f204b27168f16c5b1b86ac91eebf3c670ca8e98c2e908979",
+      "rgb/view_07.png": "c01dc796d20f545ab0b3c346bb7a8ccb967934270b881d5c983739bb30a6cfd4"
+    }
+  },
+  "module_sha256": "ba3675ae7f69f5aba59fe4559ce385c0ca41d9f8db24abaca8e527dc1fcc5ac5",
+  "original_data_changes": [
+    {
+      "object_id": "0f59fe0c3bf04ba98bc7d2224417bff6",
+      "category": "Bookcase",
+      "source_split": "val",
+      "source_seen": true,
+      "synthetic_split": "test",
+      "synthetic_seen": true,
+      "source_meta_sha256": "9ae0b7eb3d62dd9ac613f93b98d6de39c2de66cf8583c38ac42972a7db89b458",
+      "synthetic_meta_sha256": "6004682555cb793b9e71e2343aba85f719b4aa6a9463563cc4162c1b42c81a0c",
+      "array_bytes_unchanged": true
+    },
+    {
+      "object_id": "22be1a9e8b774af2b2ef1845ace1a81c",
+      "category": "Chair",
+      "source_split": "val",
+      "source_seen": true,
+      "synthetic_split": "test",
+      "synthetic_seen": false,
+      "source_meta_sha256": "84f2fc271e72c5c7d7a8e47be973f916ee85431955e8377b44cfbc9ec22e08a0",
+      "synthetic_meta_sha256": "e43a0c121b55894648c8ee18fd1f4bc304183b31c242e6bb65d9d20b30544f9e",
+      "array_bytes_unchanged": true
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "schema": "srepair_c_coordinate_comparison_design_v1",
+  "registered_utc": "2026-11-28T18:50:18.019351+00:00",
+  "status": "registered_before_A_reference_release_available",
+  "scope": "Compare fixed-checkpoint re-export references with retained C seen-val coordinates only. No model/solver/training/held-out access.",
+  "expected_export_commit": "6f49c94d812cc253d17487b8e3d2a8bc79bcadc7",
+  "expected_export_script_sha256": "5b97fe958fb9ee587270ba561db433f58f64c5135a0a6aec1963647acbfa0843",
+  "accepted_plan_path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-edit-v4-20261127/outputs/c_lambda_selection_20261127/SELECTION_PLAN.json",
+  "accepted_plan_file_sha256": "bb0a728cbb54000d381477187fff1558651ecf7d4c332172e14422781fc3171d",
+  "accepted_plan_identity": "230ab9e9f7d15aa391b26a026533faeb830254a802c19785a59bef3ce02d7caf",
+  "C_replay_root": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-editor-replay-20261128/outputs/c_editor_replay_20261128",
+  "C_receipt_hashes": {
+    "replay_A": "ecf8f8c0d71e3929b45af06a856c9c2bdb45b3d32d0959c20ad320c62aae20df",
+    "replay_B": "eaabdadc9c175e0b9dc353d4106ee672ddf1a8ad4fdce7c4010bcf4c3135450c"
+  },
+  "C_completed_audit_sha256": "4e56897da6e0f9c94d4892c23144fcca900fd84abb2b2e9f5b27ec1cd6a94d4c",
+  "checkpoint_manifest_sha256": "7f860f826829193c577905d2538aa8dbf97bc3d97165afe7b68467ab5dd05e99",
+  "population": {
+    "objects": 55,
+    "valid_targets": 459,
+    "editing_checkpoints": 6,
+    "repair_seeds": [
+      0,
+      1,
+      2
+    ],
+    "drags_per_target": 16,
+    "points_per_cloud": 2048,
+    "conditions_per_checkpoint": 22032,
+    "total_conditions": 132192
+  },
+  "alignment": "Exact checkpoint/object/target/repair/drag keys. Same points.npy byte hash; no point permutation, ICP, spatial matching or filtering. Case-row permutation may be keyed, recorded explicitly.",
+  "coordinate_stages": [
+    "raw_positions",
+    "clamped_positions"
+  ],
+  "dtype": "float64",
+  "normalization": "Each Euclidean pointwise difference divided by that condition's drag length. Also report raw coordinate units.",
+  "numerical_tolerance": {
+    "maximum_normalized_point_L2": 1e-05,
+    "RMS_normalized_point_L2": 1e-05,
+    "chosen_before_new_reference_arrays": true,
+    "no_post_result_change": true
+  },
+  "RMS": "sqrt(sum of squared vector L2 errors / total point count); never mean case RMS values.",
+  "preserved_evidence": "Report scalar-metric exactness separately from bytewise array equality. File SHA differences alone are not numerical coordinate differences.",
+  "reference_label": "Coordinates re-exported from fixed checkpoints, not historically saved training-time outputs.",
+  "source_script_static_review": "No core numerical change; C independently enforces complete unique key population and both covers_all_archived_rows + metric equality flags.",
+  "upstream_release": "a-edit-coord-reexport-v1-20261128",
+  "upstream_release_status_at_registration": "gh release view returned not found"
+}

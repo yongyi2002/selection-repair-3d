@@ -1,0 +1,8 @@
+{
+  "objects": 55,
+  "valid_targets": 459,
+  "feature_matrices_bitwise_checked": 44064,
+  "all_equal": true,
+  "adapter_reads_simulator": false,
+  "heldout_read": false
+}

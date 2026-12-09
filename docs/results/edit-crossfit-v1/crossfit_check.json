@@ -1,0 +1,48 @@
+{
+  "output_threshold_frozen_b02_seed0": 0.4,
+  "note": "Train objects only. In-sample uses the frozen B02 seed-0 model, which saw these objects in training; OOF uses fold models that did not. The threshold is the frozen B02 seed-0 threshold for both; editing inputs use soft probabilities.",
+  "oof": {
+    "category_macro": {
+      "iou": 0.5466096367084655,
+      "precision": 0.6566769259891089,
+      "recall": 0.7615337027037264
+    },
+    "n_objects": 290,
+    "n_targets": 2484,
+    "categories": {
+      "Bookcase": 0.43508679476984813,
+      "Chair": 0.5276631636563202,
+      "Lamp": 0.5886952213779496,
+      "Mug": 0.7265577835176106,
+      "Sofa": 0.4846229106658418,
+      "Table": 0.517031946263223
+    },
+    "mean_probability": 0.1764754354953766
+  },
+  "insample_frozen_b02": {
+    "category_macro": {
+      "iou": 0.6189217216587589,
+      "precision": 0.7049726362076055,
+      "recall": 0.7920944219318602
+    },
+    "n_objects": 290,
+    "n_targets": 2484,
+    "categories": {
+      "Bookcase": 0.48805046440774347,
+      "Chair": 0.5961708247361557,
+      "Lamp": 0.6624632540582003,
+      "Mug": 0.82799748327022,
+      "Sofa": 0.5361175583449816,
+      "Table": 0.6027307451352519
+    },
+    "mean_probability": 0.17119045555591583
+  },
+  "oof_iou_by_heldout_fold": {
+    "fold0": 0.5391344930622012,
+    "fold1": 0.5764283696272362,
+    "fold2": 0.5221108653603833,
+    "fold3": 0.5609631048702927,
+    "fold4": 0.5334555659746973
+  },
+  "oof_index_sha256": "116b4e73b7846c0f0b4afc47c287fe03fbb7724e425de407a00a98768daef9e4"
+}

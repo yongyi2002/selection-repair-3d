@@ -1,0 +1,12 @@
+{
+  "scope": "Metadata clarification only; no change to selected objects, rules, geometry or processing inputs.",
+  "frozen_manifest_sha256": "fad4e6ce5232a58fda63024fb15e0bfbef593d6338bac9b9f3b558e0421e8b4c",
+  "audit_sha256": "a1830f8bbf8821341e0888cd7a53b377d3e0f03ce1666ac7de171cd7c96d2f3c",
+  "authoritative_geometry_status_source": "audit.json, keyed by object_id",
+  "legacy_field": "objects[].geometry_near_duplicate_check",
+  "legacy_value": "pending",
+  "interpretation": "Inherited candidate-stage field, not an unfinished geometry audit. All 60 selected objects have completed audit rows with rejected=false and exact_identity_duplicate=false. Preserve the frozen manifest bytes and its running-job binding.",
+  "clarification_1_commit_reported_by_team": "7d71d04",
+  "clarification_1_commit_locally_verified": false,
+  "a_confirmation": "A confirms Clarification 1 as supplied by the team in this conversation: identity checks first; original500 geometry-only access; algorithm and parameters registered before distances; candidate exclusions only with nearest-original records; freeze rules, hashes, signatures, exclusions and final IDs before edit-network training; original test and results unchanged."
+}

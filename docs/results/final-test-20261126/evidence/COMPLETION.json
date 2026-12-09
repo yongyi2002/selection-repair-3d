@@ -1,0 +1,41 @@
+{
+  "schema": "srepair_completed_frozen_execution_delivery_v1",
+  "created_utc": "2026-11-26T23:51:58.009302+00:00",
+  "execution_complete": true,
+  "execution_tag": "freeze-2026-11-28",
+  "execution_commit": "07b031e83a675adf337401a0747d82f27971b0bd",
+  "annotated_tag_object_sha": "a77de1b23613db10b3157efadc2af1c6d0128739",
+  "canonical_branch": "yunxiang/c-final-integration-20261126",
+  "counts": {
+    "checkpoints": 57,
+    "model_condition_cells": 249,
+    "baseline_settings": 6,
+    "objects": 155,
+    "seen_objects": 55,
+    "unseen_objects": 100,
+    "native_probability_files": 38595,
+    "e5_tasks": 12,
+    "valid_gt_controls": 3640,
+    "invalid_gt_controls": 4
+  },
+  "synthetic_and_full_seen_val_gates_passed": true,
+  "runtime_source_files_unchanged": 81,
+  "original_weights_thresholds_pca_preserved": true,
+  "production_log_lines": 75,
+  "production_log_sha256": "3e2ae7001f80af8bffff820afa01372e29fd7b238f832c503064fb396e79efae",
+  "execution_config_sha256": "9b5ead3ae520c5217acfc1216a8bf920cc267dd0e621f494271d37d90e65703c",
+  "native_summary_sha256": "9227c79f4f861502fe75885c1b1dd9758f90cb6d1992f0fda43dc53e702854ff",
+  "downstream_summary_sha256": "256dcfaa67fe2289820eccaab9cecb572492dae2f7ddd0b2fc1dac24a0787e8b",
+  "independent_reviews": {
+    "independent_downstream_synthetic_review.json": "a8f0962db870f9f1ec5eefe8588fb545f356789510529a46936de50c04fb3142",
+    "independent_downstream_test_review.json": "6070218d7bf12237e59b8daecf17867825b4062929676e4ec397b25446c873d9",
+    "independent_downstream_val_review.json": "bc942602ecb43e81d4d7449d0ada67b52255c3c8f9c9c4c7abc7e8022c859df6",
+    "independent_native_synthetic_review.json": "1918cf5a5788402cffd949f2660229767b758881569ca7d93269f4527adb989b",
+    "independent_native_test_review.json": "f83e477ca17ba240ce9e8025f3cf08d9c5745520d0eae03bee94226bf5456a05",
+    "independent_native_val_review.json": "f90b71cef6ec821f6b586fc0465b541eeb62ac89d14ccf3beaa08a7de6ed31d7"
+  },
+  "inference_repeated_for_delivery": false,
+  "new_statistics_or_threshold_selection_for_delivery": false,
+  "main_merged": false,
+  "cloud_resources_deleted": false
+}

@@ -1,0 +1,8 @@
+{
+  "click_comparison.json": "9f571d5edd29f41463a00ac53a65326dbcd983c8a69e58fed9c866e438040f58",
+  "environment_actual.txt": "d26f706395e882a102bef49c9de855165ecc8ade7dc16cf2c54aa2258e195cdb",
+  "pilot_archive_sha256.json": "d63c68789c0cc82398b77935e65b6f18bc17a04625a5596a25dda09bf5009d7c",
+  "selected_pilot_environment.json": "2931ebbb3ab0d8660d52da465192b43c9f181b99b2ad44c6f5d3b53796a2fa6c",
+  "selected_pilot_run_config.json": "b9121d5ffaa2d4f3cbb3265e5e05f8e66cf38d02aae38d457fb178f1a1b4689f",
+  "threshold_audit.json": "a98f1b46c91a5b282d47ce79b7eea55536d0a61087d46b2b96ae4e3049d205f8"
+}

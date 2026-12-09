@@ -1,0 +1,8 @@
+{
+  "objects": 500,
+  "files": 27500,
+  "schema_passed": true,
+  "hashes_passed": true,
+  "donor_and_split_checks_passed": true,
+  "semantic_test_metrics_evaluated": false
+}

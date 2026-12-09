@@ -1,0 +1,21 @@
+{
+  "authority": "User relayed B Clarification 1, A confirmed in this conversation before execution. Local remote ref does not yet include clarification; do not claim verified remote commit.",
+  "method": "Existing scale_checks signature and near-duplicate thresholds; same geometry heuristic as prior screening.",
+  "parameters": {
+    "point_count": 2048,
+    "normalization": "center mean and divide RMS radius",
+    "PCA": "eigh ascending eigenvalues",
+    "descriptor": "3 normalized eigenvalues plus17 radial quantiles",
+    "shortlist": 5,
+    "max_descriptor_distance": 0.12,
+    "alignments": "24 proper axis sign/permutation rotations",
+    "duplicate_if": "any alignment symmetric mean NN <.025 and max directional q95 <.065"
+  },
+  "nearest_definition": "Nearest original by descriptor Euclidean distance across all500, recorded for every candidate. Geometric distances are additionally computed only for the registered shortlist. Not exhaustive all-pair Chamfer or proof of uniqueness.",
+  "selection": "Original candidate ordering, first10 surviving per category after original500 and internal checks; stop if insufficient. No score filtering.",
+  "code_sha256": "65365da57a75a2c59310f98415da85a42eb71aab9b292190419ae0e274e3e0f6",
+  "candidate_list_sha256": "83dcdb2492bc6548cf16aaaad0d2567fd41a3646899b60f5ba69f54c95152b0b",
+  "identity_index_sha256": "868560615d51e281da373eed5c1e3447e092eebddbdcbb9edf8cde1518f60b38",
+  "internal_audit_sha256": "14f86dba1c3eaf912f8ec535951a68c06a3203c784e76e2525b1339c86ba1512",
+  "old_files_allowed": "points.npy only plus prebuilt identity index. No GT, prompts, features, predictions, scores or logs."
+}

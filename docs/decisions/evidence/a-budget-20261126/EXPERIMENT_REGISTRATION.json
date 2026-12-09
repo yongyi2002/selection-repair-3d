@@ -1,0 +1,19 @@
+{
+  "purpose": "Exploratory training-budget check before E7; no test evaluation or automatic configuration change",
+  "protocol": "click",
+  "backbone": "pointnet2",
+  "seed": 0,
+  "steps": [
+    4000,
+    8000
+  ],
+  "comparison": "Two fresh runs on the same local CPU/software, differing only in steps and output. No optimizer resume.",
+  "selection": "Original validation threshold grid unchanged; also report fixed threshold 0.5. No early stopping or further settings selected by these results.",
+  "statistics": "Report category-macro IoU, precision and recall, paired object-level changes; single seed cannot establish robustness.",
+  "source_model_files_verified": 19,
+  "input_arrays_verified": 2070,
+  "reference_pca_sha256": "4cb6a3d6a7aacaf9e517ca3962c02b0c6c1fc7d52cbd25e43296aabaf402a913",
+  "reference_checkpoint_sha256": "621020c46fcd0b5cd2a3969f5bda5b785cc1575368c5a279a6889f32da28d235",
+  "test_arrays_read": false,
+  "environment_note": "Reference torch 2.5.1+cpu on Linux; local torch 2.10.0 on macOS. Replay reference first; matched local training pair controls environment."
+}

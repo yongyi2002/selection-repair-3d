@@ -1,0 +1,123 @@
+{
+  "runs": [
+    {
+      "seed": 0,
+      "steps": 4000,
+      "threshold": 0.5,
+      "metrics": {
+        "iou": 0.5455889275843359,
+        "precision": 0.6424442825996494,
+        "recall": 0.7646653750701905
+      },
+      "fixed_0_5_iou": 0.5455889275843359,
+      "elapsed_seconds": 265.4273887090385
+    },
+    {
+      "seed": 0,
+      "steps": 8000,
+      "threshold": 0.5,
+      "metrics": {
+        "iou": 0.5606788717234505,
+        "precision": 0.6458378887499937,
+        "recall": 0.7909363623273583
+      },
+      "fixed_0_5_iou": 0.5606788717234505,
+      "elapsed_seconds": 505.13355379202403
+    },
+    {
+      "seed": 1,
+      "steps": 4000,
+      "threshold": 0.2,
+      "metrics": {
+        "iou": 0.5299417052503395,
+        "precision": 0.6228897257439793,
+        "recall": 0.7639699455182987
+      },
+      "fixed_0_5_iou": 0.509568418955963,
+      "elapsed_seconds": 275.94073400006164
+    },
+    {
+      "seed": 1,
+      "steps": 8000,
+      "threshold": 0.5,
+      "metrics": {
+        "iou": 0.5508546969629401,
+        "precision": 0.6344378021918288,
+        "recall": 0.7693145619276378
+      },
+      "fixed_0_5_iou": 0.5508546969629401,
+      "elapsed_seconds": 510.87196279107593
+    },
+    {
+      "seed": 2,
+      "steps": 4000,
+      "threshold": 0.4,
+      "metrics": {
+        "iou": 0.543040554403787,
+        "precision": 0.6256625588556314,
+        "recall": 0.7727684678381611
+      },
+      "fixed_0_5_iou": 0.5419053669637636,
+      "elapsed_seconds": 275.8814238340128
+    },
+    {
+      "seed": 2,
+      "steps": 8000,
+      "threshold": 0.2,
+      "metrics": {
+        "iou": 0.5615283870435704,
+        "precision": 0.6448075403496766,
+        "recall": 0.7907880712341036
+      },
+      "fixed_0_5_iou": 0.5494151235170214,
+      "elapsed_seconds": 527.967705209041
+    }
+  ],
+  "comparison": {
+    "iou": {
+      "mean_difference": 0.01816358949716627,
+      "seed_differences": [
+        0.015089944139114686,
+        0.020912991712600637,
+        0.018487832639783486
+      ],
+      "seed_difference_sd": 0.002925033499367293,
+      "paired_category_stratified_object_bootstrap_95_ci": [
+        0.008721051739967886,
+        0.02801974747311956
+      ]
+    },
+    "precision": {
+      "mean_difference": 0.01136222136407968,
+      "seed_differences": [
+        0.0033936061503443415,
+        0.011548076447849498,
+        0.0191449814940452
+      ],
+      "seed_difference_sd": 0.007877332219010389,
+      "paired_category_stratified_object_bootstrap_95_ci": [
+        0.00022323145653527633,
+        0.023093244337491447
+      ]
+    },
+    "recall": {
+      "mean_difference": 0.016545069020816466,
+      "seed_differences": [
+        0.02627098725716781,
+        0.005344616409339142,
+        0.01801960339594244
+      ],
+      "seed_difference_sd": 0.010540822450491446,
+      "paired_category_stratified_object_bootstrap_95_ci": [
+        0.003875579056321706,
+        0.029041099558232128
+      ]
+    }
+  },
+  "test_arrays_read": false,
+  "interpretation_limits": [
+    "Exploratory validation analysis after seed-0 results were observed.",
+    "Bootstrap averages seeds within objects first and does not quantify full training-seed uncertainty.",
+    "No automatic change to formal configuration or E7 budget."
+  ]
+}

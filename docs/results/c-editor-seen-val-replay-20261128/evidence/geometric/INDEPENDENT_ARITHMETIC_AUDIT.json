@@ -1,0 +1,21 @@
+{
+  "schema": "c_geometric_val_saved_row_arithmetic_audit_v1",
+  "complete": true,
+  "created_utc": "2026-11-28T18:10:42.760068+00:00",
+  "script_sha256": "bbdac182e43193c2dacce2954539c67daeb6cfe76de1b2253b3a9580efac97c7",
+  "result_sha256": "726759ecd626082a461690128bd144326a7ccb5a32e77a1974360b05149a9cba",
+  "registration_sha256": "dd2063c2b44d003225709fcdd749409b1921c0d7264cbdd86c9bc26abdc26473",
+  "rows": {
+    "lbs_repaired": 22032,
+    "hard_raw": 7344,
+    "hard_repaired": 22032
+  },
+  "objects": 55,
+  "targets": 459,
+  "independent_mean_checks": 1674,
+  "maximum_mean_absolute_discrepancy": 3.3306690738754696e-16,
+  "tolerance": 1e-12,
+  "csv_sha256": "9c0f1db7f6f3944e4ce70a386b17c377cb22656d6433568879de21cff781b29a",
+  "solver_model_or_array_read": false,
+  "new_CI_selection_or_bootstrap": false
+}

@@ -1,0 +1,19 @@
+{
+  "stage": "complete_stopped",
+  "objects": 500,
+  "archive_sha256": "075272a36be2b891aaa96d9702ffa78490ac9c07cf722c38c36cfcb248e40bb1",
+  "archive_verified": true,
+  "local_and_remote_file_hashes_equal": true,
+  "file_count": 26500,
+  "training_ready": false,
+  "simulator": "pending",
+  "threshold": 0.25,
+  "query_sha256": "2ff1d6107379dd741ed85941314983eb303019dcb1796388a74ab07cd7c2da05",
+  "rules_sha256": "4af403dea97aea4bf77d30b621b4f17dcd5e09f0b886674fd9a510755645bb00",
+  "semantic_test_metrics_evaluated": false,
+  "environment_matches_pilot": true,
+  "console_stop_confirmed": true,
+  "console_stop_confirmed_utc": "2026-11-25T05:14:30.955646+00:00",
+  "ebs_disposition": "retained",
+  "ebs_storage_charges_continue": true
+}

@@ -1,0 +1,18 @@
+{
+  "complete": true,
+  "display_only_changes": [
+    "E4 axis Category-macro IoU (%)",
+    "E4 subtitle Equal category weights",
+    "E5 footer Equal category weights"
+  ],
+  "previous_artifacts_not_overwritten": true,
+  "all_three_CSVs_byte_identical": {
+    "e4_plot_values.csv": true,
+    "e5_all_target_curve_values.csv": true,
+    "continuous_metrics.csv": true
+  },
+  "all_13_artifact_hashes_match": true,
+  "new_statistics_or_bootstrap": false,
+  "source_tag_modified": false,
+  "output": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-final-20261126/outputs/c_final_execution_20261126/reporting_tools/test_figures_labeled"
+}

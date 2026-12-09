@@ -1,0 +1,8 @@
+{
+  "status": "released",
+  "authorization_mode": "user_direct",
+  "user_authorization": "别演练了直接跑啊！",
+  "plan_sha256": null,
+  "execution_commit": null,
+  "note": "Fill hashes from committed files. Direct user instruction replaces team approval/AWS rehearsal for this supplemental batch; do not fabricate role confirmations."
+}

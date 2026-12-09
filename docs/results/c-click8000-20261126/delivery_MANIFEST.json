@@ -1,0 +1,134 @@
+{
+  "schema": "c_click8000_evidence_delivery_v1",
+  "created_utc": "2026-11-26T07:44:11.825965+00:00",
+  "source_commit": "b08cbd09833ed12ec82c5657bb9d629949bcf0b7",
+  "original_model_zip_sha256": "3f3fe8e898557e25ac1023ff12eec2cbcf12d8b894f075624aaef0737e103e81",
+  "original_model_zip_bytes": 66864392,
+  "original_files_rehashed": 951,
+  "independent_audit_sha256": "a3b934e744d34755ae265f9dcfd772892a80248b50651e529158f74d7b7143e1",
+  "downstream_manifest_sha256": "a52fce6e150a223f80903c792f8b00a6ae78a1b54141874fdceaba434d8e1d61",
+  "independent_checkpoint_replays": 15,
+  "independent_probability_arrays": 825,
+  "byte_equal_replay_arrays": 825,
+  "max_replay_probability_error": 0.0,
+  "models_included": false,
+  "native_or_replay_probability_arrays_included": false,
+  "original_datasets_included": false,
+  "b_reference_files_included": false,
+  "cloud_private_records_included": false,
+  "training_or_inference_performed_by_packager": false,
+  "test_arrays_read": false,
+  "model_runs": [
+    {
+      "run_id": "main_dino__seed0",
+      "checkpoint_sha256": "96531e6b7230dbae0eed40758ac98863f5fc0458e879e2a6ce995072cc50f287",
+      "threshold": 0.4,
+      "updates": 8000,
+      "subset": "p100"
+    },
+    {
+      "run_id": "main_dino__seed1",
+      "checkpoint_sha256": "ad0dde2fe1381056ad6ff53ef76b7e5746fb02fa302ae65d1c58482c784c3d18",
+      "threshold": 0.3,
+      "updates": 8000,
+      "subset": "p100"
+    },
+    {
+      "run_id": "main_dino__seed2",
+      "checkpoint_sha256": "b93eaecc9f04bda0b5e6eb08db5b65af48439599c08f644f1f6dd958fa54ac2d",
+      "threshold": 0.2,
+      "updates": 8000,
+      "subset": "p100"
+    },
+    {
+      "run_id": "no_dino__seed0",
+      "checkpoint_sha256": "e587115d861a082e6d36ed4021b165dbd16b50159419ba678223b4dd7bd96d85",
+      "threshold": 0.2,
+      "updates": 8000,
+      "subset": "p100"
+    },
+    {
+      "run_id": "no_dino__seed1",
+      "checkpoint_sha256": "37bb29633d796ce177d73d3810a2769505bab837b3556d0410f574db444c5bae",
+      "threshold": 0.5,
+      "updates": 8000,
+      "subset": "p100"
+    },
+    {
+      "run_id": "no_dino__seed2",
+      "checkpoint_sha256": "66abda4beb778bc05b160692a9656e1cdce13a694e886af2aecd6bd120b4c190",
+      "threshold": 0.2,
+      "updates": 8000,
+      "subset": "p100"
+    },
+    {
+      "run_id": "sim_no_dino__seed0",
+      "checkpoint_sha256": "d10951ce4c7b719fe247942894211837aa97d9a55896ad625a801eab669b2ab8",
+      "threshold": 0.1,
+      "updates": 8000,
+      "subset": "p100"
+    },
+    {
+      "run_id": "sim_no_dino__seed1",
+      "checkpoint_sha256": "72ffbcaf12b2fda20ade4e4bf0a2bd6c63f18d2e3aa269385d32ce08b578fe6a",
+      "threshold": 0.1,
+      "updates": 8000,
+      "subset": "p100"
+    },
+    {
+      "run_id": "sim_no_dino__seed2",
+      "checkpoint_sha256": "ef73fe92d3085436fa4fd71c76ba93351aa4c43982ea2715c1c5aac141c29c36",
+      "threshold": 0.1,
+      "updates": 8000,
+      "subset": "p100"
+    },
+    {
+      "run_id": "e7_p025__seed0",
+      "checkpoint_sha256": "b75b40c3f71b797cff94ad2a01ed9e70e951f50e8d2d91275a22702482cd9b53",
+      "threshold": 0.3,
+      "updates": 8000,
+      "subset": "p025"
+    },
+    {
+      "run_id": "e7_p025__seed1",
+      "checkpoint_sha256": "ff29958cb41886db4392854fe92c9a9e6ee6da0e7dd099de450f8ecd42b9ae1e",
+      "threshold": 0.2,
+      "updates": 8000,
+      "subset": "p025"
+    },
+    {
+      "run_id": "e7_p025__seed2",
+      "checkpoint_sha256": "d0428e6c1642712f870d9f0cbacb48de47e9ca297ffaf074796a987fe9113b4b",
+      "threshold": 0.3,
+      "updates": 8000,
+      "subset": "p025"
+    },
+    {
+      "run_id": "e7_p050__seed0",
+      "checkpoint_sha256": "4cab5a1a1d0a5080a5b1418edbe465f4328bff0d4c1268f4882bbe764548b438",
+      "threshold": 0.4,
+      "updates": 8000,
+      "subset": "p050"
+    },
+    {
+      "run_id": "e7_p050__seed1",
+      "checkpoint_sha256": "44cef154726621c3e749db25227593600dafc7c20f83461bb970ea53a38e32b4",
+      "threshold": 0.3,
+      "updates": 8000,
+      "subset": "p050"
+    },
+    {
+      "run_id": "e7_p050__seed2",
+      "checkpoint_sha256": "bfdc16ed2271d6225e69e5e2335f0b2d69a7c114752d80e1cd06b13a9ec36ee8",
+      "threshold": 0.2,
+      "updates": 8000,
+      "subset": "p050"
+    }
+  ],
+  "asset": {
+    "file": "evidence.zip",
+    "sha256": "346e3cf6ad0f5efe8efa0f1ac84814b038d31d625383ce278dbcdf184b0178b4",
+    "bytes": 6124319,
+    "members": 161
+  }
+}

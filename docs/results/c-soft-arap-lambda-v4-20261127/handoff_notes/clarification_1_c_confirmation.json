@@ -1,0 +1,11 @@
+{
+  "schema": "srepair_c_geometry_dedup_clarification_confirmation_v1",
+  "confirmed": true,
+  "created_utc": "2026-11-28T04:19:25.146694+00:00",
+  "reviewed_commit": "7d71d04fdf2fbf7669ed4488b51314a5dd781fb3",
+  "reviewed_decisions_sha256": "1ea8a6e896db657af7cfc698a490510fdae8f2768a15d15d5dba6c3117a3af16",
+  "section": "Clarification 1 (2026-11-27): held-out deduplication by geometry",
+  "scope": "Identity-first geometry-only additional removal check; rules/hash before distances; candidate audit and final list freeze before editing-network training. Original 155-object test, tag and evaluation rules unchanged.",
+  "execution": "Read Git decision blob only. No original object geometry, old test artifact, candidate signature or model opened/run for this confirmation.",
+  "lambda_status_at_confirmation": "Selection still running; no partial scores inspected or pair delivered."
+}

@@ -1,0 +1,56 @@
+{
+  "schema": "srepair_independent_native_synthetic_review_v1",
+  "complete": true,
+  "created_utc": "2026-11-26T23:15:30.857723+00:00",
+  "execution_tag": "freeze-2026-11-28",
+  "execution_commit": "07b031e83a675adf337401a0747d82f27971b0bd",
+  "tag_object_sha": "a77de1b23613db10b3157efadc2af1c6d0128739",
+  "execution_config_sha256": "9b5ead3ae520c5217acfc1216a8bf920cc267dd0e621f494271d37d90e65703c",
+  "mode": "synthetic",
+  "checkpoint_count": 57,
+  "arms": 19,
+  "condition_cells": 249,
+  "probability_headers_and_sha256_checked": 498,
+  "original_and_derivative_model_tensor_sets_equal": 57,
+  "non_manifest_checkpoint_fields_equal": 399,
+  "frozen_copied_assets_checked": 38,
+  "group_means_independently_checked": 498,
+  "group_ci_endpoints_checked": 996,
+  "training_seed_spreads_checked": 498,
+  "source_log_entries_checked": 58,
+  "training_vs_runtime": {
+    "79dfa29c3fe0a70264bc7b2e05655af07e53d8be": {
+      "training_source_bound": true,
+      "execution_source_bound": true,
+      "allowed_resume_bookkeeping_only": true
+    },
+    "b08cbd09833ed12ec82c5657bb9d629949bcf0b7": {
+      "training_source_bound": true,
+      "execution_source_bound": true,
+      "allowed_resume_bookkeeping_only": true
+    },
+    "9cba6b66027929b17d6a0dac61a8f669d1460d2f": {
+      "training_source_bound": true,
+      "execution_source_bound": true,
+      "allowed_resume_bookkeeping_only": true
+    }
+  },
+  "all_declared_contracts_passed": true,
+  "production_test_arrays_read": false,
+  "original_object_arrays_opened": false,
+  "probability_values_loaded": false,
+  "model_forward_performed": false,
+  "training_performed": false,
+  "production_log_changed": false,
+  "source_sha256": {
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-final-20261126/outputs/final_freeze_20261126/synthetic/native/SUMMARY.json": "0fe4d242847da70216cc78a4a793271c657556b037d679f996cec718e7752324",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-final-20261126/outputs/final_freeze_20261126/synthetic/native/native_batch.json": "cc91e4582de7c33c278770c9bb564bbf382692fa69a90de631ae312b536f4d16",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-final-20261126/configs/final_test/execution.json": "9b5ead3ae520c5217acfc1216a8bf920cc267dd0e621f494271d37d90e65703c",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-final-20261126/outputs/final_freeze_20261126/synthetic/native/synthetic_run_log.jsonl": "34c77084e55dbede3c0a112db2da5fc1d99861d8bcf9f94bc2f77feffd6362ad",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-final-20261126/outputs/c_final_execution_20261126/review_native_synthetic.py": "3012b38298c89ef8856f34133b6ca6479f051d921b8e26228ebba2c637588a3a"
+  },
+  "limitations": [
+    "Synthetic seen/unseen flags describe copies of seen-val objects, not real generalization.",
+    "B target metrics are validated and aggregated; no original GT rescoring or prediction values were loaded."
+  ]
+}

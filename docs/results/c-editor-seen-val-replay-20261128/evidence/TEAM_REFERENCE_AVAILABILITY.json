@@ -1,0 +1,14 @@
+{
+  "schema": "srepair_c_team_reference_availability_v1",
+  "recorded_utc": "2026-11-28T18:05:42.528087+00:00",
+  "source": "Explicit team reply in this Codex conversation on 2026-11-28",
+  "original_AWS_raw_or_clamped_coordinates_exist": false,
+  "team_instruction": "Record inability to compare with original AWS coordinates. Compare six checkpoint hashes and every keyed per-drag scalar metric; reconstruct comparator 4 from the frozen source/weights for B, report numeric tolerances.",
+  "available_original_reference": "Six selected updates_20000/val_rows.json, each 22032 keyed conditions and 11 metrics, including pre-clamp raw_control_error/raw_control_error_max.",
+  "original_cache_reference": "AWS soft_val_meta.json hashes only, no NPZ bodies.",
+  "new_C_coordinate_exports_are_not_original_AWS_outputs": true,
+  "historical_coordinate_comparison_performed": false,
+  "AWS_rerun_requested": false,
+  "new_heldout_evaluation_authorized_by_this_reply": false,
+  "effect_on_existing_receipts": "No rewrite of original immutable receipts; strict-original-coordinate flags remain false, with confirmed absence recorded as the evidence limit."
+}

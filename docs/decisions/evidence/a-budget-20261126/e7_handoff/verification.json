@@ -1,0 +1,22 @@
+{
+  "subsets": {
+    "p025": {
+      "count": 74,
+      "train_ids_sha256": "367ea988bc0ea6564794829493966371f58ac7f67d037e2b7a35fdd6f7d827c0",
+      "pca_sha256": "1494ba4194f2bf306047e7f8c6d001d816a16f08c61034b506691f6b861e8cd2"
+    },
+    "p050": {
+      "count": 145,
+      "train_ids_sha256": "b2844f4d6198948efa0920e9d5d031e77d6a2627e6804ccc830c647474434962",
+      "pca_sha256": "1e4e89bfd5a7092149ae72430b7a979fc77f73449ee427354823c69e9a850707"
+    },
+    "p100": {
+      "count": 290,
+      "train_ids_sha256": "cb8552429042cb53e5af3bf7d2e40f568ba15129ccd5c9c9252364e7483399f6",
+      "pca_sha256": "c6d90d11e8b23d24917e8c24356bfcc9c79f9a4841414c69a719ef6557301ef5"
+    }
+  },
+  "manifest_sha256": "70121e9222201eb76cdb7e464b6a202d841cb58b6e7f95564aa7cd420b0c788b",
+  "feature_hashes_verified": true,
+  "test_arrays_read": false
+}

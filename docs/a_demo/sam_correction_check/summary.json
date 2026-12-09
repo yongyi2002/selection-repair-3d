@@ -1,0 +1,30 @@
+{
+  "cases": 6,
+  "successful": 6,
+  "descriptive_means": {
+    "original_raw": {
+      "iou": 0.2632254136178129,
+      "completion": 0.45097676082219573,
+      "target_nrmse": 0.7314970093589892,
+      "non_target_rms_over_height": 0.010938181148769335
+    },
+    "original_repaired": {
+      "iou": 0.535641975154778,
+      "completion": 0.8099120584646596,
+      "target_nrmse": 0.2821774990459523,
+      "non_target_rms_over_height": 0.019783375132593383
+    },
+    "signed_sam": {
+      "iou": 0.27671630455311175,
+      "completion": 0.45081006088236064,
+      "target_nrmse": 0.7316074344950119,
+      "non_target_rms_over_height": 0.010443343021477675
+    },
+    "signed_sam_repaired": {
+      "iou": 0.553422404977684,
+      "completion": 0.8048634242921188,
+      "target_nrmse": 0.2946858675454343,
+      "non_target_rms_over_height": 0.01866670147157839
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "complete_population_and_cache_manifest_verified": true,
+  "new_cached_file_bodies_rehashed": 1377,
+  "reference": "C previously reconstructed and accepted seen-val cache; not AWS original bodies",
+  "original_AWS_soft_val_bodies_available": false,
+  "source_matches_execution_commit_87b90df": true,
+  "holdout_generation_performed": false,
+  "scoring_or_selection": false
+}

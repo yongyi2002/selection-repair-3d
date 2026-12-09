@@ -1,0 +1,51 @@
+{
+  "scope": "Post-hoc exploratory development study; not formal E5/test, not a human study. Registered after inspecting the six-case baseline and before correction outcomes. No threshold or parameter search.",
+  "cases": [
+    {
+      "object_id": "0f59fe0c3bf04ba98bc7d2224417bff6",
+      "target_index": 0,
+      "view": 5
+    },
+    {
+      "object_id": "22be1a9e8b774af2b2ef1845ace1a81c",
+      "target_index": 0,
+      "view": 2
+    },
+    {
+      "object_id": "055cacaf382b497699fb000688cbb250",
+      "target_index": 0,
+      "view": 0
+    },
+    {
+      "object_id": "13c0f1b28b5341338b8a95f09639f65c",
+      "target_index": 0,
+      "view": 3
+    },
+    {
+      "object_id": "15da01af95784043880f2ab9107ef76a",
+      "target_index": 0,
+      "view": 2
+    },
+    {
+      "object_id": "093797045da136b49eff3a68424e2d91",
+      "target_index": 0,
+      "view": 3
+    }
+  ],
+  "budget": "One additional simulated 3D positive OR negative click in the original view visibility; zero if no visible error. Not a SAM pixel click or a trained iterative model.",
+  "oracle": "On baseline repaired hard mask: form visible FP and FN components using symmetric 16-neighbor geometry graph, edges capped at 0.05 * bounding-box diagonal. Pick largest component across both signs; ties prefer negative, then smallest point index. Choose component point nearest its centroid; ties smallest index. GT chooses the click only.",
+  "correction": "Radius 0.05 * bounding-box diagonal, original view visibility intersection. Label entire ball 0/1, not its GT/error subset. Original visibility unchanged.",
+  "arms": [
+    "baseline repaired",
+    "direct local correction on repaired output",
+    "rewrite original raw prompt locally, then frozen repair; no final clamp"
+  ],
+  "thresholds": "Original raw 0.5; all repaired/corrected arms use frozen checkpoint threshold.",
+  "scoring": "IoU, precision, recall, hard/soft completion/NRMSE/background RMS, same operators as quality_check. Show every case, no significance or test/generalization claim.",
+  "baseline_results_sha256": "d75c560d9fd955aa0b51cc4bf734cab65698be5e660821fa0a0c21e1d70aa884",
+  "checkpoint_sha256": "96531e6b7230dbae0eed40758ac98863f5fc0458e879e2a6ce995072cc50f287",
+  "code_sha256": {
+    "check_correction.py": "021e36d0620b31097d603b33c45e45ada1be62b2797eb0219b784b21d4989722",
+    "correction.py": "1dd3bb143c9fcbf1f7aa7f4b7cec576cb0fbaeda8e41e11bb59c2f419ec9c745"
+  }
+}

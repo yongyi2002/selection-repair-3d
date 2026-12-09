@@ -1,0 +1,548 @@
+{
+  "status": "complete_source_audit",
+  "created_utc": "2026-11-26T03:55:07.258203+00:00",
+  "publication_repository": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-publication-20261125",
+  "integration_head": "c844e969c26541b0638d57068f7de8d5762a2336",
+  "commit_ancestry": {
+    "b_reference": {
+      "commit": "79dfa29c3fe0a70264bc7b2e05655af07e53d8be",
+      "reachable_from_integration_head": true
+    },
+    "b_latest_correction": {
+      "commit": "33981dc23966c8699da837ffc5f9f03278e7fb1e",
+      "reachable_from_integration_head": true
+    },
+    "original_c_implementation": {
+      "commit": "1dd6aba3f54706c608a24605620b1c34a9d8373f",
+      "reachable_from_integration_head": true
+    },
+    "published_c_results": {
+      "commit": "b2f7469bee2eee445718aaabee142d9ace6f4a62",
+      "reachable_from_integration_head": true
+    }
+  },
+  "comparison": {
+    "path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-yunxiang-e6/outputs/c_e6_review_20261125/comparison.json",
+    "sha256": "25fbfa15820c4eb97f910acca518493f00d00fe83f4da6b359cf91b1ff9adab1"
+  },
+  "audit_script_sha256": "22f037814b0ce7a0d18f68647591d6ccb4f008feb06a9e263bbad0c66e215ced",
+  "model_directory": "src/srepair/model",
+  "counts": {
+    "tracked_files": 21,
+    "audited_python_files_per_run": 19,
+    "non_python_files": 2,
+    "pointnet2_runs": 18,
+    "b_small_runs": 18,
+    "total_runs": 36,
+    "recorded_hash_comparisons": 684
+  },
+  "count_explanation": "Run audits record model-directory top-level *.py only (19). The complete tracked directory has those 19 files plus README.md and example_config.json (21).",
+  "pointnet2_sha256": "1894b7406d619f85df2dede1d69085e3eb6f6651f991451141412633e9992bce",
+  "reference_files": {
+    "src/srepair/model/README.md": {
+      "sha256": "653df420a61efe12ef972599d86a6ee3b5d02a22815d63ca39fbf18598f8f25b",
+      "git_mode": "100644",
+      "git_blob": "3b61c90c56f8775d1e5192e0a431b54686c46741"
+    },
+    "src/srepair/model/__init__.py": {
+      "sha256": "8ebc78d523938eaecfc6263e2c4c93189f820f8818d916919a8897a8dad30d7d",
+      "git_mode": "100644",
+      "git_blob": "b9bfe30312bd96bc38c936d40f31493908dfe9fc"
+    },
+    "src/srepair/model/baseline_audit.py": {
+      "sha256": "cec06c9e9e2271cae4756ff1828effa42bbd5c566527094cf12122888adcd984",
+      "git_mode": "100644",
+      "git_blob": "8c8fe28aff2fdf58f4d1277cd93d0afa03f94208"
+    },
+    "src/srepair/model/configuration.py": {
+      "sha256": "2dd61e25e0dfd84626709b99802bc47225b6df14e5cb182998e6b1e824794bed",
+      "git_mode": "100644",
+      "git_blob": "896f11b6606ff9c266a5ba38dd58cc97918f9a78"
+    },
+    "src/srepair/model/data.py": {
+      "sha256": "dedc98525d128a078064340d8930bd7faf93ec70795cfbd29bc3dd0ed05b2828",
+      "git_mode": "100644",
+      "git_blob": "401277f23b27cf08fe4489bcbe3a849b553c3a00"
+    },
+    "src/srepair/model/diagnose.py": {
+      "sha256": "a30a0f903318c2e52864033d5e9147821db781475d9a0851c53484d8842acf12",
+      "git_mode": "100644",
+      "git_blob": "4acafa65347debac17bf6001151ce1660cade160"
+    },
+    "src/srepair/model/dice_arch_exp.py": {
+      "sha256": "02db396e0f13a2dc1d85190a2c1d3f878c41900e8148250d4cc2534a3d6c57aa",
+      "git_mode": "100644",
+      "git_blob": "f7d8014674ba2299766cd41556d3da655c46d2e8"
+    },
+    "src/srepair/model/dino_smoke.py": {
+      "sha256": "2078480dd9e52bb6ebd4314ceaee8448c3889843f1ca8c76bbffdd38269b7e02",
+      "git_mode": "100644",
+      "git_blob": "ebb515fdd7b86e7c69c03956bd3191bc215ba194"
+    },
+    "src/srepair/model/e1.py": {
+      "sha256": "44a33aed1c96c47195db660eec2942e8dd11603456770760ce726ef6b595e90f",
+      "git_mode": "100644",
+      "git_blob": "c7057186aa5eafe3499caa0bd8ba19b7eb60256e"
+    },
+    "src/srepair/model/example_config.json": {
+      "sha256": "4c1d4a67306aa5557cc88498f4dfa078011db32627b3f075a3a3f7eee7c455cc",
+      "git_mode": "100644",
+      "git_blob": "3a4fe4f94201b565520093c9fbe1ad17326b49c4"
+    },
+    "src/srepair/model/experiment.py": {
+      "sha256": "441da655f129e83ae1be1ae3a2d5fe63c3307cb4d2df213589cdf87679ccb12d",
+      "git_mode": "100644",
+      "git_blob": "28f2b98e0d8571a26c39b043da087dff7ab35b1e"
+    },
+    "src/srepair/model/exposure_train_exp.py": {
+      "sha256": "dedff54c177245397d5ab59cc23c0ca53863f2a5918dd5838ff59a559a2c03d2",
+      "git_mode": "100644",
+      "git_blob": "9da911d18c103990f04716e38479f5d76e171259"
+    },
+    "src/srepair/model/loss_exp.py": {
+      "sha256": "a46b72d83d3ad55557475cd71c4e9554d547cccf23ca43b0b6d4cdb3d55ffe7c",
+      "git_mode": "100644",
+      "git_blob": "e6e12e747cd9310cdab99283af57062fb65c6613"
+    },
+    "src/srepair/model/networks.py": {
+      "sha256": "eb7470a7ed3776650e8bc60c81ee56db5e0722e4c9b7adfdbbb86b1a99bfc29e",
+      "git_mode": "100644",
+      "git_blob": "d7168b31f2cf9bbcf0feeabfed012252aeb6f4b3"
+    },
+    "src/srepair/model/pointnet2.py": {
+      "sha256": "1894b7406d619f85df2dede1d69085e3eb6f6651f991451141412633e9992bce",
+      "git_mode": "100644",
+      "git_blob": "ba35be50252b04cdb7291517bb484297495ca6e8"
+    },
+    "src/srepair/model/predict.py": {
+      "sha256": "139dac886ef568f1e51434a26babc50c23a7807842d3147d5ce06c8e3baa98d5",
+      "git_mode": "100644",
+      "git_blob": "7566191ff3c545bbfce2da8dbf959064e41b6970"
+    },
+    "src/srepair/model/representations.py": {
+      "sha256": "ea8be955639bfad1297fcc7f5f150539f8e1654c1327878bc65f68efbfca4ede",
+      "git_mode": "100644",
+      "git_blob": "6c5bb6651aaa986d4c85d967f57e874e2cc1ca50"
+    },
+    "src/srepair/model/residual_exp.py": {
+      "sha256": "42f1844b0d285fd43b758664f681c55133cc883d581ee246cb27cbd83a051ae6",
+      "git_mode": "100644",
+      "git_blob": "d148a0602646706b7d28ef249ab9fa73a1bf7441"
+    },
+    "src/srepair/model/scale_train_exp.py": {
+      "sha256": "e8c95301d41459782ec6f557e5d5d00e4c0af8ccb3f2f58a63a3c1682f9c96d5",
+      "git_mode": "100644",
+      "git_blob": "202696b773a8e43d362798dcbc65f77d8f9f490c"
+    },
+    "src/srepair/model/suites.py": {
+      "sha256": "0aaf88471ad269b3c20461bfa7e2bde0f376190b508aef6c78ca1a31405593c2",
+      "git_mode": "100644",
+      "git_blob": "63d78aa6d8bff7553d980550df28289a2d8e47e8"
+    },
+    "src/srepair/model/train.py": {
+      "sha256": "274e9d50af3efddac9e3d4308700f2a31c985eb283f8a7a04080b0fc6da4a516",
+      "git_mode": "100644",
+      "git_blob": "d306f3cb9463f68c2b8ad7b9a38b8f02198c3c54"
+    }
+  },
+  "integration_tree_matches_reference": true,
+  "latest_b_tree_matches_reference": true,
+  "working_tree": {
+    "files": 21,
+    "all_bytes_match": true,
+    "index_matches": true,
+    "added_files": [],
+    "deleted_files": [],
+    "modified_files": [],
+    "scope": "All tracked model source/documentation files, plus any non-cache additions",
+    "runtime_bytecode_cache": {
+      "src/srepair/model/__pycache__/networks.cpython-312.pyc": "080b99b67ecb34374a6a476342b48853afdf29fe4af6baa7d89d3b053e2cc19b",
+      "src/srepair/model/__pycache__/representations.cpython-312.pyc": "b8998072b450ddbcc5369ba927e37687e0d66b1ab8ae5ebeb50640fc4f165063",
+      "src/srepair/model/__pycache__/data.cpython-312.pyc": "9baec71bca9c271df6526e79ac6a7d67629095509d0793552a87a454b90f217c",
+      "src/srepair/model/__pycache__/e1.cpython-312.pyc": "457ad63aa74daad620cb97a236a49ba7364fc3d05f5f71fa21391e2a2c2e10b6",
+      "src/srepair/model/__pycache__/loss_exp.cpython-312.pyc": "aaa25e28ba9fe30212e9105da67ee0e10cae68f4301a2e7944f969487bbdaf28",
+      "src/srepair/model/__pycache__/dino_smoke.cpython-312.pyc": "c46b9b282134a4ff79449f18521c12133da4cdc8c0f1419a5199ba477b8ed310",
+      "src/srepair/model/__pycache__/pointnet2.cpython-312.pyc": "9e637ead0edd5cbd2baea64b359ea7e0fa87f63d460166312a6be48f4d19eeac",
+      "src/srepair/model/__pycache__/predict.cpython-312.pyc": "4a98d20d8ea41ece53aadf55dbfe11e0feb441162f6bd5e61a0329561b8421a4",
+      "src/srepair/model/__pycache__/train.cpython-312.pyc": "82fa3c14ebbb4595886f639b194ad0f3fa72d3a812e96aab46dc67497123772a",
+      "src/srepair/model/__pycache__/configuration.cpython-312.pyc": "9d57d561958feb2ecfbde2be59c0f1167acd0eb7d877f04a9d3fb4521ba1b22e",
+      "src/srepair/model/__pycache__/__init__.cpython-312.pyc": "59312ad51659f2b28a9ee7b4a2a3f7161411d76871cb517b4b53cdc7f08bbc88",
+      "src/srepair/model/__pycache__/diagnose.cpython-312.pyc": "1d47d0a0db5b04519a2e2c7806c8a512420c5f9780a2b20a9c2a6b2d8a660723",
+      "src/srepair/model/__pycache__/suites.cpython-312.pyc": "b187665ab2203325ca7ec562a5b39d77fcf48132d4b6e15340eabf4617aebf79",
+      "src/srepair/model/__pycache__/residual_exp.cpython-312.pyc": "60d10dbb1cd40353040358fc2d5c37dca788ca921936a8a8f9e12b4fbbe57b51",
+      "src/srepair/model/__pycache__/experiment.cpython-312.pyc": "6d1ecc3cff4c12730e9fa3db424ae8f12adf8fb7fa3a89aab008e60949673776"
+    },
+    "runtime_bytecode_cache_count": 15,
+    "physical_file_count": 36,
+    "other_untracked_files_exempted": false
+  },
+  "runs": [
+    {
+      "run_id": "click__a_no_dino__pointnet2__seed0",
+      "backbone": "pointnet2",
+      "audit_path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-yunxiang-e6/outputs/c_own_aws_execution_20261125/job1/outputs/c_e6_aws/development/click__a_no_dino__pointnet2__seed0/audit.json",
+      "audit_sha256": "aba79f740ed08fd87199bad9cdcfd34638c861d1cf67f6898f3f00d33ff481b0",
+      "config_sha256": "3a9641d2ba5be68f07eae19de1ae6e5cb3e9f04c8ceae0f8d3331b21cf05fe27",
+      "recorded_git_commit": "unknown",
+      "matched_python_files": 19,
+      "all_recorded_hashes_match": true
+    },
+    {
+      "run_id": "click__a_no_dino__pointnet2__seed1",
+      "backbone": "pointnet2",
+      "audit_path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-yunxiang-e6/outputs/c_own_aws_execution_20261125/job1/outputs/c_e6_aws/development/click__a_no_dino__pointnet2__seed1/audit.json",
+      "audit_sha256": "906e37dc4ef36462e4b392d43b45043c460c6f6597ff7587eea3668347b02dbd",
+      "config_sha256": "44b4205680cad91e44475a13bd21a48f250fe048488096008779399114db8cc9",
+      "recorded_git_commit": "unknown",
+      "matched_python_files": 19,
+      "all_recorded_hashes_match": true
+    },
+    {
+      "run_id": "click__a_no_dino__pointnet2__seed2",
+      "backbone": "pointnet2",
+      "audit_path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-yunxiang-e6/outputs/c_own_aws_execution_20261125/job2/outputs/c_e6_aws/blocks/03_click__a_no_dino__pointnet2__seed2/development/click__a_no_dino__pointnet2__seed2/audit.json",
+      "audit_sha256": "f0c447c266509260cd51bcdf804f6833ebd8e9891128edd0e64a515f5d6af69e",
+      "config_sha256": "57c5cf196644c450a819c776e9f99e0aec57d9832b4c62aebf4e049b0dbbfc4f",
+      "recorded_git_commit": "unknown",
+      "matched_python_files": 19,
+      "all_recorded_hashes_match": true
+    },
+    {
+      "run_id": "click__b_dino__pointnet2__seed0",
+      "backbone": "pointnet2",
+      "audit_path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-yunxiang-e6/outputs/c_own_aws_execution_20261125/job1/outputs/c_e6_aws/development/click__b_dino__pointnet2__seed0/audit.json",
+      "audit_sha256": "f805a6ac5fda5327749a119aea97fc5c530d5669436b68b830e80226d10f23ff",
+      "config_sha256": "d540c1294ce478da10de180422d7ee36b6e2cfe425a1a5e75c8cfab167357c64",
+      "recorded_git_commit": "unknown",
+      "matched_python_files": 19,
+      "all_recorded_hashes_match": true
+    },
+    {
+      "run_id": "click__b_dino__pointnet2__seed1",
+      "backbone": "pointnet2",
+      "audit_path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-yunxiang-e6/outputs/c_own_aws_execution_20261125/job1/outputs/c_e6_aws/development/click__b_dino__pointnet2__seed1/audit.json",
+      "audit_sha256": "0050cf9a430f39de5bc37e397e27845221f789d76f138440020c41d7c6c1eb15",
+      "config_sha256": "4c3a5610c24833ab5001e46b76960443917bdede861693aac88df358351d8036",
+      "recorded_git_commit": "unknown",
+      "matched_python_files": 19,
+      "all_recorded_hashes_match": true
+    },
+    {
+      "run_id": "click__b_dino__pointnet2__seed2",
+      "backbone": "pointnet2",
+      "audit_path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-yunxiang-e6/outputs/c_own_aws_execution_20261125/job2/outputs/c_e6_aws/blocks/02_click__b_dino__pointnet2__seed2/development/click__b_dino__pointnet2__seed2/audit.json",
+      "audit_sha256": "4e4d482bb372c5b844ff007363c966ac2085585ad5cb36536c113125fddc60bc",
+      "config_sha256": "c2123301dca079d5e2374d2bcff8c03587237a602901aebc084fcafb173cdaf0",
+      "recorded_git_commit": "unknown",
+      "matched_python_files": 19,
+      "all_recorded_hashes_match": true
+    },
+    {
+      "run_id": "click__sim__pointnet2__seed0",
+      "backbone": "pointnet2",
+      "audit_path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-yunxiang-e6/outputs/c_own_aws_execution_20261125/job1/outputs/c_e6_aws/development/click__sim__pointnet2__seed0/audit.json",
+      "audit_sha256": "82f3ddae2e7b609c6ec743cad4fd7264dae1f15dbac04862fbe24727dfafc49e",
+      "config_sha256": "72752cc26aa95d5188206319ca0e0442842305ba92530ddce56a571ed5d89bef",
+      "recorded_git_commit": "unknown",
+      "matched_python_files": 19,
+      "all_recorded_hashes_match": true
+    },
+    {
+      "run_id": "click__sim__pointnet2__seed1",
+      "backbone": "pointnet2",
+      "audit_path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-yunxiang-e6/outputs/c_own_aws_execution_20261125/job1/outputs/c_e6_aws/development/click__sim__pointnet2__seed1/audit.json",
+      "audit_sha256": "e62853c279c01f6591f3c5a238f5e6638a1b0910c6eda50d2f28aeec9ea7ecb4",
+      "config_sha256": "fb285a1bc7cafd70036264941d1d0a48a77465bae89cf66585b7ffc442b05049",
+      "recorded_git_commit": "unknown",
+      "matched_python_files": 19,
+      "all_recorded_hashes_match": true
+    },
+    {
+      "run_id": "click__sim__pointnet2__seed2",
+      "backbone": "pointnet2",
+      "audit_path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-yunxiang-e6/outputs/c_own_aws_execution_20261125/job2/outputs/c_e6_aws/blocks/04_click__sim__pointnet2__seed2/development/click__sim__pointnet2__seed2/audit.json",
+      "audit_sha256": "0bfe6f3fd413ff56fbcdcd60d389ff2ece453c418c4f80e4390e2b6f6dfc07d4",
+      "config_sha256": "b53b4d1de665f5f12b6a65f5f60d6672dc4cfa20bd92f5f222d06cbcbb3a9796",
+      "recorded_git_commit": "unknown",
+      "matched_python_files": 19,
+      "all_recorded_hashes_match": true
+    },
+    {
+      "run_id": "text__a_no_dino__pointnet2__seed0",
+      "backbone": "pointnet2",
+      "audit_path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-yunxiang-e6/outputs/c_own_aws_execution_20261125/job1/outputs/c_e6_aws/development/text__a_no_dino__pointnet2__seed0/audit.json",
+      "audit_sha256": "adb10d58d9a8c551ad2f8480446b93d3359398914496f93583bb63690135ee00",
+      "config_sha256": "4bc525fad891bbf8a6b1c69076c309ef628c4774306aa8cf053e1e19b9cf6419",
+      "recorded_git_commit": "unknown",
+      "matched_python_files": 19,
+      "all_recorded_hashes_match": true
+    },
+    {
+      "run_id": "text__a_no_dino__pointnet2__seed1",
+      "backbone": "pointnet2",
+      "audit_path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-yunxiang-e6/outputs/c_own_aws_execution_20261125/job1/outputs/c_e6_aws/development/text__a_no_dino__pointnet2__seed1/audit.json",
+      "audit_sha256": "c2df358e624f1b02ef9a79c7f7102f1be804cc162c4892f3de0f6374ba3b3305",
+      "config_sha256": "8c07fe43c4455aaa8993c320f38b5e86d7196ecc67e161b16f62630f7e7fe3d2",
+      "recorded_git_commit": "unknown",
+      "matched_python_files": 19,
+      "all_recorded_hashes_match": true
+    },
+    {
+      "run_id": "text__a_no_dino__pointnet2__seed2",
+      "backbone": "pointnet2",
+      "audit_path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-yunxiang-e6/outputs/c_own_aws_execution_20261125/job2/outputs/c_e6_aws/blocks/00_text__a_no_dino__pointnet2__seed2/development/text__a_no_dino__pointnet2__seed2/audit.json",
+      "audit_sha256": "839d4988c1aec4dcee8d7611d0efc8a0536c6c6425e1e0ac99e823b34b099d85",
+      "config_sha256": "e995b3e1cd5739d0f72bb9829d67ce860eba0959d292f64ea5f777b232bad3b3",
+      "recorded_git_commit": "unknown",
+      "matched_python_files": 19,
+      "all_recorded_hashes_match": true
+    },
+    {
+      "run_id": "text__b_dino__pointnet2__seed0",
+      "backbone": "pointnet2",
+      "audit_path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-yunxiang-e6/outputs/c_own_aws_execution_20261125/job1/outputs/c_e6_aws/development/text__b_dino__pointnet2__seed0/audit.json",
+      "audit_sha256": "8209e49981d455ee9505f5e0e6a103c4025919cc317fc81d4f788db4539f2274",
+      "config_sha256": "924c3773f2069bd91feef2222814c94560f23313168db3f2ec25417c3e94ddcf",
+      "recorded_git_commit": "unknown",
+      "matched_python_files": 19,
+      "all_recorded_hashes_match": true
+    },
+    {
+      "run_id": "text__b_dino__pointnet2__seed1",
+      "backbone": "pointnet2",
+      "audit_path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-yunxiang-e6/outputs/c_own_aws_execution_20261125/job1/outputs/c_e6_aws/development/text__b_dino__pointnet2__seed1/audit.json",
+      "audit_sha256": "2ac487c7d3607eb36808726ffe1c7cd324276018f7a11fefd6069a9510068afb",
+      "config_sha256": "f655ae1894e8d258306ad49e1b8361958238c2e8fcf1779921180177f60db676",
+      "recorded_git_commit": "unknown",
+      "matched_python_files": 19,
+      "all_recorded_hashes_match": true
+    },
+    {
+      "run_id": "text__b_dino__pointnet2__seed2",
+      "backbone": "pointnet2",
+      "audit_path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-yunxiang-e6/outputs/c_own_aws_execution_20261125/job1/outputs/c_e6_aws/development/text__b_dino__pointnet2__seed2/audit.json",
+      "audit_sha256": "ebaa60ab7c90109e6498d94b26a567ccc0565f31452d503994faae41b4b9c58b",
+      "config_sha256": "640f4cae64a37e7b41d95daf7242f40a4f4cd31064776d8f6c8fc46283c4509e",
+      "recorded_git_commit": "unknown",
+      "matched_python_files": 19,
+      "all_recorded_hashes_match": true
+    },
+    {
+      "run_id": "text__sim__pointnet2__seed0",
+      "backbone": "pointnet2",
+      "audit_path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-yunxiang-e6/outputs/c_own_aws_execution_20261125/job1/outputs/c_e6_aws/development/text__sim__pointnet2__seed0/audit.json",
+      "audit_sha256": "5e524a248ebeee9b6b3feadeca0989d6a55fe6d81b70927be312b0ee89ae4b8f",
+      "config_sha256": "34db3505fd0657ed65929b87e56e73e2ccae8788bd5c5b3b674a9a04709deb5a",
+      "recorded_git_commit": "unknown",
+      "matched_python_files": 19,
+      "all_recorded_hashes_match": true
+    },
+    {
+      "run_id": "text__sim__pointnet2__seed1",
+      "backbone": "pointnet2",
+      "audit_path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-yunxiang-e6/outputs/c_own_aws_execution_20261125/job1/outputs/c_e6_aws/development/text__sim__pointnet2__seed1/audit.json",
+      "audit_sha256": "1c14614a6023f3a2eb71734b141849b6d8684723b5419bb149d5a0eea3bd7dc1",
+      "config_sha256": "943c1eea7355ccf8c56adc7f9706cd67bf7e64ed375a4a999680ad34ee724428",
+      "recorded_git_commit": "unknown",
+      "matched_python_files": 19,
+      "all_recorded_hashes_match": true
+    },
+    {
+      "run_id": "text__sim__pointnet2__seed2",
+      "backbone": "pointnet2",
+      "audit_path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-yunxiang-e6/outputs/c_own_aws_execution_20261125/job2/outputs/c_e6_aws/blocks/01_text__sim__pointnet2__seed2/development/text__sim__pointnet2__seed2/audit.json",
+      "audit_sha256": "eda40a7eefc7cfd34bac29f29deeec47092b07359f0710f21adf9f08d2b1538a",
+      "config_sha256": "7e1e09e5407d6315faffd38a23b981bdbb31c0b849034eaa20a7ae5ce751deb0",
+      "recorded_git_commit": "unknown",
+      "matched_python_files": 19,
+      "all_recorded_hashes_match": true
+    },
+    {
+      "run_id": "click__a_no_dino__small__seed0",
+      "backbone": "small",
+      "audit_path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-yunxiang-e6/data/b_e6_reference_20261125/E2/click/a_no_dino/seed0/audit.json",
+      "audit_sha256": "831af8865459d234f55bfe847b6cf7f0aa6de1dfe869c0149eda28c58e389eda",
+      "config_sha256": "0eb48e48e009b1bede81aa99f83936ef0a1b7dcc26dbdc7c8750275b83b7770d",
+      "recorded_git_commit": "79dfa29c3fe0a70264bc7b2e05655af07e53d8be",
+      "matched_python_files": 19,
+      "all_recorded_hashes_match": true
+    },
+    {
+      "run_id": "click__a_no_dino__small__seed1",
+      "backbone": "small",
+      "audit_path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-yunxiang-e6/data/b_e6_reference_20261125/E2/click/a_no_dino/seed1/audit.json",
+      "audit_sha256": "4580deb0831f45643401751675bcf355b738888b10637e27da164beef4458239",
+      "config_sha256": "0a9ae2e6d54753c68383617471e904894517009d6aecef7ffd7212ddd1ce963b",
+      "recorded_git_commit": "79dfa29c3fe0a70264bc7b2e05655af07e53d8be",
+      "matched_python_files": 19,
+      "all_recorded_hashes_match": true
+    },
+    {
+      "run_id": "click__a_no_dino__small__seed2",
+      "backbone": "small",
+      "audit_path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-yunxiang-e6/data/b_e6_reference_20261125/E2/click/a_no_dino/seed2/audit.json",
+      "audit_sha256": "e617f34ad3a5f8af11b8d564b6ef1e1844fc589f4ca8efdf582b06aa6c68b801",
+      "config_sha256": "40ed652de972ddf8527139622e2af2d8fe8166e4fd40f7520a6bba964a957f0c",
+      "recorded_git_commit": "79dfa29c3fe0a70264bc7b2e05655af07e53d8be",
+      "matched_python_files": 19,
+      "all_recorded_hashes_match": true
+    },
+    {
+      "run_id": "click__b_dino__small__seed0",
+      "backbone": "small",
+      "audit_path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-yunxiang-e6/data/b_e6_reference_20261125/E2/click/b_dino/seed0/audit.json",
+      "audit_sha256": "428853a149033e6bf7ec0cf3820c07b31cf84ae927abac3eec943c8b905586f3",
+      "config_sha256": "38c4b7f6813c4a6d1b49c9417146f7525c7c919b615f2fc2e3706133bea3dd1e",
+      "recorded_git_commit": "79dfa29c3fe0a70264bc7b2e05655af07e53d8be",
+      "matched_python_files": 19,
+      "all_recorded_hashes_match": true
+    },
+    {
+      "run_id": "click__b_dino__small__seed1",
+      "backbone": "small",
+      "audit_path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-yunxiang-e6/data/b_e6_reference_20261125/E2/click/b_dino/seed1/audit.json",
+      "audit_sha256": "847a9d44abd81dba0fc51e6d2409d8a94c1fe239d02af5fc60550ce9fe7cf81a",
+      "config_sha256": "6686eeba06410d75a2f9d60546afbddccda4ce8deb72629261599f96cf147fc3",
+      "recorded_git_commit": "79dfa29c3fe0a70264bc7b2e05655af07e53d8be",
+      "matched_python_files": 19,
+      "all_recorded_hashes_match": true
+    },
+    {
+      "run_id": "click__b_dino__small__seed2",
+      "backbone": "small",
+      "audit_path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-yunxiang-e6/data/b_e6_reference_20261125/E2/click/b_dino/seed2/audit.json",
+      "audit_sha256": "500d05292ab4c3877e1238632fc10bcf374de7901d7bdaee03ecd5e285bd9527",
+      "config_sha256": "ac55cfb6d46162105ce823d18d900f76e9c9ce4f867bd4fdb5221face608f5ca",
+      "recorded_git_commit": "79dfa29c3fe0a70264bc7b2e05655af07e53d8be",
+      "matched_python_files": 19,
+      "all_recorded_hashes_match": true
+    },
+    {
+      "run_id": "click__sim__small__seed0",
+      "backbone": "small",
+      "audit_path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-yunxiang-e6/data/b_e6_reference_20261125/E3/click/sim/seed0/audit.json",
+      "audit_sha256": "2ccb3f89c86312f513992fa4ef5081c0f20dcdf9e5d993ef35ff80bc225b08c7",
+      "config_sha256": "0079ec1534c21d2394b45bf8a918eeb40363e4ec8877cab8364447789e8257d7",
+      "recorded_git_commit": "79dfa29c3fe0a70264bc7b2e05655af07e53d8be",
+      "matched_python_files": 19,
+      "all_recorded_hashes_match": true
+    },
+    {
+      "run_id": "click__sim__small__seed1",
+      "backbone": "small",
+      "audit_path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-yunxiang-e6/data/b_e6_reference_20261125/E3/click/sim/seed1/audit.json",
+      "audit_sha256": "956111f72eb0fa77ad0048b0afbd77b82660e51bdaa6052ae2205d5be2e4ede1",
+      "config_sha256": "160446a10331c3255de465722a2699d500f77e71529fdf9985ba67b7d74d922b",
+      "recorded_git_commit": "79dfa29c3fe0a70264bc7b2e05655af07e53d8be",
+      "matched_python_files": 19,
+      "all_recorded_hashes_match": true
+    },
+    {
+      "run_id": "click__sim__small__seed2",
+      "backbone": "small",
+      "audit_path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-yunxiang-e6/data/b_e6_reference_20261125/E3/click/sim/seed2/audit.json",
+      "audit_sha256": "db57d0303a57c9ec580ddd82141c6f6cb2737c89d8c21c3ba92ea955bbd46e99",
+      "config_sha256": "3111b4d1121eba1dcea7b7ac4bc4521a67cf0991c1abb6230996815003b43a31",
+      "recorded_git_commit": "79dfa29c3fe0a70264bc7b2e05655af07e53d8be",
+      "matched_python_files": 19,
+      "all_recorded_hashes_match": true
+    },
+    {
+      "run_id": "text__a_no_dino__small__seed0",
+      "backbone": "small",
+      "audit_path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-yunxiang-e6/data/b_e6_reference_20261125/E2/text/a_no_dino/seed0/audit.json",
+      "audit_sha256": "d980c6e98dd0096aaca845dd9b511fc72c5f2510b3bc833b7c6536f53b9d6d0f",
+      "config_sha256": "b5d1ba55dcf722e66e563c22722298a2af5125e6c27d0fbecbd1e1d55c4127ff",
+      "recorded_git_commit": "79dfa29c3fe0a70264bc7b2e05655af07e53d8be",
+      "matched_python_files": 19,
+      "all_recorded_hashes_match": true
+    },
+    {
+      "run_id": "text__a_no_dino__small__seed1",
+      "backbone": "small",
+      "audit_path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-yunxiang-e6/data/b_e6_reference_20261125/E2/text/a_no_dino/seed1/audit.json",
+      "audit_sha256": "e5c979c74ba27a3eb5243f411a3a639dda47e3a9a1d1438eacb1a2077890dc9d",
+      "config_sha256": "055d41f28b781153ebc72a9ae680ef0853e83b2c8f3ef9888b5a5215bd1b9bde",
+      "recorded_git_commit": "79dfa29c3fe0a70264bc7b2e05655af07e53d8be",
+      "matched_python_files": 19,
+      "all_recorded_hashes_match": true
+    },
+    {
+      "run_id": "text__a_no_dino__small__seed2",
+      "backbone": "small",
+      "audit_path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-yunxiang-e6/data/b_e6_reference_20261125/E2/text/a_no_dino/seed2/audit.json",
+      "audit_sha256": "9275b067087c63fb4aface9f10145acc63e95464658d3e0bc1c5bc570eab3f96",
+      "config_sha256": "f290afa53e6fad79ac6130a5879876315d7f20ec519ee641945e4a775fb9e861",
+      "recorded_git_commit": "79dfa29c3fe0a70264bc7b2e05655af07e53d8be",
+      "matched_python_files": 19,
+      "all_recorded_hashes_match": true
+    },
+    {
+      "run_id": "text__b_dino__small__seed0",
+      "backbone": "small",
+      "audit_path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-yunxiang-e6/data/b_e6_reference_20261125/E2/text/b_dino/seed0/audit.json",
+      "audit_sha256": "a5e78d116ab5d3ea4130403b2093d2acad5a2db73ea4e6be489b3fb94bc67e30",
+      "config_sha256": "5af94d412803281f1e5918acf9ab94c00d35e0518d68946428ea76aa251c2705",
+      "recorded_git_commit": "79dfa29c3fe0a70264bc7b2e05655af07e53d8be",
+      "matched_python_files": 19,
+      "all_recorded_hashes_match": true
+    },
+    {
+      "run_id": "text__b_dino__small__seed1",
+      "backbone": "small",
+      "audit_path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-yunxiang-e6/data/b_e6_reference_20261125/E2/text/b_dino/seed1/audit.json",
+      "audit_sha256": "ecf860c2a4966eadcc4474f65c9a1132de13c668af15d2d69e22a9aeeff2f247",
+      "config_sha256": "d7a8aac6981766cc66674a2308d8670c71ef8d76868e1171a7971a818ef79060",
+      "recorded_git_commit": "79dfa29c3fe0a70264bc7b2e05655af07e53d8be",
+      "matched_python_files": 19,
+      "all_recorded_hashes_match": true
+    },
+    {
+      "run_id": "text__b_dino__small__seed2",
+      "backbone": "small",
+      "audit_path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-yunxiang-e6/data/b_e6_reference_20261125/E2/text/b_dino/seed2/audit.json",
+      "audit_sha256": "4688f121faef8d334635bbba9e74141ab4fd6e79cd028105db811753c1aea7c4",
+      "config_sha256": "44578c372516ea3b908b500ec395421fbe55a53e3edeccec2414ee07e88f2fdb",
+      "recorded_git_commit": "79dfa29c3fe0a70264bc7b2e05655af07e53d8be",
+      "matched_python_files": 19,
+      "all_recorded_hashes_match": true
+    },
+    {
+      "run_id": "text__sim__small__seed0",
+      "backbone": "small",
+      "audit_path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-yunxiang-e6/data/b_e6_reference_20261125/E3/text/sim/seed0/audit.json",
+      "audit_sha256": "d8a6dd8199e4012757bb293c3679b6579cf4643b78b302c0dcc93c2ad7178132",
+      "config_sha256": "e1e3d76c4bc415f11e3d6e0028cf5667551c0af576a7b8e1d9fa77b75b6e0a95",
+      "recorded_git_commit": "79dfa29c3fe0a70264bc7b2e05655af07e53d8be",
+      "matched_python_files": 19,
+      "all_recorded_hashes_match": true
+    },
+    {
+      "run_id": "text__sim__small__seed1",
+      "backbone": "small",
+      "audit_path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-yunxiang-e6/data/b_e6_reference_20261125/E3/text/sim/seed1/audit.json",
+      "audit_sha256": "6b596b48a9946f16c0323e26e69e681c9971981625372dea03703654acef6702",
+      "config_sha256": "744640a452cc5792c7e9cea75ecb29a13832faae3cd51f8a69b23742f95472f6",
+      "recorded_git_commit": "79dfa29c3fe0a70264bc7b2e05655af07e53d8be",
+      "matched_python_files": 19,
+      "all_recorded_hashes_match": true
+    },
+    {
+      "run_id": "text__sim__small__seed2",
+      "backbone": "small",
+      "audit_path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-yunxiang-e6/data/b_e6_reference_20261125/E3/text/sim/seed2/audit.json",
+      "audit_sha256": "5aab9d8aaca1b69be41840243699995f86050f3b1f27c94a15cba379cbdccff8",
+      "config_sha256": "925d4ca5ae79ea501f209f2bfbc558a9b8466d46b11b429e23edb8a4fb8e77b4",
+      "recorded_git_commit": "79dfa29c3fe0a70264bc7b2e05655af07e53d8be",
+      "matched_python_files": 19,
+      "all_recorded_hashes_match": true
+    }
+  ],
+  "limits": [
+    "Per-run values are saved audit declarations, checked against immutable Git file bytes; this check alone does not attest the historical process that executed them.",
+    "The two non-Python files are checked in Git/index/current working tree, not retrospectively in run audit dictionaries.",
+    "No model code was imported, checkpoints loaded, inference/training performed, test arrays opened or network accessed."
+  ],
+  "git_write_operations": false,
+  "model_files_modified": false
+}

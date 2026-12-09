@@ -1,0 +1,11 @@
+{
+  "objects": "../../data_candidate/objects",
+  "click_checkpoint": "../../local_runs/click/main_dino/seed0/checkpoint.pt",
+  "text_checkpoint": "../../local_runs/reference/E2/text/b_dino/seed0/checkpoint.pt",
+  "weights": "../../local_weights",
+  "logs": "../../outputs/a_demo",
+  "meshes": "../../local_meshes",
+  "edit_checkpoint_A": "../../local_runs/edit/A_lr3e-4_seed0/updates_20000/checkpoint.pt",
+  "edit_checkpoint_B": "../../local_runs/edit/B_lr3e-4_seed0/updates_20000/checkpoint.pt",
+  "edit_pca": "../../local_runs/click/main_dino/seed0/pca.npz"
+}

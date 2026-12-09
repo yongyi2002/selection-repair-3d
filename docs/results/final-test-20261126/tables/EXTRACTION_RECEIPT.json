@@ -1,0 +1,59 @@
+{
+  "schema": "srepair_fixed_reporting_tables_v1",
+  "complete": true,
+  "mode": "test",
+  "created_utc": "2026-11-26T23:34:10.232134+00:00",
+  "execution_tag": "freeze-2026-11-28",
+  "execution_commit": "07b031e83a675adf337401a0747d82f27971b0bd",
+  "execution_config_sha256": "9b5ead3ae520c5217acfc1216a8bf920cc267dd0e621f494271d37d90e65703c",
+  "unit_conventions": {
+    "scores": "fractions; Markdown displays percent",
+    "differences": "fraction differences; Markdown displays percentage points",
+    "E5": "Original frozen units; no rescaling of completion/NRMSE/background-height ratio"
+  },
+  "selected_main_configs": {
+    "text": "B01: small + DINO, raw real prompts, 4000 updates",
+    "click": "B02: PointNet++ + DINO, raw real prompts, 8000 updates"
+  },
+  "absent_groups": [],
+  "row_counts": {
+    "e4": 48,
+    "e4_category_means": 192,
+    "e4_paired_raw_smooth": 24,
+    "pointsam_mean_differences": 12,
+    "q2_dino": 12,
+    "q2_text_controls": 12,
+    "q2_category_mean_differences": 48,
+    "q3_real_minus_sim": 12,
+    "e7": 36,
+    "e7_subset_minus_p100": 24,
+    "q1_all_conditions": 432,
+    "q1_same_condition_differences": 324,
+    "e5_continuous": 192,
+    "e5_strict": 320,
+    "e5_sensitivity_all_taus": 640,
+    "e5_paired_descriptive": 624,
+    "e5_invalid_and_gt_counts": 64
+  },
+  "source_sha256": {
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-final-20261126/outputs/final_freeze_20261126/test/native/SUMMARY.json": "9227c79f4f861502fe75885c1b1dd9758f90cb6d1992f0fda43dc53e702854ff",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-final-20261126/outputs/final_freeze_20261126/test/downstream/SUMMARY.json": "256dcfaa67fe2289820eccaab9cecb572492dae2f7ddd0b2fc1dac24a0787e8b",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-final-20261126/outputs/final_freeze_20261126/test/downstream/aggregate/summary.json": "f004902d0522a3f631ff91cce6eb3dc4ccb1d74c139628395bf21feb01bcca66",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-final-20261126/outputs/final_freeze_20261126/test/downstream/sensitivity/summary.json": "8154f844cce7a44823a4035610a483ff48341af26da3e59772a21094d2612f4a"
+  },
+  "original_object_arrays_read": false,
+  "probability_values_read": false,
+  "bootstrap_recomputed": false,
+  "threshold_or_tau_selected": false,
+  "notes": [
+    "Text Q3 B07-minus-B03 source comparison is inverted, including CI endpoint order, to report real-minus-sim.",
+    "E7 uses B same-host text4000/click8000 runs; no AWS4000 supplementary curve is mixed in.",
+    "Q1 uses raw-trained B03/B16 under the same one of all nine conditions, not main or untransformed raw prompt.",
+    "Point-SAM segmentation comparison is a mean difference only; no paired superiority claim is generated.",
+    "Text parameter/shuffled controls do not establish a click PointNet++ capacity control.",
+    "Strict success and continuous E5 use valid targets; sensitivity all-target and valid-only diagnostic populations remain distinct.",
+    "All five fixed tolerances and all four operator/weight cells are retained; original strict tau0.002 is unchanged.",
+    "CIs condition on frozen models/seeds/categories; they do not include model-selection or training-seed uncertainty."
+  ],
+  "extractor_sha256": "538cf624ce2aea1b28eb8835ff3bd9d35244f17ee94fe02c917b3fe18ff6a93e"
+}

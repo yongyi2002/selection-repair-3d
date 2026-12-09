@@ -1,0 +1,17 @@
+{
+  "summary_sha256": "2db36902a08fefaa18211a8fab261211c93025cb9854c78b95f47dcf699323bc",
+  "script_sha256": "e473bc81cbce38a3a6d997a594697107e35c425fb33d273d6ed9540c14ec444d",
+  "matplotlib": "3.11.2",
+  "taus": [
+    0.002,
+    0.005,
+    0.01,
+    0.02,
+    0.05
+  ],
+  "intervals": "Pointwise, not simultaneous bands; unadjusted for multiple comparisons",
+  "files_sha256": {
+    "background_tolerance_sensitivity.png": "d3955f9c92eafabd2b59e789f36bc901313ee49b1c24089b2f06b72a2d137589",
+    "background_tolerance_sensitivity.pdf": "debaa00da63d3f4b1b4467fc2dd6693cecd72670e7bab0aa2e9b2f85434fc6cd"
+  }
+}

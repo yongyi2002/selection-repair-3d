@@ -1,0 +1,49 @@
+{
+  "status": "COMPLETE_ORIGINAL_SEEN_VAL_READER_REHEARSAL_PASSED",
+  "source_commit": "37113e2",
+  "source_sha256": {
+    "src/srepair/edit/c_input_adapter.py": "9793a2b10ae9930e7a3dd7d2c6497023441f5cd18efda907471a37b38f87ef10",
+    "scripts/c_edit/rehearse_read_adapter.py": "8147d8381d2677b5d782128eb0d0964a4506389e3dd38a2cc32bbe5454e66c3c"
+  },
+  "input_parity": {
+    "objects": 55,
+    "valid_targets": 459,
+    "feature_matrices_bitwise_checked": 44064,
+    "all_equal": true,
+    "adapter_reads_simulator": false,
+    "heldout_read": false
+  },
+  "synthetic_contract_tests": 10,
+  "networks": [
+    "A_seed0",
+    "A_seed1",
+    "A_seed2",
+    "B_seed0",
+    "B_seed1",
+    "B_seed2"
+  ],
+  "network_metric_rows": 132192,
+  "network_coordinate_files_compared": 330,
+  "network_raw_and_clamped_maximum_drag_normalized_L2": 0.0,
+  "network_metric_tolerance_passed": true,
+  "network_metric_maximum_difference_vs_old_C_replay": 0.0,
+  "geometric_rows": 51408,
+  "geometric_metric_maximum_absolute_difference": 0.0,
+  "C4_rows": 22032,
+  "C4_cache_recomputed": false,
+  "C4_original_cache_hashes_all_verified": true,
+  "C4_aggregate_matches_original": true,
+  "C1_C3_historical_coordinate_arrays_available": false,
+  "C1_C3_coordinate_statement": "captured exact unmodified public API outputs in original point order; historical coordinate comparison unavailable; complete saved scalar metric parity verified",
+  "solver_or_model_run_on_new_heldout": false,
+  "original_test_access": false,
+  "training_tuning_selection": false,
+  "failed_development_launches_preserved": [
+    "geometry: missing VECLIB thread setting; stopped before registration/numeric output",
+    "geometry_attempt2: sandbox OpenMP SHM initialization failure; no completed numeric object output"
+  ],
+  "successful_geometry_recovery": "geometry_attempt3: same source, inputs, parameters and six workers; shared-memory permission only changed",
+  "C4_heldout_or_final_evaluation_released": false,
+  "network_elapsed_seconds": 1633.2156747919507,
+  "geometry_elapsed_seconds": 1010.8957574167289
+}

@@ -1,0 +1,13 @@
+protocol,group,orientation,method,baseline,metric,mean_difference,ci_low,ci_high,n_objects,n_targets,method_n_seeds,baseline_n_seeds,source_pair,source_sign,unit
+text,seen,"real-minus-sim, identity only",B03,B07,iou,0.01633589308455817,0.005070308228153114,0.026406373871492694,55,224,3,3,B07-B03,-1,fraction difference
+text,seen,"real-minus-sim, identity only",B03,B07,precision,0.023870100877623982,0.01485523028198066,0.03398035059065335,55,224,3,3,B07-B03,-1,fraction difference
+text,seen,"real-minus-sim, identity only",B03,B07,recall,-0.020585796529203868,-0.040042462250844575,-0.0009244897663721606,55,224,3,3,B07-B03,-1,fraction difference
+text,unseen,"real-minus-sim, identity only",B03,B07,iou,-0.0067098966897729505,-0.013200170984534158,-0.0015007184623473018,100,450,3,3,B07-B03,-1,fraction difference
+text,unseen,"real-minus-sim, identity only",B03,B07,precision,0.010119469581997888,0.0040992776339320676,0.016396991878665945,100,450,3,3,B07-B03,-1,fraction difference
+text,unseen,"real-minus-sim, identity only",B03,B07,recall,-0.05382694252185566,-0.06642999958741515,-0.0419752668027468,100,450,3,3,B07-B03,-1,fraction difference
+click,seen,"real-minus-sim, identity only",B04,B08,iou,0.004552139918220313,-0.008670598983211321,0.018674544250033866,55,470,3,3,B04-B08,1,fraction difference
+click,seen,"real-minus-sim, identity only",B04,B08,precision,0.028178708877436245,0.017792316479024885,0.03865745488954046,55,470,3,3,B04-B08,1,fraction difference
+click,seen,"real-minus-sim, identity only",B04,B08,recall,-0.08635636241590339,-0.12011823481821055,-0.0556610299354624,55,470,3,3,B04-B08,1,fraction difference
+click,unseen,"real-minus-sim, identity only",B04,B08,iou,-0.00857804565770447,-0.019205851374025144,0.002209715285656086,100,678,3,3,B04-B08,1,fraction difference
+click,unseen,"real-minus-sim, identity only",B04,B08,precision,0.037214368563212294,0.027768489399147736,0.047087124883502585,100,678,3,3,B04-B08,1,fraction difference
+click,unseen,"real-minus-sim, identity only",B04,B08,recall,-0.1190755069587624,-0.13886306482389435,-0.09966313667584382,100,678,3,3,B04-B08,1,fraction difference

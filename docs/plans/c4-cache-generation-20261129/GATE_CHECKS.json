@@ -1,0 +1,30 @@
+{
+  "checks": [
+    {
+      "changed_field": "lambda",
+      "rejected": true
+    },
+    {
+      "changed_field": "iterations",
+      "rejected": true
+    },
+    {
+      "changed_field": "repair_seeds",
+      "rejected": true
+    },
+    {
+      "changed_field": "teacher_positions_loaded",
+      "rejected": true
+    },
+    {
+      "changed_field": "scoring",
+      "rejected": true
+    },
+    {
+      "pending_registration_run_rejected_before_input_access": true,
+      "new_holdout_output_log_preflight_created": false
+    }
+  ],
+  "generator_source_matches_seen_val_rehearsal": true,
+  "actual_heldout_generation": false
+}

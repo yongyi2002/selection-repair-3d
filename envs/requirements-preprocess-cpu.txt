@@ -1,0 +1,13 @@
+# Tested with CPython 3.13 on macOS arm64. Install in a separate environment.
+# GPU users should select a torch/torchvision build matching their CUDA driver.
+numpy
+scipy
+Pillow
+numba
+trimesh
+torch==2.10.0
+torchvision==0.25.0
+transformers==5.3.0
+huggingface_hub
+safetensors
+# Official SAM source is installed separately; see docs/a_handoff.txt.

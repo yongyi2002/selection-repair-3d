@@ -1,0 +1,26 @@
+{
+  "schema": "srepair_c_lambda_launch_v1",
+  "started_utc": "2026-11-28T03:40:40.557911+00:00",
+  "implementation_commit": "e7f2bbe6ef2991765a9066c547e6e921e60968a2",
+  "implementation_branch": "yunxiang/c-edit-v4-20261127",
+  "plan_sha256": "230ab9e9f7d15aa391b26a026533faeb830254a802c19785a59bef3ce02d7caf",
+  "plan_file_sha256": "bb0a728cbb54000d381477187fff1558651ecf7d4c332172e14422781fc3171d",
+  "objects": 55,
+  "valid_targets": 459,
+  "grid_candidates": 9,
+  "repair_input_seeds": [
+    0,
+    1,
+    2
+  ],
+  "candidate_solves": 198288,
+  "workers": 8,
+  "threads_per_worker": 1,
+  "logical_cpu_count": 10,
+  "device": "cpu",
+  "AWS_resources_used": false,
+  "model_training": false,
+  "model_inference": false,
+  "original_test_or_new_heldout_access": false,
+  "complete": false
+}

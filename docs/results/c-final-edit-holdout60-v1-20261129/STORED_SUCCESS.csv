@@ -1,0 +1,4 @@
+comparison,role,primary_interval_below_zero,guard_worsening_detected,registered_success,decision_source
+B-C4,primary,True,target_error;completion_deviation;local_distortion,False,verbatim RESULT.json; descriptive A-B is not an overall success claim
+A-C4,secondary,True,target_error;completion_deviation;local_distortion,False,verbatim RESULT.json; descriptive A-B is not an overall success claim
+A-B,descriptive,False,,False,verbatim RESULT.json; descriptive A-B is not an overall success claim

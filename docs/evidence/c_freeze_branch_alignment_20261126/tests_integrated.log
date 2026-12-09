@@ -1,0 +1,79 @@
+..................................................usage: python -m unittest [-h] [--region REGION] [--ami AMI] [--plan PLAN]
+                          [--state STATE] [--bundle BUNDLE]
+                          [--budget-usd BUDGET_USD] [--launch | --status]
+python -m unittest: error: Launch requires --bundle and explicit --budget-usd <= 1
+usage: python -m unittest [-h] [--region REGION] [--ami AMI] [--plan PLAN]
+                          [--state STATE] [--bundle BUNDLE]
+                          [--budget-usd BUDGET_USD] [--launch | --status]
+python -m unittest: error: Launch requires --bundle and explicit --budget-usd <= 1
+...........................{"object_id": "seen", "category": "Chair", "seconds": 0.047715791035443544, "encode_seconds": 8.041691035032272e-05}
+{"object_id": "unseen", "category": "Novel", "seconds": 0.018671290948987007, "encode_seconds": 3.633415326476097e-05}
+{"completed_objects": 2, "seconds": 0.06907583400607109, "GT_read": false, "text_targets": 2, "click_targets": 2, "status": "complete", "test_split_executed": true, "synthetic_test": true, "real_test_inputs_read": false, "complete_registered_test_split": true, "manifest_sha256": "3f1cf5f7c39c01460314e2504efc467e8b3090fb5fff00395eee69d6b160bf4f", "groups": {"seen": {"completed_objects": 1, "text_targets": 1, "click_targets": 1}, "unseen": {"completed_objects": 1, "text_targets": 1, "click_targets": 1}}}
+..{"protocol": "text", "objects": 2, "targets": 2, "seconds": 0.04569241590797901}
+{"protocol": "click", "objects": 2, "targets": 2, "seconds": 0.042281417176127434}
+..................Matplotlib is building the font cache; this may take a moment.
+..{"starting": "benchmark__text__small", "steps": 100}
+{"starting": "benchmark__text__pointnet2", "steps": 100}
+...{"starting": "benchmark__text__small", "steps": 100}
+{"starting": "benchmark__text__pointnet2", "steps": 100}
+{"starting": "development__text__small", "steps": 1500}
+{"starting": "development__text__pointnet2", "steps": 1500}
+{"starting": "development__click__small", "steps": 1500}
+{"starting": "development__click__pointnet2", "steps": 1500}
+...{"starting": "benchmark__text__small", "steps": 100}
+{"starting": "benchmark__text__pointnet2", "steps": 100}
+{"starting": "development__text__small", "steps": 1500}
+{"starting": "development__text__pointnet2", "steps": 1500}
+.{"starting": "benchmark__text__small", "steps": 100}
+.{"starting": "benchmark__click__b_dino__pointnet2__seed0", "steps": 100}
+.{"starting": "benchmark__click__b_dino__pointnet2__seed0", "steps": 100}
+{"starting": "development__click__b_dino__pointnet2__seed0", "steps": 4000}
+....{"starting": "benchmark__click__b_dino__pointnet2__seed2", "steps": 100}
+{"starting": "development__click__b_dino__pointnet2__seed2", "steps": 4000}
+..............................................................................{"step": 2, "loss": 1.4230406284332275, "elapsed_seconds": 0.002240292262285948}
+...{"step": 2, "loss": 1.5426256656646729, "elapsed_seconds": 0.0018145828507840633}
+{"step": 2, "loss": 1.5427532196044922, "elapsed_seconds": 0.002165499608963728}
+........{"step": 1, "loss": 1.5055770874023438, "elapsed_seconds": 0.0015027504414319992}
+{"step": 2, "loss": 1.5428011417388916, "elapsed_seconds": 0.0019986252300441265}
+{"step": 3, "loss": 1.2973957061767578, "elapsed_seconds": 0.0024656252935528755}
+{"step": 4, "loss": 1.184505581855774, "elapsed_seconds": 0.002862292341887951}
+{"step": 5, "loss": 1.2951934337615967, "elapsed_seconds": 0.0032445001415908337}
+{"step": 6, "loss": 1.3415520191192627, "elapsed_seconds": 0.0036193751730024815}
+{"step": 1, "loss": 1.5055770874023438, "elapsed_seconds": 0.001755374949425459}
+{"step": 2, "loss": 1.5428011417388916, "elapsed_seconds": 0.002213583793491125}
+{"step": 3, "loss": 1.2973957061767578, "elapsed_seconds": 0.002600208856165409}
+{"step": 4, "loss": 1.184505581855774, "elapsed_seconds": 0.004395250231027603}
+{"step": 5, "loss": 1.2951934337615967, "elapsed_seconds": 0.004828500095754862}
+{"step": 6, "loss": 1.3415520191192627, "elapsed_seconds": 0.005269875284284353}
+{"step": 1, "loss": 1.5266318321228027, "elapsed_seconds": 0.015459000132977962}
+{"step": 2, "loss": 1.5703864097595215, "elapsed_seconds": 0.021294542122632265}
+{"step": 3, "loss": 1.2966742515563965, "elapsed_seconds": 0.026802875101566315}
+{"step": 4, "loss": 1.173314094543457, "elapsed_seconds": 0.032112374901771545}
+{"step": 5, "loss": 1.2924467325210571, "elapsed_seconds": 0.03760599996894598}
+{"step": 6, "loss": 1.345773696899414, "elapsed_seconds": 0.04283470893278718}
+{"step": 1, "loss": 1.5266318321228027, "elapsed_seconds": 0.008071624673902988}
+{"step": 2, "loss": 1.5703864097595215, "elapsed_seconds": 0.013494291808456182}
+{"step": 3, "loss": 1.2966742515563965, "elapsed_seconds": 0.018695666920393705}
+{"step": 4, "loss": 1.173314094543457, "elapsed_seconds": 0.026913041714578867}
+{"step": 5, "loss": 1.2924467325210571, "elapsed_seconds": 0.032536666840314865}
+{"step": 6, "loss": 1.345773696899414, "elapsed_seconds": 0.03799779154360294}
+.{"step": 2, "loss": 1.5426256656646729, "elapsed_seconds": 0.001975666731595993}
+.{"step": 2, "loss": 1.5426256656646729, "elapsed_seconds": 0.0018714587204158306}
+....{"step": 2, "loss": 1.5426256656646729, "elapsed_seconds": 0.0018912921659648418}
+...................................{"protocol": "text", "objects": 1, "targets": 1, "seconds": 0.04513066681101918}
+.{"protocol": "text", "objects": 1, "targets": 1, "seconds": 0.014144625049084425}
+....{"protocol": "text", "objects": 1, "targets": 1, "seconds": 0.015418583992868662}
+.................................................{"selection": "/var/folders/tb/608_crz17ws_608pyv_8jh200000gn/T/tmp4kum0123/prepared/selection.json", "budget_ledger": "/var/folders/tb/608_crz17ws_608pyv_8jh200000gn/T/tmp4kum0123/prepared/selection.budget.json", "completed": 2, "remaining": 16, "next_job_budget_usd": "3.49", "aws_operations_performed": false}
+{"step": 2, "loss": 1.4230406284332275, "elapsed_seconds": 0.001979333348572254}
+{"step": 2, "loss": 1.2969545125961304, "elapsed_seconds": 0.002023416105657816}
+.{"step": 2, "loss": 1.2761611938476562, "elapsed_seconds": 0.002401958219707012}
+.{"step": 2, "loss": 1.4230406284332275, "elapsed_seconds": 0.002142209094017744}
+{"step": 2, "loss": 1.3021507263183594, "elapsed_seconds": 0.01377187529578805}
+{"step": 2, "loss": 1.2759772539138794, "elapsed_seconds": 0.0022899587638676167}
+{"step": 2, "loss": 1.5417283773422241, "elapsed_seconds": 0.0019477498717606068}
+..............................................
+----------------------------------------------------------------------
+Ran 344 tests in 14.421s
+
+OK
+{"completed_full_runs": 1, "expected_full_runs": 18, "study_complete": false, "json": "/var/folders/tb/608_crz17ws_608pyv_8jh200000gn/T/tmp2zs984w2/out.json", "markdown": "/var/folders/tb/608_crz17ws_608pyv_8jh200000gn/T/tmp2zs984w2/out.md"}

@@ -1,0 +1,19 @@
+{
+  "schema": "srepair_c_coordinate_preparation_status_v1",
+  "updated_utc": "2026-11-28T19:01:22.938559+00:00",
+  "status": "PREPARED_WAITING_FOR_UPSTREAM_REFERENCE",
+  "real_intake_performed": false,
+  "real_coordinate_comparison_performed": false,
+  "synthetic_tests": 36,
+  "export_commit": "6f49c94",
+  "registered_normalized_point_L2_max_tolerance": 1e-05,
+  "numeric_source_sha256": {
+    "src/srepair/edit/c_coordinate_compare.py": "d170554122f73a423751aa3d193c889f52e4dbc46bdcd5f1dab9c0a8a080aa0b",
+    "src/srepair/edit/c_reexport_intake.py": "f1998eadf90e3a7e657ff1b598884f0e8db377964c21f460ab302bc5ee848c0f"
+  },
+  "upstream": "a-edit-coord-reexport-v1-20261128",
+  "upstream_status": "Last authenticated gh release view: release not found; team confirms export in progress",
+  "old_test_or_new_heldout_access": false,
+  "training_or_model_or_solver_run": false,
+  "AWS_actions_by_C": false
+}

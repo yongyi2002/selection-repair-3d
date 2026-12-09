@@ -1,0 +1,34 @@
+{
+  "head": "14802663ed9a1e37dde2a9388ebfc690a598eb93",
+  "git_status_porcelain": "",
+  "plan_sha256": "658d223982e107199502b8cd47fed047f9bb6a09c674b037540bb505fc3856b8",
+  "mode": "test",
+  "objects_root": "/tmp/segvote_supplement_20261208/inputs/objects",
+  "output": "/tmp/segvote_supplement_20261208/outputs/test-user-direct-v1",
+  "batch_log": "/tmp/segvote_supplement_20261208/logs/test-user-direct-v1.jsonl",
+  "counts": {
+    "objects": 155,
+    "seen": 55,
+    "unseen": 100
+  },
+  "python": "3.12.16 (main, Oct 26 2026, 00:00:00) [GCC 11.5.0 20240719 (Red Hat 11.5.0-5)]",
+  "platform": "Linux-6.1.190-237.442.amzn2023.x86_64-x86_64-with-glibc2.34",
+  "numpy": "1.26.4",
+  "scipy": "1.15.3",
+  "code_sha256": {
+    "scripts/run_segment_vote_supplement.py": "fdbf565c0c05c8e31aaddc4f43416f3ef185e2247738acb7f44834aa62f8df7d",
+    "src/srepair/__init__.py": "33fee2ef6d4dd91f43e559b2d902f7655aaefd1b2db10b02feed5bff54ae44ff",
+    "src/srepair/baselines/__init__.py": "4aaeb73813b6ff0ca7d2a71da0c43aee4ddbbcd30738775a09f31d29b228efdf",
+    "src/srepair/baselines/segment_vote.py": "1742c9e56ad1bbdcee6a6408d9ac6d1786b4f344ddc6b4a71fc1cd6563fee4bb",
+    "src/srepair/eval/__init__.py": "c5057175f300b4ac98d79cfefc83b622951e2eb50990ab6fd070111cb984ab69",
+    "src/srepair/eval/metrics.py": "f7e68259ca2bc77ddf8263ae4b8a119023e32886a8950e5004710e3dff5cacb9",
+    "src/srepair/eval/predictions.py": "b1a8c0d1eab436da39dbc9aed792641a564242800de8c8a7037ded94f98f3dce",
+    "src/srepair/eval/stats.py": "02fad5ec37a7efd91aaf4247ea6055c9e67744a081f04127ae5994b15fd343f2"
+  },
+  "thread_environment": {
+    "MKL_NUM_THREADS": "1",
+    "NUMEXPR_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1"
+  }
+}

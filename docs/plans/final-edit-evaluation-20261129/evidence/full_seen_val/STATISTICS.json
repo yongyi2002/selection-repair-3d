@@ -1,0 +1,282 @@
+{
+  "complete": true,
+  "rehearsal": true,
+  "objects": 55,
+  "valid_targets": 459,
+  "counts": {
+    "C1": 22032,
+    "C2": 7344,
+    "C3": 22032,
+    "C4": 22032,
+    "A": 66096,
+    "B": 66096
+  },
+  "category_macro": {
+    "C1": {
+      "balanced_error": 0.30184266471411875,
+      "target_error": 0.35522379297515033,
+      "far_background_displacement": 0.10866074009176228,
+      "completion_deviation": 0.21252576755346944,
+      "local_distortion": 0.04414387870324174,
+      "completion": 0.7874742324465305,
+      "background_error": 0.2484615364530871
+    },
+    "C2": {
+      "balanced_error": 0.29698351526967104,
+      "target_error": 0.2705608445301159,
+      "far_background_displacement": 0.2530359570675902,
+      "completion_deviation": 0.1745193233977793,
+      "local_distortion": 0.014923710492208876,
+      "completion": 0.8255130400895703,
+      "background_error": 0.32340618600922627
+    },
+    "C3": {
+      "balanced_error": 0.19589487721949236,
+      "target_error": 0.1801358281235181,
+      "far_background_displacement": 0.16890138602182708,
+      "completion_deviation": 0.11559069464225054,
+      "local_distortion": 0.01825379394370222,
+      "completion": 0.8844193690415748,
+      "background_error": 0.21165392631546662
+    },
+    "C4": {
+      "balanced_error": 0.20170237491516446,
+      "target_error": 0.09313829241200633,
+      "far_background_displacement": 0.3088991665382687,
+      "completion_deviation": 0.05670808840634556,
+      "local_distortion": 0.02742874385665292,
+      "completion": 0.9432919116595024,
+      "background_error": 0.3102664574183226
+    },
+    "A": {
+      "balanced_error": 0.17716643015368128,
+      "target_error": 0.14005323470608608,
+      "far_background_displacement": 0.16966439269255748,
+      "completion_deviation": 0.085536315599001,
+      "local_distortion": 0.04308173783236184,
+      "completion": 0.9180853021505486,
+      "background_error": 0.21427962560127647
+    },
+    "B": {
+      "balanced_error": 0.17793087689677012,
+      "target_error": 0.1397835637907385,
+      "far_background_displacement": 0.17820956065522844,
+      "completion_deviation": 0.08854378248642593,
+      "local_distortion": 0.045540949924831285,
+      "completion": 0.9129653360914667,
+      "background_error": 0.2160781900028017
+    }
+  },
+  "comparisons": [
+    {
+      "comparison": "B-C4",
+      "role": "primary",
+      "metric": "balanced_error",
+      "difference": -0.023771498018394344,
+      "ci95_low": -0.03469570685559142,
+      "ci95_high": -0.012324994423351561
+    },
+    {
+      "comparison": "B-C4",
+      "role": "primary",
+      "metric": "target_error",
+      "difference": 0.04664527137873217,
+      "ci95_low": 0.03368915398386796,
+      "ci95_high": 0.05925325206676143
+    },
+    {
+      "comparison": "B-C4",
+      "role": "primary",
+      "metric": "far_background_displacement",
+      "difference": -0.13068960588304027,
+      "ci95_low": -0.15781461990728068,
+      "ci95_high": -0.1038503073522158
+    },
+    {
+      "comparison": "B-C4",
+      "role": "primary",
+      "metric": "completion_deviation",
+      "difference": 0.03183569408008037,
+      "ci95_low": 0.020999037018160416,
+      "ci95_high": 0.04245047891340187
+    },
+    {
+      "comparison": "B-C4",
+      "role": "primary",
+      "metric": "local_distortion",
+      "difference": 0.018112206068178364,
+      "ci95_low": 0.015625923349873828,
+      "ci95_high": 0.020583924816087455
+    },
+    {
+      "comparison": "B-C4",
+      "role": "primary",
+      "metric": "completion",
+      "difference": -0.030326575568035752,
+      "ci95_low": -0.04104730469168776,
+      "ci95_high": -0.019414233326712032
+    },
+    {
+      "comparison": "B-C4",
+      "role": "primary",
+      "metric": "background_error",
+      "difference": -0.09418826741552089,
+      "ci95_low": -0.11493873158184946,
+      "ci95_high": -0.0737608029662586
+    },
+    {
+      "comparison": "A-C4",
+      "role": "secondary",
+      "metric": "balanced_error",
+      "difference": -0.024535944761483186,
+      "ci95_low": -0.036948362893607783,
+      "ci95_high": -0.012071497799679991
+    },
+    {
+      "comparison": "A-C4",
+      "role": "secondary",
+      "metric": "target_error",
+      "difference": 0.04691494229407975,
+      "ci95_low": 0.034763063855814645,
+      "ci95_high": 0.06006552153162964
+    },
+    {
+      "comparison": "A-C4",
+      "role": "secondary",
+      "metric": "far_background_displacement",
+      "difference": -0.13923477384571123,
+      "ci95_low": -0.16877297120373355,
+      "ci95_high": -0.11067218928481602
+    },
+    {
+      "comparison": "A-C4",
+      "role": "secondary",
+      "metric": "completion_deviation",
+      "difference": 0.028828227192655445,
+      "ci95_low": 0.01902719388831224,
+      "ci95_high": 0.03946127661193248
+    },
+    {
+      "comparison": "A-C4",
+      "role": "secondary",
+      "metric": "local_distortion",
+      "difference": 0.01565299397570892,
+      "ci95_low": 0.012935261030781908,
+      "ci95_high": 0.018507414963126138
+    },
+    {
+      "comparison": "A-C4",
+      "role": "secondary",
+      "metric": "completion",
+      "difference": -0.025206609508953814,
+      "ci95_low": -0.036257892574295174,
+      "ci95_high": -0.015144861600070938
+    },
+    {
+      "comparison": "A-C4",
+      "role": "secondary",
+      "metric": "background_error",
+      "difference": -0.09598683181704612,
+      "ci95_low": -0.11855808906936832,
+      "ci95_high": -0.07358949622017918
+    },
+    {
+      "comparison": "A-B",
+      "role": "descriptive",
+      "metric": "balanced_error",
+      "difference": -0.0007644467430888424,
+      "ci95_low": -0.005623636190175609,
+      "ci95_high": 0.003957678292713862
+    },
+    {
+      "comparison": "A-B",
+      "role": "descriptive",
+      "metric": "target_error",
+      "difference": 0.00026967091534757515,
+      "ci95_low": -0.006852758819119203,
+      "ci95_high": 0.006806605095640758
+    },
+    {
+      "comparison": "A-B",
+      "role": "descriptive",
+      "metric": "far_background_displacement",
+      "difference": -0.008545167962670963,
+      "ci95_low": -0.015065581750483639,
+      "ci95_high": -0.0011722409248295857
+    },
+    {
+      "comparison": "A-B",
+      "role": "descriptive",
+      "metric": "completion_deviation",
+      "difference": -0.0030074668874249255,
+      "ci95_low": -0.008997416057508874,
+      "ci95_high": 0.002698654512732541
+    },
+    {
+      "comparison": "A-B",
+      "role": "descriptive",
+      "metric": "local_distortion",
+      "difference": -0.002459212092469444,
+      "ci95_low": -0.004101170730587065,
+      "ci95_high": -0.0010161256575754506
+    },
+    {
+      "comparison": "A-B",
+      "role": "descriptive",
+      "metric": "completion",
+      "difference": 0.005119966059081937,
+      "ci95_low": -0.0005543457316705579,
+      "ci95_high": 0.01119137445535363
+    },
+    {
+      "comparison": "A-B",
+      "role": "descriptive",
+      "metric": "background_error",
+      "difference": -0.0017985644015252322,
+      "ci95_low": -0.007905520915925715,
+      "ci95_high": 0.005105626352737531
+    }
+  ],
+  "success": {
+    "B-C4": {
+      "primary_interval_below_zero": true,
+      "guard_worsening_detected": [
+        "target_error",
+        "completion_deviation",
+        "local_distortion"
+      ],
+      "registered_success": false,
+      "role": "primary"
+    },
+    "A-C4": {
+      "primary_interval_below_zero": true,
+      "guard_worsening_detected": [
+        "target_error",
+        "completion_deviation",
+        "local_distortion"
+      ],
+      "registered_success": false,
+      "role": "secondary"
+    },
+    "A-B": {
+      "primary_interval_below_zero": false,
+      "guard_worsening_detected": [],
+      "registered_success": false,
+      "role": "descriptive"
+    }
+  },
+  "bootstrap": {
+    "draws": 5000,
+    "seed": 0,
+    "generator": "PCG64",
+    "confidence": 0.95,
+    "unit": "objects_within_category",
+    "quantile_method": "linear"
+  },
+  "shared_bootstrap_indices_sha256": "26c33bedf17a81028ed4794e2d15eff8715b34903c1b18e51308ec3ad9a228eb",
+  "source_batch_manifest_sha256": "c7cb6e8467f8e1a724546743935e44bce3c7333c2198876cdcf2f56bf314f37c",
+  "plan_sha256": "4d872d197339c273fff3590439a082f877f7a3623eec0b598c075e1bdba20bc9",
+  "model_or_solver_run": false,
+  "noninferiority_claim": false,
+  "selection_performed": false
+}

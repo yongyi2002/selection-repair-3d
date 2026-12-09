@@ -1,0 +1,57 @@
+V2 FULL-500 PROMPT INTERMEDIATE HANDOFF
+Run date: November 24, 2026 (America/New_York)
+
+STATUS AND SCOPE
+This is a prompt-only intermediate dataset, NOT the final data-v2 training release.
+All objects declare simulator: pending and training_ready: false.
+The teammate owns simulator v2. No simulator fitting or training was performed.
+No held-out test semantic metrics were evaluated.
+Consult delivery_validation.json for final integrity checks and status.json for
+AWS stop confirmation. Remote validation is in validation.log; local validation
+is in validation_local.log.
+
+CONTENTS
+bulk500_intermediate.tar.gz contains bulk500/ with all 500 object folders,
+run configuration and model environment; plus approval, package environment,
+remote per-file hashes and execution/validation logs.
+Archive SHA-256:
+075272a36be2b891aaa96d9702ffa78490ac9c07cf722c38c36cfcb248e40bb1
+
+CONFIGURATION
+Threshold: 0.25 (both Grounding-DINO thresholds).
+Grounding-DINO base revision: 12bdfa3120f3e7ec7b434d90674b3396eccf88eb.
+SAM: official ViT-H. Model hashes are in bulk500/run_config.json.
+Same retained GPU instance and software environment as the selected pilot.
+Query SHA-256: 2ff1d6107379dd741ed85941314983eb303019dcb1796388a74ab07cd7c2da05
+Rule SHA-256: 4af403dea97aea4bf77d30b621b4f17dcd5e09f0b886674fd9a510755645bb00
+Pilot audit SHA-256: a98f1b46c91a5b282d47ce79b7eea55536d0a61087d46b2b96ae4e3049d205f8
+Coordinates: stored float32 points.npy, unchanged from v1.
+Original split, GT, clicks.json, RGB/depth/cameras, visibility and DINO arrays are
+copied unchanged and checked against v1 hashes. New click predictions are separate.
+Only legacy simulator arrays are present (sim_prompt_legacy_text/click.npy).
+Canonical sim_prompt_text/click.npy are deliberately absent pending simulator v2.
+Do not copy legacy arrays into canonical slots as placeholders.
+
+REPRODUCIBLE VERIFICATION
+From the selection-repair repository with its Python dependencies installed:
+  python scripts/verify_prompt_rerun.py \
+    --root /path/to/extracted/bulk500 \
+    --source /path/to/original-v1/objects \
+    --manifest /path/to/original-v1/bulk500.json \
+    --write-hashes /path/to/new-verification.json
+Compare this JSON with verified_hashes.json. This validates all 500 objects,
+frozen identities/splits, immutable copied files, prompt shapes/ranges,
+completion fingerprints and per-file hashes without reporting semantic metrics.
+
+NEXT OWNER: SIMULATOR V2
+Calibrate only on train real prompts; val is for checking, never calibration.
+Keep test semantic quality uninspected during development. Preserve v1 and this
+intermediate package. Record simulator version/configuration and fitted hashes.
+After adding canonical simulator files, run the formal complete schema validator,
+regenerate per-file hashes, and only then freeze/publish final data-v2.
+The pilot numbers are development-readiness checks, not held-out experiment results.
+
+CLOUD STORAGE
+The AWS console confirmed the instance stopped on 2026-11-25 at 05:14 UTC.
+EBS is retained, not deleted, and
+continues to incur storage charges. No automatic restart or new training is set up.

@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "objects": 60,
+  "targets": 498,
+  "verified_file_hashes": 2700,
+  "checks": [
+    "shapes",
+    "finite values",
+    "ranges",
+    "click nearest-point indices",
+    "visibility union",
+    "feature visibility",
+    "render buffer shapes"
+  ],
+  "scope": "Input validity only; no semantic quality or model metrics."
+}

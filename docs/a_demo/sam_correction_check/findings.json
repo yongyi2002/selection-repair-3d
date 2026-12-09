@@ -1,0 +1,10 @@
+{
+  "scope": "Post-hoc six-case seen-val exploration, one fixed target each; no population significance or test claim. Same stored original clicks and previous GT-assisted correction points.",
+  "repair_iou_delta_percentage_points": 1.7780429822906063,
+  "SAM_iou_delta_percentage_points": 1.3490890935298872,
+  "baseline_replay_max_abs": 0.0,
+  "extra_click_cases": 5,
+  "SAM_obeys_extra_at_3D_sample": 3,
+  "repair_obeys_extra_at_3D_sample": 1,
+  "interpretation": "No reliable correction claim is supported. Compliance is evaluated at the projected 3D sample after lifting; it is not a guarantee about the exact 2D clicked pixel. No parameter changes or additional rounds follow these results."
+}

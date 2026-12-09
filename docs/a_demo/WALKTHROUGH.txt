@@ -1,0 +1,38 @@
+XINYI / A — DEMO WALKTHROUGH
+
+Purpose: show how a noisy visible selection becomes a fuller 3D selection and drives a fixed point-cloud deformation. Do not present this as an arbitrary-upload editor, a mesh-preserving deformation system, or a reliable multi-round model.
+
+Opening statement (20 seconds)
+"We use a frozen registered seed-0 model. The geometry, rendered images, visibility and DINO features are cached. Live mode computes the SAM prompt, lifts it, and runs the repair network. The two panels receive exactly the same edit operator."
+
+1. Representative successful case: Mug (about 60 seconds)
+This example is chosen for presentation AFTER inspecting the fixed development cases. It is not an unbiased sample or a new evaluation set.
+Select Mug. Click Load documented replay clicks. Read the label: GT-assisted benchmark replay. The button only fills the original view and two clicks; it does not load a predicted mask.
+Click Generate & repair now. Show server timings and whether SAM image encoding was cached. Wait for completion; do not cover the delay with a prerecorded result.
+Set Stretch Y to 20%, then reset. Switch to Bend around Z at 20 degrees. Explain that the point-cloud edit is computed in the browser using the displayed weights.
+
+2. Failure case: Bookcase (about 60 seconds)
+Select Bookcase. Load documented replay clicks and generate again. The target is bottom panel. The model misses the target in this fixed example. Show the failure without changing target or adding unreported retries.
+Explain that repair can complete the wrong region; improved aggregate segmentation does not guarantee safe editing.
+
+3. Background leakage: Chair (about 45 seconds, optional)
+Replay the fixed first Chair target. Show raw and repaired selections at zero edit strength, then Stretch Y 20%. The model completes more of the target but can also move neighboring points. Retain both observations.
+
+4. Actual manual clicks (optional exploration)
+Clear clicks, choose a view, place 1–3 positive points manually and run live mode. These are new inputs and may fail. Do not attach benchmark IoU numbers to them. The UI labels the input origin, and a replay modified by a manual click is explicitly mixed-origin.
+Negative/multi-round experiments are documented separately; they are not exposed as a validated editing feature here.
+
+5. Text mode (optional, allow several minutes cold)
+Choose Text, enter a part description, and Generate & repair now. The pipeline processes eight views. First-use local CPU latency is much longer than the small repair network forward pass. Do not call the whole text pipeline real-time.
+
+6. Save evidence
+Save comparison image includes input origin, mode, seed, operator and weight mode. Save session record exports the request, server log ID, output threshold, timings and edit settings. Preserve both. These files contain development-object IDs and no credentials.
+
+Closing statement
+"This demo connects the trained repair models to live prompt generation and editing. We retain failure cases and do not claim arbitrary objects or repeated corrections are reliable. The formal test evaluation remains separate."
+
+Important distinctions
+- Repair recorded prompt: loads saved probabilities and runs repair now.
+- Load documented replay clicks + Generate: replays GT-assisted click coordinates through fresh SAM decoding/lifting/repair; SAM embedding may already be cached.
+- Manual clicks + Generate: new user points; no benchmark quality numbers implied.
+- The selected examples remain seen-val development data. No test object is loaded.

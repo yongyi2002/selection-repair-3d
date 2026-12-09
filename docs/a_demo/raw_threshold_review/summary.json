@@ -1,0 +1,23 @@
+{
+  "scope": "Six fixed seen-val cases; GT-assisted clicks; descriptive post-review threshold correction, not formal E5/test.",
+  "raw_hard_threshold": 0.1,
+  "repaired_threshold": "Unchanged checkpoint threshold",
+  "mean_iou": {
+    "raw": 0.26089710377332,
+    "repaired": 0.535641975154778
+  },
+  "hard_stretch": {
+    "raw": {
+      "completion": 0.49603191781963546,
+      "target_nrmse": 0.6919933470119072,
+      "non_target_rms_over_height": 0.013387224162320304,
+      "success": 0.0
+    },
+    "repaired": {
+      "completion": 0.8099120584646596,
+      "target_nrmse": 0.2821774990459523,
+      "non_target_rms_over_height": 0.019783375132593383,
+      "success": 0.0
+    }
+  }
+}

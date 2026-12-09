@@ -1,0 +1,51 @@
+{
+  "schema": "frozen_downstream_plot_artifacts_v1",
+  "mode": "test",
+  "input_complete": true,
+  "execution_tag": "freeze-2026-11-28",
+  "execution_commit": "07b031e83a675adf337401a0747d82f27971b0bd",
+  "read_only_completed_JSON_inputs": {
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-final-20261126/outputs/final_freeze_20261126/test/downstream/SUMMARY.json": "256dcfaa67fe2289820eccaab9cecb572492dae2f7ddd0b2fc1dac24a0787e8b",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-final-20261126/outputs/final_freeze_20261126/test/downstream/aggregate/summary.json": "f004902d0522a3f631ff91cce6eb3dc4ccb1d74c139628395bf21feb01bcca66",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-final-20261126/outputs/final_freeze_20261126/test/downstream/sensitivity/summary.json": "8154f844cce7a44823a4035610a483ff48341af26da3e59772a21094d2612f4a"
+  },
+  "GT_or_probability_arrays_read": false,
+  "new_statistics_or_bootstrap": false,
+  "threshold_selected": false,
+  "paired_superiority_annotations": false,
+  "e5_population": "all_targets",
+  "original_tolerance": 0.002,
+  "all_tolerances": [
+    0.002,
+    0.005,
+    0.01,
+    0.02,
+    0.05
+  ],
+  "e4_panels": "text/click rows, seen/unseen columns; absent groups shown N/A",
+  "e5_figures": [
+    "stretch/soft",
+    "stretch/hard",
+    "bend/soft",
+    "bend/hard"
+  ],
+  "intervals": "saved pointwise object-bootstrap intervals; no simultaneous-band claim",
+  "continuous_csv": "exact mechanical copy of completed sensitivity continuous rows",
+  "matplotlib": "3.11.2",
+  "plot_script_sha256": "6bb2542f855c599f621a85cb67b5a0bca364dc7b1fc2f8dd77b9e0b592036d8b",
+  "artifacts": {
+    "continuous_metrics.csv": "bfd61382d0e36f582debd1e4f6b31914dfdeed6ea390432643b5a723df7324dd",
+    "e4_iou_test.pdf": "3dc2e5dfdfb5b225c61dd85ec956e44ad7d053c070ad1892b0a82868c56d4f2d",
+    "e4_iou_test.png": "5dcd4a880dd279091cb16d832d6582e6b32399230545c38405322c5fabef37f5",
+    "e4_plot_values.csv": "14a86116da9cc42d7683ca19b32bbd11f40d8e7802bc62d104c0dadaa8d465dd",
+    "e5_all_target_curve_values.csv": "62248f5617c26bd03fc061f44fd6a484e57f5a06c3ae04a520133ee655ea3c18",
+    "e5_bend_hard_test.pdf": "b1847fa9a37c6baeb84c13efa2b8225e73fb5a5ddc25240a00e027ae04ad13bd",
+    "e5_bend_hard_test.png": "8fee22e5395cb0e2258bc14c23d546c3e7a9264462e85889046321c5dfaac6f5",
+    "e5_bend_soft_test.pdf": "c320c1dcd596d225d4fdcf2b8d462f6329d6b93e8b38a4896c2b8968177d4231",
+    "e5_bend_soft_test.png": "f10f4a1fdde05369954c0b46041773c613379b562af02877aab567cbb7222cdf",
+    "e5_stretch_hard_test.pdf": "48cd43bd35d23e29aecd3f031bce63b25710fc9d2b7591b7073cc8fef9897881",
+    "e5_stretch_hard_test.png": "1a611beacf0966e4a2a91418afc0a431b5da4683fe41932e97ad143148f9df45",
+    "e5_stretch_soft_test.pdf": "09cc73b49f4ed1d88d5c1222d027b418dbe31b165b8c1a5391caae49d253f4e0",
+    "e5_stretch_soft_test.png": "fac2b9555bd8b9a65a50056bbd629b9d2e5dad481cbb5cadd23cddc2d62a18e5"
+  }
+}

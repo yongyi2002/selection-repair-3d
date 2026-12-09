@@ -1,0 +1,76 @@
+{
+ "comparator4_balanced_error": 0.2017023749151645,
+ "freeze_sha256": "e66e32f2795c139fc0c5c03b7d720034226ca0192b0071ea7a7c8bd6e53ae382",
+ "stage1": [
+  {
+   "network": "A",
+   "lr": 0.001,
+   "updates": 10000,
+   "balanced_error": 0.19246972472253213
+  },
+  {
+   "network": "A",
+   "lr": 0.001,
+   "updates": 20000,
+   "balanced_error": 0.1801401640191362
+  },
+  {
+   "network": "A",
+   "lr": 0.0003,
+   "updates": 10000,
+   "balanced_error": 0.1889436442917831
+  },
+  {
+   "network": "A",
+   "lr": 0.0003,
+   "updates": 20000,
+   "balanced_error": 0.17767400828107519
+  },
+  {
+   "network": "B",
+   "lr": 0.001,
+   "updates": 10000,
+   "balanced_error": 0.18993396473461288
+  },
+  {
+   "network": "B",
+   "lr": 0.001,
+   "updates": 20000,
+   "balanced_error": 0.18603488535153212
+  },
+  {
+   "network": "B",
+   "lr": 0.0003,
+   "updates": 10000,
+   "balanced_error": 0.19081455211092957
+  },
+  {
+   "network": "B",
+   "lr": 0.0003,
+   "updates": 20000,
+   "balanced_error": 0.18182451815064796
+  }
+ ],
+ "selected": {
+  "A": {
+   "network": "A",
+   "lr": 0.0003,
+   "updates": 20000,
+   "balanced_error": 0.17767400828107519
+  },
+  "B": {
+   "network": "B",
+   "lr": 0.0003,
+   "updates": 20000,
+   "balanced_error": 0.18182451815064796
+  }
+ },
+ "beats_comparator4": {
+  "A": true,
+  "B": true
+ },
+ "decision": "continue",
+ "primary_network": "B",
+ "snapshot_equivalence_bitwise": true,
+ "rule": "lowest seen-val balanced error per network; ties within 1e-4 to fewer updates, then lr 1e-3; stop if neither selected setting is below comparator 4"
+}

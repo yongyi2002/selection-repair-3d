@@ -1,0 +1,8 @@
+{
+  "scope": "original seen-val rehearsal only",
+  "reason": "Rehearsal harness created output directory at import, so spawned workers refused its existing directory. Moved directory creation into main; generator/numerical sources unchanged.",
+  "completed_position_files": 0,
+  "first_log_sha256": "a0f30eb03d6c4957c8008684f9514d2d8a3cc9c499d980864e3f60ce0aeb637d",
+  "failed_directory_preserved": true,
+  "new_heldout_C4_started": false
+}

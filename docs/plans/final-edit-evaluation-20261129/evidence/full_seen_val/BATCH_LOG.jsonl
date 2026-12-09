@@ -1,0 +1,2 @@
+{"event": "started", "utc": "2026-11-29T07:14:06.499984+00:00", "plan_sha256": "4d872d197339c273fff3590439a082f877f7a3623eec0b598c075e1bdba20bc9", "preflight_sha256": "4cddc0f12b237227b7ab548940f61f9d5bd7037c8e330cebff3bc21d49a83313", "rehearsal": true}
+{"event": "finished", "utc": "2026-11-29T07:38:23.388816+00:00", "receipt_sha256": "bc413af89fc803021cd51a1d57b937a8d23c21428a0d52d6b111215f44e897fb", "manifest_sha256": "c7cb6e8467f8e1a724546743935e44bce3c7333c2198876cdcf2f56bf314f37c"}

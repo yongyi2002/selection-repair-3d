@@ -1,0 +1,714 @@
+{
+  "schema": "c_baselines_candidate_v1",
+  "status": "candidate_waiting_three_party_signoff",
+  "formal_registry_frozen": false,
+  "formal_test_authorized": false,
+  "test_arrays_read": false,
+  "candidate_only": true,
+  "required_signoff_date": "2026-11-28",
+  "signoffs": {
+    "A": null,
+    "B": null,
+    "C": null
+  },
+  "scope": "Six protocol/method deterministic baseline settings only; no B learned-model arms or E5 operator registration.",
+  "source_snapshot": {
+    "git_commit": "0164012a229803933a20d4411eac1ee45c59c21d",
+    "code_sha256": {
+      "src/srepair/baselines/smoothing.py": "c9dce6a7a2f3e3d2edeaa1a6758246ae016e819b70642fbf232d532a66db255c",
+      "src/srepair/baselines/pointsam_adapter.py": "2c24601be4afdfb7606574c2fe18f6e1d101e24d7336a97344ed997a08863bfa",
+      "src/srepair/baselines/pointsam_backend.py": "1792c069b6dd0e6e5a35e0c42eab8df6561dd5c0b831bd6372409511fbd393a2",
+      "src/srepair/baselines/pointsam_predict.py": "ff91bd48017a755f99c3ba6f88abfdf348f46c52b4bc0c463c13b6531d5d1c8f",
+      "src/srepair/eval/evaluate.py": "4845dfb93349200a0917081f44b4da54a376a84897c7f91214d67858c57cf380",
+      "src/srepair/eval/predictions.py": "b1a8c0d1eab436da39dbc9aed792641a564242800de8c8a7037ded94f98f3dce",
+      "src/srepair/eval/metrics.py": "f7e68259ca2bc77ddf8263ae4b8a119023e32886a8950e5004710e3dff5cacb9",
+      "src/srepair/eval/calibrate.py": "221a26f420fe8d2dfea8d3b2ee99530fe91dd6e9696dc9470db85b5ccaa00db9"
+    },
+    "note": "Current candidate implementation hashes; historical validation source metadata is separately retained in evidence."
+  },
+  "input_contract": {
+    "prompt_version": "v2",
+    "manifest_sha256": "70121e9222201eb76cdb7e464b6a202d841cb58b6e7f95564aa7cd420b0c788b",
+    "point_count": 2048,
+    "point_order": "Preserve supplied points.npy row order; no resampling",
+    "target_order": {
+      "text": "meta.json set_targets",
+      "click": "meta.json instance_targets"
+    },
+    "raw_scores": "Finite [0,1] probabilities despite *_logit.npy filenames; invisible scores must be exactly zero",
+    "shape": "float32 prediction (number_of_protocol_targets, 2048)",
+    "visibility": {
+      "text": "feat_vis.npy (N,), broadcast to all set targets",
+      "click": "prompt_vis_click.npy (number_of_instance_targets,N)"
+    },
+    "prediction_sidecar_fields": [
+      "format_version",
+      "object_id",
+      "protocol",
+      "split",
+      "shape",
+      "points_sha256",
+      "target_order_sha256",
+      "prompt_version",
+      "real_prompt_sha256",
+      "prompt_visibility_sha256",
+      "prediction_sha256"
+    ],
+    "target_order_hash_encoding": "sha256(json.dumps(targets,sort_keys=True,separators=(comma,colon)).encode())",
+    "pointsam_extra_inputs": [
+      "clicks.json",
+      "cameras.json",
+      "visibility_by_view.npy",
+      "rgb/view_XX.png"
+    ],
+    "ground_truth_usage": "Prediction generation never reads gt_mask*.npy; GT is needed only by metrics/E5 evaluation. Existing clicks follow the separately documented GT-assisted protocol.",
+    "validation_hash_inventory_sha256": "c85ff33023730b246efad2f4cc2ac8bcda7f79dea31dad3de799101fdd73c8ba",
+    "final_test_object_hashes": null,
+    "final_test_input_binding_status": "pending_three_party_registry_and_authorized_preflight; not inspected here",
+    "release_metadata_sha256": {
+      "verified_hashes.json": "c0a286042e0a509fe9498177048e9c2395593e9219e31415150301ab1061b685",
+      "calibration.json": "629079c179477bd4ac530475f82e9b5288151de664cb534ebc889dd487d30471"
+    }
+  },
+  "pointsam": {
+    "upstream_repository": "https://github.com/zyc00/Point-SAM",
+    "upstream_commit": "25f4fd9675479f3c951e830771595855ff7ed466",
+    "upstream_tree": "d97b1cda54144d3e18bd8fa70b627def64bb90a7",
+    "upstream_worktree_verified_clean": true,
+    "weights_repository": "https://huggingface.co/yuchen0187/Point-SAM",
+    "weights_upload_commit": "eb099bdc7ac51be44154f935c378020c0b77babc",
+    "weights_filename": "model.safetensors",
+    "weights_sha256": "bfe0aa4fee2d3c08251271e597954e6a2d26209d003c724d0ff049f578410ab2",
+    "weights_bytes": 1244245632,
+    "weights_rehashed_during_candidate_preparation": true,
+    "strict_checkpoint_load": true,
+    "parameters": 311042348,
+    "model": "eva02_large_patch14_448",
+    "num_groups": 512,
+    "group_size": 64,
+    "device": "cpu",
+    "dtype": "float32",
+    "threads": 4,
+    "portable_ops": true,
+    "layernorm": "torch.nn.LayerNorm",
+    "fps_initial_index": 0,
+    "inference_seed": 0,
+    "training_seed": null,
+    "no_project_finetuning": true,
+    "no_timm_pretrained_download": true,
+    "coordinates": "(points - sampled_point_mean) / maximum_sample_radius; geometry only",
+    "click_coordinates": "all exact stored positive xyz in original view/click order; same geometry transform; no snapping, clipping, extra GT clicks, or point_index substitution",
+    "point_rgb": "bilinear rendered RGB using pixel center xy-0.5; visible in-frame views averaged; unobserved RGB=0.5",
+    "model_rgb": "2*rgb01-1",
+    "text_mask": {
+      "mode": "mask",
+      "invisible_probability": 0,
+      "epsilon": 0.0001,
+      "conversion": "clip probability to [epsilon,1-epsilon], then log(q/(1-q))",
+      "sparse_point_prompts": 0,
+      "unknown_treatment": "negative evidence, not unknown",
+      "topk_used": false
+    },
+    "multimask_output": true,
+    "candidate_count": 3,
+    "candidate_selection": "argmax predicted mask quality; first index on ties; no GT selection",
+    "probability_export": "float32 sigmoid(logit); if logit<=0 and rounded probability>=0.5 set to nextafter(float32(0.5),float32(0))",
+    "backend_math_equivalence_scope": "Portable CPU operators are not proven numerically identical to official CUDA FPS/Apex tie behavior.",
+    "pretraining_overlap_scope": "Official datasets include PartNet/PartNet-Mobility/ShapeNet; checkpoint-bound object IDs are unavailable, so exact overlap cannot be excluded or asserted."
+  },
+  "settings": [
+    {
+      "id": "text__raw",
+      "protocol": "text",
+      "method": "raw",
+      "kind": "deterministic_baseline",
+      "training_seed": null,
+      "training_seed_status": "not_applicable",
+      "inference_seed": null,
+      "inference_seed_is_training_seed": false,
+      "local_training_performed": false,
+      "output_threshold": 0.5,
+      "threshold_rule": ">=",
+      "threshold_reason": "unique_val_max",
+      "selection_tied": false,
+      "selected_grid_boundary": null,
+      "threshold_grid": [
+        0.1,
+        0.2,
+        0.3,
+        0.4,
+        0.5,
+        0.6,
+        0.7
+      ],
+      "selection_objective": "mean targets within object, mean objects within category, equal mean categories",
+      "tie_rule": "maximize category-macro IoU; exact ties prefer closest to 0.5, then lower threshold (B Python float key)",
+      "selection_split": "seen_val",
+      "selection_objects": 55,
+      "selection_targets": 239,
+      "selection_and_scoring_use_same_val": true,
+      "candidates": [
+        {
+          "threshold": 0.1,
+          "seen_val_category_macro_iou": 0.3235898133528398
+        },
+        {
+          "threshold": 0.2,
+          "seen_val_category_macro_iou": 0.32583621563218057
+        },
+        {
+          "threshold": 0.3,
+          "seen_val_category_macro_iou": 0.3333447122895899
+        },
+        {
+          "threshold": 0.4,
+          "seen_val_category_macro_iou": 0.3362092850436232
+        },
+        {
+          "threshold": 0.5,
+          "seen_val_category_macro_iou": 0.35044912638427045
+        },
+        {
+          "threshold": 0.6,
+          "seen_val_category_macro_iou": 0.34496008364330066
+        },
+        {
+          "threshold": 0.7,
+          "seen_val_category_macro_iou": 0.33593937648337174
+        }
+      ],
+      "selected_validation_metrics": {
+        "iou": 0.35044912638427045,
+        "precision": 0.4909697201875,
+        "recall": 0.5747518089856882
+      },
+      "evidence": [
+        "threshold_selection",
+        "main_text_evaluation_config",
+        "validation_input_hashes",
+        "independent_threshold_verification"
+      ],
+      "parameters": {
+        "input": "raw_prompt_text_logit.npy",
+        "operation": "identity",
+        "invisible_raw_score": 0,
+        "output_dtype": "float32"
+      },
+      "source_files": [
+        "src/srepair/eval/evaluate.py",
+        "src/srepair/eval/predictions.py",
+        "src/srepair/eval/metrics.py"
+      ]
+    },
+    {
+      "id": "text__smooth16",
+      "protocol": "text",
+      "method": "smooth16",
+      "kind": "deterministic_baseline",
+      "training_seed": null,
+      "training_seed_status": "not_applicable",
+      "inference_seed": null,
+      "inference_seed_is_training_seed": false,
+      "local_training_performed": false,
+      "output_threshold": 0.5,
+      "threshold_rule": ">=",
+      "threshold_reason": "unique_val_max",
+      "selection_tied": false,
+      "selected_grid_boundary": null,
+      "threshold_grid": [
+        0.1,
+        0.2,
+        0.3,
+        0.4,
+        0.5,
+        0.6,
+        0.7
+      ],
+      "selection_objective": "mean targets within object, mean objects within category, equal mean categories",
+      "tie_rule": "maximize category-macro IoU; exact ties prefer closest to 0.5, then lower threshold (B Python float key)",
+      "selection_split": "seen_val",
+      "selection_objects": 55,
+      "selection_targets": 239,
+      "selection_and_scoring_use_same_val": true,
+      "candidates": [
+        {
+          "threshold": 0.1,
+          "seen_val_category_macro_iou": 0.3437791958655278
+        },
+        {
+          "threshold": 0.2,
+          "seen_val_category_macro_iou": 0.35941182172796854
+        },
+        {
+          "threshold": 0.3,
+          "seen_val_category_macro_iou": 0.36927645931020425
+        },
+        {
+          "threshold": 0.4,
+          "seen_val_category_macro_iou": 0.373106734705978
+        },
+        {
+          "threshold": 0.5,
+          "seen_val_category_macro_iou": 0.38532998959707493
+        },
+        {
+          "threshold": 0.6,
+          "seen_val_category_macro_iou": 0.37947716824390926
+        },
+        {
+          "threshold": 0.7,
+          "seen_val_category_macro_iou": 0.36379230630419684
+        }
+      ],
+      "selected_validation_metrics": {
+        "iou": 0.38532998959707493,
+        "precision": 0.4799723339854025,
+        "recall": 0.6991443683058337
+      },
+      "evidence": [
+        "threshold_selection",
+        "main_text_evaluation_config",
+        "validation_input_hashes",
+        "independent_threshold_verification"
+      ],
+      "parameters": {
+        "neighbors": 16,
+        "neighbor_search": "scipy.spatial.cKDTree.query",
+        "distance": "euclidean_xyz",
+        "neighbors_include_self": true,
+        "neighbor_count": "min(16, N)",
+        "aggregation": "visible-only arithmetic mean",
+        "no_visible_neighbors_score": 0,
+        "visibility_file": "feat_vis.npy",
+        "output_dtype": "float32"
+      },
+      "source_files": [
+        "src/srepair/baselines/smoothing.py",
+        "src/srepair/eval/evaluate.py",
+        "src/srepair/eval/predictions.py",
+        "src/srepair/eval/metrics.py"
+      ]
+    },
+    {
+      "id": "text__pointsam_mask",
+      "protocol": "text",
+      "method": "pointsam_mask",
+      "kind": "deterministic_baseline",
+      "training_seed": null,
+      "training_seed_status": "not_applicable",
+      "inference_seed": 0,
+      "inference_seed_is_training_seed": false,
+      "local_training_performed": false,
+      "output_threshold": 0.5,
+      "threshold_rule": ">=",
+      "threshold_reason": "unique_val_max",
+      "selection_tied": false,
+      "selected_grid_boundary": null,
+      "threshold_grid": [
+        0.1,
+        0.2,
+        0.3,
+        0.4,
+        0.5,
+        0.6,
+        0.7
+      ],
+      "selection_objective": "mean targets within object, mean objects within category, equal mean categories",
+      "tie_rule": "maximize category-macro IoU; exact ties prefer closest to 0.5, then lower threshold (B Python float key)",
+      "selection_split": "seen_val",
+      "selection_objects": 55,
+      "selection_targets": 239,
+      "selection_and_scoring_use_same_val": true,
+      "candidates": [
+        {
+          "threshold": 0.1,
+          "seen_val_category_macro_iou": 0.30464058665557714
+        },
+        {
+          "threshold": 0.2,
+          "seen_val_category_macro_iou": 0.32277075504148267
+        },
+        {
+          "threshold": 0.3,
+          "seen_val_category_macro_iou": 0.3366218938320469
+        },
+        {
+          "threshold": 0.4,
+          "seen_val_category_macro_iou": 0.34667589208226723
+        },
+        {
+          "threshold": 0.5,
+          "seen_val_category_macro_iou": 0.34747099249545504
+        },
+        {
+          "threshold": 0.6,
+          "seen_val_category_macro_iou": 0.32739170222080954
+        },
+        {
+          "threshold": 0.7,
+          "seen_val_category_macro_iou": 0.26618743852747206
+        }
+      ],
+      "selected_validation_metrics": {
+        "iou": 0.34747099249545504,
+        "precision": 0.40690107992614505,
+        "recall": 0.6349417512399459
+      },
+      "evidence": [
+        "threshold_selection",
+        "main_text_evaluation_config",
+        "validation_input_hashes",
+        "independent_threshold_verification"
+      ],
+      "parameters": {
+        "prompt_mode": "mask",
+        "shared_configuration": "pointsam",
+        "output_dtype": "float32"
+      },
+      "source_files": [
+        "src/srepair/baselines/pointsam_adapter.py",
+        "src/srepair/baselines/pointsam_backend.py",
+        "src/srepair/baselines/pointsam_predict.py",
+        "src/srepair/eval/evaluate.py",
+        "src/srepair/eval/predictions.py",
+        "src/srepair/eval/metrics.py"
+      ]
+    },
+    {
+      "id": "click__raw",
+      "protocol": "click",
+      "method": "raw",
+      "kind": "deterministic_baseline",
+      "training_seed": null,
+      "training_seed_status": "not_applicable",
+      "inference_seed": null,
+      "inference_seed_is_training_seed": false,
+      "local_training_performed": false,
+      "output_threshold": 0.1,
+      "threshold_rule": ">=",
+      "threshold_reason": "unique_val_max",
+      "selection_tied": false,
+      "selected_grid_boundary": "lower",
+      "threshold_grid": [
+        0.1,
+        0.2,
+        0.3,
+        0.4,
+        0.5,
+        0.6,
+        0.7
+      ],
+      "selection_objective": "mean targets within object, mean objects within category, equal mean categories",
+      "tie_rule": "maximize category-macro IoU; exact ties prefer closest to 0.5, then lower threshold (B Python float key)",
+      "selection_split": "seen_val",
+      "selection_objects": 55,
+      "selection_targets": 460,
+      "selection_and_scoring_use_same_val": true,
+      "candidates": [
+        {
+          "threshold": 0.1,
+          "seen_val_category_macro_iou": 0.31153875735143255
+        },
+        {
+          "threshold": 0.2,
+          "seen_val_category_macro_iou": 0.3113995454647454
+        },
+        {
+          "threshold": 0.3,
+          "seen_val_category_macro_iou": 0.31008424740791346
+        },
+        {
+          "threshold": 0.4,
+          "seen_val_category_macro_iou": 0.30702100219534806
+        },
+        {
+          "threshold": 0.5,
+          "seen_val_category_macro_iou": 0.3037225518263894
+        },
+        {
+          "threshold": 0.6,
+          "seen_val_category_macro_iou": 0.2989242981253582
+        },
+        {
+          "threshold": 0.7,
+          "seen_val_category_macro_iou": 0.294795385671839
+        }
+      ],
+      "selected_validation_metrics": {
+        "iou": 0.31153875735143255,
+        "precision": 0.6833822665368539,
+        "recall": 0.42310052177676644
+      },
+      "evidence": [
+        "threshold_selection",
+        "main_click_evaluation_config",
+        "validation_input_hashes",
+        "independent_threshold_verification"
+      ],
+      "parameters": {
+        "input": "raw_prompt_click_logit.npy",
+        "operation": "identity",
+        "invisible_raw_score": 0,
+        "output_dtype": "float32"
+      },
+      "source_files": [
+        "src/srepair/eval/evaluate.py",
+        "src/srepair/eval/predictions.py",
+        "src/srepair/eval/metrics.py"
+      ]
+    },
+    {
+      "id": "click__smooth16",
+      "protocol": "click",
+      "method": "smooth16",
+      "kind": "deterministic_baseline",
+      "training_seed": null,
+      "training_seed_status": "not_applicable",
+      "inference_seed": null,
+      "inference_seed_is_training_seed": false,
+      "local_training_performed": false,
+      "output_threshold": 0.3,
+      "threshold_rule": ">=",
+      "threshold_reason": "unique_val_max",
+      "selection_tied": false,
+      "selected_grid_boundary": null,
+      "threshold_grid": [
+        0.1,
+        0.2,
+        0.3,
+        0.4,
+        0.5,
+        0.6,
+        0.7
+      ],
+      "selection_objective": "mean targets within object, mean objects within category, equal mean categories",
+      "tie_rule": "maximize category-macro IoU; exact ties prefer closest to 0.5, then lower threshold (B Python float key)",
+      "selection_split": "seen_val",
+      "selection_objects": 55,
+      "selection_targets": 460,
+      "selection_and_scoring_use_same_val": true,
+      "candidates": [
+        {
+          "threshold": 0.1,
+          "seen_val_category_macro_iou": 0.4432083032220677
+        },
+        {
+          "threshold": 0.2,
+          "seen_val_category_macro_iou": 0.4576462285314473
+        },
+        {
+          "threshold": 0.3,
+          "seen_val_category_macro_iou": 0.4624800860219888
+        },
+        {
+          "threshold": 0.4,
+          "seen_val_category_macro_iou": 0.45858350779586937
+        },
+        {
+          "threshold": 0.5,
+          "seen_val_category_macro_iou": 0.4486574437113797
+        },
+        {
+          "threshold": 0.6,
+          "seen_val_category_macro_iou": 0.4350909450977068
+        },
+        {
+          "threshold": 0.7,
+          "seen_val_category_macro_iou": 0.4111015500631316
+        }
+      ],
+      "selected_validation_metrics": {
+        "iou": 0.4624800860219888,
+        "precision": 0.5930207928661525,
+        "recall": 0.7803594551042828
+      },
+      "evidence": [
+        "threshold_selection",
+        "main_click_evaluation_config",
+        "validation_input_hashes",
+        "independent_threshold_verification"
+      ],
+      "parameters": {
+        "neighbors": 16,
+        "neighbor_search": "scipy.spatial.cKDTree.query",
+        "distance": "euclidean_xyz",
+        "neighbors_include_self": true,
+        "neighbor_count": "min(16, N)",
+        "aggregation": "visible-only arithmetic mean",
+        "no_visible_neighbors_score": 0,
+        "visibility_file": "prompt_vis_click.npy",
+        "output_dtype": "float32"
+      },
+      "source_files": [
+        "src/srepair/baselines/smoothing.py",
+        "src/srepair/eval/evaluate.py",
+        "src/srepair/eval/predictions.py",
+        "src/srepair/eval/metrics.py"
+      ]
+    },
+    {
+      "id": "click__pointsam_mask",
+      "protocol": "click",
+      "method": "pointsam_mask",
+      "kind": "deterministic_baseline",
+      "training_seed": null,
+      "training_seed_status": "not_applicable",
+      "inference_seed": 0,
+      "inference_seed_is_training_seed": false,
+      "local_training_performed": false,
+      "output_threshold": 0.7,
+      "threshold_rule": ">=",
+      "threshold_reason": "unique_val_max",
+      "selection_tied": false,
+      "selected_grid_boundary": "upper",
+      "threshold_grid": [
+        0.1,
+        0.2,
+        0.3,
+        0.4,
+        0.5,
+        0.6,
+        0.7
+      ],
+      "selection_objective": "mean targets within object, mean objects within category, equal mean categories",
+      "tie_rule": "maximize category-macro IoU; exact ties prefer closest to 0.5, then lower threshold (B Python float key)",
+      "selection_split": "seen_val",
+      "selection_objects": 55,
+      "selection_targets": 460,
+      "selection_and_scoring_use_same_val": true,
+      "candidates": [
+        {
+          "threshold": 0.1,
+          "seen_val_category_macro_iou": 0.42534103695055386
+        },
+        {
+          "threshold": 0.2,
+          "seen_val_category_macro_iou": 0.4577745196561502
+        },
+        {
+          "threshold": 0.3,
+          "seen_val_category_macro_iou": 0.4785818233429173
+        },
+        {
+          "threshold": 0.4,
+          "seen_val_category_macro_iou": 0.4954177734097684
+        },
+        {
+          "threshold": 0.5,
+          "seen_val_category_macro_iou": 0.5085775191144751
+        },
+        {
+          "threshold": 0.6,
+          "seen_val_category_macro_iou": 0.5164706296761475
+        },
+        {
+          "threshold": 0.7,
+          "seen_val_category_macro_iou": 0.5224379163335039
+        }
+      ],
+      "selected_validation_metrics": {
+        "iou": 0.5224379163335039,
+        "precision": 0.6246515610169435,
+        "recall": 0.8088875571349732
+      },
+      "evidence": [
+        "threshold_selection",
+        "main_click_evaluation_config",
+        "validation_input_hashes",
+        "independent_threshold_verification"
+      ],
+      "parameters": {
+        "prompt_mode": "exact_xyz_clicks",
+        "shared_configuration": "pointsam",
+        "output_dtype": "float32"
+      },
+      "source_files": [
+        "src/srepair/baselines/pointsam_adapter.py",
+        "src/srepair/baselines/pointsam_backend.py",
+        "src/srepair/baselines/pointsam_predict.py",
+        "src/srepair/eval/evaluate.py",
+        "src/srepair/eval/predictions.py",
+        "src/srepair/eval/metrics.py"
+      ]
+    }
+  ],
+  "evidence": {
+    "threshold_plan": {
+      "local_path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-yunxiang-e6/outputs/c_threshold_audit/plan.json",
+      "sha256": "0e42e3354e6b9038381f4bbf7e534bc35462756b1784e3fa22f6456048709246",
+      "kind": "retained_validation_or_source_metadata"
+    },
+    "threshold_selection": {
+      "local_path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-yunxiang-e6/outputs/c_threshold_audit/selection.json",
+      "sha256": "632d5a5ea45ea9c475cd5e01044bb74e277ee38ca20c0674e08e09f743f46f7a",
+      "kind": "retained_validation_or_source_metadata"
+    },
+    "validation_input_hashes": {
+      "local_path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-yunxiang-e6/outputs/c_threshold_audit/input_hashes.json",
+      "sha256": "c85ff33023730b246efad2f4cc2ac8bcda7f79dea31dad3de799101fdd73c8ba",
+      "kind": "retained_validation_or_source_metadata"
+    },
+    "main_evaluation_plan": {
+      "local_path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-yunxiang-e6/outputs/c_main_val_20261125/plan.json",
+      "sha256": "fec1903a07507674dd244310ceec1fd2fe9ddf2e6047ee9e678e73534329e73d",
+      "kind": "retained_validation_or_source_metadata"
+    },
+    "main_text_evaluation_config": {
+      "local_path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-yunxiang-e6/outputs/c_main_val_20261125/runs/calibrated/text/seed0/config.json",
+      "sha256": "318b8e7976ebbd208071b4ecd7c939af0bb64e79cb751ac8a906c522256594f7",
+      "kind": "retained_validation_or_source_metadata"
+    },
+    "main_click_evaluation_config": {
+      "local_path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-yunxiang-e6/outputs/c_main_val_20261125/runs/calibrated/click/seed0/config.json",
+      "sha256": "5a3ac4a51d34192ae673661c0a4e4dbc98c23b14c2559a2abb852cb32aa7220a",
+      "kind": "retained_validation_or_source_metadata"
+    },
+    "pointsam_validation_config": {
+      "local_path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-yunxiang/outputs/pointsam_seen_val_55_official_color/config.json",
+      "sha256": "19585919079ec2bc7faefca99e9b6b6459220e88be96c7134ffec45e14dc33da",
+      "kind": "retained_validation_or_source_metadata"
+    },
+    "pointsam_validation_summary": {
+      "local_path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-yunxiang/outputs/pointsam_seen_val_55_official_color/summary.json",
+      "sha256": "ecc339e96a2a38b7e199a52d76d691e18328508bc9919c48b757d199beb7ac0f",
+      "kind": "retained_validation_or_source_metadata"
+    },
+    "pointsam_runtime_notes": {
+      "local_path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-final-20261126/docs/pointsam_runtime_notes.md",
+      "sha256": "1570bc6ea9c7e5ce8ab67c727dd1cdc8e75bdd96900415e92d8300ae498964a3",
+      "kind": "retained_validation_or_source_metadata"
+    },
+    "pointsam_pretraining_audit": {
+      "local_path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-final-20261126/docs/c_pointsam_pretraining_audit_20261125.md",
+      "sha256": "43372181b4c43618b0563e30beab5c04c4703fb18b4f1bee8b64049d8998e718",
+      "kind": "retained_validation_or_source_metadata"
+    },
+    "pointsam_actual_backend_smoke": {
+      "local_path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-final-20261126/docs/results/c-test-rehearsal-20261126/pointsam_SUMMARY.json",
+      "sha256": "b112050dd417b0784ac7149424160f472ed617036d1b827bf05353bd1aecfec3",
+      "kind": "retained_validation_or_source_metadata"
+    },
+    "independent_threshold_verification": {
+      "local_path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-final-20261126/docs/evidence/c_baseline_threshold_verification_20261126.json",
+      "sha256": "3b15b2fabb8e1b4ff76d1b6238c98cc3e40e1ce205c1a5a3c19d5787b293bf55",
+      "kind": "retained_validation_or_source_metadata"
+    },
+    "a_release_verified_hashes": {
+      "local_path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-yunxiang-e6/data/v21_release/simulator_v21/verified_hashes.json",
+      "sha256": "c0a286042e0a509fe9498177048e9c2395593e9219e31415150301ab1061b685",
+      "kind": "retained_validation_or_source_metadata"
+    },
+    "a_release_calibration": {
+      "local_path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-yunxiang-e6/data/v21_release/simulator_v21/calibration.json",
+      "sha256": "629079c179477bd4ac530475f82e9b5288151de664cb534ebc889dd487d30471",
+      "kind": "retained_validation_or_source_metadata"
+    }
+  },
+  "limitations": [
+    "All six thresholds are unique seen-validation grid maxima; none is justified by a tie or a binary-score assumption.",
+    "Click raw at 0.1 and Point-SAM at 0.7 are selected grid boundaries, not evidence that extending the fixed grid would improve performance.",
+    "Validation-selected thresholds create selection bias; frozen thresholds would be reused unchanged only after team approval.",
+    "Point-SAM inference seed 0 is not a training seed. Repeated deterministic baseline runs must be collapsed, not counted as learned training seeds.",
+    "The formal E5 operator/mode/criteria registry is maintained separately; this file supplies only baseline score/threshold contracts."
+  ]
+}

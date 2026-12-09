@@ -1,0 +1,9 @@
+{
+  "calibration_sha256": "079891d71ffa860e69e9a360a5bfeb22c519fe62af04fdae15aace6f2cb3afec",
+  "immutable_files_passed": true,
+  "objects": 500,
+  "release_status": "candidate_not_published",
+  "schema_passed": true,
+  "semantic_test_metrics_evaluated": false,
+  "training_ready": true
+}

@@ -1,0 +1,2645 @@
+{
+  "schema_version": 1,
+  "study": "C/E6 registered PointNet++ development comparison",
+  "study_date": "2026-11-25",
+  "status": "complete_development_comparison",
+  "e6_completed_full_runs": 18,
+  "b_reference_runs": 18,
+  "formal_groups": 12,
+  "prespecified_contrasts": 14,
+  "n_independent_objects": 55,
+  "seeds_per_group": 3,
+  "test_evaluated": false,
+  "threshold_policy": "Each run uses its frozen identity seen-val IoU-selected threshold from .1,.2,.3,.4,.5,.6,.7; no recalibration.",
+  "aggregation": "Targets within object, then objects within category, then equal category means. Seeds averaged per object before category-stratified paired-object bootstrap.",
+  "bootstrap": {
+    "num_resamples": 5000,
+    "seed": 20261125,
+    "alpha": 0.05,
+    "seeds_averaged_first": true,
+    "seed_uncertainty_in_ci": false
+  },
+  "limitations": [
+    "These are repeatedly inspected/tuned seen-validation development results, not final-test generalization. Final test data were not read.",
+    "Per-run thresholds were selected on the same validation objects. Bootstrap intervals condition on those choices and do not correct selection optimism.",
+    "Targets, prompts and seeds do not create additional independent objects. Category-stratified intervals condition on the six observed categories; seed SD is reported separately.",
+    "All 14 prespecified comparisons are reported. The 95% intervals are descriptive and not adjusted for multiple comparisons.",
+    "PointNet++ and the B small network are not parameter matched. Identical update/sample budgets and audited inputs do not isolate architecture from capacity or compute.",
+    "Device and software labels are recorded per run. These are CPU experiments; GPU speed, hardware/precision parity and bitwise equivalence across environments are not established.",
+    "B checkpoints and prediction artifacts are reused, not newly retrained. All 36 runs have independent NumPy metrics recomputed from saved probabilities and admitted validation GT, including all seven thresholds; training execution and checkpoint inference are not independently repeated.",
+    "Real-versus-simulated comparisons train on different prompt sources and evaluate on the same real validation prompts. They do not establish unseen-category or final-test robustness."
+  ],
+  "units": {
+    "iou_precision_recall": "fraction in [0,1]",
+    "differences_and_seed_sd": "fraction; multiply by 100 for percentage points",
+    "time": "seconds; not a hardware-matched speed benchmark"
+  },
+  "source_integrity": {
+    "comparison_sha256": "25fbfa15820c4eb97f910acca518493f00d00fe83f4da6b359cf91b1ff9adab1",
+    "summary_sha256": "c9b8676fe3a1b127a7c6bb36b77c371d0ca75cbf1ce038d3a6b38fafa47f3f0c",
+    "input_manifest_sha256": "70121e9222201eb76cdb7e464b6a202d841cb58b6e7f95564aa7cd420b0c788b",
+    "stats_module_sha256": "02fad5ec37a7efd91aaf4247ea6055c9e67744a081f04127ae5994b15fd343f2",
+    "implementation_delivery_snapshot_commit": "1dd6aba3f54706c608a24605620b1c34a9d8373f",
+    "implementation_delivery_snapshot_tar_sha256": "7b00f7336baf22f45249384af6b7cc0e20ffbdddafbff2023482a5805b8343ca",
+    "snapshot_scope": "Frozen implementation/delivery snapshot associated with this study; includes post-training reporting/audit changes, not a claim about the training-start commit or current remote HEAD. Scientific model source is bound by per-run audit.model_code_sha256."
+  },
+  "verification": {
+    "input_files_rehashed_in_this_analysis": true,
+    "metrics_recomputed_from_gt": true,
+    "threshold_grids_independently_recomputed": 36,
+    "checkpoint_states_loaded": false,
+    "independent_inference_performed": false
+  },
+  "groups": {
+    "text": {
+      "small": {
+        "b_dino": {
+          "n_objects": 55,
+          "n_targets": 239,
+          "n_seeds": 3,
+          "mean": {
+            "iou": 0.42506015546661025,
+            "precision": 0.5149548267175664,
+            "recall": 0.6906793524745827
+          },
+          "ci": {
+            "iou": [
+              0.38021436906198025,
+              0.4672095835720454
+            ],
+            "precision": [
+              0.4708090728763232,
+              0.5561350339422736
+            ],
+            "recall": [
+              0.6426403452837732,
+              0.735103461508194
+            ]
+          },
+          "seed_std": {
+            "iou": 0.010514232105980887,
+            "precision": 0.020985004131160286,
+            "recall": 0.06519402145419312
+          },
+          "seed_scores": {
+            "0": {
+              "iou": 0.4165408323683923,
+              "precision": 0.4907831881595352,
+              "recall": 0.7597083811606066
+            },
+            "1": {
+              "iou": 0.42182882727873733,
+              "precision": 0.5285135056130216,
+              "recall": 0.6301551220168596
+            },
+            "2": {
+              "iou": 0.436810806752701,
+              "precision": 0.5255677863801425,
+              "recall": 0.682174554246282
+            }
+          },
+          "categories": {
+            "Bookcase": {
+              "n_objects": 5,
+              "metrics": {
+                "iou": 0.25111110346872517,
+                "precision": 0.3188310403099896,
+                "recall": 0.6015350500800309
+              }
+            },
+            "Chair": {
+              "n_objects": 14,
+              "metrics": {
+                "iou": 0.35083352993365535,
+                "precision": 0.4092494336443022,
+                "recall": 0.6273603006865925
+              }
+            },
+            "Lamp": {
+              "n_objects": 10,
+              "metrics": {
+                "iou": 0.42870779701079514,
+                "precision": 0.651186013219931,
+                "recall": 0.6572448773290488
+              }
+            },
+            "Mug": {
+              "n_objects": 5,
+              "metrics": {
+                "iou": 0.7655042875521417,
+                "precision": 0.8497683608656077,
+                "recall": 0.8348444744225937
+              }
+            },
+            "Sofa": {
+              "n_objects": 7,
+              "metrics": {
+                "iou": 0.25708543578558085,
+                "precision": 0.3197418933208947,
+                "recall": 0.599749278974822
+              }
+            },
+            "Table": {
+              "n_objects": 14,
+              "metrics": {
+                "iou": 0.49711877904876317,
+                "precision": 0.5409522189446733,
+                "recall": 0.8233421333544083
+              }
+            }
+          },
+          "bootstrap": {
+            "unit": "object",
+            "stratified_by_category": true,
+            "num_resamples": 5000,
+            "alpha": 0.05,
+            "seed": 20261125,
+            "seeds_averaged_first": true,
+            "seed_uncertainty_in_ci": false
+          }
+        },
+        "a_no_dino": {
+          "n_objects": 55,
+          "n_targets": 239,
+          "n_seeds": 3,
+          "mean": {
+            "iou": 0.39744451139673637,
+            "precision": 0.5116876742453381,
+            "recall": 0.6247280941628301
+          },
+          "ci": {
+            "iou": [
+              0.35652097226300505,
+              0.44182994435733136
+            ],
+            "precision": [
+              0.4718197427113768,
+              0.5536324912041234
+            ],
+            "recall": [
+              0.5733377227915291,
+              0.6739585552365406
+            ]
+          },
+          "seed_std": {
+            "iou": 0.00863630229553728,
+            "precision": 0.008469875403661651,
+            "recall": 0.02865432884430835
+          },
+          "seed_scores": {
+            "0": {
+              "iou": 0.4003593132652559,
+              "precision": 0.5130112025707964,
+              "recall": 0.6278218403753675
+            },
+            "1": {
+              "iou": 0.4042462668897613,
+              "precision": 0.502633950005706,
+              "recall": 0.6517100154982666
+            },
+            "2": {
+              "iou": 0.38772795403519184,
+              "precision": 0.5194178701595121,
+              "recall": 0.5946524266148562
+            }
+          },
+          "categories": {
+            "Bookcase": {
+              "n_objects": 5,
+              "metrics": {
+                "iou": 0.2559439968089046,
+                "precision": 0.322994528647656,
+                "recall": 0.6040242572250853
+              }
+            },
+            "Chair": {
+              "n_objects": 14,
+              "metrics": {
+                "iou": 0.35815135108691615,
+                "precision": 0.4334637961907433,
+                "recall": 0.5863708785177915
+              }
+            },
+            "Lamp": {
+              "n_objects": 10,
+              "metrics": {
+                "iou": 0.4355785884772345,
+                "precision": 0.684172987532955,
+                "recall": 0.5631808604083528
+              }
+            },
+            "Mug": {
+              "n_objects": 5,
+              "metrics": {
+                "iou": 0.563508987746091,
+                "precision": 0.6648754335845799,
+                "recall": 0.7817944042825384
+              }
+            },
+            "Sofa": {
+              "n_objects": 7,
+              "metrics": {
+                "iou": 0.267178805048519,
+                "precision": 0.38141890349625035,
+                "recall": 0.45020225726320967
+              }
+            },
+            "Table": {
+              "n_objects": 14,
+              "metrics": {
+                "iou": 0.5043053392127528,
+                "precision": 0.5832003960198444,
+                "recall": 0.7627959072800027
+              }
+            }
+          },
+          "bootstrap": {
+            "unit": "object",
+            "stratified_by_category": true,
+            "num_resamples": 5000,
+            "alpha": 0.05,
+            "seed": 20261125,
+            "seeds_averaged_first": true,
+            "seed_uncertainty_in_ci": false
+          }
+        },
+        "sim": {
+          "n_objects": 55,
+          "n_targets": 239,
+          "n_seeds": 3,
+          "mean": {
+            "iou": 0.382573393133478,
+            "precision": 0.4896139277675447,
+            "recall": 0.6512519135072126
+          },
+          "ci": {
+            "iou": [
+              0.34153214565971923,
+              0.42671985355572123
+            ],
+            "precision": [
+              0.4525914961324476,
+              0.529669296696848
+            ],
+            "recall": [
+              0.5993833804834658,
+              0.6997459367986398
+            ]
+          },
+          "seed_std": {
+            "iou": 0.007351429062828844,
+            "precision": 0.014157959209480703,
+            "recall": 0.03808447036223847
+          },
+          "seed_scores": {
+            "0": {
+              "iou": 0.3853892754752661,
+              "precision": 0.47705692014690637,
+              "recall": 0.677617895935629
+            },
+            "1": {
+              "iou": 0.388100624220265,
+              "precision": 0.4868266178422558,
+              "recall": 0.6685492948417536
+            },
+            "2": {
+              "iou": 0.37423027970490286,
+              "precision": 0.5049582453134721,
+              "recall": 0.6075885497442551
+            }
+          },
+          "categories": {
+            "Bookcase": {
+              "n_objects": 5,
+              "metrics": {
+                "iou": 0.250874570682332,
+                "precision": 0.29682564172228104,
+                "recall": 0.6861039678698961
+              }
+            },
+            "Chair": {
+              "n_objects": 14,
+              "metrics": {
+                "iou": 0.33107281953310314,
+                "precision": 0.4211777272313412,
+                "recall": 0.5797663138745663
+              }
+            },
+            "Lamp": {
+              "n_objects": 10,
+              "metrics": {
+                "iou": 0.4365047253017596,
+                "precision": 0.676179810197264,
+                "recall": 0.5978532983244595
+              }
+            },
+            "Mug": {
+              "n_objects": 5,
+              "metrics": {
+                "iou": 0.5168418925125567,
+                "precision": 0.6249631854201596,
+                "recall": 0.7855386347308662
+              }
+            },
+            "Sofa": {
+              "n_objects": 7,
+              "metrics": {
+                "iou": 0.2607061110075379,
+                "precision": 0.35952782016807555,
+                "recall": 0.4702750100207998
+              }
+            },
+            "Table": {
+              "n_objects": 14,
+              "metrics": {
+                "iou": 0.49944023976357826,
+                "precision": 0.5590093818661467,
+                "recall": 0.7879742562226876
+              }
+            }
+          },
+          "bootstrap": {
+            "unit": "object",
+            "stratified_by_category": true,
+            "num_resamples": 5000,
+            "alpha": 0.05,
+            "seed": 20261125,
+            "seeds_averaged_first": true,
+            "seed_uncertainty_in_ci": false
+          }
+        }
+      },
+      "pointnet2": {
+        "b_dino": {
+          "n_objects": 55,
+          "n_targets": 239,
+          "n_seeds": 3,
+          "mean": {
+            "iou": 0.42268963299397305,
+            "precision": 0.5099473466533659,
+            "recall": 0.6955515071958208
+          },
+          "ci": {
+            "iou": [
+              0.3781752600318804,
+              0.46673324108388337
+            ],
+            "precision": [
+              0.46846882485626573,
+              0.549414592096524
+            ],
+            "recall": [
+              0.6459512480995642,
+              0.7412621729803166
+            ]
+          },
+          "seed_std": {
+            "iou": 0.009238173355571186,
+            "precision": 0.02345348947922999,
+            "recall": 0.04794546964055503
+          },
+          "seed_scores": {
+            "0": {
+              "iou": 0.4126103676969554,
+              "precision": 0.49349527228718437,
+              "recall": 0.7234081357498728
+            },
+            "1": {
+              "iou": 0.43075418799716103,
+              "precision": 0.5368030136110813,
+              "recall": 0.6401892184141137
+            },
+            "2": {
+              "iou": 0.42470434328780254,
+              "precision": 0.49954375406183243,
+              "recall": 0.7230571674234759
+            }
+          },
+          "categories": {
+            "Bookcase": {
+              "n_objects": 5,
+              "metrics": {
+                "iou": 0.25198939760643196,
+                "precision": 0.3047683688958779,
+                "recall": 0.6307009906677628
+              }
+            },
+            "Chair": {
+              "n_objects": 14,
+              "metrics": {
+                "iou": 0.37478334482125986,
+                "precision": 0.4389945942817583,
+                "recall": 0.6517628037783193
+              }
+            },
+            "Lamp": {
+              "n_objects": 10,
+              "metrics": {
+                "iou": 0.40738929053205836,
+                "precision": 0.6177380715879685,
+                "recall": 0.6317078391723214
+              }
+            },
+            "Mug": {
+              "n_objects": 5,
+              "metrics": {
+                "iou": 0.724516692264612,
+                "precision": 0.7917144736761903,
+                "recall": 0.8557987881333162
+              }
+            },
+            "Sofa": {
+              "n_objects": 7,
+              "metrics": {
+                "iou": 0.2716672270202397,
+                "precision": 0.3422543843456341,
+                "recall": 0.5758098201940182
+              }
+            },
+            "Table": {
+              "n_objects": 14,
+              "metrics": {
+                "iou": 0.5057918457192362,
+                "precision": 0.5642141871327669,
+                "recall": 0.8275288012291871
+              }
+            }
+          },
+          "bootstrap": {
+            "unit": "object",
+            "stratified_by_category": true,
+            "num_resamples": 5000,
+            "alpha": 0.05,
+            "seed": 20261125,
+            "seeds_averaged_first": true,
+            "seed_uncertainty_in_ci": false
+          }
+        },
+        "a_no_dino": {
+          "n_objects": 55,
+          "n_targets": 239,
+          "n_seeds": 3,
+          "mean": {
+            "iou": 0.4210019849618969,
+            "precision": 0.5142846454921486,
+            "recall": 0.6845895349987973
+          },
+          "ci": {
+            "iou": [
+              0.3766078134841913,
+              0.46892980648017407
+            ],
+            "precision": [
+              0.47158993525018156,
+              0.5570864756518661
+            ],
+            "recall": [
+              0.636192167009781,
+              0.7322739757329261
+            ]
+          },
+          "seed_std": {
+            "iou": 0.006793907859979281,
+            "precision": 0.010008457413752447,
+            "recall": 0.014598019606750534
+          },
+          "seed_scores": {
+            "0": {
+              "iou": 0.4246764549901611,
+              "precision": 0.5248433249603833,
+              "recall": 0.6684010211685983
+            },
+            "1": {
+              "iou": 0.42516732327246737,
+              "precision": 0.5130740814606481,
+              "recall": 0.6967521074641173
+            },
+            "2": {
+              "iou": 0.4131621766230624,
+              "precision": 0.5049365300554144,
+              "recall": 0.6886154763636761
+            }
+          },
+          "categories": {
+            "Bookcase": {
+              "n_objects": 5,
+              "metrics": {
+                "iou": 0.2709745432330902,
+                "precision": 0.31553649836846953,
+                "recall": 0.7342486549424182
+              }
+            },
+            "Chair": {
+              "n_objects": 14,
+              "metrics": {
+                "iou": 0.37078315520312843,
+                "precision": 0.4374776483344003,
+                "recall": 0.6319994690459271
+              }
+            },
+            "Lamp": {
+              "n_objects": 10,
+              "metrics": {
+                "iou": 0.46877615676484174,
+                "precision": 0.6782326554562881,
+                "recall": 0.6070384222434367
+              }
+            },
+            "Mug": {
+              "n_objects": 5,
+              "metrics": {
+                "iou": 0.6280756379982566,
+                "precision": 0.7190113588201245,
+                "recall": 0.8104630085271429
+              }
+            },
+            "Sofa": {
+              "n_objects": 7,
+              "metrics": {
+                "iou": 0.2768488613720019,
+                "precision": 0.37171553393537843,
+                "recall": 0.5030767486530747
+              }
+            },
+            "Table": {
+              "n_objects": 14,
+              "metrics": {
+                "iou": 0.5105535552000625,
+                "precision": 0.5637341780382308,
+                "recall": 0.820710906580784
+              }
+            }
+          },
+          "bootstrap": {
+            "unit": "object",
+            "stratified_by_category": true,
+            "num_resamples": 5000,
+            "alpha": 0.05,
+            "seed": 20261125,
+            "seeds_averaged_first": true,
+            "seed_uncertainty_in_ci": false
+          }
+        },
+        "sim": {
+          "n_objects": 55,
+          "n_targets": 239,
+          "n_seeds": 3,
+          "mean": {
+            "iou": 0.3767198429907635,
+            "precision": 0.42384610097587366,
+            "recall": 0.8033573599768157
+          },
+          "ci": {
+            "iou": [
+              0.33855758313463646,
+              0.41875611802172075
+            ],
+            "precision": [
+              0.3877557384861799,
+              0.46230023575443085
+            ],
+            "recall": [
+              0.7601019890204223,
+              0.8417555215451398
+            ]
+          },
+          "seed_std": {
+            "iou": 0.002547701729428298,
+            "precision": 0.010555697454714028,
+            "recall": 0.02777055093194562
+          },
+          "seed_scores": {
+            "0": {
+              "iou": 0.37540313766771183,
+              "precision": 0.4266736751388924,
+              "recall": 0.7918113409528534
+            },
+            "1": {
+              "iou": 0.37965646241044504,
+              "precision": 0.4327000481634195,
+              "recall": 0.7832224443965107
+            },
+            "2": {
+              "iou": 0.3750999288941335,
+              "precision": 0.41216457962530934,
+              "recall": 0.835038294581083
+            }
+          },
+          "categories": {
+            "Bookcase": {
+              "n_objects": 5,
+              "metrics": {
+                "iou": 0.21663373497857932,
+                "precision": 0.2388681414810711,
+                "recall": 0.8262454242016284
+              }
+            },
+            "Chair": {
+              "n_objects": 14,
+              "metrics": {
+                "iou": 0.33088865812977886,
+                "precision": 0.3608281266811876,
+                "recall": 0.7642107714426015
+              }
+            },
+            "Lamp": {
+              "n_objects": 10,
+              "metrics": {
+                "iou": 0.48320969562473814,
+                "precision": 0.6335374971484294,
+                "recall": 0.7248149297847626
+              }
+            },
+            "Mug": {
+              "n_objects": 5,
+              "metrics": {
+                "iou": 0.5514299316073429,
+                "precision": 0.5797797029811316,
+                "recall": 0.8917676798743759
+              }
+            },
+            "Sofa": {
+              "n_objects": 7,
+              "metrics": {
+                "iou": 0.23345546897842642,
+                "precision": 0.2618225746349508,
+                "recall": 0.7221085735322313
+              }
+            },
+            "Table": {
+              "n_objects": 14,
+              "metrics": {
+                "iou": 0.444701568625715,
+                "precision": 0.4682405629284716,
+                "recall": 0.8909967810252942
+              }
+            }
+          },
+          "bootstrap": {
+            "unit": "object",
+            "stratified_by_category": true,
+            "num_resamples": 5000,
+            "alpha": 0.05,
+            "seed": 20261125,
+            "seeds_averaged_first": true,
+            "seed_uncertainty_in_ci": false
+          }
+        }
+      }
+    },
+    "click": {
+      "small": {
+        "b_dino": {
+          "n_objects": 55,
+          "n_targets": 460,
+          "n_seeds": 3,
+          "mean": {
+            "iou": 0.5025893511959526,
+            "precision": 0.6100965111069899,
+            "recall": 0.7175805551206812
+          },
+          "ci": {
+            "iou": [
+              0.4643159217930165,
+              0.5394397582121319
+            ],
+            "precision": [
+              0.5693479970833683,
+              0.6478195855246602
+            ],
+            "recall": [
+              0.67955879940297,
+              0.7541761794316778
+            ]
+          },
+          "seed_std": {
+            "iou": 0.007331573967827431,
+            "precision": 0.014530879543628292,
+            "recall": 0.005299732835075733
+          },
+          "seed_scores": {
+            "0": {
+              "iou": 0.49719670520526194,
+              "precision": 0.5970085273425122,
+              "recall": 0.7236460694946975
+            },
+            "1": {
+              "iou": 0.4996339926928373,
+              "precision": 0.6075479251893411,
+              "recall": 0.713844719234571
+            },
+            "2": {
+              "iou": 0.5109373556897584,
+              "precision": 0.6257330807891165,
+              "recall": 0.7152508766327749
+            }
+          },
+          "categories": {
+            "Bookcase": {
+              "n_objects": 5,
+              "metrics": {
+                "iou": 0.3334453247527239,
+                "precision": 0.41030826368299733,
+                "recall": 0.6029583293144387
+              }
+            },
+            "Chair": {
+              "n_objects": 14,
+              "metrics": {
+                "iou": 0.4590983477014329,
+                "precision": 0.5713359736258953,
+                "recall": 0.6987515337314232
+              }
+            },
+            "Lamp": {
+              "n_objects": 10,
+              "metrics": {
+                "iou": 0.4882500998930774,
+                "precision": 0.6231784706164734,
+                "recall": 0.7219001361567106
+              }
+            },
+            "Mug": {
+              "n_objects": 5,
+              "metrics": {
+                "iou": 0.807835021948011,
+                "precision": 0.8733176717962625,
+                "recall": 0.9186266840007988
+              }
+            },
+            "Sofa": {
+              "n_objects": 7,
+              "metrics": {
+                "iou": 0.40715036166452034,
+                "precision": 0.5400136112581184,
+                "recall": 0.6611698154134552
+              }
+            },
+            "Table": {
+              "n_objects": 14,
+              "metrics": {
+                "iou": 0.5197569512159498,
+                "precision": 0.6424250756621925,
+                "recall": 0.70207683210726
+              }
+            }
+          },
+          "bootstrap": {
+            "unit": "object",
+            "stratified_by_category": true,
+            "num_resamples": 5000,
+            "alpha": 0.05,
+            "seed": 20261125,
+            "seeds_averaged_first": true,
+            "seed_uncertainty_in_ci": false
+          }
+        },
+        "a_no_dino": {
+          "n_objects": 55,
+          "n_targets": 460,
+          "n_seeds": 3,
+          "mean": {
+            "iou": 0.47992449257928316,
+            "precision": 0.5926723298817146,
+            "recall": 0.8056972040412761
+          },
+          "ci": {
+            "iou": [
+              0.4410033013812232,
+              0.5196641333042324
+            ],
+            "precision": [
+              0.5483298114623022,
+              0.6351365685996448
+            ],
+            "recall": [
+              0.7789331713684822,
+              0.831993733184443
+            ]
+          },
+          "seed_std": {
+            "iou": 0.0006732235434468872,
+            "precision": 0.0025093403374041277,
+            "recall": 0.013812093880921012
+          },
+          "seed_scores": {
+            "0": {
+              "iou": 0.4804341837485948,
+              "precision": 0.5899762974667424,
+              "recall": 0.8156432537483044
+            },
+            "1": {
+              "iou": 0.48017796886450426,
+              "precision": 0.5949397729987416,
+              "recall": 0.7899269106074974
+            },
+            "2": {
+              "iou": 0.47916132512475,
+              "precision": 0.5931009191796598,
+              "recall": 0.8115214477680265
+            }
+          },
+          "categories": {
+            "Bookcase": {
+              "n_objects": 5,
+              "metrics": {
+                "iou": 0.2965710907846088,
+                "precision": 0.3363577053910761,
+                "recall": 0.8767318857104522
+              }
+            },
+            "Chair": {
+              "n_objects": 14,
+              "metrics": {
+                "iou": 0.4476237262643553,
+                "precision": 0.5311416073738409,
+                "recall": 0.8386826575032702
+              }
+            },
+            "Lamp": {
+              "n_objects": 10,
+              "metrics": {
+                "iou": 0.5090953036428201,
+                "precision": 0.6700443501103706,
+                "recall": 0.7313692724329306
+              }
+            },
+            "Mug": {
+              "n_objects": 5,
+              "metrics": {
+                "iou": 0.6898303536466145,
+                "precision": 0.8871392419291947,
+                "recall": 0.7950725911581844
+              }
+            },
+            "Sofa": {
+              "n_objects": 7,
+              "metrics": {
+                "iou": 0.4190443993596608,
+                "precision": 0.522122805713294,
+                "recall": 0.7506234746667582
+              }
+            },
+            "Table": {
+              "n_objects": 14,
+              "metrics": {
+                "iou": 0.5173820817776392,
+                "precision": 0.6092282687725117,
+                "recall": 0.8417033427760608
+              }
+            }
+          },
+          "bootstrap": {
+            "unit": "object",
+            "stratified_by_category": true,
+            "num_resamples": 5000,
+            "alpha": 0.05,
+            "seed": 20261125,
+            "seeds_averaged_first": true,
+            "seed_uncertainty_in_ci": false
+          }
+        },
+        "sim": {
+          "n_objects": 55,
+          "n_targets": 460,
+          "n_seeds": 3,
+          "mean": {
+            "iou": 0.47909743197638227,
+            "precision": 0.6149931721695082,
+            "recall": 0.7747008495090636
+          },
+          "ci": {
+            "iou": [
+              0.44113602946883473,
+              0.5179709371258574
+            ],
+            "precision": [
+              0.5695641299985456,
+              0.65818316319889
+            ],
+            "recall": [
+              0.7508844572317037,
+              0.7979315922488569
+            ]
+          },
+          "seed_std": {
+            "iou": 0.005095180323235393,
+            "precision": 0.007353919087925535,
+            "recall": 0.021850110925785163
+          },
+          "seed_scores": {
+            "0": {
+              "iou": 0.47423245748082316,
+              "precision": 0.6065679257614961,
+              "recall": 0.7972354711976716
+            },
+            "1": {
+              "iou": 0.4843952080219019,
+              "precision": 0.6182884387498591,
+              "recall": 0.7732605660119591
+            },
+            "2": {
+              "iou": 0.47866463042642193,
+              "precision": 0.6201231519971696,
+              "recall": 0.7536065113175602
+            }
+          },
+          "categories": {
+            "Bookcase": {
+              "n_objects": 5,
+              "metrics": {
+                "iou": 0.3046797771608,
+                "precision": 0.35283664681454263,
+                "recall": 0.8564580161919274
+              }
+            },
+            "Chair": {
+              "n_objects": 14,
+              "metrics": {
+                "iou": 0.45860923184356794,
+                "precision": 0.5557698187347834,
+                "recall": 0.8155328573977181
+              }
+            },
+            "Lamp": {
+              "n_objects": 10,
+              "metrics": {
+                "iou": 0.5108744994945009,
+                "precision": 0.697026657191317,
+                "recall": 0.6944884557157812
+              }
+            },
+            "Mug": {
+              "n_objects": 5,
+              "metrics": {
+                "iou": 0.6670702239627528,
+                "precision": 0.9055028439106728,
+                "recall": 0.7368096345880149
+              }
+            },
+            "Sofa": {
+              "n_objects": 7,
+              "metrics": {
+                "iou": 0.4194169544641135,
+                "precision": 0.554204701572113,
+                "recall": 0.7281281605771196
+              }
+            },
+            "Table": {
+              "n_objects": 14,
+              "metrics": {
+                "iou": 0.5139339049325586,
+                "precision": 0.624618364793621,
+                "recall": 0.8167879725838204
+              }
+            }
+          },
+          "bootstrap": {
+            "unit": "object",
+            "stratified_by_category": true,
+            "num_resamples": 5000,
+            "alpha": 0.05,
+            "seed": 20261125,
+            "seeds_averaged_first": true,
+            "seed_uncertainty_in_ci": false
+          }
+        }
+      },
+      "pointnet2": {
+        "b_dino": {
+          "n_objects": 55,
+          "n_targets": 460,
+          "n_seeds": 3,
+          "mean": {
+            "iou": 0.5466062987822711,
+            "precision": 0.6426383839473239,
+            "recall": 0.7625276684306116
+          },
+          "ci": {
+            "iou": [
+              0.5086804662689227,
+              0.5821618117127707
+            ],
+            "precision": [
+              0.6027014105809643,
+              0.6788052593279053
+            ],
+            "recall": [
+              0.7240084115306131,
+              0.8006561614765755
+            ]
+          },
+          "seed_std": {
+            "iou": 0.016640222745055555,
+            "precision": 0.014343542882754598,
+            "recall": 0.023900762159091413
+          },
+          "seed_scores": {
+            "0": {
+              "iou": 0.5572700330883332,
+              "precision": 0.6591968526661184,
+              "recall": 0.7602945210612461
+            },
+            "1": {
+              "iou": 0.527432083887894,
+              "precision": 0.6346754685660967,
+              "recall": 0.7398218530368353
+            },
+            "2": {
+              "iou": 0.5551167793705862,
+              "precision": 0.6340428306097569,
+              "recall": 0.7874666311937532
+            }
+          },
+          "categories": {
+            "Bookcase": {
+              "n_objects": 5,
+              "metrics": {
+                "iou": 0.3186371412889473,
+                "precision": 0.41173394188310164,
+                "recall": 0.5771979332631852
+              }
+            },
+            "Chair": {
+              "n_objects": 14,
+              "metrics": {
+                "iou": 0.5032277545962256,
+                "precision": 0.6071030202943728,
+                "recall": 0.7471701181679331
+              }
+            },
+            "Lamp": {
+              "n_objects": 10,
+              "metrics": {
+                "iou": 0.6324627991072221,
+                "precision": 0.6875563052905511,
+                "recall": 0.8968646394543793
+              }
+            },
+            "Mug": {
+              "n_objects": 5,
+              "metrics": {
+                "iou": 0.8159314216325798,
+                "precision": 0.8829303254651222,
+                "recall": 0.9251084748477979
+              }
+            },
+            "Sofa": {
+              "n_objects": 7,
+              "metrics": {
+                "iou": 0.46671224299430464,
+                "precision": 0.6002456554434887,
+                "recall": 0.6905708859969938
+              }
+            },
+            "Table": {
+              "n_objects": 14,
+              "metrics": {
+                "iou": 0.542666433074347,
+                "precision": 0.6662610553073071,
+                "recall": 0.7382539588533797
+              }
+            }
+          },
+          "bootstrap": {
+            "unit": "object",
+            "stratified_by_category": true,
+            "num_resamples": 5000,
+            "alpha": 0.05,
+            "seed": 20261125,
+            "seeds_averaged_first": true,
+            "seed_uncertainty_in_ci": false
+          }
+        },
+        "a_no_dino": {
+          "n_objects": 55,
+          "n_targets": 460,
+          "n_seeds": 3,
+          "mean": {
+            "iou": 0.48830987971956863,
+            "precision": 0.563400605967615,
+            "recall": 0.8196569483342628
+          },
+          "ci": {
+            "iou": [
+              0.4527777556479399,
+              0.5229959434960056
+            ],
+            "precision": [
+              0.5199882057559151,
+              0.6025310021147354
+            ],
+            "recall": [
+              0.7925885139580067,
+              0.8466650829131174
+            ]
+          },
+          "seed_std": {
+            "iou": 0.006050975309623997,
+            "precision": 0.02773797957716696,
+            "recall": 0.057416817208600035
+          },
+          "seed_scores": {
+            "0": {
+              "iou": 0.4813338581791236,
+              "precision": 0.5467798056192111,
+              "recall": 0.7988111652917541
+            },
+            "1": {
+              "iou": 0.49213795636299107,
+              "precision": 0.5480000960399838,
+              "recall": 0.8845847102376609
+            },
+            "2": {
+              "iou": 0.491457824616591,
+              "precision": 0.5954219162436498,
+              "recall": 0.7755749694733737
+            }
+          },
+          "categories": {
+            "Bookcase": {
+              "n_objects": 5,
+              "metrics": {
+                "iou": 0.2592031215385505,
+                "precision": 0.2945310948754085,
+                "recall": 0.7782429917804741
+              }
+            },
+            "Chair": {
+              "n_objects": 14,
+              "metrics": {
+                "iou": 0.4478191979658493,
+                "precision": 0.4983054404589704,
+                "recall": 0.8534197362804864
+              }
+            },
+            "Lamp": {
+              "n_objects": 10,
+              "metrics": {
+                "iou": 0.5792418935011183,
+                "precision": 0.6649197162812469,
+                "recall": 0.8493279762311741
+              }
+            },
+            "Mug": {
+              "n_objects": 5,
+              "metrics": {
+                "iou": 0.7500083261719287,
+                "precision": 0.8743515378076607,
+                "recall": 0.8699079443632713
+              }
+            },
+            "Sofa": {
+              "n_objects": 7,
+              "metrics": {
+                "iou": 0.4067813742887995,
+                "precision": 0.4794143604775928,
+                "recall": 0.8128720687940085
+              }
+            },
+            "Table": {
+              "n_objects": 14,
+              "metrics": {
+                "iou": 0.4868053648511651,
+                "precision": 0.5688814859048106,
+                "recall": 0.7541709725561632
+              }
+            }
+          },
+          "bootstrap": {
+            "unit": "object",
+            "stratified_by_category": true,
+            "num_resamples": 5000,
+            "alpha": 0.05,
+            "seed": 20261125,
+            "seeds_averaged_first": true,
+            "seed_uncertainty_in_ci": false
+          }
+        },
+        "sim": {
+          "n_objects": 55,
+          "n_targets": 460,
+          "n_seeds": 3,
+          "mean": {
+            "iou": 0.48621703738999805,
+            "precision": 0.5586777459609905,
+            "recall": 0.8698363248113435
+          },
+          "ci": {
+            "iou": [
+              0.44717778647273776,
+              0.5241598371400272
+            ],
+            "precision": [
+              0.5127570735357561,
+              0.5998585772660635
+            ],
+            "recall": [
+              0.8451299701261349,
+              0.8937249667716881
+            ]
+          },
+          "seed_std": {
+            "iou": 0.00961006383648522,
+            "precision": 0.015922484033365287,
+            "recall": 0.016191342553559168
+          },
+          "seed_scores": {
+            "0": {
+              "iou": 0.4758026789969417,
+              "precision": 0.5403256665411514,
+              "recall": 0.8884759732749209
+            },
+            "1": {
+              "iou": 0.49474222523435313,
+              "precision": 0.5688162738623762,
+              "recall": 0.8617743569117301
+            },
+            "2": {
+              "iou": 0.4881062079386989,
+              "precision": 0.5668912974794439,
+              "recall": 0.85925864424738
+            }
+          },
+          "categories": {
+            "Bookcase": {
+              "n_objects": 5,
+              "metrics": {
+                "iou": 0.2538599672735534,
+                "precision": 0.2791747759971119,
+                "recall": 0.8857938741561829
+              }
+            },
+            "Chair": {
+              "n_objects": 14,
+              "metrics": {
+                "iou": 0.4437489996551446,
+                "precision": 0.4900417492589324,
+                "recall": 0.9026344063634996
+              }
+            },
+            "Lamp": {
+              "n_objects": 10,
+              "metrics": {
+                "iou": 0.5964703048188309,
+                "precision": 0.6710556285562254,
+                "recall": 0.874850927685012
+              }
+            },
+            "Mug": {
+              "n_objects": 5,
+              "metrics": {
+                "iou": 0.722875657762817,
+                "precision": 0.8804473132912328,
+                "recall": 0.8198959707420859
+              }
+            },
+            "Sofa": {
+              "n_objects": 7,
+              "metrics": {
+                "iou": 0.3971329885684701,
+                "precision": 0.4777928563812432,
+                "recall": 0.8274649637292887
+              }
+            },
+            "Table": {
+              "n_objects": 14,
+              "metrics": {
+                "iou": 0.5032143062611717,
+                "precision": 0.5535541522811976,
+                "recall": 0.9083778061919926
+              }
+            }
+          },
+          "bootstrap": {
+            "unit": "object",
+            "stratified_by_category": true,
+            "num_resamples": 5000,
+            "alpha": 0.05,
+            "seed": 20261125,
+            "seeds_averaged_first": true,
+            "seed_uncertainty_in_ci": false
+          }
+        }
+      }
+    }
+  },
+  "comparisons": [
+    {
+      "protocol": "text",
+      "contrast": "PointNet++ minus corresponding B small network",
+      "method": "pointnet2/b_dino",
+      "baseline": "small/b_dino",
+      "statistics": {
+        "mean": {
+          "iou": -0.0023705224726371945,
+          "precision": -0.0050074800642003845,
+          "recall": 0.004872154721238125
+        },
+        "paired_ci": {
+          "iou": [
+            -0.016434003236023186,
+            0.010519959570972175
+          ],
+          "precision": [
+            -0.02210096735814011,
+            0.011332854629926321
+          ],
+          "recall": [
+            -0.015048735986403022,
+            0.02339135185171202
+          ]
+        },
+        "n_objects": 55,
+        "n_targets": 239,
+        "method_n_seeds": 3,
+        "baseline_n_seeds": 3,
+        "categories": {
+          "Bookcase": {
+            "iou": 0.0008782941377067366,
+            "precision": -0.014062671414111678,
+            "recall": 0.029165940587731733
+          },
+          "Chair": {
+            "iou": 0.023949814887604597,
+            "precision": 0.02974516063745614,
+            "recall": 0.024402503091726677
+          },
+          "Lamp": {
+            "iou": -0.021318506478736857,
+            "precision": -0.03344794163196254,
+            "recall": -0.025537038156727226
+          },
+          "Mug": {
+            "iou": -0.04098759528752962,
+            "precision": -0.05805388718941741,
+            "recall": 0.02095431371072256
+          },
+          "Sofa": {
+            "iou": 0.014581791234658859,
+            "precision": 0.02251249102473944,
+            "recall": -0.023939458780803842
+          },
+          "Table": {
+            "iou": 0.00867306667047312,
+            "precision": 0.023261968188093746,
+            "recall": 0.0041866678747788455
+          }
+        },
+        "bootstrap": {
+          "unit": "paired object",
+          "stratified_by_category": true,
+          "num_resamples": 5000,
+          "alpha": 0.05,
+          "seed": 20261125,
+          "seeds_averaged_first": true,
+          "seed_uncertainty_in_ci": false
+        }
+      },
+      "same_seed_deltas": {
+        "0": {
+          "iou": -0.003930464671436873,
+          "precision": 0.0027120841276491725,
+          "recall": -0.036300245410733734
+        },
+        "1": {
+          "iou": 0.008925360718423703,
+          "precision": 0.00828950799805972,
+          "recall": 0.010034096397254055
+        },
+        "2": {
+          "iou": -0.012106463464898465,
+          "precision": -0.02602403231831002,
+          "recall": 0.04088261317719388
+        }
+      },
+      "same_seed_delta_sd": {
+        "iou": 0.010602333321832545,
+        "precision": 0.018413270099166178,
+        "recall": 0.03884948707963788
+      }
+    },
+    {
+      "protocol": "text",
+      "contrast": "PointNet++ minus corresponding B small network",
+      "method": "pointnet2/a_no_dino",
+      "baseline": "small/a_no_dino",
+      "statistics": {
+        "mean": {
+          "iou": 0.02355747356516058,
+          "precision": 0.002596971246810482,
+          "recall": 0.05986144083596725
+        },
+        "paired_ci": {
+          "iou": [
+            0.005269524463843036,
+            0.04108064470708838
+          ],
+          "precision": [
+            -0.01860345741973959,
+            0.024534696976502183
+          ],
+          "recall": [
+            0.03702380492645266,
+            0.08216022506235433
+          ]
+        },
+        "n_objects": 55,
+        "n_targets": 239,
+        "method_n_seeds": 3,
+        "baseline_n_seeds": 3,
+        "categories": {
+          "Bookcase": {
+            "iou": 0.015030546424185609,
+            "precision": -0.0074580302791864336,
+            "recall": 0.13022439771733282
+          },
+          "Chair": {
+            "iou": 0.012631804116212297,
+            "precision": 0.0040138521436569536,
+            "recall": 0.04562859052813558
+          },
+          "Lamp": {
+            "iou": 0.033197568287607386,
+            "precision": -0.005940332076666924,
+            "recall": 0.04385756183508388
+          },
+          "Mug": {
+            "iou": 0.06456665025216553,
+            "precision": 0.05413592523554468,
+            "recall": 0.028668604244604566
+          },
+          "Sofa": {
+            "iou": 0.009670056323482843,
+            "precision": -0.009703369560871878,
+            "recall": 0.05287449138986504
+          },
+          "Table": {
+            "iou": 0.006248215987309839,
+            "precision": -0.019466217981613503,
+            "recall": 0.05791499930078158
+          }
+        },
+        "bootstrap": {
+          "unit": "paired object",
+          "stratified_by_category": true,
+          "num_resamples": 5000,
+          "alpha": 0.05,
+          "seed": 20261125,
+          "seeds_averaged_first": true,
+          "seed_uncertainty_in_ci": false
+        }
+      },
+      "same_seed_deltas": {
+        "0": {
+          "iou": 0.024317141724905178,
+          "precision": 0.011832122389586974,
+          "recall": 0.04057918079323086
+        },
+        "1": {
+          "iou": 0.020921056382706082,
+          "precision": 0.010440131454942159,
+          "recall": 0.04504209196585074
+        },
+        "2": {
+          "iou": 0.025434222587870592,
+          "precision": -0.01448134010409774,
+          "recall": 0.09396304974881997
+        }
+      },
+      "same_seed_delta_sd": {
+        "iou": 0.0023505295325855873,
+        "precision": 0.01480661840662659,
+        "recall": 0.029617042253870386
+      }
+    },
+    {
+      "protocol": "text",
+      "contrast": "PointNet++ minus corresponding B small network",
+      "method": "pointnet2/sim",
+      "baseline": "small/sim",
+      "statistics": {
+        "mean": {
+          "iou": -0.005853550142714503,
+          "precision": -0.06576782679167098,
+          "recall": 0.15210544646960308
+        },
+        "paired_ci": {
+          "iou": [
+            -0.022221888193736744,
+            0.010753802535450822
+          ],
+          "precision": [
+            -0.07786263894448699,
+            -0.05450261595904272
+          ],
+          "recall": [
+            0.12808688348872957,
+            0.17559898753354725
+          ]
+        },
+        "n_objects": 55,
+        "n_targets": 239,
+        "method_n_seeds": 3,
+        "baseline_n_seeds": 3,
+        "categories": {
+          "Bookcase": {
+            "iou": -0.03424083570375268,
+            "precision": -0.0579575002412099,
+            "recall": 0.1401414563317322
+          },
+          "Chair": {
+            "iou": -0.00018416140332433835,
+            "precision": -0.060349600550153655,
+            "recall": 0.18444445756803532
+          },
+          "Lamp": {
+            "iou": 0.046704970322978615,
+            "precision": -0.04264231304883447,
+            "recall": 0.12696163146030298
+          },
+          "Mug": {
+            "iou": 0.034588039094786194,
+            "precision": -0.04518348243902801,
+            "recall": 0.10622904514350968
+          },
+          "Sofa": {
+            "iou": -0.027250642029111555,
+            "precision": -0.09770524553312475,
+            "recall": 0.25183356351143155
+          },
+          "Table": {
+            "iou": -0.05473867113786325,
+            "precision": -0.09076881893767509,
+            "recall": 0.10302252480260667
+          }
+        },
+        "bootstrap": {
+          "unit": "paired object",
+          "stratified_by_category": true,
+          "num_resamples": 5000,
+          "alpha": 0.05,
+          "seed": 20261125,
+          "seeds_averaged_first": true,
+          "seed_uncertainty_in_ci": false
+        }
+      },
+      "same_seed_deltas": {
+        "0": {
+          "iou": -0.009986137807554252,
+          "precision": -0.050383245008013944,
+          "recall": 0.1141934450172244
+        },
+        "1": {
+          "iou": -0.008444161809819939,
+          "precision": -0.05412656967883628,
+          "recall": 0.11467314955475705
+        },
+        "2": {
+          "iou": 0.000869649189230659,
+          "precision": -0.09279366568816277,
+          "recall": 0.2274497448368279
+        }
+      },
+      "same_seed_delta_sd": {
+        "iou": 0.005873285233768079,
+        "precision": 0.023479780576959035,
+        "recall": 0.06525051725042397
+      }
+    },
+    {
+      "protocol": "text",
+      "contrast": "Real DINO minus real no-DINO",
+      "method": "small/b_dino",
+      "baseline": "small/a_no_dino",
+      "statistics": {
+        "mean": {
+          "iou": 0.027615644069873862,
+          "precision": 0.003267152472228259,
+          "recall": 0.06595125831175266
+        },
+        "paired_ci": {
+          "iou": [
+            0.0035908050237161418,
+            0.04987480876677458
+          ],
+          "precision": [
+            -0.02387823249467178,
+            0.027512666330202225
+          ],
+          "recall": [
+            0.03533847088121334,
+            0.09920635476872997
+          ]
+        },
+        "n_objects": 55,
+        "n_targets": 239,
+        "method_n_seeds": 3,
+        "baseline_n_seeds": 3,
+        "categories": {
+          "Bookcase": {
+            "iou": -0.004832893340179373,
+            "precision": -0.004163488337666355,
+            "recall": -0.002489207145054373
+          },
+          "Chair": {
+            "iou": -0.00731782115326086,
+            "precision": -0.02421436254644119,
+            "recall": 0.04098942216880113
+          },
+          "Lamp": {
+            "iou": -0.0068707914664392356,
+            "precision": -0.03298697431302387,
+            "recall": 0.09406401692069584
+          },
+          "Mug": {
+            "iou": 0.20199529980605052,
+            "precision": 0.1848929272810279,
+            "recall": 0.053050070140055264
+          },
+          "Sofa": {
+            "iou": -0.010093369262938153,
+            "precision": -0.06167701017535561,
+            "recall": 0.14954702171161238
+          },
+          "Table": {
+            "iou": -0.007186560163989719,
+            "precision": -0.042248177075171325,
+            "recall": 0.060546226074405726
+          }
+        },
+        "bootstrap": {
+          "unit": "paired object",
+          "stratified_by_category": true,
+          "num_resamples": 5000,
+          "alpha": 0.05,
+          "seed": 20261125,
+          "seeds_averaged_first": true,
+          "seed_uncertainty_in_ci": false
+        }
+      },
+      "same_seed_deltas": {
+        "0": {
+          "iou": 0.016181519103136366,
+          "precision": -0.022228014411261154,
+          "recall": 0.1318865407852391
+        },
+        "1": {
+          "iou": 0.017582560388976043,
+          "precision": 0.025879555607315585,
+          "recall": -0.021554893481406934
+        },
+        "2": {
+          "iou": 0.04908285271750917,
+          "precision": 0.006149916220630325,
+          "recall": 0.08752212763142586
+        }
+      },
+      "same_seed_delta_sd": {
+        "iou": 0.018604341281324314,
+        "precision": 0.024182996472622904,
+        "recall": 0.07896230265041779
+      }
+    },
+    {
+      "protocol": "text",
+      "contrast": "Real no-DINO minus simulated no-DINO",
+      "method": "small/a_no_dino",
+      "baseline": "small/sim",
+      "statistics": {
+        "mean": {
+          "iou": 0.014871118263258378,
+          "precision": 0.02207374647779346,
+          "recall": -0.026523819344382544
+        },
+        "paired_ci": {
+          "iou": [
+            8.713509837984183e-05,
+            0.027778487842455464
+          ],
+          "precision": [
+            0.009945736859324846,
+            0.03309050658461386
+          ],
+          "recall": [
+            -0.04402091316723294,
+            -0.008439236798791752
+          ]
+        },
+        "n_objects": 55,
+        "n_targets": 239,
+        "method_n_seeds": 3,
+        "baseline_n_seeds": 3,
+        "categories": {
+          "Bookcase": {
+            "iou": 0.005069426126572613,
+            "precision": 0.026168886925374946,
+            "recall": -0.0820797106448108
+          },
+          "Chair": {
+            "iou": 0.02707853155381293,
+            "precision": 0.012286068959402197,
+            "recall": 0.00660456464322525
+          },
+          "Lamp": {
+            "iou": -0.0009261368245252061,
+            "precision": 0.007993177335690885,
+            "recall": -0.034672437916106816
+          },
+          "Mug": {
+            "iou": 0.04666709523353437,
+            "precision": 0.039912248164420204,
+            "recall": -0.0037442304483277455
+          },
+          "Sofa": {
+            "iou": 0.0064726940409810885,
+            "precision": 0.0218910833281748,
+            "recall": -0.02007275275759018
+          },
+          "Table": {
+            "iou": 0.004865099449174455,
+            "precision": 0.02419101415369772,
+            "recall": -0.025178348942684982
+          }
+        },
+        "bootstrap": {
+          "unit": "paired object",
+          "stratified_by_category": true,
+          "num_resamples": 5000,
+          "alpha": 0.05,
+          "seed": 20261125,
+          "seeds_averaged_first": true,
+          "seed_uncertainty_in_ci": false
+        }
+      },
+      "same_seed_deltas": {
+        "0": {
+          "iou": 0.014970037789989843,
+          "precision": 0.03595428242388998,
+          "recall": -0.049796055560261565
+        },
+        "1": {
+          "iou": 0.016145642669496307,
+          "precision": 0.015807332163450205,
+          "recall": -0.016839279343487057
+        },
+        "2": {
+          "iou": 0.013497674330288978,
+          "precision": 0.01445962484604002,
+          "recall": -0.012936123129398958
+        }
+      },
+      "same_seed_delta_sd": {
+        "iou": 0.001326752759913349,
+        "precision": 0.012039768991409665,
+        "recall": 0.02024861454454718
+      }
+    },
+    {
+      "protocol": "text",
+      "contrast": "Real DINO minus real no-DINO",
+      "method": "pointnet2/b_dino",
+      "baseline": "pointnet2/a_no_dino",
+      "statistics": {
+        "mean": {
+          "iou": 0.0016876480320760893,
+          "precision": -0.004337298838782607,
+          "recall": 0.010961972197023538
+        },
+        "paired_ci": {
+          "iou": [
+            -0.01709284003090649,
+            0.02142830004017889
+          ],
+          "precision": [
+            -0.028568094758817872,
+            0.022303784015373945
+          ],
+          "recall": [
+            -0.016486241220452776,
+            0.04036731939348091
+          ]
+        },
+        "n_objects": 55,
+        "n_targets": 239,
+        "method_n_seeds": 3,
+        "baseline_n_seeds": 3,
+        "categories": {
+          "Bookcase": {
+            "iou": -0.018985145626658245,
+            "precision": -0.010768129472591597,
+            "recall": -0.10354766427465548
+          },
+          "Chair": {
+            "iou": 0.004000189618131442,
+            "precision": 0.0015169459473579933,
+            "recall": 0.019763334732392224
+          },
+          "Lamp": {
+            "iou": -0.06138686623278348,
+            "precision": -0.0604945838683195,
+            "recall": 0.024669416928884736
+          },
+          "Mug": {
+            "iou": 0.0964410542663554,
+            "precision": 0.07270311485606583,
+            "recall": 0.04533577960617326
+          },
+          "Sofa": {
+            "iou": -0.005181634351762138,
+            "precision": -0.02946114958974429,
+            "recall": 0.07273307154094351
+          },
+          "Table": {
+            "iou": -0.004761709480826437,
+            "precision": 0.0004800090945359302,
+            "recall": 0.006817894648402989
+          }
+        },
+        "bootstrap": {
+          "unit": "paired object",
+          "stratified_by_category": true,
+          "num_resamples": 5000,
+          "alpha": 0.05,
+          "seed": 20261125,
+          "seeds_averaged_first": true,
+          "seed_uncertainty_in_ci": false
+        }
+      },
+      "same_seed_deltas": {
+        "0": {
+          "iou": -0.012066087293205685,
+          "precision": -0.031348052673198956,
+          "recall": 0.0550071145812745
+        },
+        "1": {
+          "iou": 0.005586864724693663,
+          "precision": 0.023728932150433146,
+          "recall": -0.05656288905000362
+        },
+        "2": {
+          "iou": 0.011542166664740117,
+          "precision": -0.005392775993581955,
+          "recall": 0.03444169105979977
+        }
+      },
+      "same_seed_delta_sd": {
+        "iou": 0.012277635433897966,
+        "precision": 0.02755365834755664,
+        "recall": 0.059375410112075096
+      }
+    },
+    {
+      "protocol": "text",
+      "contrast": "Real no-DINO minus simulated no-DINO",
+      "method": "pointnet2/a_no_dino",
+      "baseline": "pointnet2/sim",
+      "statistics": {
+        "mean": {
+          "iou": 0.044282141971133455,
+          "precision": 0.09043854451627492,
+          "recall": -0.11876782497801837
+        },
+        "paired_ci": {
+          "iou": [
+            0.026263043749882503,
+            0.06253278511577641
+          ],
+          "precision": [
+            0.06880415553900561,
+            0.11153195917596409
+          ],
+          "recall": [
+            -0.14678364443245284,
+            -0.09175440205244062
+          ]
+        },
+        "n_objects": 55,
+        "n_targets": 239,
+        "method_n_seeds": 3,
+        "baseline_n_seeds": 3,
+        "categories": {
+          "Bookcase": {
+            "iou": 0.054340808254510896,
+            "precision": 0.07666835688739841,
+            "recall": -0.09199676925921019
+          },
+          "Chair": {
+            "iou": 0.039894497073349564,
+            "precision": 0.0766495216532128,
+            "recall": -0.1322113023966745
+          },
+          "Lamp": {
+            "iou": -0.014433538859896431,
+            "precision": 0.04469515830785843,
+            "recall": -0.11777650754132592
+          },
+          "Mug": {
+            "iou": 0.0766457063909137,
+            "precision": 0.1392316558389929,
+            "recall": -0.08130467134723288
+          },
+          "Sofa": {
+            "iou": 0.04339339239357549,
+            "precision": 0.10989295930042765,
+            "recall": -0.21903182487915668
+          },
+          "Table": {
+            "iou": 0.06585198657434756,
+            "precision": 0.0954936151097593,
+            "recall": -0.07028587444451008
+          }
+        },
+        "bootstrap": {
+          "unit": "paired object",
+          "stratified_by_category": true,
+          "num_resamples": 5000,
+          "alpha": 0.05,
+          "seed": 20261125,
+          "seeds_averaged_first": true,
+          "seed_uncertainty_in_ci": false
+        }
+      },
+      "same_seed_deltas": {
+        "0": {
+          "iou": 0.04927331732244927,
+          "precision": 0.0981696498214909,
+          "recall": -0.1234103197842551
+        },
+        "1": {
+          "iou": 0.04551086086202233,
+          "precision": 0.08037403329722864,
+          "recall": -0.08647033693239337
+        },
+        "2": {
+          "iou": 0.03806224772892891,
+          "precision": 0.09277195043010505,
+          "recall": -0.14642281821740688
+        }
+      },
+      "same_seed_delta_sd": {
+        "iou": 0.0057056404497925995,
+        "precision": 0.00912439473273007,
+        "recall": 0.030244661869112118
+      }
+    },
+    {
+      "protocol": "click",
+      "contrast": "PointNet++ minus corresponding B small network",
+      "method": "pointnet2/b_dino",
+      "baseline": "small/b_dino",
+      "statistics": {
+        "mean": {
+          "iou": 0.0440169475863185,
+          "precision": 0.03254187284033402,
+          "recall": 0.04494711330993031
+        },
+        "paired_ci": {
+          "iou": [
+            0.03454297908359249,
+            0.053070657300109514
+          ],
+          "precision": [
+            0.01673592445992897,
+            0.0485564818690341
+          ],
+          "recall": [
+            0.019333007890991627,
+            0.0698799271235716
+          ]
+        },
+        "n_objects": 55,
+        "n_targets": 460,
+        "method_n_seeds": 3,
+        "baseline_n_seeds": 3,
+        "categories": {
+          "Bookcase": {
+            "iou": -0.014808183463776681,
+            "precision": 0.00142567820010433,
+            "recall": -0.025760396051253465
+          },
+          "Chair": {
+            "iou": 0.044129406894792826,
+            "precision": 0.03576704666847751,
+            "recall": 0.04841858443650957
+          },
+          "Lamp": {
+            "iou": 0.14421269921414467,
+            "precision": 0.06437783467407768,
+            "recall": 0.1749645032976687
+          },
+          "Mug": {
+            "iou": 0.008096399684568678,
+            "precision": 0.009612653668859817,
+            "recall": 0.006481790846998847
+          },
+          "Sofa": {
+            "iou": 0.05956188132978431,
+            "precision": 0.06023204418537028,
+            "recall": 0.029401070583538486
+          },
+          "Table": {
+            "iou": 0.022909481858397213,
+            "precision": 0.023835979645114493,
+            "recall": 0.036177126746119725
+          }
+        },
+        "bootstrap": {
+          "unit": "paired object",
+          "stratified_by_category": true,
+          "num_resamples": 5000,
+          "alpha": 0.05,
+          "seed": 20261125,
+          "seeds_averaged_first": true,
+          "seed_uncertainty_in_ci": false
+        }
+      },
+      "same_seed_deltas": {
+        "0": {
+          "iou": 0.06007332788307129,
+          "precision": 0.062188325323606186,
+          "recall": 0.03664845156654861
+        },
+        "1": {
+          "iou": 0.027798091195056662,
+          "precision": 0.027127543376755603,
+          "recall": 0.025977133802264296
+        },
+        "2": {
+          "iou": 0.044179423680827834,
+          "precision": 0.008309749820640366,
+          "recall": 0.07221575456097828
+        }
+      },
+      "same_seed_delta_sd": {
+        "iou": 0.016138231770482375,
+        "precision": 0.0273443128860889,
+        "recall": 0.024210604132597464
+      }
+    },
+    {
+      "protocol": "click",
+      "contrast": "PointNet++ minus corresponding B small network",
+      "method": "pointnet2/a_no_dino",
+      "baseline": "small/a_no_dino",
+      "statistics": {
+        "mean": {
+          "iou": 0.008385387140285458,
+          "precision": -0.029271723914099667,
+          "recall": 0.013959744292986832
+        },
+        "paired_ci": {
+          "iou": [
+            -0.006162096145104112,
+            0.023056940980667965
+          ],
+          "precision": [
+            -0.03817114052648168,
+            -0.020610266299601856
+          ],
+          "recall": [
+            -0.014732598588792526,
+            0.04386253272539996
+          ]
+        },
+        "n_objects": 55,
+        "n_targets": 460,
+        "method_n_seeds": 3,
+        "baseline_n_seeds": 3,
+        "categories": {
+          "Bookcase": {
+            "iou": -0.03736796924605832,
+            "precision": -0.04182661051566767,
+            "recall": -0.0984888939299781
+          },
+          "Chair": {
+            "iou": 0.0001954717014941174,
+            "precision": -0.032836166914870527,
+            "recall": 0.014737078777216037
+          },
+          "Lamp": {
+            "iou": 0.0701465898582982,
+            "precision": -0.005124633829123542,
+            "recall": 0.11795870379824347
+          },
+          "Mug": {
+            "iou": 0.06017797252531424,
+            "precision": -0.012787704121534006,
+            "recall": 0.0748353532050869
+          },
+          "Sofa": {
+            "iou": -0.0122630250708613,
+            "precision": -0.04270844523570123,
+            "recall": 0.06224859412725033
+          },
+          "Table": {
+            "iou": -0.03057671692647419,
+            "precision": -0.04034678286770101,
+            "recall": -0.08753237021989764
+          }
+        },
+        "bootstrap": {
+          "unit": "paired object",
+          "stratified_by_category": true,
+          "num_resamples": 5000,
+          "alpha": 0.05,
+          "seed": 20261125,
+          "seeds_averaged_first": true,
+          "seed_uncertainty_in_ci": false
+        }
+      },
+      "same_seed_deltas": {
+        "0": {
+          "iou": 0.0008996744305287963,
+          "precision": -0.04319649184753127,
+          "recall": -0.016832088456550265
+        },
+        "1": {
+          "iou": 0.011959987498486813,
+          "precision": -0.04693967695875778,
+          "recall": 0.09465779963016352
+        },
+        "2": {
+          "iou": 0.012296499491840973,
+          "precision": 0.002320997063990027,
+          "recall": -0.035946478294652806
+        }
+      },
+      "same_seed_delta_sd": {
+        "iou": 0.006485000474955873,
+        "precision": 0.027424038229148507,
+        "recall": 0.07053702627785116
+      }
+    },
+    {
+      "protocol": "click",
+      "contrast": "PointNet++ minus corresponding B small network",
+      "method": "pointnet2/sim",
+      "baseline": "small/sim",
+      "statistics": {
+        "mean": {
+          "iou": 0.007119605413615618,
+          "precision": -0.05631542620851773,
+          "recall": 0.09513547530228
+        },
+        "paired_ci": {
+          "iou": [
+            -0.004155640241365406,
+            0.018332177793738323
+          ],
+          "precision": [
+            -0.06780755099405816,
+            -0.04565367835355464
+          ],
+          "recall": [
+            0.07657841806763757,
+            0.11315953833035554
+          ]
+        },
+        "n_objects": 55,
+        "n_targets": 460,
+        "method_n_seeds": 3,
+        "baseline_n_seeds": 3,
+        "categories": {
+          "Bookcase": {
+            "iou": -0.05081980988724664,
+            "precision": -0.07366187081743078,
+            "recall": 0.029335857964255595
+          },
+          "Chair": {
+            "iou": -0.014860232188423476,
+            "precision": -0.0657280694758509,
+            "recall": 0.08710154896578146
+          },
+          "Lamp": {
+            "iou": 0.08559580532432995,
+            "precision": -0.025971028635091674,
+            "recall": 0.1803624719692308
+          },
+          "Mug": {
+            "iou": 0.05580543380006418,
+            "precision": -0.025055530619440082,
+            "recall": 0.08308633615407109
+          },
+          "Sofa": {
+            "iou": -0.02228396589564337,
+            "precision": -0.07641184519086971,
+            "recall": 0.09933680315216915
+          },
+          "Table": {
+            "iou": -0.010719598671386943,
+            "precision": -0.0710642125124233,
+            "recall": 0.09158983360817194
+          }
+        },
+        "bootstrap": {
+          "unit": "paired object",
+          "stratified_by_category": true,
+          "num_resamples": 5000,
+          "alpha": 0.05,
+          "seed": 20261125,
+          "seeds_averaged_first": true,
+          "seed_uncertainty_in_ci": false
+        }
+      },
+      "same_seed_deltas": {
+        "0": {
+          "iou": 0.0015702215161185196,
+          "precision": -0.06624225922034466,
+          "recall": 0.09124050207724932
+        },
+        "1": {
+          "iou": 0.010347017212451237,
+          "precision": -0.04947216488748285,
+          "recall": 0.08851379089977096
+        },
+        "2": {
+          "iou": 0.009441577512276977,
+          "precision": -0.05323185451772572,
+          "recall": 0.10565213292981979
+        }
+      },
+      "same_seed_delta_sd": {
+        "iou": 0.004827183598539903,
+        "precision": 0.008800018566029359,
+        "recall": 0.009209169571818845
+      }
+    },
+    {
+      "protocol": "click",
+      "contrast": "Real DINO minus real no-DINO",
+      "method": "small/b_dino",
+      "baseline": "small/a_no_dino",
+      "statistics": {
+        "mean": {
+          "iou": 0.022664858616669517,
+          "precision": 0.017424181225275347,
+          "recall": -0.08811664892059494
+        },
+        "paired_ci": {
+          "iou": [
+            0.006241243490938547,
+            0.04063371155916324
+          ],
+          "precision": [
+            0.0020775911816200542,
+            0.032858797954272996
+          ],
+          "recall": [
+            -0.13010289013924578,
+            -0.04621617181153358
+          ]
+        },
+        "n_objects": 55,
+        "n_targets": 460,
+        "method_n_seeds": 3,
+        "baseline_n_seeds": 3,
+        "categories": {
+          "Bookcase": {
+            "iou": 0.03687423396811518,
+            "precision": 0.07395055829192113,
+            "recall": -0.2737735563960134
+          },
+          "Chair": {
+            "iou": 0.011474621437077656,
+            "precision": 0.04019436625205446,
+            "recall": -0.13993112377184685
+          },
+          "Lamp": {
+            "iou": -0.020845203749742643,
+            "precision": -0.04686587949389702,
+            "recall": -0.009469136276220081
+          },
+          "Mug": {
+            "iou": 0.11800466830139675,
+            "precision": -0.01382157013293206,
+            "recall": 0.12355409284261457
+          },
+          "Sofa": {
+            "iou": -0.01189403769514046,
+            "precision": 0.017890805544824504,
+            "recall": -0.08945365925330295
+          },
+          "Table": {
+            "iou": 0.0023748694383106395,
+            "precision": 0.03319680688968105,
+            "recall": -0.1396265106688008
+          }
+        },
+        "bootstrap": {
+          "unit": "paired object",
+          "stratified_by_category": true,
+          "num_resamples": 5000,
+          "alpha": 0.05,
+          "seed": 20261125,
+          "seeds_averaged_first": true,
+          "seed_uncertainty_in_ci": false
+        }
+      },
+      "same_seed_deltas": {
+        "0": {
+          "iou": 0.016762521456667123,
+          "precision": 0.007032229875769791,
+          "recall": -0.09199718425360692
+        },
+        "1": {
+          "iou": 0.019456023828333058,
+          "precision": 0.01260815219059952,
+          "recall": -0.07608219137292638
+        },
+        "2": {
+          "iou": 0.031776030565008384,
+          "precision": 0.0326321616094567,
+          "recall": -0.09627057113525161
+        }
+      },
+      "same_seed_delta_sd": {
+        "iou": 0.008004613011301061,
+        "precision": 0.013462344815799656,
+        "recall": 0.010638918422942787
+      }
+    },
+    {
+      "protocol": "click",
+      "contrast": "Real no-DINO minus simulated no-DINO",
+      "method": "small/a_no_dino",
+      "baseline": "small/sim",
+      "statistics": {
+        "mean": {
+          "iou": 0.0008270606029007884,
+          "precision": -0.02232084228779368,
+          "recall": 0.03099635453221243
+        },
+        "paired_ci": {
+          "iou": [
+            -0.003069169107816523,
+            0.004923734326974963
+          ],
+          "precision": [
+            -0.027159193814195553,
+            -0.01768111302463537
+          ],
+          "recall": [
+            0.022474228016103336,
+            0.04067231026563417
+          ]
+        },
+        "n_objects": 55,
+        "n_targets": 460,
+        "method_n_seeds": 3,
+        "baseline_n_seeds": 3,
+        "categories": {
+          "Bookcase": {
+            "iou": -0.008108686376191193,
+            "precision": -0.016478941423466516,
+            "recall": 0.020273869518524813
+          },
+          "Chair": {
+            "iou": -0.010985505579212754,
+            "precision": -0.024628211360942415,
+            "recall": 0.02314980010555212
+          },
+          "Lamp": {
+            "iou": -0.0017791958516809314,
+            "precision": -0.026982307080946493,
+            "recall": 0.03688081671714933
+          },
+          "Mug": {
+            "iou": 0.022760129683861718,
+            "precision": -0.018363601981478284,
+            "recall": 0.0582629565701696
+          },
+          "Sofa": {
+            "iou": -0.0003725551044526892,
+            "precision": -0.03208189585881902,
+            "recall": 0.02249531408963847
+          },
+          "Table": {
+            "iou": 0.00344817684508058,
+            "precision": -0.015390096021109368,
+            "recall": 0.02491537019224024
+          }
+        },
+        "bootstrap": {
+          "unit": "paired object",
+          "stratified_by_category": true,
+          "num_resamples": 5000,
+          "alpha": 0.05,
+          "seed": 20261125,
+          "seeds_averaged_first": true,
+          "seed_uncertainty_in_ci": false
+        }
+      },
+      "same_seed_deltas": {
+        "0": {
+          "iou": 0.006201726267771657,
+          "precision": -0.01659162829475369,
+          "recall": 0.0184077825506328
+        },
+        "1": {
+          "iou": -0.004217239157397634,
+          "precision": -0.023348665751117492,
+          "recall": 0.016666344595538285
+        },
+        "2": {
+          "iou": 0.0004966946983280818,
+          "precision": -0.027022232817509817,
+          "recall": 0.0579149364504663
+        }
+      },
+      "same_seed_delta_sd": {
+        "iou": 0.00521733326095778,
+        "precision": 0.005290717671673133,
+        "recall": 0.02332843095677821
+      }
+    },
+    {
+      "protocol": "click",
+      "contrast": "Real DINO minus real no-DINO",
+      "method": "pointnet2/b_dino",
+      "baseline": "pointnet2/a_no_dino",
+      "statistics": {
+        "mean": {
+          "iou": 0.058296419062702574,
+          "precision": 0.07923777797970903,
+          "recall": -0.05712927990365144
+        },
+        "paired_ci": {
+          "iou": [
+            0.04358141696581294,
+            0.07287863838651491
+          ],
+          "precision": [
+            0.06346792825648843,
+            0.09575107218958451
+          ],
+          "recall": [
+            -0.08475491488781099,
+            -0.03066934914448526
+          ]
+        },
+        "n_objects": 55,
+        "n_targets": 460,
+        "method_n_seeds": 3,
+        "baseline_n_seeds": 3,
+        "categories": {
+          "Bookcase": {
+            "iou": 0.05943401975039682,
+            "precision": 0.11720284700769312,
+            "recall": -0.20104505851728877
+          },
+          "Chair": {
+            "iou": 0.055408556630376374,
+            "precision": 0.10879757983540249,
+            "recall": -0.1062496181125533
+          },
+          "Lamp": {
+            "iou": 0.05322090560610384,
+            "precision": 0.02263658900930421,
+            "recall": 0.047536663223205156
+          },
+          "Mug": {
+            "iou": 0.0659230954606512,
+            "precision": 0.008578787657461761,
+            "recall": 0.055200530484526514
+          },
+          "Sofa": {
+            "iou": 0.059930868705505146,
+            "precision": 0.12083129496589604,
+            "recall": -0.12230118279701481
+          },
+          "Table": {
+            "iou": 0.05586106822318204,
+            "precision": 0.09737956940249652,
+            "recall": -0.015917013702783474
+          }
+        },
+        "bootstrap": {
+          "unit": "paired object",
+          "stratified_by_category": true,
+          "num_resamples": 5000,
+          "alpha": 0.05,
+          "seed": 20261125,
+          "seeds_averaged_first": true,
+          "seed_uncertainty_in_ci": false
+        }
+      },
+      "same_seed_deltas": {
+        "0": {
+          "iou": 0.07593617490920962,
+          "precision": 0.11241704704690725,
+          "recall": -0.038516644230508046
+        },
+        "1": {
+          "iou": 0.03529412752490291,
+          "precision": 0.0866753725261129,
+          "recall": -0.1447628572008256
+        },
+        "2": {
+          "iou": 0.06365895475399524,
+          "precision": 0.03862091436610704,
+          "recall": 0.011891661720379476
+        }
+      },
+      "same_seed_delta_sd": {
+        "iou": 0.020844941728806743,
+        "precision": 0.03745604970012306,
+        "recall": 0.07996863278582689
+      }
+    },
+    {
+      "protocol": "click",
+      "contrast": "Real no-DINO minus simulated no-DINO",
+      "method": "pointnet2/a_no_dino",
+      "baseline": "pointnet2/sim",
+      "statistics": {
+        "mean": {
+          "iou": 0.0020928423295706266,
+          "precision": 0.004722860006624394,
+          "recall": -0.05017937647708074
+        },
+        "paired_ci": {
+          "iou": [
+            -0.00820171137566265,
+            0.012313741394042791
+          ],
+          "precision": [
+            -0.0008984183778594409,
+            0.01066658583915386
+          ],
+          "recall": [
+            -0.07733552917562506,
+            -0.024739659045223572
+          ]
+        },
+        "n_objects": 55,
+        "n_targets": 460,
+        "method_n_seeds": 3,
+        "baseline_n_seeds": 3,
+        "categories": {
+          "Bookcase": {
+            "iou": 0.005343154264997119,
+            "precision": 0.015356318878296605,
+            "recall": -0.1075508823757089
+          },
+          "Chair": {
+            "iou": 0.00407019831070484,
+            "precision": 0.008263691200037957,
+            "recall": -0.049214670083013286
+          },
+          "Lamp": {
+            "iou": -0.017228411317712678,
+            "precision": -0.006135912274978362,
+            "recall": -0.025522951453838028
+          },
+          "Mug": {
+            "iou": 0.02713266840911177,
+            "precision": -0.006095775483572208,
+            "recall": 0.05001197362118541
+          },
+          "Sofa": {
+            "iou": 0.00964838572032938,
+            "precision": 0.001621504096349456,
+            "recall": -0.014592894935280345
+          },
+          "Table": {
+            "iou": -0.01640894141000667,
+            "precision": 0.015327333623612919,
+            "recall": -0.1542068336358293
+          }
+        },
+        "bootstrap": {
+          "unit": "paired object",
+          "stratified_by_category": true,
+          "num_resamples": 5000,
+          "alpha": 0.05,
+          "seed": 20261125,
+          "seeds_averaged_first": true,
+          "seed_uncertainty_in_ci": false
+        }
+      },
+      "same_seed_deltas": {
+        "0": {
+          "iou": 0.005531179182181933,
+          "precision": 0.006454139078059695,
+          "recall": -0.08966480798316678
+        },
+        "1": {
+          "iou": -0.0026042688713620588,
+          "precision": -0.020816177822392423,
+          "recall": 0.022810353325930843
+        },
+        "2": {
+          "iou": 0.0033516166778920775,
+          "precision": 0.02853061876420593,
+          "recall": -0.08368367477400629
+        }
+      },
+      "same_seed_delta_sd": {
+        "iou": 0.004211266246982279,
+        "precision": 0.024718911358657586,
+        "recall": 0.06328166386208496
+      }
+    }
+  ]
+}

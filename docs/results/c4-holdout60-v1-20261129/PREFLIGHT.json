@@ -1,0 +1,29 @@
+{
+  "head": "87b90dfea2ec9f880e9b5f65cd713da72e32da76",
+  "git_status_porcelain": "",
+  "environment": {
+    "python": "3.12.14",
+    "platform": "macOS-26.5.1-arm64-arm-64bit",
+    "versions": {
+      "numpy": "1.26.4",
+      "scipy": "1.15.3",
+      "torch": "2.5.1"
+    },
+    "threads": {
+      "OMP_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1",
+      "VECLIB_MAXIMUM_THREADS": "1"
+    }
+  },
+  "shared_memory_probe_passed": true,
+  "plan_sha256": "344a693882ec9226b8a7ebc0ab07209f0e41c248a929601af829ab001fe49df9",
+  "paths_absent_before_preflight": true,
+  "source_sha256": {
+    "src/srepair/edit/c_fixed_cache.py": "25ba0e745700f027807df0c6a1f66cdc08b3739c4b1d4034f42cf66c8df63a10",
+    "src/srepair/edit/c_comparators.py": "9042b74345a3b9d0aca91d72aee2f208299e45ea6dc110a16d9fa15b42cf1440",
+    "src/srepair/edit/_frozen_drag_solver.py": "a6aff08819df3d729abbc6cc2cff64c61ee489d42d371469809b5745a75b701a",
+    "src/srepair/edit/__init__.py": "1cc9b3b400902f5e4b27c60fc8ec912448c6454f6d7f6abbd206ca59f709edb3",
+    "src/srepair/__init__.py": "33fee2ef6d4dd91f43e559b2d902f7655aaefd1b2db10b02feed5bff54ae44ff"
+  }
+}

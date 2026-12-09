@@ -1,0 +1,18 @@
+{
+  "work/edit_holdout_acquisition/acquire.py": {
+    "sha256": "dc13ff4acf317381d7df89722abc5fdc59085855897de03e69025e8c09df3543",
+    "evidence_copy": "source_0_acquire.py"
+  },
+  "work/edit_holdout_dedup/run.py": {
+    "sha256": "65365da57a75a2c59310f98415da85a42eb71aab9b292190419ae0e274e3e0f6",
+    "evidence_copy": "source_1_run.py"
+  },
+  "work/edit_holdout_preprocess/prepare.py": {
+    "sha256": "263608868100baeb34eb7bac0fb68b8a120b5b353f646b4e9bc06ec8cb94d614",
+    "evidence_copy": "source_2_prepare.py"
+  },
+  "work/edit_holdout_preprocess/run.py": {
+    "sha256": "c497f05051aa4b228827757e5fd9667eaf442317341e012290b74f739246ece4",
+    "evidence_copy": "source_3_run.py"
+  }
+}

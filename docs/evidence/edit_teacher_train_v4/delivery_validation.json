@@ -1,0 +1,25 @@
+{
+  "passed": true,
+  "objects": 290,
+  "targets": 2484,
+  "valid_targets": 2483,
+  "invalid_targets": 1,
+  "reference_edits": 39728,
+  "verified_output_files": 2773,
+  "input_and_source_hashes_verified": true,
+  "point_order_constraints_verified": true,
+  "finite_float64_positions": true,
+  "max_control_coordinate_error": 5.551115123125783e-17,
+  "max_anchor_coordinate_displacement": 0.0,
+  "invalid_targets_shared_by_all_methods": [
+    {
+      "object_id": "5ab924d7f8ca49edb12f9963d08bbafb",
+      "target_index": 0,
+      "reasons": [
+        "empty_anchor_set"
+      ]
+    }
+  ],
+  "validation_seconds": 15.491803884506226,
+  "scope": "Train reference validation only; no model training or held-out evaluation; no claim of naturalness."
+}

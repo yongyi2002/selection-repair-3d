@@ -1,0 +1,83 @@
+{
+  "schema": "c_geometric_val_synthetic_smoke_v1",
+  "complete": true,
+  "created_utc": "2026-11-28T17:54:15.100236+00:00",
+  "cases": [
+    {
+      "method": "lbs",
+      "case": "empty",
+      "pass": true,
+      "diagnostics": {
+        "method": "lbs_hard",
+        "selected_count": 0,
+        "control_count": 1,
+        "iterations_performed": 0
+      }
+    },
+    {
+      "method": "lbs",
+      "case": "uniform_full",
+      "pass": true,
+      "diagnostics": {
+        "method": "lbs_hard",
+        "selected_count": 64,
+        "control_count": 1,
+        "iterations_performed": 0
+      }
+    },
+    {
+      "method": "lbs",
+      "case": "zero_drag_identity",
+      "pass": true
+    },
+    {
+      "method": "hard_arap",
+      "case": "empty",
+      "pass": true,
+      "diagnostics": {
+        "method": "hard_arap",
+        "iterations_requested": 20,
+        "handle_count": 1,
+        "anchor_count": 63,
+        "control_count": 1,
+        "graph_component_count": 1,
+        "unconstrained_component_ids": [],
+        "unconstrained_component_count": 0,
+        "no_anchor_whole_translation": false,
+        "identity_component_ids": [],
+        "identity_fixed_point_count": 0,
+        "iterations_performed": 0
+      }
+    },
+    {
+      "method": "hard_arap",
+      "case": "uniform_full",
+      "pass": true,
+      "diagnostics": {
+        "method": "hard_arap",
+        "iterations_requested": 20,
+        "handle_count": 64,
+        "anchor_count": 0,
+        "control_count": 1,
+        "graph_component_count": 1,
+        "unconstrained_component_ids": [],
+        "unconstrained_component_count": 0,
+        "no_anchor_whole_translation": true,
+        "identity_component_ids": [],
+        "identity_fixed_point_count": 0,
+        "iterations_performed": 0
+      }
+    },
+    {
+      "method": "hard_arap",
+      "case": "zero_drag_identity",
+      "pass": true
+    }
+  ],
+  "metric_parity_maximum_absolute_error": 0.0,
+  "metric_tolerance": 1e-12,
+  "source_sha256": "f4319f3e9abd6ae3576becd5c2c4fdb0e29dfc2a2a3623f0c0c98e054c58589d",
+  "real_data_opened": false,
+  "C4_called": false,
+  "threshold_or_lambda_choice": false
+}

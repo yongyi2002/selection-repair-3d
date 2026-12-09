@@ -1,0 +1,32 @@
+{
+  "passed": true,
+  "objects": 60,
+  "targets": 498,
+  "valid_targets": 496,
+  "invalid_targets": 2,
+  "reference_edits": 7936,
+  "verified_output_files": 556,
+  "input_and_source_hashes_verified": true,
+  "point_order_constraints_verified": true,
+  "finite_float64_positions": true,
+  "max_control_coordinate_error": 5.551115123125783e-17,
+  "max_anchor_coordinate_displacement": 0.0,
+  "invalid_targets_shared_by_all_methods": [
+    {
+      "object_id": "3363c3f9443e4ecb97a0178429ef078f",
+      "target_index": 15,
+      "reasons": [
+        "unconstrained_component"
+      ]
+    },
+    {
+      "object_id": "86c8933e82344b2eb7178e77a30fbb22",
+      "target_index": 6,
+      "reasons": [
+        "empty_anchor_set"
+      ]
+    }
+  ],
+  "validation_seconds": 1.802767038345337,
+  "scope": "New holdout reference validation only; no model training or held-out evaluation; no claim of naturalness."
+}

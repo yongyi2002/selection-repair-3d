@@ -1,0 +1,22 @@
+{
+  "baseline_meta_sha256": "6c39ce5b082d5f70e5193319c8dd893f4e944969baa08eda7db2787233f7ae4d",
+  "baseline_body_hashes_verified": 1377,
+  "baseline_objects": 55,
+  "reference": "C previously reconstructed and accepted local cache; AWS original bodies unavailable",
+  "environment": {
+    "platform": "macOS-26.5.1-arm64-arm-64bit",
+    "python_executable": "/Users/twentee/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/bin/python3.12",
+    "thread_environment_used": {
+      "OMP_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1",
+      "VECLIB_MAXIMUM_THREADS": "1"
+    },
+    "worker_Torch_threads": 1,
+    "workers": 6,
+    "shared_memory_execution": "same escalation as successful full reader rehearsal"
+  },
+  "generator_source_sha256": "25ba0e745700f027807df0c6a1f66cdc08b3739c4b1d4034f42cf66c8df63a10",
+  "full_rehearsal_script_sha256": "e66cb9a5aa66af2abeffaeed5563818b828f4ecb3c042b7ac071c567d8a26868",
+  "no_new_heldout_read": true
+}

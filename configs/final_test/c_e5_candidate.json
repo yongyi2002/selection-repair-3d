@@ -1,0 +1,249 @@
+{
+  "schema": "srepair_c_e5_candidate_v1",
+  "status": "candidate_awaiting_team_signoff",
+  "frozen_tag": null,
+  "team_signoff": null,
+  "test_access_authorized": false,
+  "prepared_by": "C",
+  "prepared_from": "read-only inspection of executed evaluation code; no test access",
+  "source_commit": "83bb9ca017f8335fc9e718d435966d77cd1f588f",
+  "baseline_candidate": "configs/final_test/c_baselines_candidate.json",
+  "scope": {
+    "experiment": "E5",
+    "condition": "identity",
+    "protocols": [
+      "text",
+      "click"
+    ],
+    "groups": [
+      "seen",
+      "unseen"
+    ],
+    "learned_checkpoint_count": 6,
+    "deterministic_baseline_count": 6,
+    "collapsed_method_seed_tasks": 12,
+    "learned_training_seeds": [
+      0,
+      1,
+      2
+    ],
+    "method_roles": {
+      "main": "protocol-specific selected learned main",
+      "raw": "raw lifted prompt",
+      "smooth16": "16-neighbor baseline",
+      "pointsam_mask": "registered Point-SAM adaptation"
+    },
+    "main_configs": {
+      "text": {
+        "backbone": "small",
+        "dino": "pca64",
+        "source": "real",
+        "representation": "raw",
+        "head": "direct",
+        "updates": 4000
+      },
+      "click": {
+        "backbone": "pointnet2",
+        "dino": "pca64",
+        "source": "real",
+        "representation": "raw",
+        "head": "direct",
+        "updates": 8000
+      }
+    },
+    "parent_learned_registry": {
+      "expected_checkpoint_count": 57,
+      "expected_condition_cells": 249,
+      "status": "awaiting team binding"
+    },
+    "not_applied_to": "All57 models or E1 non-identity conditions are not automatically E5 arms."
+  },
+  "input_contract": {
+    "points": "one unchanged original point order per object; every method uses the same points",
+    "scores": "serialized float32 probabilities in [0,1]",
+    "target_order": {
+      "text": "meta.json/set_targets",
+      "click": "meta.json/instance_targets"
+    },
+    "gt_usage": "eligibility, reference displacement and correctness controls only; not operator construction or model input",
+    "repaired_scores_visibility_remasking": false
+  },
+  "geometry": {
+    "coordinate_frame": "existing canonical Y-up object coordinates",
+    "height_axis": [
+      0,
+      1,
+      0
+    ],
+    "pivot": "[(min_x+max_x)/2, min_y, (min_z+max_z)/2]",
+    "span": "max_y-min_y",
+    "computed_from": "all original object points, without GT or predicted masks",
+    "transform_shared_across_methods_and_modes": true,
+    "independent_resampling_or_normalization": false,
+    "zero_height_operator_behavior": "edit_transforms raises ValueError before method scoring"
+  },
+  "operators": {
+    "stretch": {
+      "factor": 1.2,
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "formula": "x+(factor-1)*dot(x-pivot,unit(axis))*unit(axis)"
+    },
+    "bend": {
+      "angle_degrees": 20,
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "bend_axis": [
+        0,
+        0,
+        1
+      ],
+      "formula": "Rodrigues rotation aboutZ with theta=deg2rad(20)*clip(dot(x-pivot,Y)/span,-1,1)"
+    }
+  },
+  "weight_modes": {
+    "soft": "original serialized float32 probability, no hard threshold",
+    "hard": "float(score >= frozen per-method per-seed output threshold)"
+  },
+  "blend_formula": "x_prime=x+w*(T(x)-x)",
+  "threshold_policy": {
+    "learned_source": "each original registered checkpoint.output_threshold",
+    "baseline_source": "configs/final_test/c_baselines_candidate.json",
+    "retune_on_test": false,
+    "reuse_seed0_threshold_for_other_seeds": false,
+    "binary_input_threshold": "belongs to E1 model config, distinct from E5 output threshold"
+  },
+  "metric_defaults": {
+    "height_axis": [
+      0,
+      1,
+      0
+    ],
+    "object_height": null,
+    "min_target_rms_ratio": 1e-08,
+    "completion_range": [
+      0.8,
+      1.2
+    ],
+    "max_target_nrmse": 0.5,
+    "max_non_target_rms_ratio": 0.002
+  },
+  "metric_formulas": {
+    "completion": "sum_target dot(w*d,d) / sum_target ||d||^2",
+    "target_nrmse": "RMS_target(w*d-d) / RMS_target(d)",
+    "non_target_rms": "sqrt(mean_background ||w*d||^2); zero if no background",
+    "non_target_rms_over_height": "non_target_rms / original Y extent",
+    "RMS": "Euclidean vector RMS, not per-coordinate RMS"
+  },
+  "controls": {
+    "valid_gt_must_pass": true,
+    "valid_gt_expected": {
+      "completion": 1,
+      "target_nrmse": 0,
+      "non_target_rms": 0
+    },
+    "empty_selection_is_failure": true,
+    "empty_definition": "no weight strictly greater than0",
+    "count_and_preserve_invalid_records": true,
+    "invalid_reasons": [
+      "empty_target",
+      "zero_object_height",
+      "zero_or_tiny_reference_displacement"
+    ],
+    "minimum_reference_comparison": "reference_target_rms <=1e-8*object_height is invalid",
+    "failure_flags": "valid and each corresponding criterion is false"
+  },
+  "reporting": {
+    "continuous_metrics": [
+      "completion",
+      "target_nrmse",
+      "non_target_rms_over_height"
+    ],
+    "continuous_population": "valid targets only",
+    "primary_success_population": "valid targets only",
+    "report_counts": [
+      "valid targets",
+      "invalid targets",
+      "valid objects by category",
+      "empty selection rate"
+    ],
+    "primary_success_rule": "valid, nonempty, completion in inclusive[0.8,1.2], target_nrmse<=0.5, non_target_rms<=0.002*height"
+  },
+  "sensitivity": {
+    "background_taus": [
+      0.002,
+      0.005,
+      0.01,
+      0.02,
+      0.05
+    ],
+    "original_tau": 0.002,
+    "select_best_tau": false,
+    "curve_population": "all registered targets; invalid and empty selections are failures",
+    "valid_only_diagnostic": true,
+    "other_criteria_unchanged": true,
+    "comparison_order": "non_target_rms > tau*object_height (not rounded normalized values)",
+    "require_original_tau_success_recordwise_exact": true,
+    "require_monotone_success_curve": true,
+    "status": "candidate for prospective test registration; grid was explored post hoc on seen-val",
+    "note": "Original criterion remains0.002; all five tolerances are reported, none selected using test."
+  },
+  "statistics": {
+    "aggregation": "target mean within object per seed -> seed mean within object -> object mean within category -> equal category macro",
+    "bootstrap_unit": "object",
+    "stratified_by_category": true,
+    "bootstrap_resamples": 5000,
+    "bootstrap_seed": 20261125,
+    "alpha": 0.05,
+    "training_seed_std_ddof": 1,
+    "training_seed_uncertainty_in_object_ci": false,
+    "comparisons": "main minus each of raw/smooth16/Point-SAM within the same protocol/group/operator/mode",
+    "paired_same_object_target_population": true,
+    "deterministic_repetitions": "verify equal records then collapse to one run",
+    "multiple_comparison_adjustment": false,
+    "pointwise_intervals_not_simultaneous_bands": true
+  },
+  "interfaces": {
+    "evaluation": "python -m srepair.eval.evaluate --edits (explicit approved object-list and per-method thresholds)",
+    "identity_aggregation": "srepair.eval.summarize_test_batch",
+    "sensitivity_aggregation": "srepair.eval.summarize_test_sensitivity",
+    "config_not_consumed_by_evaluate_yet": true,
+    "runtime_binding": "Validate fingerprint before evaluation; final receipts must bind this config SHA and frozen_tag.",
+    "source_specific_synthetic_replay_is_not_production_driver": true
+  },
+  "pre_test_requirements": [
+    "A/B/C signoff and non-null frozen_tag; candidate grants no test access",
+    "Bind approved57-checkpoint registry, original checkpoint SHA, model source implementation, unmodified training manifest/PCA and all original transforms",
+    "Use original checkpoints, not synthetic manifest-rebound derivatives",
+    "Pass exact approved complete test object list to C evaluate; its CLI does not itself accept a manifest",
+    "Keep original B native condition exports for E1; strict C importer and E5 support identity only",
+    "Bind six baseline settings and per-seed learned output thresholds; reject missing/default0.5 substitution",
+    "Append test intent logs for inference/import/evaluation/statistics; never relabel real test synthetic",
+    "Create production task receipts carrying frozen_tag and e5_config_sha256; candidate is rejected by the sensitivity entry"
+  ],
+  "limitations": [
+    "Controlled point-cloud displacement, not mesh topology, connectivity, collision or naturalness validation",
+    "Soft scores in[0,1] cap completion at1; retain original upper bound1.2",
+    "Primary strict and sensitivity denominators differ when invalid targets exist; report both counts and valid-only diagnostic",
+    "Point-SAM pretraining overlap and baseline adaptation constraints remain documented separately"
+  ],
+  "source_sha256": {
+    "src/srepair/eval/evaluate.py": "4845dfb93349200a0917081f44b4da54a376a84897c7f91214d67858c57cf380",
+    "src/srepair/eval/lbs_edit.py": "121123d3bbc5c354134e41260704b6eba2628795ca8550bd78aabae29b1e1ef1",
+    "src/srepair/eval/stats.py": "02fad5ec37a7efd91aaf4247ea6055c9e67744a081f04127ae5994b15fd343f2",
+    "src/srepair/eval/summarize_test_batch.py": "33d0c26e85861b3bb0573e0791aed654f200da033b8cddd2f4e9265c2d4bdf97",
+    "src/srepair/eval/test_access.py": "d4617f3c1edb17a445cade75ac1a4e0ad2e1c0a2d719a4787a19344b1a1963bf",
+    "scripts/analyze_c_e5_sensitivity.py": "230d8cf1d1ffc5162bd53ff18a45f9ec58331e02f5e7764a5b761ff350a3432f",
+    "src/srepair/eval/summarize_test_sensitivity.py": "3a338dca74fd0506c91ec34eb4febe496174a39aadf791bc7e5662ff768aa05a",
+    "scripts/validate_c_e5_candidate.py": "2abc2412ae71cce439a706689e559c96dedb572441d6f5f178a47d4e863c6e86"
+  },
+  "baseline_candidate_sha256": "84a320ecb200f92cece18068697c4f9ac454f899f207ae83185f8b08df389200",
+  "selected_main_checkpoints": null,
+  "selected_main_checkpoint_binding_status": "Pending team signoff of six original checkpoint SHA256 and output thresholds; synthetic derivative checkpoints never authorize production."
+}

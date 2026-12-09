@@ -1,0 +1,177 @@
+{
+  "scope": "Exploratory six-case seen-val replay, not formal E5 or test; no generalization claim",
+  "selection": "Previously fixed first object per category; first stored target and first stored view, all stored positive clicks in that view. No filtering by results.",
+  "click_origin": "Stored GT-assisted benchmark coordinates; not independent human clicks. GT masks only used for offline scoring.",
+  "operators": "Y stretch factor 1.2; bend 20 degrees around Z with Y-dependent angle, span=object Y range, pivot origin. Same transforms for all methods.",
+  "weights": "Hard: raw >=0.5, repaired >=saved checkpoint threshold. Soft: unchanged probabilities.",
+  "cases": [
+    {
+      "object_id": "0f59fe0c3bf04ba98bc7d2224417bff6",
+      "category": "Bookcase",
+      "target_index": 0,
+      "target": {
+        "instance_id": 0,
+        "name": "bottom panel",
+        "source_node_id": 3,
+        "source_path": "/Bookcase/Base/Bottom Panel"
+      },
+      "available_views": 1,
+      "payload": {
+        "object_id": "0f59fe0c3bf04ba98bc7d2224417bff6",
+        "protocol": "click",
+        "mode": "live",
+        "view": 5,
+        "clicks": [
+          [
+            118.0,
+            341.0
+          ],
+          [
+            102.0,
+            337.0
+          ]
+        ]
+      }
+    },
+    {
+      "object_id": "22be1a9e8b774af2b2ef1845ace1a81c",
+      "category": "Chair",
+      "target_index": 0,
+      "target": {
+        "instance_id": 2,
+        "name": "integrated frame",
+        "source_node_id": 7,
+        "source_path": "/Chair/Backrest/Frame/Integrated Frame"
+      },
+      "available_views": 1,
+      "payload": {
+        "object_id": "22be1a9e8b774af2b2ef1845ace1a81c",
+        "protocol": "click",
+        "mode": "live",
+        "view": 2,
+        "clicks": [
+          [
+            223.0,
+            130.0
+          ],
+          [
+            260.0,
+            90.0
+          ]
+        ]
+      }
+    },
+    {
+      "object_id": "055cacaf382b497699fb000688cbb250",
+      "category": "Lamp",
+      "target_index": 0,
+      "target": {
+        "instance_id": 0,
+        "name": "pole",
+        "source_node_id": 3,
+        "source_path": "/Lamp/Lamp Pole/Pole"
+      },
+      "available_views": 1,
+      "payload": {
+        "object_id": "055cacaf382b497699fb000688cbb250",
+        "protocol": "click",
+        "mode": "live",
+        "view": 0,
+        "clicks": [
+          [
+            223.0,
+            68.0
+          ],
+          [
+            223.0,
+            97.0
+          ]
+        ]
+      }
+    },
+    {
+      "object_id": "13c0f1b28b5341338b8a95f09639f65c",
+      "category": "Mug",
+      "target_index": 0,
+      "target": {
+        "instance_id": 0,
+        "name": "main body",
+        "source_node_id": 3,
+        "source_path": "/Mug/Body/Main Body"
+      },
+      "available_views": 1,
+      "payload": {
+        "object_id": "13c0f1b28b5341338b8a95f09639f65c",
+        "protocol": "click",
+        "mode": "live",
+        "view": 3,
+        "clicks": [
+          [
+            223.0,
+            252.0
+          ],
+          [
+            103.0,
+            264.0
+          ]
+        ]
+      }
+    },
+    {
+      "object_id": "15da01af95784043880f2ab9107ef76a",
+      "category": "Sofa",
+      "target_index": 0,
+      "target": {
+        "instance_id": 5,
+        "name": "backrest cushion",
+        "source_node_id": 23,
+        "source_path": "/Sofa/Backrest/Backrest Cushion"
+      },
+      "available_views": 1,
+      "payload": {
+        "object_id": "15da01af95784043880f2ab9107ef76a",
+        "protocol": "click",
+        "mode": "live",
+        "view": 2,
+        "clicks": [
+          [
+            103.0,
+            207.0
+          ],
+          [
+            167.0,
+            228.0
+          ]
+        ]
+      }
+    },
+    {
+      "object_id": "093797045da136b49eff3a68424e2d91",
+      "category": "Table",
+      "target_index": 0,
+      "target": {
+        "instance_id": 0,
+        "name": "surface panel",
+        "source_node_id": 3,
+        "source_path": "/Table/Standard Table/Tabletop/Surface Panel"
+      },
+      "available_views": 1,
+      "payload": {
+        "object_id": "093797045da136b49eff3a68424e2d91",
+        "protocol": "click",
+        "mode": "live",
+        "view": 3,
+        "clicks": [
+          [
+            220.0,
+            203.0
+          ],
+          [
+            165.0,
+            216.0
+          ]
+        ]
+      }
+    }
+  ]
+}

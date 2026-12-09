@@ -1,0 +1,15 @@
+{
+  "status": "final_confirmed_by_C",
+  "role": "C / Yunxiang",
+  "reviewed_commit": "490f5433f4364491a9759f5c875ebec7b2dc065f",
+  "reviewed_heading": "2026-11-29 \u2014 Revision 4 held-out result: the registered success criterion is not met (proposed record)",
+  "prior_C_confirmation_commit": "ba37d4d",
+  "prior_reviewed_results_commit": "76fd4958b6cc7a07729620cea67aa587808dde9a",
+  "result_section_scientific_text_unchanged_since_76fd495": true,
+  "reviewed_decisions_file_sha256": "d38428bca212072e56440b351944c508728308fb7c2dad5ae41bd27b1df80076",
+  "confirmation": "C confirms the held-out result entry as recorded at 490f543, including the unchanged primary/secondary failure, registered trade-off and claim boundaries, and A newly recorded confirmation of ownership of the pre-existing release. This closes C result review; B may mark the entry confirmed.",
+  "authorization_timeline": "A later confirmation states provenance of the release previously conveyed to C; it does not move the original release time and does not authorize another run.",
+  "success_rule_changed": false,
+  "further_heldout_tuning_or_rerun_authorized": false,
+  "new_experiment_inference_solver_or_resampling": false
+}

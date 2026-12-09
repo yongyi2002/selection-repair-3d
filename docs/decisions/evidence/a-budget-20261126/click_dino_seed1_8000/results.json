@@ -1,0 +1,1182 @@
+{
+  "status": "complete",
+  "trace": [
+    {
+      "step": 1000,
+      "loss": 0.5566318035125732,
+      "elapsed_seconds": 72.77391658304259
+    },
+    {
+      "step": 2000,
+      "loss": 0.9844115376472473,
+      "elapsed_seconds": 134.51015729107894
+    },
+    {
+      "step": 3000,
+      "loss": 0.564814567565918,
+      "elapsed_seconds": 193.47076295805164
+    },
+    {
+      "step": 4000,
+      "loss": 0.31969332695007324,
+      "elapsed_seconds": 254.40924345806707
+    },
+    {
+      "step": 5000,
+      "loss": 0.15613703429698944,
+      "elapsed_seconds": 314.36596558301244
+    },
+    {
+      "step": 6000,
+      "loss": 0.6233324408531189,
+      "elapsed_seconds": 375.28817525005434
+    },
+    {
+      "step": 7000,
+      "loss": 0.2864486575126648,
+      "elapsed_seconds": 436.53743675001897
+    },
+    {
+      "step": 8000,
+      "loss": 0.22659005224704742,
+      "elapsed_seconds": 500.7964928330621
+    }
+  ],
+  "output_threshold": 0.5,
+  "threshold_selection": [
+    {
+      "threshold": 0.1,
+      "seen_val_category_macro_iou": 0.5268637907733998
+    },
+    {
+      "threshold": 0.2,
+      "seen_val_category_macro_iou": 0.5404556527030789
+    },
+    {
+      "threshold": 0.3,
+      "seen_val_category_macro_iou": 0.5459677853848123
+    },
+    {
+      "threshold": 0.4,
+      "seen_val_category_macro_iou": 0.5492154834526773
+    },
+    {
+      "threshold": 0.5,
+      "seen_val_category_macro_iou": 0.5508546969629401
+    },
+    {
+      "threshold": 0.6,
+      "seen_val_category_macro_iou": 0.5485614528050571
+    },
+    {
+      "threshold": 0.7,
+      "seen_val_category_macro_iou": 0.543738047184961
+    }
+  ],
+  "evaluation": {
+    "identity": {
+      "all": {
+        "objects": {
+          "055cacaf382b497699fb000688cbb250": {
+            "category": "Lamp",
+            "seen": true,
+            "n_targets": 6,
+            "iou": 0.532753366006788,
+            "precision": 0.6056008370066719,
+            "recall": 0.862412075039143
+          },
+          "093797045da136b49eff3a68424e2d91": {
+            "category": "Table",
+            "seen": true,
+            "n_targets": 7,
+            "iou": 0.5225013423367212,
+            "precision": 0.5302376905448577,
+            "recall": 0.9456394498878476
+          },
+          "0e4747ecac2542a9862d4fc164ac95f1": {
+            "category": "Table",
+            "seen": true,
+            "n_targets": 10,
+            "iou": 0.18970017301393657,
+            "precision": 0.2329988105215369,
+            "recall": 0.37496800741594616
+          },
+          "0f59fe0c3bf04ba98bc7d2224417bff6": {
+            "category": "Bookcase",
+            "seen": true,
+            "n_targets": 9,
+            "iou": 0.3836360841688369,
+            "precision": 0.49890162100371643,
+            "recall": 0.5143291773520817
+          },
+          "12ffb567de914caf9b2c2798ca6fd7a9": {
+            "category": "Bookcase",
+            "seen": true,
+            "n_targets": 12,
+            "iou": 0.43934302951763454,
+            "precision": 0.47808034543628325,
+            "recall": 0.774455163416353
+          },
+          "13c0f1b28b5341338b8a95f09639f65c": {
+            "category": "Mug",
+            "seen": true,
+            "n_targets": 2,
+            "iou": 0.9735326345976023,
+            "precision": 0.9783443185464958,
+            "recall": 0.994863217745093
+          },
+          "15da01af95784043880f2ab9107ef76a": {
+            "category": "Sofa",
+            "seen": true,
+            "n_targets": 11,
+            "iou": 0.34762710651021533,
+            "precision": 0.4549247372543095,
+            "recall": 0.5480467760936627
+          },
+          "214242c1de024978a9db5a7c032b9845": {
+            "category": "Lamp",
+            "seen": true,
+            "n_targets": 5,
+            "iou": 0.44916104028322756,
+            "precision": 0.547380903987347,
+            "recall": 0.7847092126318221
+          },
+          "22be1a9e8b774af2b2ef1845ace1a81c": {
+            "category": "Chair",
+            "seen": true,
+            "n_targets": 8,
+            "iou": 0.4365221169121143,
+            "precision": 0.5069326123048778,
+            "recall": 0.8051684963913611
+          },
+          "23b9a85f8b124a5eb7646188b9052c66": {
+            "category": "Table",
+            "seen": true,
+            "n_targets": 6,
+            "iou": 0.164936020238807,
+            "precision": 0.1710715540765331,
+            "recall": 0.2607644744238336
+          },
+          "2972c0ae70fd443e9a291cad1c1678b1": {
+            "category": "Sofa",
+            "seen": true,
+            "n_targets": 10,
+            "iou": 0.4046700676150774,
+            "precision": 0.4957863938469522,
+            "recall": 0.7261070881186358
+          },
+          "2a89f1488de54100a6f4e0019bd6e57b": {
+            "category": "Lamp",
+            "seen": true,
+            "n_targets": 31,
+            "iou": 0.4856940811305896,
+            "precision": 0.5524461272362876,
+            "recall": 0.7780377057185254
+          },
+          "2e8a975a64be4831955fd11039ea17ab": {
+            "category": "Table",
+            "seen": true,
+            "n_targets": 2,
+            "iou": 0.49888563626971044,
+            "precision": 0.8962758372236148,
+            "recall": 0.5672479133244984
+          },
+          "3cedf6c5c7b54bf3a28e74e64897f380": {
+            "category": "Bookcase",
+            "seen": true,
+            "n_targets": 9,
+            "iou": 0.2778955901802078,
+            "precision": 0.38741894561080537,
+            "recall": 0.35446825551410677
+          },
+          "3e6934e9364f4dafb6874647a37b568a": {
+            "category": "Chair",
+            "seen": true,
+            "n_targets": 6,
+            "iou": 0.47305711410866796,
+            "precision": 0.5361557469389915,
+            "recall": 0.8538748770840486
+          },
+          "45ff7d0f4fb249e488c6c43d1b3e2d4d": {
+            "category": "Chair",
+            "seen": true,
+            "n_targets": 6,
+            "iou": 0.506554297940891,
+            "precision": 0.7171191324524214,
+            "recall": 0.6398945111206765
+          },
+          "4ce1fce3c493421aa5f81ece8a21afa7": {
+            "category": "Bookcase",
+            "seen": true,
+            "n_targets": 7,
+            "iou": 0.270761215312886,
+            "precision": 0.30622543441618194,
+            "recall": 0.8827639751552795
+          },
+          "4e2580ccf4de4967b60c0dc766e8dadd": {
+            "category": "Sofa",
+            "seen": true,
+            "n_targets": 8,
+            "iou": 0.5229962173532399,
+            "precision": 0.7170100754077509,
+            "recall": 0.6848240756377748
+          },
+          "50b737da9f19495aa590e48c658e6fd5": {
+            "category": "Lamp",
+            "seen": true,
+            "n_targets": 5,
+            "iou": 0.748697157882783,
+            "precision": 0.8238086328907629,
+            "recall": 0.8844516897243601
+          },
+          "52f2b488ac2a42739ee84b8c17537536": {
+            "category": "Table",
+            "seen": true,
+            "n_targets": 6,
+            "iou": 0.7133720507826098,
+            "precision": 0.8473261463902624,
+            "recall": 0.8425561056343547
+          },
+          "5bec38a8fc654dd2ba84da694dbfb2a1": {
+            "category": "Sofa",
+            "seen": true,
+            "n_targets": 8,
+            "iou": 0.49025456771190934,
+            "precision": 0.6445274434162901,
+            "recall": 0.7449081030211897
+          },
+          "5df1b0fc91a44885b6b7fcc12a5b739f": {
+            "category": "Chair",
+            "seen": true,
+            "n_targets": 13,
+            "iou": 0.30644497157166367,
+            "precision": 0.42923081537946306,
+            "recall": 0.4569261866125452
+          },
+          "64556062aa99333aae2abd214a499099": {
+            "category": "Chair",
+            "seen": true,
+            "n_targets": 12,
+            "iou": 0.4682421009040881,
+            "precision": 0.5026984213937408,
+            "recall": 0.8478934905859162
+          },
+          "66cdb93bf6514d76877eb2d472899368": {
+            "category": "Lamp",
+            "seen": true,
+            "n_targets": 5,
+            "iou": 0.5508497596358518,
+            "precision": 0.5834290587508726,
+            "recall": 0.8714848543001354
+          },
+          "6900f81723554b89ad2a2c7b605ae459": {
+            "category": "Mug",
+            "seen": true,
+            "n_targets": 2,
+            "iou": 0.8949849170437405,
+            "precision": 0.9391353811149032,
+            "recall": 0.9551158301158301
+          },
+          "6bb810f4f5964f348e3c9dbe43d8f194": {
+            "category": "Chair",
+            "seen": true,
+            "n_targets": 15,
+            "iou": 0.3034723359186892,
+            "precision": 0.3832131142412239,
+            "recall": 0.5470342097520338
+          },
+          "6d4d127633d94e859098846360223e6d": {
+            "category": "Lamp",
+            "seen": true,
+            "n_targets": 5,
+            "iou": 0.6665155038285779,
+            "precision": 0.6945531131015236,
+            "recall": 0.9450825097856839
+          },
+          "785751798841432886e26f14c8a9ced6": {
+            "category": "Table",
+            "seen": true,
+            "n_targets": 9,
+            "iou": 0.6951950183407755,
+            "precision": 0.8442149373434789,
+            "recall": 0.8013196138026573
+          },
+          "7ad0230242373ce681a726a7a871905c": {
+            "category": "Chair",
+            "seen": true,
+            "n_targets": 11,
+            "iou": 0.7795397911514754,
+            "precision": 0.8604229509678253,
+            "recall": 0.9034151783014533
+          },
+          "7bff0ce0c1aa4604b7e2cdd4d1fdd80f": {
+            "category": "Chair",
+            "seen": true,
+            "n_targets": 7,
+            "iou": 0.2382250854669948,
+            "precision": 0.4388052921903414,
+            "recall": 0.4067906058857703
+          },
+          "800b983bd8774011bb741d380897319c": {
+            "category": "Table",
+            "seen": true,
+            "n_targets": 8,
+            "iou": 0.610350802389631,
+            "precision": 0.6500379683727054,
+            "recall": 0.7157767187542845
+          },
+          "84262ca01f724be08c2368ba829f9f30": {
+            "category": "Lamp",
+            "seen": true,
+            "n_targets": 5,
+            "iou": 0.5678251279631704,
+            "precision": 0.5897405469044348,
+            "recall": 0.9264705882352942
+          },
+          "852cb1eb6ddc4f8ab25446204f9ea685": {
+            "category": "Sofa",
+            "seen": true,
+            "n_targets": 5,
+            "iou": 0.5367697677441228,
+            "precision": 0.6635122374300833,
+            "recall": 0.8092554827906469
+          },
+          "86368620ff8d42b38a610af0c7e143f4": {
+            "category": "Chair",
+            "seen": true,
+            "n_targets": 7,
+            "iou": 0.49509673243374036,
+            "precision": 0.7892625881079501,
+            "recall": 0.6072575035791639
+          },
+          "95fe6a8daebb4ea5846ace8c0806d108": {
+            "category": "Mug",
+            "seen": true,
+            "n_targets": 2,
+            "iou": 0.9743921308576482,
+            "precision": 0.9903186130577197,
+            "recall": 0.9836302483142632
+          },
+          "97c48abb8c494d31a3fa603a601227e9": {
+            "category": "Table",
+            "seen": true,
+            "n_targets": 5,
+            "iou": 0.9575882357021561,
+            "precision": 0.9609195691546152,
+            "recall": 0.9965431787874799
+          },
+          "9aa1b9199de448f7bcf4e781f0722865": {
+            "category": "Table",
+            "seen": true,
+            "n_targets": 5,
+            "iou": 0.7002326395538206,
+            "precision": 0.7877800762884724,
+            "recall": 0.8546576514259442
+          },
+          "a2670fb3a45542a99252517110d5ffb7": {
+            "category": "Table",
+            "seen": true,
+            "n_targets": 6,
+            "iou": 0.6404467688176027,
+            "precision": 0.7816770053610597,
+            "recall": 0.7548323113894383
+          },
+          "aa9eea230614467cb0e73d10090a48b2": {
+            "category": "Mug",
+            "seen": true,
+            "n_targets": 3,
+            "iou": 0.5406193892945704,
+            "precision": 0.5782223023352054,
+            "recall": 0.9080062173345086
+          },
+          "b0537ad1162e4887b638c0c2302035ae": {
+            "category": "Table",
+            "seen": true,
+            "n_targets": 6,
+            "iou": 0.17874240164693248,
+            "precision": 0.17969330577604992,
+            "recall": 0.8462693324125196
+          },
+          "b638427a661a46c183929f821e720270": {
+            "category": "Chair",
+            "seen": true,
+            "n_targets": 6,
+            "iou": 0.7930681200301302,
+            "precision": 0.9678472689347015,
+            "recall": 0.8232894156840295
+          },
+          "bc87c19215c04967a2ceb496ff29c404": {
+            "category": "Lamp",
+            "seen": true,
+            "n_targets": 10,
+            "iou": 0.8196213368157323,
+            "precision": 0.8304068321840301,
+            "recall": 0.9843023255813954
+          },
+          "c24559223285443f886c73a06874423d": {
+            "category": "Lamp",
+            "seen": true,
+            "n_targets": 2,
+            "iou": 0.9155560005636769,
+            "precision": 0.9357964471792335,
+            "recall": 0.9796940928270041
+          },
+          "c85003f990cf4c27a63199be2af22622": {
+            "category": "Table",
+            "seen": true,
+            "n_targets": 12,
+            "iou": 0.4890044390441366,
+            "precision": 0.6754475867506399,
+            "recall": 0.7236709564028345
+          },
+          "cba81032ee3f4a05aa4a75549719ee14": {
+            "category": "Chair",
+            "seen": true,
+            "n_targets": 14,
+            "iou": 0.6114036485718227,
+            "precision": 0.716024299006072,
+            "recall": 0.8468574305226841
+          },
+          "d0898c2a5a8e4858a365a4d1bbcbe4ab": {
+            "category": "Lamp",
+            "seen": true,
+            "n_targets": 1,
+            "iou": 0.6370370370370371,
+            "precision": 0.6370370370370371,
+            "recall": 1.0
+          },
+          "d82775c6d7d941d6b84483c2a481ea4b": {
+            "category": "Sofa",
+            "seen": true,
+            "n_targets": 9,
+            "iou": 0.38559927586105924,
+            "precision": 0.47530337031053943,
+            "recall": 0.7370743802995086
+          },
+          "da78a50bd6d24973ba76c316a7b1b873": {
+            "category": "Chair",
+            "seen": true,
+            "n_targets": 17,
+            "iou": 0.6122820725456082,
+            "precision": 0.6638445898961817,
+            "recall": 0.8355774198657273
+          },
+          "dd3bbfa5c90f418da87aa0ecdd2f14e6": {
+            "category": "Chair",
+            "seen": true,
+            "n_targets": 10,
+            "iou": 0.26019394603613766,
+            "precision": 0.36431535990641584,
+            "recall": 0.38942672522056265
+          },
+          "e22c75e3e1784cf282d0a521cc4a4679": {
+            "category": "Chair",
+            "seen": true,
+            "n_targets": 17,
+            "iou": 0.6160256341257666,
+            "precision": 0.6647231513841793,
+            "recall": 0.8156930060269351
+          },
+          "e2b0bc9174b3467da5ffaeddc44fca8f": {
+            "category": "Mug",
+            "seen": true,
+            "n_targets": 2,
+            "iou": 0.9048628653915554,
+            "precision": 0.9930981595092024,
+            "recall": 0.9117647058823529
+          },
+          "e3d4c24f546140e090b94ecae4b98e81": {
+            "category": "Bookcase",
+            "seen": true,
+            "n_targets": 21,
+            "iou": 0.2839603889010252,
+            "precision": 0.3495860040857201,
+            "recall": 0.5567853229347102
+          },
+          "e4362ba0c0b44dbe8a30664df4aa9008": {
+            "category": "Sofa",
+            "seen": true,
+            "n_targets": 16,
+            "iou": 0.5546550084714245,
+            "precision": 0.6831612608258227,
+            "recall": 0.7331174190468528
+          },
+          "e4e8e9a7ab654957844fc66a2a29bb51": {
+            "category": "Table",
+            "seen": true,
+            "n_targets": 9,
+            "iou": 0.482990373621236,
+            "precision": 0.7103915912037476,
+            "recall": 0.6572545115290348
+          },
+          "f190ec93ac804951bd51f5d4fb4f5101": {
+            "category": "Table",
+            "seen": true,
+            "n_targets": 9,
+            "iou": 0.4762149905266233,
+            "precision": 0.49725042390322816,
+            "recall": 0.9705442761599282
+          }
+        },
+        "categories": {
+          "Bookcase": {
+            "n_objects": 5,
+            "iou": 0.3311192616161181,
+            "precision": 0.40404247011054134,
+            "recall": 0.6165603788745062
+          },
+          "Chair": {
+            "n_objects": 14,
+            "iou": 0.49286628340841354,
+            "precision": 0.6100425245074561,
+            "recall": 0.6985070754737792
+          },
+          "Lamp": {
+            "n_objects": 10,
+            "iou": 0.6373710411147434,
+            "precision": 0.6800199536278201,
+            "recall": 0.9016645053843362
+          },
+          "Mug": {
+            "n_objects": 5,
+            "iou": 0.8576783874370234,
+            "precision": 0.8958237549127054,
+            "recall": 0.9506760438784095
+          },
+          "Sofa": {
+            "n_objects": 7,
+            "iou": 0.46322457303814973,
+            "precision": 0.5906036454988212,
+            "recall": 0.7119047607154673
+          },
+          "Table": {
+            "n_objects": 14,
+            "iou": 0.5228686351631928,
+            "precision": 0.6260944644936287,
+            "recall": 0.7365746072393288
+          }
+        },
+        "category_macro": {
+          "iou": 0.5508546969629401,
+          "precision": 0.6344378021918288,
+          "recall": 0.7693145619276378
+        },
+        "n_objects": 55,
+        "n_targets": 460
+      },
+      "seen": {
+        "objects": {
+          "055cacaf382b497699fb000688cbb250": {
+            "category": "Lamp",
+            "seen": true,
+            "n_targets": 6,
+            "iou": 0.532753366006788,
+            "precision": 0.6056008370066719,
+            "recall": 0.862412075039143
+          },
+          "093797045da136b49eff3a68424e2d91": {
+            "category": "Table",
+            "seen": true,
+            "n_targets": 7,
+            "iou": 0.5225013423367212,
+            "precision": 0.5302376905448577,
+            "recall": 0.9456394498878476
+          },
+          "0e4747ecac2542a9862d4fc164ac95f1": {
+            "category": "Table",
+            "seen": true,
+            "n_targets": 10,
+            "iou": 0.18970017301393657,
+            "precision": 0.2329988105215369,
+            "recall": 0.37496800741594616
+          },
+          "0f59fe0c3bf04ba98bc7d2224417bff6": {
+            "category": "Bookcase",
+            "seen": true,
+            "n_targets": 9,
+            "iou": 0.3836360841688369,
+            "precision": 0.49890162100371643,
+            "recall": 0.5143291773520817
+          },
+          "12ffb567de914caf9b2c2798ca6fd7a9": {
+            "category": "Bookcase",
+            "seen": true,
+            "n_targets": 12,
+            "iou": 0.43934302951763454,
+            "precision": 0.47808034543628325,
+            "recall": 0.774455163416353
+          },
+          "13c0f1b28b5341338b8a95f09639f65c": {
+            "category": "Mug",
+            "seen": true,
+            "n_targets": 2,
+            "iou": 0.9735326345976023,
+            "precision": 0.9783443185464958,
+            "recall": 0.994863217745093
+          },
+          "15da01af95784043880f2ab9107ef76a": {
+            "category": "Sofa",
+            "seen": true,
+            "n_targets": 11,
+            "iou": 0.34762710651021533,
+            "precision": 0.4549247372543095,
+            "recall": 0.5480467760936627
+          },
+          "214242c1de024978a9db5a7c032b9845": {
+            "category": "Lamp",
+            "seen": true,
+            "n_targets": 5,
+            "iou": 0.44916104028322756,
+            "precision": 0.547380903987347,
+            "recall": 0.7847092126318221
+          },
+          "22be1a9e8b774af2b2ef1845ace1a81c": {
+            "category": "Chair",
+            "seen": true,
+            "n_targets": 8,
+            "iou": 0.4365221169121143,
+            "precision": 0.5069326123048778,
+            "recall": 0.8051684963913611
+          },
+          "23b9a85f8b124a5eb7646188b9052c66": {
+            "category": "Table",
+            "seen": true,
+            "n_targets": 6,
+            "iou": 0.164936020238807,
+            "precision": 0.1710715540765331,
+            "recall": 0.2607644744238336
+          },
+          "2972c0ae70fd443e9a291cad1c1678b1": {
+            "category": "Sofa",
+            "seen": true,
+            "n_targets": 10,
+            "iou": 0.4046700676150774,
+            "precision": 0.4957863938469522,
+            "recall": 0.7261070881186358
+          },
+          "2a89f1488de54100a6f4e0019bd6e57b": {
+            "category": "Lamp",
+            "seen": true,
+            "n_targets": 31,
+            "iou": 0.4856940811305896,
+            "precision": 0.5524461272362876,
+            "recall": 0.7780377057185254
+          },
+          "2e8a975a64be4831955fd11039ea17ab": {
+            "category": "Table",
+            "seen": true,
+            "n_targets": 2,
+            "iou": 0.49888563626971044,
+            "precision": 0.8962758372236148,
+            "recall": 0.5672479133244984
+          },
+          "3cedf6c5c7b54bf3a28e74e64897f380": {
+            "category": "Bookcase",
+            "seen": true,
+            "n_targets": 9,
+            "iou": 0.2778955901802078,
+            "precision": 0.38741894561080537,
+            "recall": 0.35446825551410677
+          },
+          "3e6934e9364f4dafb6874647a37b568a": {
+            "category": "Chair",
+            "seen": true,
+            "n_targets": 6,
+            "iou": 0.47305711410866796,
+            "precision": 0.5361557469389915,
+            "recall": 0.8538748770840486
+          },
+          "45ff7d0f4fb249e488c6c43d1b3e2d4d": {
+            "category": "Chair",
+            "seen": true,
+            "n_targets": 6,
+            "iou": 0.506554297940891,
+            "precision": 0.7171191324524214,
+            "recall": 0.6398945111206765
+          },
+          "4ce1fce3c493421aa5f81ece8a21afa7": {
+            "category": "Bookcase",
+            "seen": true,
+            "n_targets": 7,
+            "iou": 0.270761215312886,
+            "precision": 0.30622543441618194,
+            "recall": 0.8827639751552795
+          },
+          "4e2580ccf4de4967b60c0dc766e8dadd": {
+            "category": "Sofa",
+            "seen": true,
+            "n_targets": 8,
+            "iou": 0.5229962173532399,
+            "precision": 0.7170100754077509,
+            "recall": 0.6848240756377748
+          },
+          "50b737da9f19495aa590e48c658e6fd5": {
+            "category": "Lamp",
+            "seen": true,
+            "n_targets": 5,
+            "iou": 0.748697157882783,
+            "precision": 0.8238086328907629,
+            "recall": 0.8844516897243601
+          },
+          "52f2b488ac2a42739ee84b8c17537536": {
+            "category": "Table",
+            "seen": true,
+            "n_targets": 6,
+            "iou": 0.7133720507826098,
+            "precision": 0.8473261463902624,
+            "recall": 0.8425561056343547
+          },
+          "5bec38a8fc654dd2ba84da694dbfb2a1": {
+            "category": "Sofa",
+            "seen": true,
+            "n_targets": 8,
+            "iou": 0.49025456771190934,
+            "precision": 0.6445274434162901,
+            "recall": 0.7449081030211897
+          },
+          "5df1b0fc91a44885b6b7fcc12a5b739f": {
+            "category": "Chair",
+            "seen": true,
+            "n_targets": 13,
+            "iou": 0.30644497157166367,
+            "precision": 0.42923081537946306,
+            "recall": 0.4569261866125452
+          },
+          "64556062aa99333aae2abd214a499099": {
+            "category": "Chair",
+            "seen": true,
+            "n_targets": 12,
+            "iou": 0.4682421009040881,
+            "precision": 0.5026984213937408,
+            "recall": 0.8478934905859162
+          },
+          "66cdb93bf6514d76877eb2d472899368": {
+            "category": "Lamp",
+            "seen": true,
+            "n_targets": 5,
+            "iou": 0.5508497596358518,
+            "precision": 0.5834290587508726,
+            "recall": 0.8714848543001354
+          },
+          "6900f81723554b89ad2a2c7b605ae459": {
+            "category": "Mug",
+            "seen": true,
+            "n_targets": 2,
+            "iou": 0.8949849170437405,
+            "precision": 0.9391353811149032,
+            "recall": 0.9551158301158301
+          },
+          "6bb810f4f5964f348e3c9dbe43d8f194": {
+            "category": "Chair",
+            "seen": true,
+            "n_targets": 15,
+            "iou": 0.3034723359186892,
+            "precision": 0.3832131142412239,
+            "recall": 0.5470342097520338
+          },
+          "6d4d127633d94e859098846360223e6d": {
+            "category": "Lamp",
+            "seen": true,
+            "n_targets": 5,
+            "iou": 0.6665155038285779,
+            "precision": 0.6945531131015236,
+            "recall": 0.9450825097856839
+          },
+          "785751798841432886e26f14c8a9ced6": {
+            "category": "Table",
+            "seen": true,
+            "n_targets": 9,
+            "iou": 0.6951950183407755,
+            "precision": 0.8442149373434789,
+            "recall": 0.8013196138026573
+          },
+          "7ad0230242373ce681a726a7a871905c": {
+            "category": "Chair",
+            "seen": true,
+            "n_targets": 11,
+            "iou": 0.7795397911514754,
+            "precision": 0.8604229509678253,
+            "recall": 0.9034151783014533
+          },
+          "7bff0ce0c1aa4604b7e2cdd4d1fdd80f": {
+            "category": "Chair",
+            "seen": true,
+            "n_targets": 7,
+            "iou": 0.2382250854669948,
+            "precision": 0.4388052921903414,
+            "recall": 0.4067906058857703
+          },
+          "800b983bd8774011bb741d380897319c": {
+            "category": "Table",
+            "seen": true,
+            "n_targets": 8,
+            "iou": 0.610350802389631,
+            "precision": 0.6500379683727054,
+            "recall": 0.7157767187542845
+          },
+          "84262ca01f724be08c2368ba829f9f30": {
+            "category": "Lamp",
+            "seen": true,
+            "n_targets": 5,
+            "iou": 0.5678251279631704,
+            "precision": 0.5897405469044348,
+            "recall": 0.9264705882352942
+          },
+          "852cb1eb6ddc4f8ab25446204f9ea685": {
+            "category": "Sofa",
+            "seen": true,
+            "n_targets": 5,
+            "iou": 0.5367697677441228,
+            "precision": 0.6635122374300833,
+            "recall": 0.8092554827906469
+          },
+          "86368620ff8d42b38a610af0c7e143f4": {
+            "category": "Chair",
+            "seen": true,
+            "n_targets": 7,
+            "iou": 0.49509673243374036,
+            "precision": 0.7892625881079501,
+            "recall": 0.6072575035791639
+          },
+          "95fe6a8daebb4ea5846ace8c0806d108": {
+            "category": "Mug",
+            "seen": true,
+            "n_targets": 2,
+            "iou": 0.9743921308576482,
+            "precision": 0.9903186130577197,
+            "recall": 0.9836302483142632
+          },
+          "97c48abb8c494d31a3fa603a601227e9": {
+            "category": "Table",
+            "seen": true,
+            "n_targets": 5,
+            "iou": 0.9575882357021561,
+            "precision": 0.9609195691546152,
+            "recall": 0.9965431787874799
+          },
+          "9aa1b9199de448f7bcf4e781f0722865": {
+            "category": "Table",
+            "seen": true,
+            "n_targets": 5,
+            "iou": 0.7002326395538206,
+            "precision": 0.7877800762884724,
+            "recall": 0.8546576514259442
+          },
+          "a2670fb3a45542a99252517110d5ffb7": {
+            "category": "Table",
+            "seen": true,
+            "n_targets": 6,
+            "iou": 0.6404467688176027,
+            "precision": 0.7816770053610597,
+            "recall": 0.7548323113894383
+          },
+          "aa9eea230614467cb0e73d10090a48b2": {
+            "category": "Mug",
+            "seen": true,
+            "n_targets": 3,
+            "iou": 0.5406193892945704,
+            "precision": 0.5782223023352054,
+            "recall": 0.9080062173345086
+          },
+          "b0537ad1162e4887b638c0c2302035ae": {
+            "category": "Table",
+            "seen": true,
+            "n_targets": 6,
+            "iou": 0.17874240164693248,
+            "precision": 0.17969330577604992,
+            "recall": 0.8462693324125196
+          },
+          "b638427a661a46c183929f821e720270": {
+            "category": "Chair",
+            "seen": true,
+            "n_targets": 6,
+            "iou": 0.7930681200301302,
+            "precision": 0.9678472689347015,
+            "recall": 0.8232894156840295
+          },
+          "bc87c19215c04967a2ceb496ff29c404": {
+            "category": "Lamp",
+            "seen": true,
+            "n_targets": 10,
+            "iou": 0.8196213368157323,
+            "precision": 0.8304068321840301,
+            "recall": 0.9843023255813954
+          },
+          "c24559223285443f886c73a06874423d": {
+            "category": "Lamp",
+            "seen": true,
+            "n_targets": 2,
+            "iou": 0.9155560005636769,
+            "precision": 0.9357964471792335,
+            "recall": 0.9796940928270041
+          },
+          "c85003f990cf4c27a63199be2af22622": {
+            "category": "Table",
+            "seen": true,
+            "n_targets": 12,
+            "iou": 0.4890044390441366,
+            "precision": 0.6754475867506399,
+            "recall": 0.7236709564028345
+          },
+          "cba81032ee3f4a05aa4a75549719ee14": {
+            "category": "Chair",
+            "seen": true,
+            "n_targets": 14,
+            "iou": 0.6114036485718227,
+            "precision": 0.716024299006072,
+            "recall": 0.8468574305226841
+          },
+          "d0898c2a5a8e4858a365a4d1bbcbe4ab": {
+            "category": "Lamp",
+            "seen": true,
+            "n_targets": 1,
+            "iou": 0.6370370370370371,
+            "precision": 0.6370370370370371,
+            "recall": 1.0
+          },
+          "d82775c6d7d941d6b84483c2a481ea4b": {
+            "category": "Sofa",
+            "seen": true,
+            "n_targets": 9,
+            "iou": 0.38559927586105924,
+            "precision": 0.47530337031053943,
+            "recall": 0.7370743802995086
+          },
+          "da78a50bd6d24973ba76c316a7b1b873": {
+            "category": "Chair",
+            "seen": true,
+            "n_targets": 17,
+            "iou": 0.6122820725456082,
+            "precision": 0.6638445898961817,
+            "recall": 0.8355774198657273
+          },
+          "dd3bbfa5c90f418da87aa0ecdd2f14e6": {
+            "category": "Chair",
+            "seen": true,
+            "n_targets": 10,
+            "iou": 0.26019394603613766,
+            "precision": 0.36431535990641584,
+            "recall": 0.38942672522056265
+          },
+          "e22c75e3e1784cf282d0a521cc4a4679": {
+            "category": "Chair",
+            "seen": true,
+            "n_targets": 17,
+            "iou": 0.6160256341257666,
+            "precision": 0.6647231513841793,
+            "recall": 0.8156930060269351
+          },
+          "e2b0bc9174b3467da5ffaeddc44fca8f": {
+            "category": "Mug",
+            "seen": true,
+            "n_targets": 2,
+            "iou": 0.9048628653915554,
+            "precision": 0.9930981595092024,
+            "recall": 0.9117647058823529
+          },
+          "e3d4c24f546140e090b94ecae4b98e81": {
+            "category": "Bookcase",
+            "seen": true,
+            "n_targets": 21,
+            "iou": 0.2839603889010252,
+            "precision": 0.3495860040857201,
+            "recall": 0.5567853229347102
+          },
+          "e4362ba0c0b44dbe8a30664df4aa9008": {
+            "category": "Sofa",
+            "seen": true,
+            "n_targets": 16,
+            "iou": 0.5546550084714245,
+            "precision": 0.6831612608258227,
+            "recall": 0.7331174190468528
+          },
+          "e4e8e9a7ab654957844fc66a2a29bb51": {
+            "category": "Table",
+            "seen": true,
+            "n_targets": 9,
+            "iou": 0.482990373621236,
+            "precision": 0.7103915912037476,
+            "recall": 0.6572545115290348
+          },
+          "f190ec93ac804951bd51f5d4fb4f5101": {
+            "category": "Table",
+            "seen": true,
+            "n_targets": 9,
+            "iou": 0.4762149905266233,
+            "precision": 0.49725042390322816,
+            "recall": 0.9705442761599282
+          }
+        },
+        "categories": {
+          "Bookcase": {
+            "n_objects": 5,
+            "iou": 0.3311192616161181,
+            "precision": 0.40404247011054134,
+            "recall": 0.6165603788745062
+          },
+          "Chair": {
+            "n_objects": 14,
+            "iou": 0.49286628340841354,
+            "precision": 0.6100425245074561,
+            "recall": 0.6985070754737792
+          },
+          "Lamp": {
+            "n_objects": 10,
+            "iou": 0.6373710411147434,
+            "precision": 0.6800199536278201,
+            "recall": 0.9016645053843362
+          },
+          "Mug": {
+            "n_objects": 5,
+            "iou": 0.8576783874370234,
+            "precision": 0.8958237549127054,
+            "recall": 0.9506760438784095
+          },
+          "Sofa": {
+            "n_objects": 7,
+            "iou": 0.46322457303814973,
+            "precision": 0.5906036454988212,
+            "recall": 0.7119047607154673
+          },
+          "Table": {
+            "n_objects": 14,
+            "iou": 0.5228686351631928,
+            "precision": 0.6260944644936287,
+            "recall": 0.7365746072393288
+          }
+        },
+        "category_macro": {
+          "iou": 0.5508546969629401,
+          "precision": 0.6344378021918288,
+          "recall": 0.7693145619276378
+        },
+        "n_objects": 55,
+        "n_targets": 460
+      },
+      "unseen": {
+        "objects": {},
+        "categories": {},
+        "category_macro": null,
+        "n_objects": 0,
+        "n_targets": 0
+      },
+      "low_coverage": {
+        "objects": {
+          "12ffb567de914caf9b2c2798ca6fd7a9": {
+            "category": "Bookcase",
+            "seen": true,
+            "n_targets": 1,
+            "iou": 0.06133333333333333,
+            "precision": 0.07348242811501597,
+            "recall": 0.27058823529411763
+          },
+          "15da01af95784043880f2ab9107ef76a": {
+            "category": "Sofa",
+            "seen": true,
+            "n_targets": 1,
+            "iou": 0.12732919254658384,
+            "precision": 0.3445378151260504,
+            "recall": 0.1680327868852459
+          },
+          "214242c1de024978a9db5a7c032b9845": {
+            "category": "Lamp",
+            "seen": true,
+            "n_targets": 1,
+            "iou": 0.2677595628415301,
+            "precision": 0.6621621621621622,
+            "recall": 0.310126582278481
+          },
+          "2a89f1488de54100a6f4e0019bd6e57b": {
+            "category": "Lamp",
+            "seen": true,
+            "n_targets": 3,
+            "iou": 0.3703756236922582,
+            "precision": 0.7865734618048995,
+            "recall": 0.43887519443842665
+          },
+          "3e6934e9364f4dafb6874647a37b568a": {
+            "category": "Chair",
+            "seen": true,
+            "n_targets": 1,
+            "iou": 0.27472527472527475,
+            "precision": 0.28957528957528955,
+            "recall": 0.8426966292134831
+          },
+          "6d4d127633d94e859098846360223e6d": {
+            "category": "Lamp",
+            "seen": true,
+            "n_targets": 1,
+            "iou": 0.15789473684210525,
+            "precision": 0.15789473684210525,
+            "recall": 1.0
+          },
+          "c85003f990cf4c27a63199be2af22622": {
+            "category": "Table",
+            "seen": true,
+            "n_targets": 1,
+            "iou": 0.023255813953488372,
+            "precision": 1.0,
+            "recall": 0.023255813953488372
+          },
+          "e3d4c24f546140e090b94ecae4b98e81": {
+            "category": "Bookcase",
+            "seen": true,
+            "n_targets": 8,
+            "iou": 0.033632945502452286,
+            "precision": 0.12906285466773063,
+            "recall": 0.056017778613706645
+          },
+          "e4e8e9a7ab654957844fc66a2a29bb51": {
+            "category": "Table",
+            "seen": true,
+            "n_targets": 2,
+            "iou": 0.22251794361070093,
+            "precision": 0.8958333333333333,
+            "recall": 0.22449812016741152
+          }
+        },
+        "categories": {
+          "Bookcase": {
+            "n_objects": 2,
+            "iou": 0.04748313941789281,
+            "precision": 0.10127264139137329,
+            "recall": 0.16330300695391214
+          },
+          "Chair": {
+            "n_objects": 1,
+            "iou": 0.27472527472527475,
+            "precision": 0.28957528957528955,
+            "recall": 0.8426966292134831
+          },
+          "Lamp": {
+            "n_objects": 3,
+            "iou": 0.2653433077919645,
+            "precision": 0.5355434536030557,
+            "recall": 0.5830005922389693
+          },
+          "Sofa": {
+            "n_objects": 1,
+            "iou": 0.12732919254658384,
+            "precision": 0.3445378151260504,
+            "recall": 0.1680327868852459
+          },
+          "Table": {
+            "n_objects": 2,
+            "iou": 0.12288687878209464,
+            "precision": 0.9479166666666666,
+            "recall": 0.12387696706044996
+          }
+        },
+        "category_macro": {
+          "iou": 0.1675535586527621,
+          "precision": 0.4437691732724871,
+          "recall": 0.37618199647041206
+        },
+        "n_objects": 9,
+        "n_targets": 19
+      }
+    }
+  },
+  "parameters": 178689,
+  "elapsed_seconds": 510.87196279107593
+}

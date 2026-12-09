@@ -1,0 +1,38 @@
+# Data and outputs never go into git (sync them through S3 / shared drive).
+data/*
+!data/README.md
+!data/splits/
+data/splits/*
+!data/splits/e7_subsets.json
+outputs/
+checkpoints/
+runs/
+*.npy
+*.npz
+*.pt
+*.pth
+*.ckpt
+*.png
+*.jpg
+!docs/figures/*.png
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+.venv-replay/
+*.egg-info/
+
+# Secrets and local config
+.env
+*.pem
+aws_credentials*
+
+# OS / editors
+.DS_Store
+.vscode/
+.idea/
+
+# Personal AI-use notes are maintained outside the repository.
+/docs/ai_usage_log.md

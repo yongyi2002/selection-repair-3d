@@ -1,0 +1,67 @@
+{
+  "complete": true,
+  "once_only_formal_evaluation": true,
+  "objects": 60,
+  "valid_targets": 496,
+  "conditions": 222208,
+  "execution_commit": "b53f64680eb9c844545d6a853d216c5099d59274",
+  "registration_sha256": "555e4b946b2f0556ee6492f87be447bfc51cf9752a199f44690db1a717a73ea8",
+  "counts": {
+    "C1": 23808,
+    "C2": 7936,
+    "C3": 23808,
+    "C4": 23808,
+    "A": 71424,
+    "B": 71424
+  },
+  "registered_success_verbatim": {
+    "B-C4": {
+      "primary_interval_below_zero": true,
+      "guard_worsening_detected": [
+        "target_error",
+        "completion_deviation",
+        "local_distortion"
+      ],
+      "registered_success": false,
+      "role": "primary"
+    },
+    "A-C4": {
+      "primary_interval_below_zero": true,
+      "guard_worsening_detected": [
+        "target_error",
+        "completion_deviation",
+        "local_distortion"
+      ],
+      "registered_success": false,
+      "role": "secondary"
+    },
+    "A-B": {
+      "primary_interval_below_zero": false,
+      "guard_worsening_detected": [],
+      "registered_success": false,
+      "role": "descriptive"
+    }
+  },
+  "primary_balanced_error_contrast": {
+    "comparison": "B-C4",
+    "role": "primary",
+    "metric": "balanced_error",
+    "difference": -0.032089310788619346,
+    "ci95_low": -0.0432422323381776,
+    "ci95_high": -0.021346694521768673
+  },
+  "stage7_integrity_passed": true,
+  "output_file_hashes_verified": 1081,
+  "original_selection_repair_test_rerun": false,
+  "C4_recomputed": false,
+  "postprocessing_model_or_solver_calls": 0,
+  "delivery_packaging_scope": "Lossless delivery only; coordinate/input/model identities unchanged",
+  "delivery": {
+    "release_url": "https://github.com/yongyi2002/selection-repair/releases/tag/c-final-edit-holdout-v1-20261129",
+    "assets": 20,
+    "coordinate_archives": 13,
+    "all_remote_digests_and_sizes_verified": true,
+    "all_original_saved_outputs_backed_up": true,
+    "scientific_reexecution": false
+  }
+}

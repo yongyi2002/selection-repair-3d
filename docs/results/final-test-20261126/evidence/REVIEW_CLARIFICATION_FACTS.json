@@ -1,0 +1,107 @@
+{
+  "schema": "srepair_post_publication_documentation_clarification_v1",
+  "created_utc": "2026-11-27T02:42:16.553829+00:00",
+  "reviewed_result_commit": "3a40af9bd402f10cbfd1a4ea08aac654db74c220",
+  "execution_tag": "freeze-2026-11-28",
+  "execution_commit": "07b031e83a675adf337401a0747d82f27971b0bd",
+  "log": {
+    "path": "docs/test_run_log.jsonl",
+    "sha256": "3e2ae7001f80af8bffff820afa01372e29fd7b238f832c503064fb396e79efae",
+    "rows": 75,
+    "clean_rows": 1,
+    "dirty_rows": 74,
+    "clean_row_index_1_based": 1,
+    "absent_from_execution_tag": true,
+    "nonignored": true,
+    "logger_snapshots_before_append": true,
+    "per_entry_status_path_snapshots_retained": false,
+    "log_alone_sufficient_to_explain_dirty": true,
+    "historical_only_uncommitted_file_claim_proven": false
+  },
+  "source_hashes_unchanged": 81,
+  "frozen_source_config_or_decision_diff_empty": true,
+  "original_supplementary_output_hashes_unchanged": {
+    "e4_object_macro_iou.csv": "911e1b8cef502a87ba8916636328450bacb309fdd86e2c1031737042a2765e74",
+    "README.md": "4e92089338b3bebd40793ab9478dd706bbaddc24dc690ae05bcf944a13fcd0ee",
+    "seen_q2_excluding_mug_category_macro.csv": "75fdcb2b08d43728b4cc7ca5e6e7700149fa9573675df09e56588e921ed42c54",
+    "q2_object_macro_dino_gain.csv": "9fd4e6ab58b5122047b607096205350355c3417b6b5817cd4a6a22e76151b400"
+  },
+  "supplementary_analysis_choice_timing": "Selected after inspecting completed test results on 2026-11-26; post-hoc descriptive, not preregistered confirmatory analysis",
+  "unseen_precision_recall_discussion": "Post-test interpretation of original saved Q2 rows at original per-run validation thresholds",
+  "q2_table_sha256": "41c8e92e6baa565ef9883bf861cf9caef4b9bada5bbcf4659cf5fa043ea628c5",
+  "q2_unseen_saved_differences_pp": [
+    {
+      "protocol": "text",
+      "metric": "iou",
+      "method": "B01",
+      "baseline": "B03",
+      "difference_pp": -0.9682974748014543,
+      "ci_pp": [
+        -1.606711400372907,
+        -0.3307324845670766
+      ]
+    },
+    {
+      "protocol": "text",
+      "metric": "precision",
+      "method": "B01",
+      "baseline": "B03",
+      "difference_pp": -1.0842496356120204,
+      "ci_pp": [
+        -1.9000672555188454,
+        -0.2990931600386849
+      ]
+    },
+    {
+      "protocol": "text",
+      "metric": "recall",
+      "method": "B01",
+      "baseline": "B03",
+      "difference_pp": 4.804336999915168,
+      "ci_pp": [
+        2.66018976495772,
+        7.050491477234829
+      ]
+    },
+    {
+      "protocol": "click",
+      "metric": "iou",
+      "method": "B02",
+      "baseline": "B04",
+      "difference_pp": 0.914503084867721,
+      "ci_pp": [
+        -0.4284689136786311,
+        2.3439143661212016
+      ]
+    },
+    {
+      "protocol": "click",
+      "metric": "precision",
+      "method": "B02",
+      "baseline": "B04",
+      "difference_pp": 2.28078941268898,
+      "ci_pp": [
+        0.9106857394977953,
+        3.7758593794728466
+      ]
+    },
+    {
+      "protocol": "click",
+      "metric": "recall",
+      "method": "B02",
+      "baseline": "B04",
+      "difference_pp": -5.985796806328997,
+      "ci_pp": [
+        -8.069519767427234,
+        -3.843055420330798
+      ]
+    }
+  ],
+  "new_inference": false,
+  "new_bootstrap": false,
+  "new_threshold_or_model_choice": false,
+  "original_log_rewritten": false,
+  "original_archives_replaced": false,
+  "main_merged": false,
+  "cloud_resources_deleted": false
+}

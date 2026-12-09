@@ -1,0 +1,29 @@
+{
+  "schema": "c_comparator4_cache_output_audit_registration_v1",
+  "registered_utc": "2026-11-28T17:38:02.106644+00:00",
+  "script_sha256": "19f13367178a0b4896ad1f49279f2c89a2e9e7bd061181e551825bccb78d50f8",
+  "precompute_registration_sha256": "4b3ec1841157643f589c691a103b85c02283429e99f36d9de27a7bb8602bc4fa",
+  "run_after_complete_meta_only": true,
+  "complete_population": {
+    "objects": 55,
+    "valid_targets": 459,
+    "repair_seeds": [
+      0,
+      1,
+      2
+    ],
+    "files": 1377,
+    "drags": 22032
+  },
+  "checks": [
+    "exact file inventory",
+    "output metadata and original AWS logical producer identity",
+    "every local NPZ SHA",
+    "finite float64 absolute positions shape16x2048x3",
+    "exact hard controls",
+    "all1148originalinputbindings rechecked",
+    "AWSdeclaredfileSHAcomparison diagnostic only"
+  ],
+  "no_quality_metric_or_lambda_choice": true,
+  "original_AWS_coordinates_not_available": true
+}

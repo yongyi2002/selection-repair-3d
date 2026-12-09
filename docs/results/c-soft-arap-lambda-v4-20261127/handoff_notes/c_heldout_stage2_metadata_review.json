@@ -1,0 +1,130 @@
+{
+  "schema": "srepair_c_heldout_stage2_metadata_review_v1",
+  "complete": true,
+  "review_status": "PASS_METADATA_CONSISTENCY_ONLY",
+  "created_utc": "2026-11-28T05:22:41.318107+00:00",
+  "reviewed_A_commit": "9487bb5df725196652a575f25d08fcd35df67d9d",
+  "first_published_freeze_commit": "ad09ee6008a367a1366b56028034adea5b40830e",
+  "clarification_authority_commit": "7d71d04fdf2fbf7669ed4488b51314a5dd781fb3",
+  "frozen_manifest_path": "docs/evidence/edit_holdout60_20261127/frozen_holdout60.json",
+  "frozen_manifest_sha256": "fad4e6ce5232a58fda63024fb15e0bfbef593d6338bac9b9f3b558e0421e8b4c",
+  "frozen_id_list_sha256": "0b3a764fcb8850ffc229f3de4052fa714e645499ddabed234d257f052e591f3f",
+  "frozen_at_utc": "2026-11-28T04:19:06.252920+00:00",
+  "checks": {
+    "published_sha_manifest": true,
+    "frozen_unique60": true,
+    "six_categories_ten_each": true,
+    "frozen_id_hash": true,
+    "source_hash": true,
+    "registration_binding": true,
+    "audit_binding": true,
+    "clarification_frozen_binding": true,
+    "internal_audit_binding": true,
+    "candidate_order_SHA_rule": true,
+    "candidate_records72": true,
+    "original_metadata_ids500": true,
+    "selected_and_original_ids_disjoint": true,
+    "every_candidate_nearest_original": true,
+    "selected_authoritative_nonreject": true,
+    "first_ten_surviving_predeclared_order": true,
+    "frozen_bytes_unchanged_after_clarification": true
+  },
+  "file_hash_checks": {
+    "README.txt": {
+      "expected": "a6a1f1492676848efdd000a10a7a7880ddfc000f5c44388bfceba1b37a46715f",
+      "actual": "a6a1f1492676848efdd000a10a7a7880ddfc000f5c44388bfceba1b37a46715f",
+      "pass": true
+    },
+    "audit.json": {
+      "expected": "a1830f8bbf8821341e0888cd7a53b377d3e0f03ce1666ac7de171cd7c96d2f3c",
+      "actual": "a1830f8bbf8821341e0888cd7a53b377d3e0f03ce1666ac7de171cd7c96d2f3c",
+      "pass": true
+    },
+    "candidate_internal_dedup.json": {
+      "expected": "14f86dba1c3eaf912f8ec535951a68c06a3203c784e76e2525b1339c86ba1512",
+      "actual": "14f86dba1c3eaf912f8ec535951a68c06a3203c784e76e2525b1339c86ba1512",
+      "pass": true
+    },
+    "candidate_plan.json": {
+      "expected": "b6ca23e947dc1894143d81da843ec2f9b29d4b520f9e8b791b3d46e0a8597dfd",
+      "actual": "b6ca23e947dc1894143d81da843ec2f9b29d4b520f9e8b791b3d46e0a8597dfd",
+      "pass": true
+    },
+    "candidate_signatures.json": {
+      "expected": "61bb7afac2cc14819fbe72e1ce5042a87e32976f45440a057300d60ff722e680",
+      "actual": "61bb7afac2cc14819fbe72e1ce5042a87e32976f45440a057300d60ff722e680",
+      "pass": true
+    },
+    "dedup_source.py": {
+      "expected": "65365da57a75a2c59310f98415da85a42eb71aab9b292190419ae0e274e3e0f6",
+      "actual": "65365da57a75a2c59310f98415da85a42eb71aab9b292190419ae0e274e3e0f6",
+      "pass": true
+    },
+    "frozen_holdout60.json": {
+      "expected": "fad4e6ce5232a58fda63024fb15e0bfbef593d6338bac9b9f3b558e0421e8b4c",
+      "actual": "fad4e6ce5232a58fda63024fb15e0bfbef593d6338bac9b9f3b558e0421e8b4c",
+      "pass": true
+    },
+    "original_geometry_hashes.json": {
+      "expected": "7a492c65fc268bb9ce87c0e52182958fd2e230bd77241351d2b7c25841b35a73",
+      "actual": "7a492c65fc268bb9ce87c0e52182958fd2e230bd77241351d2b7c25841b35a73",
+      "pass": true
+    },
+    "original_signatures.json": {
+      "expected": "b44eaf165390578e178792ec01c319f1fc23df0a666f45033047222ad6081f80",
+      "actual": "b44eaf165390578e178792ec01c319f1fc23df0a666f45033047222ad6081f80",
+      "pass": true
+    },
+    "registration.json": {
+      "expected": "9b3114feed457e17060fb36d9c875dc001c6b2f98c7c10562c503bbb6233dfec",
+      "actual": "9b3114feed457e17060fb36d9c875dc001c6b2f98c7c10562c503bbb6233dfec",
+      "pass": true
+    },
+    "selected60_pending_freeze.json": {
+      "expected": "7413c1396f08222688fab2955c9eb071179958c2ba727bd8c49b4b109f1afc89",
+      "actual": "7413c1396f08222688fab2955c9eb071179958c2ba727bd8c49b4b109f1afc89",
+      "pass": true
+    },
+    "status.json": {
+      "expected": "39f483fcf47887d3bd82d893320f898c63bc4dbe60ff0ac85c44af2e0c44420b",
+      "actual": "39f483fcf47887d3bd82d893320f898c63bc4dbe60ff0ac85c44af2e0c44420b",
+      "pass": true
+    },
+    "status_clarification.json": {
+      "expected": "e34c240979b523352f41e73a61a5b6af8c066dc15bdc7f0daf3276c2547cba45",
+      "actual": "e34c240979b523352f41e73a61a5b6af8c066dc15bdc7f0daf3276c2547cba45",
+      "pass": true
+    }
+  },
+  "candidate_count": 72,
+  "selected_count": 60,
+  "original_metadata_id_count": 500,
+  "per_category": {
+    "Bookcase": 10,
+    "Chair": 10,
+    "Lamp": 10,
+    "Mug": 10,
+    "Sofa": 10,
+    "Table": 10
+  },
+  "rejected_candidates": [
+    {
+      "object_id": "cb13161f24be4ac1882a5cb8e614be68",
+      "category": "Lamp",
+      "match_ids": [
+        "50b737da9f19495aa590e48c658e6fd5"
+      ]
+    }
+  ],
+  "scope": "Read immutable Git text/JSON metadata only. Signature JSON blobs were SHA-256 hashed as opaque bytes, not evaluated. No geometry, GT array, prompt, feature, prediction, metric, run log, model, solver, signature computation or distance recomputation was opened/run.",
+  "limits": [
+    "Does not accept completed model-ready preprocessing or teacher-reference arrays; A documents processing as separate unfinished deliverables.",
+    "No independent raw mesh-identity verification or geometry-distance rerun was performed. ID-level disjointness and published metadata consistency are independently checked.",
+    "Registration, source and outputs first appear together in ad09ee6. Pre-computation registration timing is supported by A's declaration and in-program hash assertions, not an independently timestamped prior Git publication.",
+    "The local C confirmation receipt timestamp is 2026-11-28T04:19:25.146694+00:00, versus A frozen_at_utc 04:19:06.252920; the receipt is not a precise chat-acknowledgement timestamp, so it neither proves nor disproves confirmation-before-execution. Avoid claiming that Git independently proves this sequence.",
+    "The registered PCA/sign-permutation signature and shortlisted nearest-neighbor comparisons are approximate duplicate heuristics, not proof of global uniqueness."
+  ],
+  "lambda_or_model_execution": false,
+  "original_test_or_new_heldout_array_access": false,
+  "separation_from_running_lambda": "Independent static metadata review only; no model quality, no change to fixed 55 seen-val inputs/source/grid, no partial selection result read."
+}

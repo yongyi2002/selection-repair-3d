@@ -1,0 +1,23 @@
+{
+  "CONTRACT_TESTS.log": "f671464e677a7a46e939ad8ea7cf0725b79121f81d4eab37a9b95dffc22c6ca9",
+  "COORDINATE_COMPARISON.json": "275cc837fcb6220998dcbaf0b21b4fd8dcea3429b89d10572a18b2d6fbfbdbb4",
+  "ENVIRONMENT_AND_FAILURES.json": "bf07bdce9399584f21e93fb12c07a1f2c5d5c53415a25c4de2daa8c7bdb00d30",
+  "FORMAT_HEADER_PREFLIGHT.json": "8f826d3f883ba9f2ffac02b16b8731570103d03d630b7a7c6b2ff54a687cd55f",
+  "INPUT_PARITY.json": "55c1f1364443e596338a3ec2dae6f9b7cb46d1cfada67be17800defd7ec99bee",
+  "METADATA_SCHEMA_CHECK.json": "fc81e27add41fa791302b14379310df7d8e678a65c18e883659173d58ae833d8",
+  "README.md": "d9b2e9b0ef809c415aae3923a90c20867e4273893cc7baf2fc4576791a1963ab",
+  "REGISTRATION.json": "89bd000d92f1bdb60132483fa59b845810e5f8454d1b13e28e8c6e1ac6cfc2f2",
+  "RESULT.json": "fe3e508e06947ee59c897e1bc10682c0596433c1f21404d86ca0c66d7333465b",
+  "SYNTHETIC.json": "e26ef7f4bf592c60de459c31483b69d8ab1c42e65cdc239e0794797b3ba74903",
+  "check_completed_coordinates.py": "0cd761c80908a172276034d8cb700a759d14a09eff3b043ead95034e9b1bd001",
+  "check_headers_only.py": "b11343ec1a9f4f5b6c81198f6b67ba3507e146fd22bfd63920a69f6a021e8797",
+  "finalize.py": "490c9d7f48bfcc401454b644bb25a6c4653cdf719ac96efb5ab54689e610399a",
+  "geometry.log": "7d22328429c42a86126cfb1091fe58e95649203c3322db0e2c5a203df6ccd31a",
+  "geometry_attempt2.log": "5618a1ba2bd8318e144bcc6bb90dfc2b83fa9574957fff39dde7e2f24a0ae105",
+  "geometry_attempt3/REGISTRATION.json": "8d352a734b65e5be31631d5bf7a7bdbac9708144db72cd1187900aa9f5a727cf",
+  "geometry_attempt3/RESULT.json": "44a0a8184eebf55a0621d5bfbe5ca5baa44bd42c1a113ecdaf7c2e52d38b3742",
+  "geometry_attempt3.log": "a084c70371362ee9fd2e806cab29ad034c4c6d4c4cf30d8d4d47c58fa9d6c52b",
+  "networks/REGISTRATION.json": "ef4750c03dad0d6b4d79840573f5728cbf17e7e5d64025e8746b53dcbeebb955",
+  "networks/RESULT.json": "57464be416af48a9607e27e64453ed33b6969e591695783170af21dce99bd29d",
+  "networks.log": "029b839a5efca3c6ccff1c07883e634f3e0fa630e0afa832a431532b69eccccf"
+}

@@ -1,0 +1,397 @@
+{
+  "schema": "srepair_independent_native_val_review_v1",
+  "complete": true,
+  "created_utc": "2026-11-26T23:19:45.843385+00:00",
+  "execution_tag": "freeze-2026-11-28",
+  "execution_commit": "07b031e83a675adf337401a0747d82f27971b0bd",
+  "execution_config_sha256": "9b5ead3ae520c5217acfc1216a8bf920cc267dd0e621f494271d37d90e65703c",
+  "mode": "val",
+  "checkpoint_count": 57,
+  "condition_cells": 249,
+  "objects": 55,
+  "all_objects_seen": true,
+  "categories": [
+    "Bookcase",
+    "Chair",
+    "Lamp",
+    "Mug",
+    "Sofa",
+    "Table"
+  ],
+  "probability_headers_and_sha256_checked": 13695,
+  "condition_metadata_files_checked": 498,
+  "observed_frozen_input_hashes_checked": 18315,
+  "original_reference_numeric_values_checked": 146241,
+  "original_reference_max_abs_error": 0.0,
+  "original_reference_all_match": true,
+  "identity_probability_sha_checks": 3135,
+  "identity_probability_sha_matches": 3135,
+  "method_means_checked": 249,
+  "method_ci_endpoints_checked": 498,
+  "training_seed_std_checked": 249,
+  "paired_mean_and_ci_numbers_checked": 576,
+  "independent_bootstrap_resamples": 5000,
+  "max_independent_stats_absolute_error": 4.440892098500626e-16,
+  "original_object_arrays_opened": false,
+  "probability_values_loaded": false,
+  "model_forward_performed": false,
+  "training_performed": false,
+  "production_test_arrays_read": false,
+  "production_log_changed": false,
+  "all_contracts_passed": true,
+  "runs": [
+    {
+      "run_id": "B01_seed0",
+      "conditions": 1,
+      "numeric_values_compared": 613,
+      "all_match": true
+    },
+    {
+      "run_id": "B01_seed1",
+      "conditions": 1,
+      "numeric_values_compared": 613,
+      "all_match": true
+    },
+    {
+      "run_id": "B01_seed2",
+      "conditions": 1,
+      "numeric_values_compared": 613,
+      "all_match": true
+    },
+    {
+      "run_id": "B02_seed0",
+      "conditions": 1,
+      "numeric_values_compared": 561,
+      "all_match": true
+    },
+    {
+      "run_id": "B02_seed1",
+      "conditions": 1,
+      "numeric_values_compared": 561,
+      "all_match": true
+    },
+    {
+      "run_id": "B02_seed2",
+      "conditions": 1,
+      "numeric_values_compared": 561,
+      "all_match": true
+    },
+    {
+      "run_id": "B03_seed0",
+      "conditions": 9,
+      "numeric_values_compared": 5517,
+      "all_match": true
+    },
+    {
+      "run_id": "B03_seed1",
+      "conditions": 9,
+      "numeric_values_compared": 5517,
+      "all_match": true
+    },
+    {
+      "run_id": "B03_seed2",
+      "conditions": 9,
+      "numeric_values_compared": 5517,
+      "all_match": true
+    },
+    {
+      "run_id": "B04_seed0",
+      "conditions": 1,
+      "numeric_values_compared": 561,
+      "all_match": true
+    },
+    {
+      "run_id": "B04_seed1",
+      "conditions": 1,
+      "numeric_values_compared": 561,
+      "all_match": true
+    },
+    {
+      "run_id": "B04_seed2",
+      "conditions": 1,
+      "numeric_values_compared": 561,
+      "all_match": true
+    },
+    {
+      "run_id": "B05_seed0",
+      "conditions": 1,
+      "numeric_values_compared": 613,
+      "all_match": true
+    },
+    {
+      "run_id": "B05_seed1",
+      "conditions": 1,
+      "numeric_values_compared": 613,
+      "all_match": true
+    },
+    {
+      "run_id": "B05_seed2",
+      "conditions": 1,
+      "numeric_values_compared": 613,
+      "all_match": true
+    },
+    {
+      "run_id": "B06_seed0",
+      "conditions": 1,
+      "numeric_values_compared": 613,
+      "all_match": true
+    },
+    {
+      "run_id": "B06_seed1",
+      "conditions": 1,
+      "numeric_values_compared": 613,
+      "all_match": true
+    },
+    {
+      "run_id": "B06_seed2",
+      "conditions": 1,
+      "numeric_values_compared": 613,
+      "all_match": true
+    },
+    {
+      "run_id": "B07_seed0",
+      "conditions": 1,
+      "numeric_values_compared": 613,
+      "all_match": true
+    },
+    {
+      "run_id": "B07_seed1",
+      "conditions": 1,
+      "numeric_values_compared": 613,
+      "all_match": true
+    },
+    {
+      "run_id": "B07_seed2",
+      "conditions": 1,
+      "numeric_values_compared": 613,
+      "all_match": true
+    },
+    {
+      "run_id": "B08_seed0",
+      "conditions": 1,
+      "numeric_values_compared": 561,
+      "all_match": true
+    },
+    {
+      "run_id": "B08_seed1",
+      "conditions": 1,
+      "numeric_values_compared": 561,
+      "all_match": true
+    },
+    {
+      "run_id": "B08_seed2",
+      "conditions": 1,
+      "numeric_values_compared": 561,
+      "all_match": true
+    },
+    {
+      "run_id": "B09_seed0",
+      "conditions": 1,
+      "numeric_values_compared": 613,
+      "all_match": true
+    },
+    {
+      "run_id": "B09_seed1",
+      "conditions": 1,
+      "numeric_values_compared": 613,
+      "all_match": true
+    },
+    {
+      "run_id": "B09_seed2",
+      "conditions": 1,
+      "numeric_values_compared": 613,
+      "all_match": true
+    },
+    {
+      "run_id": "B10_seed0",
+      "conditions": 1,
+      "numeric_values_compared": 613,
+      "all_match": true
+    },
+    {
+      "run_id": "B10_seed1",
+      "conditions": 1,
+      "numeric_values_compared": 613,
+      "all_match": true
+    },
+    {
+      "run_id": "B10_seed2",
+      "conditions": 1,
+      "numeric_values_compared": 613,
+      "all_match": true
+    },
+    {
+      "run_id": "B11_seed0",
+      "conditions": 1,
+      "numeric_values_compared": 561,
+      "all_match": true
+    },
+    {
+      "run_id": "B11_seed1",
+      "conditions": 1,
+      "numeric_values_compared": 561,
+      "all_match": true
+    },
+    {
+      "run_id": "B11_seed2",
+      "conditions": 1,
+      "numeric_values_compared": 561,
+      "all_match": true
+    },
+    {
+      "run_id": "B12_seed0",
+      "conditions": 1,
+      "numeric_values_compared": 561,
+      "all_match": true
+    },
+    {
+      "run_id": "B12_seed1",
+      "conditions": 1,
+      "numeric_values_compared": 561,
+      "all_match": true
+    },
+    {
+      "run_id": "B12_seed2",
+      "conditions": 1,
+      "numeric_values_compared": 561,
+      "all_match": true
+    },
+    {
+      "run_id": "B13_seed0",
+      "conditions": 9,
+      "numeric_values_compared": 5517,
+      "all_match": true
+    },
+    {
+      "run_id": "B13_seed1",
+      "conditions": 9,
+      "numeric_values_compared": 5517,
+      "all_match": true
+    },
+    {
+      "run_id": "B13_seed2",
+      "conditions": 9,
+      "numeric_values_compared": 5517,
+      "all_match": true
+    },
+    {
+      "run_id": "B14_seed0",
+      "conditions": 9,
+      "numeric_values_compared": 5517,
+      "all_match": true
+    },
+    {
+      "run_id": "B14_seed1",
+      "conditions": 9,
+      "numeric_values_compared": 5517,
+      "all_match": true
+    },
+    {
+      "run_id": "B14_seed2",
+      "conditions": 9,
+      "numeric_values_compared": 5517,
+      "all_match": true
+    },
+    {
+      "run_id": "B15_seed0",
+      "conditions": 9,
+      "numeric_values_compared": 5517,
+      "all_match": true
+    },
+    {
+      "run_id": "B15_seed1",
+      "conditions": 9,
+      "numeric_values_compared": 5517,
+      "all_match": true
+    },
+    {
+      "run_id": "B15_seed2",
+      "conditions": 9,
+      "numeric_values_compared": 5517,
+      "all_match": true
+    },
+    {
+      "run_id": "B16_seed0",
+      "conditions": 9,
+      "numeric_values_compared": 5049,
+      "all_match": true
+    },
+    {
+      "run_id": "B16_seed1",
+      "conditions": 9,
+      "numeric_values_compared": 5049,
+      "all_match": true
+    },
+    {
+      "run_id": "B16_seed2",
+      "conditions": 9,
+      "numeric_values_compared": 5049,
+      "all_match": true
+    },
+    {
+      "run_id": "B17_seed0",
+      "conditions": 9,
+      "numeric_values_compared": 5049,
+      "all_match": true
+    },
+    {
+      "run_id": "B17_seed1",
+      "conditions": 9,
+      "numeric_values_compared": 5049,
+      "all_match": true
+    },
+    {
+      "run_id": "B17_seed2",
+      "conditions": 9,
+      "numeric_values_compared": 5049,
+      "all_match": true
+    },
+    {
+      "run_id": "B18_seed0",
+      "conditions": 9,
+      "numeric_values_compared": 5049,
+      "all_match": true
+    },
+    {
+      "run_id": "B18_seed1",
+      "conditions": 9,
+      "numeric_values_compared": 5049,
+      "all_match": true
+    },
+    {
+      "run_id": "B18_seed2",
+      "conditions": 9,
+      "numeric_values_compared": 5049,
+      "all_match": true
+    },
+    {
+      "run_id": "B19_seed0",
+      "conditions": 9,
+      "numeric_values_compared": 5049,
+      "all_match": true
+    },
+    {
+      "run_id": "B19_seed1",
+      "conditions": 9,
+      "numeric_values_compared": 5049,
+      "all_match": true
+    },
+    {
+      "run_id": "B19_seed2",
+      "conditions": 9,
+      "numeric_values_compared": 5049,
+      "all_match": true
+    }
+  ],
+  "source_sha256": {
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-final-20261126/outputs/final_freeze_20261126/val/native/SUMMARY.json": "b8bab0f04a1e763ba8f6959ab8d143e7dcf92b75380d04eb5780fc6a88579eb9",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-final-20261126/configs/final_test/execution.json": "9b5ead3ae520c5217acfc1216a8bf920cc267dd0e621f494271d37d90e65703c",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-final-20261126/outputs/final_freeze_20261126/val/native/val_run_log.jsonl": "743025861251b60d20065c31e8c21e06618606ac46630953e4a218bbea3565a8",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-final-20261126/outputs/c_final_execution_20261126/review_native_val.py": "5b9e78ed8814669fa9bee69ecc497043ba55aeb81a3d7608a1167af1f4b9012a"
+  },
+  "limitations": [
+    "Old reference and fresh B per-target metrics were reviewed, not rescored from original GT.",
+    "Bootstrap independently uses fixed-seed category-stratified object weights; CI roundoff up to1e-12 is allowed.",
+    "Validation review does not establish performance on sealed test categories."
+  ]
+}

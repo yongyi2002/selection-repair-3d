@@ -1,0 +1,11 @@
+test_fixed_solver_output_and_controls (__main__.Cache.test_fixed_solver_output_and_controls) ... ok
+test_no_release_stops_before_data_access (__main__.Cache.test_no_release_stops_before_data_access) ... ok
+test_out_of_range_control_rejected (__main__.Cache.test_out_of_range_control_rejected) ... ok
+test_positions_member_is_not_read (__main__.Cache.test_positions_member_is_not_read) ... ok
+test_refuse_overwrite (__main__.Cache.test_refuse_overwrite) ... ok
+test_zero_drag_rejected (__main__.Cache.test_zero_drag_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 1.447s
+
+OK

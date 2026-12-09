@@ -1,0 +1,186 @@
+{
+  "schema": "c_final_operational_preflight_v1",
+  "created_utc": "2026-11-26T22:56:47.764297+00:00",
+  "complete": true,
+  "operational_ready": true,
+  "code_or_config_edited": false,
+  "scientific_inference_performed": false,
+  "model_instantiated": false,
+  "dataset_arrays_opened": false,
+  "dataset_rgb_opened": false,
+  "test_gt_or_semantic_scores_read": false,
+  "new_training": false,
+  "cloud_operations": false,
+  "canonical_branch": "yunxiang/c-final-integration-20261126",
+  "observed_head_at_start": "1f04db4c0494623d7c883d818e44d0c8d4e8cc7a",
+  "formal_tag": {
+    "name": "freeze-2026-11-28",
+    "local_ref_exists": false,
+    "remote_refs_checked": true,
+    "remote_ref_exists": false,
+    "remote_check_scope": "git ls-remote origin refs/tags/freeze-2026-11-28 and peeled ref returned no rows; check time precedes root tag creation.",
+    "tag_created_or_moved": false
+  },
+  "dataset": {
+    "release": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-yunxiang-e6/data/v21_release/simulator_v21",
+    "sha256": {
+      "bulk500.json": "70121e9222201eb76cdb7e464b6a202d841cb58b6e7f95564aa7cd420b0c788b",
+      "verified_hashes.json": "c0a286042e0a509fe9498177048e9c2395593e9219e31415150301ab1061b685",
+      "calibration.json": "629079c179477bd4ac530475f82e9b5288151de664cb534ebc889dd487d30471"
+    },
+    "counts": {
+      "train:True": 290,
+      "val:True": 55,
+      "test:True": 55,
+      "test:False": 100
+    },
+    "inventory_objects": 500,
+    "admitted_val_and_test_objects": 210,
+    "required_names_per_object": [
+      "meta.json",
+      "points.npy",
+      "feat_vis.npy",
+      "dino_feat.npy",
+      "raw_prompt_text_logit.npy",
+      "raw_prompt_click_logit.npy",
+      "prompt_vis_click.npy",
+      "gt_mask_set.npy",
+      "gt_mask_instance.npy",
+      "clicks.json",
+      "cameras.json",
+      "visibility_by_view.npy",
+      "rgb/view_00.png",
+      "rgb/view_01.png",
+      "rgb/view_02.png",
+      "rgb/view_03.png",
+      "rgb/view_04.png",
+      "rgb/view_05.png",
+      "rgb/view_06.png",
+      "rgb/view_07.png"
+    ],
+    "required_name_count": 20,
+    "required_hash_entries": 4200,
+    "missing_file_paths": [],
+    "missing_inventory_entries": [],
+    "path_stat_only_input_bytes": {
+      "val": 199485160,
+      "test": 556455596
+    },
+    "input_bytes_rehashed": false,
+    "scope": "Metadata JSON and path/stat checks only. Actual object arrays, GT arrays and RGB bytes were not opened."
+  },
+  "models": {
+    "registry_sha256": "c3e4b5d8d85b534538b20647e1405660e7c116279f9bd605e0cfcc151e48d624",
+    "mapping_source": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-final-20261126/docs/evidence/c_b_handoff_integration_20261126/registry_audit/local_registry_mapping.json",
+    "mapping_sha256": "7959d29d726ac8b5c1770640dd4851b8d64d0e1a034b210ad96c028268516174",
+    "checkpoint_paths": 57,
+    "missing_checkpoint_paths": [],
+    "original_registry_counts": {
+      "arms": 19,
+      "checkpoints": 57,
+      "model_condition_cells": 249
+    },
+    "new_checkpoint_loading_or_forward": false,
+    "prior_model_integrity_audit": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-final-20261126/docs/evidence/c_b_handoff_integration_20261126/registry_audit/audit.json"
+  },
+  "point_sam": {
+    "source_path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/pointsam/Point-SAM",
+    "source_commit": "25f4fd9675479f3c951e830771595855ff7ed466",
+    "source_worktree_clean": true,
+    "weight_path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/pointsam/model.safetensors",
+    "weight_bytes": 1244245632,
+    "weight_sha256": "bfe0aa4fee2d3c08251271e597954e6a2d26209d003c724d0ff049f578410ab2",
+    "weight_rehashed_in_this_preflight": true,
+    "python": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/dog_motion_pilot/.venv/bin/python",
+    "dependency_directory": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/pointsam/deps",
+    "required_pythonpath": [
+      "/Users/twentee/Documents/Codex/2026-11-20/genj/work/pointsam/deps",
+      "src"
+    ],
+    "portable_import_chain_verified": true,
+    "parameters_from_prior_strict_load": 311042348,
+    "runtime": {
+      "device": "cpu",
+      "dtype": "float32",
+      "portable_ops": true,
+      "num_groups": 512,
+      "group_size": 64,
+      "threads": 4,
+      "inference_seed": 0
+    },
+    "module_versions": {
+      "python": "3.12.14",
+      "torch": "2.15.0",
+      "torchvision": "0.29.2",
+      "numpy": "2.3.5",
+      "scipy": "1.18.1",
+      "Pillow": "13.0.0",
+      "timm": "1.0.22",
+      "safetensors": "0.8.0",
+      "huggingface_hub": "0.36.0"
+    },
+    "optional_missing_modules": [
+      "einops",
+      "omegaconf",
+      "torch_cluster",
+      "torch_geometric"
+    ],
+    "optional_missing_modules_not_required_by_selected_portable_import_chain": true,
+    "existing_full_val_timing": {
+      "source": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-yunxiang/outputs/pointsam_seen_val_55_official_color/summary.json",
+      "source_sha256": "ecc339e96a2a38b7e199a52d76d691e18328508bc9919c48b757d199beb7ac0f",
+      "objects": 55,
+      "text_targets": 239,
+      "click_targets": 460,
+      "seconds": 37.83076045801863,
+      "GT_read": false
+    },
+    "existing_actual_backend_smoke": {
+      "source": "docs/results/c-test-rehearsal-20261126/pointsam_SUMMARY.json",
+      "objects": 2,
+      "inference_seconds": 5.079587083309889,
+      "cli_wall_seconds": 6.958342082798481
+    },
+    "fresh_val_run_feasible": true
+  },
+  "host": {
+    "platform": "macOS-26.5.1-arm64-arm-64bit",
+    "logical_cpus": 10,
+    "physical_memory_bytes": 25769803776,
+    "memory_pressure_free_percentage": 66,
+    "filesystem_free_bytes": 572567388160,
+    "OMP_NUM_THREADS": 4,
+    "MKL_NUM_THREADS": 4,
+    "recommendation": "Use the existing CPU environment and four threads per worker; no AWS launch or package installation is required."
+  },
+  "historical_native_replay_timings": {
+    "small_controls": {
+      "source": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-publication-20261125/outputs/c_controls_review_20261126/audit.json",
+      "source_sha256": "50733cad5585cd6ace02407031bbdf4703eb3e05a1e7d92da0c3f24097a698f3",
+      "historical_runs": 30,
+      "objects_per_run": 55,
+      "seconds_min": 1.2276267083361745,
+      "seconds_median": 2.2079219790175557,
+      "seconds_max": 3.597051208373159,
+      "seconds_sum": 67.46468749502674,
+      "scope": "Existing replay timings only; not a new benchmark or a guarantee for all original condition loops."
+    },
+    "click_pointnet2_8000": {
+      "source": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-click8000-20261126/outputs/c_click8000_review_20261126/audit.json",
+      "source_sha256": "a3b934e744d34755ae265f9dcfd772892a80248b50651e529158f74d7b7143e1",
+      "historical_runs": 15,
+      "objects_per_run": 55,
+      "seconds_min": 4.342343875207007,
+      "seconds_median": 4.647432125173509,
+      "seconds_max": 5.18960329098627,
+      "seconds_sum": 69.85197850130498,
+      "scope": "Existing replay timings only; not a new benchmark or a guarantee for all original condition loops."
+    }
+  },
+  "timing_limitations": [
+    "Current source orchestration, hash verification, export, bootstrap and target counts determine actual completion time.",
+    "Do not interpret an existing identity-array comparison timing as a guarantee for every nine-condition run.",
+    "No unseen target count or model performance was inspected to produce this report."
+  ],
+  "next_gate": "Root must create immutable tag after final execution materials are committed, then pass synthetic and full seen-val rehearsals before opening production test arrays."
+}

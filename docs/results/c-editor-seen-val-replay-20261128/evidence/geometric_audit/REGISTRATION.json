@@ -1,0 +1,32 @@
+{
+  "schema": "c_independent_geometric_saved_output_audit_registration_v1",
+  "registered_utc": "2026-11-28T18:12:19.699445+00:00",
+  "audit_script_sha256": "92df1c0dcc8590d27e754b96aa7553bc81e0ac9d7da3933fafa956be6e8eda07",
+  "controller_registration_sha256": "dd2063c2b44d003225709fcdd749409b1921c0d7264cbdd86c9bc26abdc26473",
+  "controller_source_sha256": {
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-editor-replay-20261128/src/srepair/edit/c_editor_geometric_val.py": "f4319f3e9abd6ae3576becd5c2c4fdb0e29dfc2a2a3623f0c0c98e054c58589d",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-editor-replay-20261128/src/srepair/edit/c_editor_replay.py": "30742f09236de0b87cb94a9902a38cd2bc2a04d329bf02afc9a91a1f6ba7d190",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-editor-replay-20261128/src/srepair/edit/c_comparators.py": "9042b74345a3b9d0aca91d72aee2f208299e45ea6dc110a16d9fa15b42cf1440",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-editor-replay-20261128/src/srepair/edit/_frozen_drag_solver.py": "a6aff08819df3d729abbc6cc2cff64c61ee489d42d371469809b5745a75b701a",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-editor-replay-20261128/src/srepair/edit/c_metrics.py": "6cfc52958ab229566b414085e88aca3bd622ae3699838f1b5565b7f08c03ba3d",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-editor-replay-20261128/src/srepair/edit/b_train.py": "024281c0962a62c1c57520c33cd2ad2eddae2860f5fb35c20c3124321038f8e0",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-editor-replay-20261128/src/srepair/edit/b_data.py": "10bb6c11f64424a1e667b754695e5168d47097dffe5530db41d905e602dad97f"
+  },
+  "config_sha256": "959d03782b66b5d9dcc988229faf7eda58cc412db77e37f77f97a95f25807c7d",
+  "accepted_plan_path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-edit-v4-20261127/outputs/c_lambda_selection_20261127/SELECTION_PLAN.json",
+  "accepted_plan_file_sha256": "bb0a728cbb54000d381477187fff1558651ecf7d4c332172e14422781fc3171d",
+  "accepted_plan_identity": "230ab9e9f7d15aa391b26a026533faeb830254a802c19785a59bef3ce02d7caf",
+  "scope": "Independent saved JSON arithmetic and integrity only. No model/solver/GT rescoring, CI/bootstrap or held-out access.",
+  "registration_timing": "Written after complete RESULT exists and before this audit reads object result files. Coordinator disclosed three overall means before this registration; no method, threshold, population or criterion is selected by this arithmetic audit.",
+  "population": {
+    "objects": 55,
+    "valid_targets": 459,
+    "drags": 16,
+    "lbs_repaired": 22032,
+    "hard_raw": 7344,
+    "hard_repaired": 22032
+  },
+  "numeric_aggregate_absolute_tolerance": 1e-12,
+  "raw_condition": "one deterministic condition, no seed replication",
+  "failure_criterion": "Any failure record or incomplete batch fails integrity audit."
+}

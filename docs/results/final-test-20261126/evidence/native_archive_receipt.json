@@ -1,0 +1,8 @@
+{
+  "path": "outputs/final_freeze_20261126/delivery/final_test_native_outputs.zip",
+  "sha256": "c05079c031bd531d639caeac8b3e67104953718953110ccb3942375301396e36",
+  "bytes": 1731788517,
+  "files": 39269,
+  "seconds": 42.537268375,
+  "execution_commit": "07b031e83a675adf337401a0747d82f27971b0bd"
+}

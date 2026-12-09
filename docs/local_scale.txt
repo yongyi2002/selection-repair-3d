@@ -1,0 +1,47 @@
+Local CPU expansion, 2026-11-24
+
+Launch from the existing workspace root (the directory containing work/ and outputs/):
+  caffeinate -i python3 work/selection-repair-git/scripts/run_scale_cpu.py
+Or set SREPAIR_WORKSPACE to that workspace root. The currently running original
+controller is work/scale_cpu/run_scale.py; do not start another copy. An exclusive
+file lock prevents concurrent controllers. Configuration is work/scale_cpu/plan.json.
+
+This workflow depends on the existing pretrained checkpoints, source folders,
+local vendor packages and the verified Day-1 outputs described in a_handoff.txt.
+Fetch the pinned official annotation index with scripts/fetch_partnext_index.py
+from the workspace root before starting. Source GLBs are fetched only as needed.
+
+Status: outputs/scale_cpu/status.json. Per-object logs and append-only events are
+in the same output root. Partial files are not completion markers. Every completed
+object must have quality.json AND pass the original full schema validation.
+
+Before 500: 30 completed pilot objects, >=6 categories and >=4 per category;
+runtime success >=80%; median visible coverage >=70%; p95 per-object generation
+<=600 seconds and estimated 500 generation <=24 hours. For each prompt protocol,
+>=50% of targets must have raw IoU>=0.1, and each category median must be >=0.05.
+At most half of text targets may participate in identical-hard-mask collisions.
+All full schema checks and independent ray/point-label checks must pass.
+These are engineering screening rules, not scientific significance thresholds.
+Poor prompts are never removed to make the gate pass. Ground-truth-assisted click
+and text metrics are separate. Pilot semantic reports use only development data.
+
+If a gate fails the controller stops with pilot_analysis.json; it must not silently
+lower gates. If all pass, acquire 500 CPU-compatible, heuristically deduplicated
+objects before freezing splits. Pilot stays train/development. Bed/Guitar are
+unseen test categories. Non-pilot seen objects are deterministically divided about
+70/15/15 among train/val/test. Bulk semantic diagnostics are disabled. Model/prompt
+settings are identical to the pilot. No repair training or PCA fit occurs here.
+Do not claim that heuristic geometry deduplication guarantees absence of leakage.
+
+Each raw mesh is <=40 MiB, <=80k faces and 2..64 masks; unsupported transparency,
+instancing and annotation mismatches are rejected with reasons. This represents
+an explicitly restricted subset. The controller stops below 50 GiB free space,
+above 50 GiB total scale-workspace/output usage, after excessive pilot runtime
+failures, or on a frozen-bulk object failure. It does not silently replace frozen
+test objects after inference. Investigate errors before restarting. Candidate,
+pilot and inventory files allow restart; no AWS resources are created.
+
+Current app heartbeat 3d checks every 15 minutes and reports only meaningful
+changes or failures. Keep the computer awake; caffeinate prevents idle sleep,
+not shutdown or all forms of lid-close sleep. The app must remain available for
+follow-up checks. The Python controller itself handles the 30-to-500 decision.

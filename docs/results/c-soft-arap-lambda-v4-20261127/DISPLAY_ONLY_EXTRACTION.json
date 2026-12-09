@@ -1,0 +1,50 @@
+{
+  "schema": "srepair_display_only_lambda_delivery_v1",
+  "complete": true,
+  "created_utc": "2026-11-28T05:55:46.729694+00:00",
+  "source_commit": "e7f2bbe6ef2991765a9066c547e6e921e60968a2",
+  "report_helper_sha256": "c9f872f269ecb9b99d348b0c55062726a3b83d34e31799e7d3118999e6992053",
+  "input_sha256": {
+    "FREEZE.json": "e66e32f2795c139fc0c5c03b7d720034226ca0192b0071ea7a7c8bd6e53ae382",
+    "PLAN.json": "bb0a728cbb54000d381477187fff1558651ecf7d4c332172e14422781fc3171d",
+    "LAUNCH.json": "798488f29fea48324db8458a94161dea30969f06fb08e6bd6eb57eb1ec3ddfc9",
+    "audit_1": "f77d784abf906382f3dabf4839cbd24020ad93a24ad9007885c3342bac968982",
+    "audit_2": "dcde862fef2ba7e65ed189aec3f165ac41c88816bd55df145967b95e8a0ad0b7"
+  },
+  "output_source_sha256": {
+    "c_comparators.py": "9042b74345a3b9d0aca91d72aee2f208299e45ea6dc110a16d9fa15b42cf1440",
+    "c_metrics.py": "6cfc52958ab229566b414085e88aca3bd622ae3699838f1b5565b7f08c03ba3d",
+    "c_select_lambda.py": "32f137603d2892dfebbd7ef8b8c483c3a250faaaca75976e5ad50375a50da993",
+    "_frozen_drag_solver.py": "a6aff08819df3d729abbc6cc2cff64c61ee489d42d371469809b5745a75b701a"
+  },
+  "output_csv_sha256": {
+    "common_invalid_targets.csv": "f024fe023c6d821d0609e8b0ea3dd84f861504f8e7340156aa79e7f66f54921f",
+    "grid_by_category.csv": "87ce9646d43a9444c901a183abc90caafbcbc6174467ad7c6a8b61d23006c1b3",
+    "grid_category_macro.csv": "ecb383ed4f42a29711e35da50a2d92aa39e7cafe412b1950e32b3867483813f8"
+  },
+  "row_counts": {
+    "grid_category_macro": 9,
+    "grid_by_category": 54,
+    "common_invalid_targets": 1
+  },
+  "saved_selected": {
+    "lambda_h": 100,
+    "lambda_a": 1,
+    "score": 0.2017023749151645,
+    "minimum_grid_score": 0.2017023749151645,
+    "tied_pairs": [
+      [
+        100,
+        1
+      ]
+    ],
+    "tie_tolerance": 0.0001,
+    "rule": "within 1e-4 of minimum, ascending (lambda_h, lambda_a)"
+  },
+  "source_scope": "completed saved JSON and immutable Git blobs only",
+  "new_candidate_choice": false,
+  "new_statistics": false,
+  "original_arrays_read": false,
+  "new_inference_or_solver_execution": false,
+  "new_bootstrap": false
+}

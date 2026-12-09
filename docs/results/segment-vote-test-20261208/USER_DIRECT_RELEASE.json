@@ -1,0 +1,11 @@
+{
+  "status": "released",
+  "authorization_mode": "user_direct",
+  "user_authorization": "别演练了直接跑啊！",
+  "plan_sha256": "658d223982e107199502b8cd47fed047f9bb6a09c674b037540bb505fc3856b8",
+  "execution_commit": "14802663ed9a1e37dde2a9388ebfc690a598eb93",
+  "authorization_source": "Direct instruction in this Codex conversation, 2026-12-08; supersedes prior team-confirmation/AWS-rehearsal sequence for this supplementary batch only.",
+  "skipped_aws_seen_val_rehearsal": true,
+  "original_freeze_tag_untouched": "freeze-2026-11-28",
+  "method_source_commit": "6e4a675ae9b4f97ea03d1c1c43348d5e96e1739d"
+}

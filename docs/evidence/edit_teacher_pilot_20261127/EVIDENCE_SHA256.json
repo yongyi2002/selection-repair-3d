@@ -1,0 +1,19 @@
+{
+  "README.md": "57db6bb5a5a4f70aa5eceac0ec3d27102723fcc7ec5838b155843e2d1ef6b120",
+  "SHA256.json": "ad54ab9e253e762189d586e7c8661a23a5983c16a7cba4a7319c42635981c589",
+  "first_targets.png": "e4082e7d4476b3e92d4a83e1e4b9594c04f25d311d5a674f6de0bd2f2a7e86be",
+  "input_hashes.json": "3a524e0198fc3ecd5c7fd49463e3fd83d47a0e7a3e8e2ea68f07c6ee7cb3f7ae",
+  "objects.json": "8e30f857d266353770c594af384ba8fd7c55324c548746d11cefad9f3906f9cc",
+  "registration.json": "92538610f3bcfa5395d66ff620cd24a50c23e9ae2c03b7d86c7c1c9e6a01e7f6",
+  "report.html": "072f3cb5bf1eaf5bb10f9f39ff07821b1b0b15a937fca9a9132cfbe15eeedf41",
+  "rows.json": "9a7c6d7462ebb5841bf82eaf6517a8906dd508d9058c610b34350a34f2c3e869",
+  "solver_checks.json": "d90ad9f89b060648e2be21ac8a17051c640e30b5499fe86d5b97e8be80589546",
+  "source/decisions_snapshot.md": "fceb0b690fc3d29d8d0aaec90982090463cfb6fc380f1c61b1b8613a2c3d0d49",
+  "source/registered_solver.py": "a6aff08819df3d729abbc6cc2cff64c61ee489d42d371469809b5745a75b701a",
+  "source/report.py": "3051cd7ce4e71438ebe4dccb3d16c05a5d56ef0633e09737773c0ac6ed16caa5",
+  "source/run.py": "698d45770422546a4a9b52d43fd767c9eb9b3adc66837094628042015d655ffc",
+  "source/visuals.py": "c0807d7966d61b65beb945a0a3ac147b1795de4cffd3cc24059fd0fda0f9d4c2",
+  "status.json": "50d850f9e49d758664a247423f8f03ae65e49f1012ec803585c088b7f1578285",
+  "summary.json": "7b46f6b185b844747ec227558ca87f4c28b28fa842f6018211d6f748ffff67f0",
+  "targets.json": "979da07172e77e1f66db64e68d99a0f270cad7b25495c3162a4bc8d26fefc2b1"
+}

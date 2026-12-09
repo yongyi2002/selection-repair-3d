@@ -1,0 +1,32 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>Teacher pilot diagnostics</title><style>body{max-width:1200px;margin:40px auto;font:16px system-ui;color:#203040;padding:20px}table{border-collapse:collapse;width:100%}td,th{padding:9px;border-bottom:1px solid #ccc;text-align:left}img{max-width:100%}pre{white-space:pre-wrap}</style><h1>GT-conditioned ARAP teacher: train-only pilot</h1><p>Revision 1, pre-confirmation diagnostics. No network training, no training-label export, no val/test arrays. All outcomes retained; reference is not a unique correct edit.</p><h2>Summary</h2><pre>{
+  &quot;scope&quot;: &quot;Train-only teacher diagnostics, not training labels; no model trained&quot;,
+  &quot;protocol_commit&quot;: &quot;5cec4e7ef45fb5e75cf3ef870d86b9b3fb88a6e6&quot;,
+  &quot;objects&quot;: 18,
+  &quot;targets&quot;: 123,
+  &quot;excluded_empty_anchor&quot;: 0,
+  &quot;targets_with_unconstrained_components&quot;: 0,
+  &quot;targets_with_outside_controls&quot;: 9,
+  &quot;targets_with_duplicate_controls&quot;: 4,
+  &quot;solves&quot;: 1968,
+  &quot;successful_solves&quot;: 1968,
+  &quot;failed_solves&quot;: 0,
+  &quot;median_solve_seconds&quot;: 0.11328431247966364,
+  &quot;p95_solve_seconds&quot;: 0.15741427498869592,
+  &quot;max_control_error_over_drag&quot;: 3.1924125921277847e-15,
+  &quot;max_anchor_displacement_over_drag&quot;: 0.0,
+  &quot;max_displacement_over_drag&quot;: 1.2079900366203646,
+  &quot;estimated_39744_serial_seconds_mean&quot;: 4758.499406622973,
+  &quot;elapsed_seconds&quot;: 239.16934008395765,
+  &quot;environment&quot;: {
+    &quot;python&quot;: &quot;3.13.9&quot;,
+    &quot;numpy&quot;: &quot;2.3.5&quot;,
+    &quot;scipy&quot;: &quot;1.16.3&quot;,
+    &quot;threads_env&quot;: {
+      &quot;OPENBLAS_NUM_THREADS&quot;: &quot;1&quot;,
+      &quot;OMP_NUM_THREADS&quot;: &quot;1&quot;,
+      &quot;VECLIB_MAXIMUM_THREADS&quot;: &quot;1&quot;
+    }
+  },
+  &quot;max_xyz_snap_distance_over_height&quot;: 0.13498312929027617,
+  &quot;interpretation&quot;: &quot;Numerical pilot succeeded under revision 1. This is not validation of naturalness. Nine targets have outside-GT sampled controls; four targets have two clicks mapped to one sampled control. Preserve them and explicitly confirm handling before training-label production. Timing estimates are serial extrapolations, not measured parallel throughput.&quot;
+}</pre><h2>Per-object audit</h2><table><tr><th>Category / ID</th><th>Targets</th><th>Empty anchors</th><th>Unconstrained components (targets)</th><th>Outside-GT controls (targets)</th><th>Solve failures</th></tr><tr><td>Bookcase / 04309bc2</td><td>11</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>Bookcase / 04424177</td><td>8</td><td>0</td><td>0</td><td>1</td><td>0</td></tr><tr><td>Bookcase / 08fa0400</td><td>8</td><td>0</td><td>0</td><td>1</td><td>0</td></tr><tr><td>Chair / 02585eec</td><td>12</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>Chair / 07f9f0e5</td><td>12</td><td>0</td><td>0</td><td>1</td><td>0</td></tr><tr><td>Chair / 0a10028c</td><td>10</td><td>0</td><td>0</td><td>1</td><td>0</td></tr><tr><td>Lamp / 06579eef</td><td>8</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>Lamp / 0ad968e0</td><td>1</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>Lamp / 0ae39f4b</td><td>5</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>Mug / 0c0d1ef4</td><td>3</td><td>0</td><td>0</td><td>1</td><td>0</td></tr><tr><td>Mug / 10918bcb</td><td>1</td><td>0</td><td>0</td><td>1</td><td>0</td></tr><tr><td>Mug / 10df3910</td><td>3</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>Sofa / 1a06af05</td><td>11</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>Sofa / 1b626ff2</td><td>3</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>Sofa / 1d1b823c</td><td>6</td><td>0</td><td>0</td><td>2</td><td>0</td></tr><tr><td>Table / 01ba3527</td><td>11</td><td>0</td><td>0</td><td>1</td><td>0</td></tr><tr><td>Table / 020cd6ad</td><td>4</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>Table / 02302fca</td><td>6</td><td>0</td><td>0</td><td>0</td><td>0</td></tr></table><h2>Fixed visual audit</h2><p>First target of each registered object, +x drag of 0.15h. Orange denotes GT target, blue denotes other points, magenta crosses mark sampled controls. Y is displayed vertically. Left: original; right: reference. Identical bounds per pair. Preview alone does not establish topology, collision freedom or naturalness.</p><img src="first_targets.png" alt="18 fixed diagnostic pairs"><h2>Interpretation limits</h2><p>Stored point_index is used exactly as revision 1 prescribes; it is a nearest sampled point, not the original xyz click. Snapping distance and outside-target controls are reported. Any unanchored graph component is flagged even if numerical factorization returns a result. No extra anchors or component filtering were applied. Timing is single-process CPU with explicit one-thread limits, excludes model training and new-object preprocessing, and cannot establish parallel throughput.</p><p>See registration.json, targets.json, rows.json, solver_checks.json and source/ for reproduction.</p></html>

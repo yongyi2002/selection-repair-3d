@@ -1,0 +1,279 @@
+{
+  "synthetic_test": true,
+  "real_test_arrays_read": false,
+  "training_performed": false,
+  "source_objects": [
+    {
+      "object_id": "0f59fe0c3bf04ba98bc7d2224417bff6",
+      "category": "Bookcase",
+      "source_split": "val",
+      "source_seen": true,
+      "synthetic_split": "test",
+      "synthetic_seen": true,
+      "source_meta_sha256": "9ae0b7eb3d62dd9ac613f93b98d6de39c2de66cf8583c38ac42972a7db89b458",
+      "synthetic_meta_sha256": "6004682555cb793b9e71e2343aba85f719b4aa6a9463563cc4162c1b42c81a0c",
+      "array_bytes_unchanged": true
+    },
+    {
+      "object_id": "22be1a9e8b774af2b2ef1845ace1a81c",
+      "category": "Chair",
+      "source_split": "val",
+      "source_seen": true,
+      "synthetic_split": "test",
+      "synthetic_seen": false,
+      "source_meta_sha256": "84f2fc271e72c5c7d7a8e47be973f916ee85431955e8377b44cfbc9ec22e08a0",
+      "synthetic_meta_sha256": "e43a0c121b55894648c8ee18fd1f4bc304183b31c242e6bb65d9d20b30544f9e",
+      "array_bytes_unchanged": true
+    }
+  ],
+  "added_assets": {
+    "0f59fe0c3bf04ba98bc7d2224417bff6/clicks.json": {
+      "source": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-yunxiang-e6/data/v21_release/simulator_v21/objects/0f59fe0c3bf04ba98bc7d2224417bff6/clicks.json",
+      "sha256": "c8d75da080d31d81e19bd10cc5151684aab874c671d31edb4c82c9cd3e7ee4f5"
+    },
+    "0f59fe0c3bf04ba98bc7d2224417bff6/cameras.json": {
+      "source": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-yunxiang-e6/data/v21_release/simulator_v21/objects/0f59fe0c3bf04ba98bc7d2224417bff6/cameras.json",
+      "sha256": "b4cb968617916e6a09027a8e5ca778c3b29bebc2dd82862c28976161dc51049e"
+    },
+    "0f59fe0c3bf04ba98bc7d2224417bff6/visibility_by_view.npy": {
+      "source": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-yunxiang-e6/data/v21_release/simulator_v21/objects/0f59fe0c3bf04ba98bc7d2224417bff6/visibility_by_view.npy",
+      "sha256": "5a3b4d8e5461f7b7d46a470071a879077ec72a36d13ee266e0955a91b29199a2"
+    },
+    "0f59fe0c3bf04ba98bc7d2224417bff6/rgb/view_00.png": {
+      "source": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-yunxiang-e6/data/v21_release/simulator_v21/objects/0f59fe0c3bf04ba98bc7d2224417bff6/rgb/view_00.png",
+      "sha256": "84d02a54c8df8c65abcdc3ee0edd215b21c3987a71ee263aee8cac2576b4c953"
+    },
+    "0f59fe0c3bf04ba98bc7d2224417bff6/rgb/view_01.png": {
+      "source": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-yunxiang-e6/data/v21_release/simulator_v21/objects/0f59fe0c3bf04ba98bc7d2224417bff6/rgb/view_01.png",
+      "sha256": "2b9241d5aa3386c4635fd952442f0899175f45ffa40619c1021851bf4604ac50"
+    },
+    "0f59fe0c3bf04ba98bc7d2224417bff6/rgb/view_02.png": {
+      "source": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-yunxiang-e6/data/v21_release/simulator_v21/objects/0f59fe0c3bf04ba98bc7d2224417bff6/rgb/view_02.png",
+      "sha256": "5c1d5c7189c9ccec5d964833fdac23b5ac0578c8bd8327243a368df73fa221eb"
+    },
+    "0f59fe0c3bf04ba98bc7d2224417bff6/rgb/view_03.png": {
+      "source": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-yunxiang-e6/data/v21_release/simulator_v21/objects/0f59fe0c3bf04ba98bc7d2224417bff6/rgb/view_03.png",
+      "sha256": "0e0129e34a2d4d76e3be59df945f084b2fa5f6343b7e6b27c55864bfaf65a9cc"
+    },
+    "0f59fe0c3bf04ba98bc7d2224417bff6/rgb/view_04.png": {
+      "source": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-yunxiang-e6/data/v21_release/simulator_v21/objects/0f59fe0c3bf04ba98bc7d2224417bff6/rgb/view_04.png",
+      "sha256": "45470e3f611d40cc032343b794bd1b06c0f7bb4868663c7f0f79e64984d0a5a9"
+    },
+    "0f59fe0c3bf04ba98bc7d2224417bff6/rgb/view_05.png": {
+      "source": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-yunxiang-e6/data/v21_release/simulator_v21/objects/0f59fe0c3bf04ba98bc7d2224417bff6/rgb/view_05.png",
+      "sha256": "d1b10cce08221c212bac40d661816b33271c2c9dc61dd00bd6eaa9ff68791a01"
+    },
+    "0f59fe0c3bf04ba98bc7d2224417bff6/rgb/view_06.png": {
+      "source": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-yunxiang-e6/data/v21_release/simulator_v21/objects/0f59fe0c3bf04ba98bc7d2224417bff6/rgb/view_06.png",
+      "sha256": "ed1d03fef1b131430bf37670d8a44e4fd423b76e1497d2184586fc4b05826912"
+    },
+    "0f59fe0c3bf04ba98bc7d2224417bff6/rgb/view_07.png": {
+      "source": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-yunxiang-e6/data/v21_release/simulator_v21/objects/0f59fe0c3bf04ba98bc7d2224417bff6/rgb/view_07.png",
+      "sha256": "ed92ce4cb9656f9420388e67700802af715ff96ccbf603abfe6e900250c1be62"
+    },
+    "22be1a9e8b774af2b2ef1845ace1a81c/clicks.json": {
+      "source": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-yunxiang-e6/data/v21_release/simulator_v21/objects/22be1a9e8b774af2b2ef1845ace1a81c/clicks.json",
+      "sha256": "047a9191ba9dd552dfaa897b65472c1236cb0b8db7427ceaadb308e22c458916"
+    },
+    "22be1a9e8b774af2b2ef1845ace1a81c/cameras.json": {
+      "source": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-yunxiang-e6/data/v21_release/simulator_v21/objects/22be1a9e8b774af2b2ef1845ace1a81c/cameras.json",
+      "sha256": "55ce035e197bd7dcabef76e35d8f6122620527b00efb23999923b05bdb12439e"
+    },
+    "22be1a9e8b774af2b2ef1845ace1a81c/visibility_by_view.npy": {
+      "source": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-yunxiang-e6/data/v21_release/simulator_v21/objects/22be1a9e8b774af2b2ef1845ace1a81c/visibility_by_view.npy",
+      "sha256": "ee7b86e1818144cc4b2bb9ecfee6746e2b7620e8a532a47d84819e1e2b80eaac"
+    },
+    "22be1a9e8b774af2b2ef1845ace1a81c/rgb/view_00.png": {
+      "source": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-yunxiang-e6/data/v21_release/simulator_v21/objects/22be1a9e8b774af2b2ef1845ace1a81c/rgb/view_00.png",
+      "sha256": "f3a4b735909ff3ae164482d900e561b5fc2e36789a9deb3acbcdf44d830ec04d"
+    },
+    "22be1a9e8b774af2b2ef1845ace1a81c/rgb/view_01.png": {
+      "source": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-yunxiang-e6/data/v21_release/simulator_v21/objects/22be1a9e8b774af2b2ef1845ace1a81c/rgb/view_01.png",
+      "sha256": "18bef13b06cb2a73a04c8520cbb9c9414bd9a27184847702ee50b072bf42e9f4"
+    },
+    "22be1a9e8b774af2b2ef1845ace1a81c/rgb/view_02.png": {
+      "source": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-yunxiang-e6/data/v21_release/simulator_v21/objects/22be1a9e8b774af2b2ef1845ace1a81c/rgb/view_02.png",
+      "sha256": "13fb66715dab18a6186b0aafad7a6e76689979079e1a252858b4507709e0f7da"
+    },
+    "22be1a9e8b774af2b2ef1845ace1a81c/rgb/view_03.png": {
+      "source": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-yunxiang-e6/data/v21_release/simulator_v21/objects/22be1a9e8b774af2b2ef1845ace1a81c/rgb/view_03.png",
+      "sha256": "85342f4a13f60155107d12d265afd5de63465c2bfd1a3e069ee3be7513643e76"
+    },
+    "22be1a9e8b774af2b2ef1845ace1a81c/rgb/view_04.png": {
+      "source": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-yunxiang-e6/data/v21_release/simulator_v21/objects/22be1a9e8b774af2b2ef1845ace1a81c/rgb/view_04.png",
+      "sha256": "343f17b155b40d4b95145e369a5268852570cd33962f5aab9d8693b5675159d0"
+    },
+    "22be1a9e8b774af2b2ef1845ace1a81c/rgb/view_05.png": {
+      "source": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-yunxiang-e6/data/v21_release/simulator_v21/objects/22be1a9e8b774af2b2ef1845ace1a81c/rgb/view_05.png",
+      "sha256": "10637891a8595d9d16002d146ecbadb056968b84b645f2def455707a4691625f"
+    },
+    "22be1a9e8b774af2b2ef1845ace1a81c/rgb/view_06.png": {
+      "source": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-yunxiang-e6/data/v21_release/simulator_v21/objects/22be1a9e8b774af2b2ef1845ace1a81c/rgb/view_06.png",
+      "sha256": "9f5150a4e6df0db5f204b27168f16c5b1b86ac91eebf3c670ca8e98c2e908979"
+    },
+    "22be1a9e8b774af2b2ef1845ace1a81c/rgb/view_07.png": {
+      "source": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-yunxiang-e6/data/v21_release/simulator_v21/objects/22be1a9e8b774af2b2ef1845ace1a81c/rgb/view_07.png",
+      "sha256": "c01dc796d20f545ab0b3c346bb7a8ccb967934270b881d5c983739bb30a6cfd4"
+    }
+  },
+  "previous_rehearsal_summary_sha256": "c096ed6f08242d9b995f47e67bb6676de31c19c2b7679c28c21e1a4bc46a9b7b",
+  "manifest_binding": {
+    "original_path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-publication-20261125/outputs/c_synthetic_test_rehearsal_20261126/synthetic_data/manifest.json",
+    "new_path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-publication-20261125/outputs/c_pointsam_synthetic_test_rehearsal_20261126/synthetic_data/manifest.json",
+    "sha256": "6fe7a96cadb450dda27b2d37a0cef27ee26fac6c4d586ecfdddd695b6bd68ff9",
+    "bytes_unchanged": true,
+    "new_checkpoint_binding_required": false
+  },
+  "checkpoint": {
+    "path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/pointsam/model.safetensors",
+    "sha256": "bfe0aa4fee2d3c08251271e597954e6a2d26209d003c724d0ff049f578410ab2",
+    "bytes": 1244245632,
+    "copied": false,
+    "modified": false
+  },
+  "official_source_commit": "25f4fd9675479f3c951e830771595855ff7ed466",
+  "execution_source_sha256": {
+    "src/srepair/baselines/pointsam_predict.py": "ff91bd48017a755f99c3ba6f88abfdf348f46c52b4bc0c463c13b6531d5d1c8f",
+    "src/srepair/baselines/pointsam_backend.py": "1792c069b6dd0e6e5a35e0c42eab8df6561dd5c0b831bd6372409511fbd393a2",
+    "src/srepair/baselines/pointsam_adapter.py": "2c24601be4afdfb7606574c2fe18f6e1d101e24d7336a97344ed997a08863bfa",
+    "src/srepair/eval/test_access.py": "d4617f3c1edb17a445cade75ac1a4e0ad2e1c0a2d719a4787a19344b1a1963bf",
+    "src/srepair/eval/evaluate.py": "4845dfb93349200a0917081f44b4da54a376a84897c7f91214d67858c57cf380",
+    "src/srepair/eval/run_log.py": "3e1d7590f4f4b758f3ba3826263c398c63a8446781b2294ec9d06dce2e552352",
+    "src/srepair/eval/predictions.py": "b1a8c0d1eab436da39dbc9aed792641a564242800de8c8a7037ded94f98f3dce",
+    "src/srepair/eval/lbs_edit.py": "121123d3bbc5c354134e41260704b6eba2628795ca8550bd78aabae29b1e1ef1",
+    "src/srepair/eval/metrics.py": "f7e68259ca2bc77ddf8263ae4b8a119023e32886a8950e5004710e3dff5cacb9",
+    "src/srepair/eval/stats.py": "02fad5ec37a7efd91aaf4247ea6055c9e67744a081f04127ae5994b15fd343f2"
+  },
+  "driver_sha256": "d5d159d44a3c9edcf0fbd2029c1389ef14c8d9959b4f2351c948ab6e1112a43f",
+  "thresholds": {
+    "text": {
+      "raw": 0.5,
+      "smooth16": 0.5,
+      "pointsam_mask": 0.5
+    },
+    "click": {
+      "raw": 0.1,
+      "smooth16": 0.3,
+      "pointsam_mask": 0.7
+    }
+  },
+  "original_rehearsal_tree_sha256": {
+    "README.md": "55ef1d6264af28f53142f50be8f4df6444aafe777f3f6cd63a48b00f38892d4b",
+    "SUMMARY.json": "c096ed6f08242d9b995f47e67bb6676de31c19c2b7679c28c21e1a4bc46a9b7b",
+    "b_cli_launcher.py": "0363962059dac9a12f6a46c4c01b242562435e695e1b32b081daae6479db9a2f",
+    "b_predict_click.command.json": "6903c0043405c1712f589f6d8a3700c478fd66cce653c8b7cc00928ccc7feb6e",
+    "b_predict_click.stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "b_predict_click.stdout.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "b_predict_text.command.json": "b70180c027207409cf3c095081c8e0b04485e91c80823958e39872cca61cec0d",
+    "b_predict_text.stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "b_predict_text.stdout.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "b_predictions/click/audit.json": "9406233d32dbfa3f7d09d521cb49a9f3311134d0af2d4bf4c903b658fa710231",
+    "b_predictions/click/results.json": "a0959bbdea3be045ee4ff20c4e9e6b3bad215f4abeff1246eb3a1cef90c0594b",
+    "b_predictions/click/test/identity/0f59fe0c3bf04ba98bc7d2224417bff6.npy": "a5439229e90a9cfe179488025b81cbd58988db88d257621c2ea01292caad2f3f",
+    "b_predictions/click/test/identity/22be1a9e8b774af2b2ef1845ace1a81c.npy": "2b05d1353d12d56668255bfd05bd1fe8b28b1a41a705c65197dd135f82abf7fe",
+    "b_predictions/click/test/identity/config.json": "527ba55dde6826700bb9bb65da2210f50ecb7fb4e2de0d4f5f608b7fba1630e5",
+    "b_predictions/click/test/identity/metrics.json": "5b5726d2bf5bd723e79e05f18db0577683e83f9515f1caaca65724a68128f257",
+    "b_predictions/text/audit.json": "f59d3bbe18f6aada6116504412dfd5af898ec04e080d6af42913799c2f61bc7a",
+    "b_predictions/text/results.json": "a38a9a249140e60ec19f0b687456f27128a435028857fef7849fb7ce5eee5be7",
+    "b_predictions/text/test/identity/0f59fe0c3bf04ba98bc7d2224417bff6.npy": "ba149bf43740df5ddae1cebdc1c075d839fede2d6fa6b02bfdb9669a4b6d4825",
+    "b_predictions/text/test/identity/22be1a9e8b774af2b2ef1845ace1a81c.npy": "e12e501cd0265c749d63ba91cf5117908d30c4644e5883e41a6db8062a033353",
+    "b_predictions/text/test/identity/config.json": "173a5f7c4e6bdc4b49e5b3081480c1f340bc0d7ac60389f2a04ae705cb89126a",
+    "b_predictions/text/test/identity/metrics.json": "c7055ee83164393173a27a40e96d3f77d2a9e9a5b195aa9005e1806ae21b4b3b",
+    "c_evaluate_click.command.json": "1c206f9c6100f067f3b954785d96b7c86685ffb92a6ce3159c31035dd2294894",
+    "c_evaluate_click.stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "c_evaluate_click.stdout.log": "fdd1c5ad17357d4cf586e65e2958603800f2dedd8534bde4c7281964ccdaec50",
+    "c_evaluate_text.command.json": "b7ab6fb1009f05b9ddb88613add22f6958d72d47905b67b6082dffc7a04ca137",
+    "c_evaluate_text.stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "c_evaluate_text.stdout.log": "3610b02bd1477c6e44024c32e674956abcd3704dc2937d6a8efc8336dc709c08",
+    "c_evaluation/click/click/edit_records.json": "25c0dc665bfba66d5b566c76e425232c7b3039724de6e024f70124f864af4f2b",
+    "c_evaluation/click/click/edit_summary.json": "c5aff47652651169518effaaf60aa6933ca57e01c74cec49b413f31b04b7ac54",
+    "c_evaluation/click/click/gt_edit_controls.json": "32c77d49155605b0fdb674fce04c1be699ac2cf655d243326571a534600ea34b",
+    "c_evaluation/click/click/paired_vs_raw.json": "350717bb2ab62b573bda988c1557f9d591d2b50412d7f05b8178e3df8bcf901c",
+    "c_evaluation/click/click/records.json": "2017fd83d89a7a6734b4acd746fa7d5095a19ff17e11dcb19e70218c12284d3f",
+    "c_evaluation/click/click/summary.json": "b4a33b823b1fed37f59cdb9d0ec57686a16d2fe58612d74dc53fd660dd48b038",
+    "c_evaluation/click/click/timing.json": "414332f09c6197fc0e8dc06c713c61328ee444ad9c86a24c77e1977131aa6bc0",
+    "c_evaluation/click/config.json": "6bffd53317a55b9e411167186f01647375d82ee8a09adef55cc50029c43eea6b",
+    "c_evaluation/click/input_hashes.json": "fcb4ad5be009edd42842bc14f8fb78d2b16f7ac1e5d13a1318523f1b5f81e9bd",
+    "c_evaluation/click/predictions/model_rehearsal/click/0f59fe0c3bf04ba98bc7d2224417bff6.json": "bc65c3b746fac67242312ef54da5b263e46afe9c9636341cdb067a4d247d92b3",
+    "c_evaluation/click/predictions/model_rehearsal/click/0f59fe0c3bf04ba98bc7d2224417bff6.npy": "a5439229e90a9cfe179488025b81cbd58988db88d257621c2ea01292caad2f3f",
+    "c_evaluation/click/predictions/model_rehearsal/click/22be1a9e8b774af2b2ef1845ace1a81c.json": "4f7c69db3d7724233d85819e6df785240469f743359ee6b1f2af712284850265",
+    "c_evaluation/click/predictions/model_rehearsal/click/22be1a9e8b774af2b2ef1845ace1a81c.npy": "2b05d1353d12d56668255bfd05bd1fe8b28b1a41a705c65197dd135f82abf7fe",
+    "c_evaluation/click/predictions/raw/click/0f59fe0c3bf04ba98bc7d2224417bff6.json": "7f3356dd0729875fdc448c5fc6edc0759c31d6f18e55ed48d28f9a2d99a4c1a3",
+    "c_evaluation/click/predictions/raw/click/0f59fe0c3bf04ba98bc7d2224417bff6.npy": "f07f6ab8c5e1c8ef22a2a62465cdb29f18169e834c8fe866e8adb0550b6d5fcd",
+    "c_evaluation/click/predictions/raw/click/22be1a9e8b774af2b2ef1845ace1a81c.json": "78fabe4254fd8c9a21c19652d4a982a10b5138d2c0dbf299cc9b41ea1f361468",
+    "c_evaluation/click/predictions/raw/click/22be1a9e8b774af2b2ef1845ace1a81c.npy": "938303d4f2b615f8f6b49578579c3b164f0298d7e1f9944998af13b10c060171",
+    "c_evaluation/click/predictions/smooth16/click/0f59fe0c3bf04ba98bc7d2224417bff6.json": "f3f07f0e8675952c42c2ca0811dfe4d0822c167daf6ce7442b33d81a024f6f2c",
+    "c_evaluation/click/predictions/smooth16/click/0f59fe0c3bf04ba98bc7d2224417bff6.npy": "f64ed0e134c5843202f504e2daa42e2e30cfb7fa33335f48e8673e4038e10e70",
+    "c_evaluation/click/predictions/smooth16/click/22be1a9e8b774af2b2ef1845ace1a81c.json": "f0ae1a666f09e69d9293c361aff15eb5d21fb0069509f2665d8733913611342b",
+    "c_evaluation/click/predictions/smooth16/click/22be1a9e8b774af2b2ef1845ace1a81c.npy": "b5f205942c78eb9e00a80c0532ee5b21fff48d89e1712ead06991c0e60a68a0d",
+    "c_evaluation/click/status.json": "fc081a68abc857e0cdb5bd18199191840e851334dc3ef593cbefaae920ae15c8",
+    "c_evaluation/click/summary.json": "0f21f4be54f54d5f6702149cc4e1a663dd55ed670c3bd69cadf6ff6f9ce7ceea",
+    "c_evaluation/text/config.json": "125938b6edfd6703c2944fa8c1539958347ef9dc9aabc542fb20c09d53d3f103",
+    "c_evaluation/text/input_hashes.json": "3f3dff221292ca3b0fb54d99860a431ceddab1f5f41252633b631fbf527c751d",
+    "c_evaluation/text/predictions/model_rehearsal/text/0f59fe0c3bf04ba98bc7d2224417bff6.json": "bf714a54991c8fc07d7fdb3cf96c09940535a8d0561ac03905dbc329600d87f1",
+    "c_evaluation/text/predictions/model_rehearsal/text/0f59fe0c3bf04ba98bc7d2224417bff6.npy": "ba149bf43740df5ddae1cebdc1c075d839fede2d6fa6b02bfdb9669a4b6d4825",
+    "c_evaluation/text/predictions/model_rehearsal/text/22be1a9e8b774af2b2ef1845ace1a81c.json": "85e782d8172c699a5ac802f8c9c49f105766bf2a6134118c25689d78e8bfd740",
+    "c_evaluation/text/predictions/model_rehearsal/text/22be1a9e8b774af2b2ef1845ace1a81c.npy": "e12e501cd0265c749d63ba91cf5117908d30c4644e5883e41a6db8062a033353",
+    "c_evaluation/text/predictions/raw/text/0f59fe0c3bf04ba98bc7d2224417bff6.json": "ecf8b1604eea96680ad55631aded1d17d641905bda7d5830591efd5dc488a9ff",
+    "c_evaluation/text/predictions/raw/text/0f59fe0c3bf04ba98bc7d2224417bff6.npy": "3fd79b7b412a56bc93649d4b8207d9f039e846a729786e01bca2637383f3b6e0",
+    "c_evaluation/text/predictions/raw/text/22be1a9e8b774af2b2ef1845ace1a81c.json": "85d521d5b1ceb74314d7a1c5be207724fbe315644b32e3bd79b142c5912c6e8d",
+    "c_evaluation/text/predictions/raw/text/22be1a9e8b774af2b2ef1845ace1a81c.npy": "8d03e601bac89109e97cd4094423b8ab726178c662fbd21fd4c860b2fdd2484c",
+    "c_evaluation/text/predictions/smooth16/text/0f59fe0c3bf04ba98bc7d2224417bff6.json": "1138bb7e0f87c9ffaa42ff5438fe14e6357a74353bd0bfb6799b95b562a4fc80",
+    "c_evaluation/text/predictions/smooth16/text/0f59fe0c3bf04ba98bc7d2224417bff6.npy": "0eebfdd84904248849fbdc29616d833220620bae1f91f197ad574fa0a269f2c7",
+    "c_evaluation/text/predictions/smooth16/text/22be1a9e8b774af2b2ef1845ace1a81c.json": "50733a327e132e370279fae5681f200101bbeaba5b9f8d5d84a393cce58825da",
+    "c_evaluation/text/predictions/smooth16/text/22be1a9e8b774af2b2ef1845ace1a81c.npy": "4558ffa1ec4c2891d82622229c9e9890db1dbb8d76e5a8f6bc7b21157aed3d50",
+    "c_evaluation/text/status.json": "fc081a68abc857e0cdb5bd18199191840e851334dc3ef593cbefaae920ae15c8",
+    "c_evaluation/text/summary.json": "99fe398824738affae095431d3085deed8e99184ff73c43297b9b6424b971dd5",
+    "c_evaluation/text/text/edit_records.json": "cb6f0b618756ebb2ab560c703381e1ea28fdad706f45e5beeacc20accb14e0ea",
+    "c_evaluation/text/text/edit_summary.json": "2864365abacbc0bcef781713e547d251893e4a85080ff012346a65145aeb72d9",
+    "c_evaluation/text/text/gt_edit_controls.json": "8f259e8e31a9aa352d526d5b580364ba31c0737b1e618cd5b983f8de03d5d1b6",
+    "c_evaluation/text/text/paired_vs_raw.json": "dac48bfce1acb9e816776dfbbda7fa92e180e596df6a935b52518c1188648c44",
+    "c_evaluation/text/text/records.json": "70243c63686ef674380d2a1a03888e4c0238e97a76315d2b7ed6bce640088b87",
+    "c_evaluation/text/text/summary.json": "e7adb40356ff4f87ec14cb70cfe3e6a012fd445519a61d15a7271e5101b3cd65",
+    "c_evaluation/text/text/timing.json": "50cb4c38c193bf5de11ac58143362d2314cb08c42c5a7ee661eb9393ba9a97ae",
+    "c_prediction_bundle/click/0f59fe0c3bf04ba98bc7d2224417bff6.json": "bc65c3b746fac67242312ef54da5b263e46afe9c9636341cdb067a4d247d92b3",
+    "c_prediction_bundle/click/0f59fe0c3bf04ba98bc7d2224417bff6.npy": "a5439229e90a9cfe179488025b81cbd58988db88d257621c2ea01292caad2f3f",
+    "c_prediction_bundle/click/22be1a9e8b774af2b2ef1845ace1a81c.json": "4f7c69db3d7724233d85819e6df785240469f743359ee6b1f2af712284850265",
+    "c_prediction_bundle/click/22be1a9e8b774af2b2ef1845ace1a81c.npy": "2b05d1353d12d56668255bfd05bd1fe8b28b1a41a705c65197dd135f82abf7fe",
+    "c_prediction_bundle/text/0f59fe0c3bf04ba98bc7d2224417bff6.json": "bf714a54991c8fc07d7fdb3cf96c09940535a8d0561ac03905dbc329600d87f1",
+    "c_prediction_bundle/text/0f59fe0c3bf04ba98bc7d2224417bff6.npy": "ba149bf43740df5ddae1cebdc1c075d839fede2d6fa6b02bfdb9669a4b6d4825",
+    "c_prediction_bundle/text/22be1a9e8b774af2b2ef1845ace1a81c.json": "85e782d8172c699a5ac802f8c9c49f105766bf2a6134118c25689d78e8bfd740",
+    "c_prediction_bundle/text/22be1a9e8b774af2b2ef1845ace1a81c.npy": "e12e501cd0265c749d63ba91cf5117908d30c4644e5883e41a6db8062a033353",
+    "click_b_cli_context.json": "27c625f67d24924aaf2695c2c4191d0e8231467dd06dff8e68c0e9ccf0f8be0e",
+    "synthetic_checkpoints/click/SYNTHETIC_CHECKPOINT_PROVENANCE.json": "2616c5fc81d584c69fbecb3a7453b4051d5d7df587053278bc874312aa8558db",
+    "synthetic_checkpoints/click/checkpoint.pt": "3eb0cf81a2394730913789f92b82f406db7db6e4cb27f99f8c9dd73a03973da9",
+    "synthetic_checkpoints/click/pca.json": "b9652c823d126903fb145bee55853d8713d114d7a64f1900b867815d9faf5b0f",
+    "synthetic_checkpoints/click/pca.npz": "4cb6a3d6a7aacaf9e517ca3962c02b0c6c1fc7d52cbd25e43296aabaf402a913",
+    "synthetic_checkpoints/text/SYNTHETIC_CHECKPOINT_PROVENANCE.json": "c2639f27833ac967cfa2ec9b1b5cd2627d9b9473a5c9dd17450800199db2fc53",
+    "synthetic_checkpoints/text/checkpoint.pt": "264849a5fa56c0633921ebe8f35ade4f093c2d681dcbe547c7a1115b214c6cae",
+    "synthetic_checkpoints/text/pca.json": "eda3ef37f24668f8cce97a7ed897cf393e76eccd497f874756301ee89ea61b5d",
+    "synthetic_checkpoints/text/pca.npz": "4cb6a3d6a7aacaf9e517ca3962c02b0c6c1fc7d52cbd25e43296aabaf402a913",
+    "synthetic_data/manifest.json": "6fe7a96cadb450dda27b2d37a0cef27ee26fac6c4d586ecfdddd695b6bd68ff9",
+    "synthetic_data/objects/0f59fe0c3bf04ba98bc7d2224417bff6/dino_feat.npy": "9c3edea228a65f0b6272c9dfeb5a5ab962d01f39b0ba39455bf50940c8c7f3c5",
+    "synthetic_data/objects/0f59fe0c3bf04ba98bc7d2224417bff6/feat_vis.npy": "1f697ea18845a7dbf9f770fbdc80cecf4de67e4da3843e6e3047bfdd4d8ad783",
+    "synthetic_data/objects/0f59fe0c3bf04ba98bc7d2224417bff6/gt_mask_instance.npy": "7c22ebc913133ebb4ed0f8a8f9d06a3a7f79e760e76db2bd020ce67ddf90e3b6",
+    "synthetic_data/objects/0f59fe0c3bf04ba98bc7d2224417bff6/gt_mask_set.npy": "0fb1fc8ab8d993b36b065c8fb9d6476fb442a7277094cfa0bd788919eb4bbe21",
+    "synthetic_data/objects/0f59fe0c3bf04ba98bc7d2224417bff6/meta.json": "6004682555cb793b9e71e2343aba85f719b4aa6a9463563cc4162c1b42c81a0c",
+    "synthetic_data/objects/0f59fe0c3bf04ba98bc7d2224417bff6/points.npy": "02db6a6e2a32617e91556a92a1be5c21e5deedf312606bcc7e8b920303bf7730",
+    "synthetic_data/objects/0f59fe0c3bf04ba98bc7d2224417bff6/prompt_vis_click.npy": "bd72e032bc3c47198e5370c7db3e07eb070380798fcbf4fa96358ee23330af1b",
+    "synthetic_data/objects/0f59fe0c3bf04ba98bc7d2224417bff6/raw_prompt_click_logit.npy": "f07f6ab8c5e1c8ef22a2a62465cdb29f18169e834c8fe866e8adb0550b6d5fcd",
+    "synthetic_data/objects/0f59fe0c3bf04ba98bc7d2224417bff6/raw_prompt_text_logit.npy": "3fd79b7b412a56bc93649d4b8207d9f039e846a729786e01bca2637383f3b6e0",
+    "synthetic_data/objects/22be1a9e8b774af2b2ef1845ace1a81c/dino_feat.npy": "8f7aa2f5dcc7755735453a60e6cb4f78f5f039046136379fb09be34d962fe02f",
+    "synthetic_data/objects/22be1a9e8b774af2b2ef1845ace1a81c/feat_vis.npy": "c18b74bfe33d95a1b767940fac023c2c96aa6775af9f2fbd6f193c56cedc10da",
+    "synthetic_data/objects/22be1a9e8b774af2b2ef1845ace1a81c/gt_mask_instance.npy": "6fb17c3fcfcc4f5b2566f600ecbc2cc6fa1d5f72084e424260635c2ba056cf8a",
+    "synthetic_data/objects/22be1a9e8b774af2b2ef1845ace1a81c/gt_mask_set.npy": "093d6d0a4111e047ea78d5faf3e34e632e3798ff79b03c4e9f6baed019b164e4",
+    "synthetic_data/objects/22be1a9e8b774af2b2ef1845ace1a81c/meta.json": "e43a0c121b55894648c8ee18fd1f4bc304183b31c242e6bb65d9d20b30544f9e",
+    "synthetic_data/objects/22be1a9e8b774af2b2ef1845ace1a81c/points.npy": "b6fbaa9380d8f772d96d89a1bba2b5dcfca6559ed8bbda98ec41927e8bcdd843",
+    "synthetic_data/objects/22be1a9e8b774af2b2ef1845ace1a81c/prompt_vis_click.npy": "20c63c30ba38c86384f3e94b48e919fc6f287265e67786492456f0322810b62a",
+    "synthetic_data/objects/22be1a9e8b774af2b2ef1845ace1a81c/raw_prompt_click_logit.npy": "938303d4f2b615f8f6b49578579c3b164f0298d7e1f9944998af13b10c060171",
+    "synthetic_data/objects/22be1a9e8b774af2b2ef1845ace1a81c/raw_prompt_text_logit.npy": "8d03e601bac89109e97cd4094423b8ab726178c662fbd21fd4c860b2fdd2484c",
+    "synthetic_data/status.json": "5bd3900de6b9c2340bf2d3759bc64b8e1013b36588bf83c55d1fb58e79ea90f9",
+    "synthetic_test_run_log.jsonl": "29318ad8d74efc32cf78b70583572746a983696e2a0ed9d8e733c47c44ae4600",
+    "text_b_cli_context.json": "4460588657d8baa83e5bfb4dba0ceec5beb9ec1c343eb3cc080c3dae25f717f1"
+  },
+  "environment": {
+    "python": "3.12.14 (main, Aug 25 2026, 13:50:33) [Clang 22.1.3 ]",
+    "executable": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/dog_motion_pilot/.venv/bin/python"
+  },
+  "scope": "Infrastructure rehearsal on copied seen-val objects. Synthetic unseen is artificial; no final-test evidence."
+}

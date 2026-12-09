@@ -1,0 +1,60 @@
+{
+  "complete_runs": 6,
+  "independent_objects": 55,
+  "per_target_operator_weight_records": 8388,
+  "gt_controls": {
+    "checks": 1398,
+    "passed": 1398
+  },
+  "previous_main_summary_sha256_unchanged": true,
+  "baseline_summary_entries_identical": true,
+  "executed_script_sha256_matches": true,
+  "all_invalid_target_counts_zero": true,
+  "run_checks": [
+    {
+      "protocol": "text",
+      "seed": 0,
+      "records": 956,
+      "valid": 956,
+      "empty_failures": 0
+    },
+    {
+      "protocol": "text",
+      "seed": 1,
+      "records": 956,
+      "valid": 956,
+      "empty_failures": 2
+    },
+    {
+      "protocol": "text",
+      "seed": 2,
+      "records": 956,
+      "valid": 956,
+      "empty_failures": 0
+    },
+    {
+      "protocol": "click",
+      "seed": 0,
+      "records": 1840,
+      "valid": 1840,
+      "empty_failures": 0
+    },
+    {
+      "protocol": "click",
+      "seed": 1,
+      "records": 1840,
+      "valid": 1840,
+      "empty_failures": 18
+    },
+    {
+      "protocol": "click",
+      "seed": 2,
+      "records": 1840,
+      "valid": 1840,
+      "empty_failures": 0
+    }
+  ],
+  "all_8_pointnet2_minus_small_success_intervals_include_zero": true,
+  "test_evaluated": false,
+  "main_model_selected": false
+}

@@ -1,0 +1,34 @@
+{
+  "schema": "c_geometric_val_launch_registration_v1",
+  "registered_utc": "2026-11-28T17:54:57.845603+00:00",
+  "source_commit_before_new_wrapper": "dbc0829e3f28473da3f7a47a2dc1e6231d23173c",
+  "wrapper_source_sha256": "f4319f3e9abd6ae3576becd5c2c4fdb0e29dfc2a2a3623f0c0c98e054c58589d",
+  "synthetic_smoke_sha256": "e6c777e0481a1273f8ff64a1c03efe86270820f6743a7b41951134bbcf617f13",
+  "synthetic_smoke": "6cases PASS, frozen metric parity0",
+  "workers": 6,
+  "threads_per_worker": 1,
+  "hard_iterations": 20,
+  "thresholds": {
+    "raw": 0.1,
+    "repair0": 0.4,
+    "repair1": 0.3,
+    "repair2": 0.2
+  },
+  "full_population": [
+    55,
+    459,
+    16
+  ],
+  "expected_records": {
+    "lbs_repaired": 22032,
+    "hard_raw": 7344,
+    "hard_repaired": 22032
+  },
+  "expected_hard_API_calls": 29376,
+  "raw_replication": "deterministic label once, no invented training/repair seeds",
+  "C4_recomputed": false,
+  "new_threshold_lambda_choice": false,
+  "bootstrap_or_new_pairwise_significance": false,
+  "retries_or_method_row_filtering": false,
+  "scope": "Complete fixed comparator1--3 seen-val rehearsal only; no training, original test or newheldout arrays. All failures preserved."
+}

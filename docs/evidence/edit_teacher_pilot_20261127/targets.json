@@ -1,0 +1,2339 @@
+[
+  {
+    "category": "Bookcase",
+    "object_id": "04309bc2e3674b80a81b85de516a00cb",
+    "target_index": 0,
+    "instance_id": 2,
+    "target_name": "shelf body",
+    "n_target": 168,
+    "n_anchor": 1487,
+    "n_free": 393,
+    "control_indices": [
+      1909,
+      943
+    ],
+    "controls_outside_gt": 0,
+    "distinct_controls": 2,
+    "max_xyz_snap_distance_over_height": 0.015433401730528781,
+    "unconstrained_components": [],
+    "excluded_empty_anchor": false
+  },
+  {
+    "category": "Bookcase",
+    "object_id": "04309bc2e3674b80a81b85de516a00cb",
+    "target_index": 1,
+    "instance_id": 3,
+    "target_name": "shelf body",
+    "n_target": 180,
+    "n_anchor": 1709,
+    "n_free": 159,
+    "control_indices": [
+      286,
+      195
+    ],
+    "controls_outside_gt": 0,
+    "distinct_controls": 2,
+    "max_xyz_snap_distance_over_height": 0.012675379970219468,
+    "unconstrained_components": [],
+    "excluded_empty_anchor": false
+  },
+  {
+    "category": "Bookcase",
+    "object_id": "04309bc2e3674b80a81b85de516a00cb",
+    "target_index": 2,
+    "instance_id": 4,
+    "target_name": "shelf body",
+    "n_target": 176,
+    "n_anchor": 1503,
+    "n_free": 369,
+    "control_indices": [
+      121,
+      1085
+    ],
+    "controls_outside_gt": 0,
+    "distinct_controls": 2,
+    "max_xyz_snap_distance_over_height": 0.0076217615819769964,
+    "unconstrained_components": [],
+    "excluded_empty_anchor": false
+  },
+  {
+    "category": "Bookcase",
+    "object_id": "04309bc2e3674b80a81b85de516a00cb",
+    "target_index": 3,
+    "instance_id": 5,
+    "target_name": "shelf body",
+    "n_target": 196,
+    "n_anchor": 1525,
+    "n_free": 327,
+    "control_indices": [
+      1934,
+      1388
+    ],
+    "controls_outside_gt": 0,
+    "distinct_controls": 2,
+    "max_xyz_snap_distance_over_height": 0.01288296417320069,
+    "unconstrained_components": [],
+    "excluded_empty_anchor": false
+  },
+  {
+    "category": "Bookcase",
+    "object_id": "04309bc2e3674b80a81b85de516a00cb",
+    "target_index": 4,
+    "instance_id": 6,
+    "target_name": "shelf body",
+    "n_target": 172,
+    "n_anchor": 1543,
+    "n_free": 333,
+    "control_indices": [
+      157,
+      1720
+    ],
+    "controls_outside_gt": 0,
+    "distinct_controls": 2,
+    "max_xyz_snap_distance_over_height": 0.017212542519648523,
+    "unconstrained_components": [],
+    "excluded_empty_anchor": false
+  },
+  {
+    "category": "Bookcase",
+    "object_id": "04309bc2e3674b80a81b85de516a00cb",
+    "target_index": 5,
+    "instance_id": 0,
+    "target_name": "back panel",
+    "n_target": 269,
+    "n_anchor": 1187,
+    "n_free": 592,
+    "control_indices": [
+      1355,
+      99
+    ],
+    "controls_outside_gt": 0,
+    "distinct_controls": 2,
+    "max_xyz_snap_distance_over_height": 0.009338738767159125,
+    "unconstrained_components": [],
+    "excluded_empty_anchor": false
+  },
+  {
+    "category": "Bookcase",
+    "object_id": "04309bc2e3674b80a81b85de516a00cb",
+    "target_index": 6,
+    "instance_id": 1,
+    "target_name": "back panel",
+    "n_target": 266,
+    "n_anchor": 1167,
+    "n_free": 615,
+    "control_indices": [
+      836,
+      960
+    ],
+    "controls_outside_gt": 0,
+    "distinct_controls": 2,
+    "max_xyz_snap_distance_over_height": 0.0037255977585170666,
+    "unconstrained_components": [],
+    "excluded_empty_anchor": false
+  },
+  {
+    "category": "Bookcase",
+    "object_id": "04309bc2e3674b80a81b85de516a00cb",
+    "target_index": 7,
+    "instance_id": 11,
+    "target_name": "post",
+    "n_target": 162,
+    "n_anchor": 1179,
+    "n_free": 707,
+    "control_indices": [
+      192,
+      675
+    ],
+    "controls_outside_gt": 0,
+    "distinct_controls": 2,
+    "max_xyz_snap_distance_over_height": 0.00809450121180102,
+    "unconstrained_components": [],
+    "excluded_empty_anchor": false
+  },
+  {
+    "category": "Bookcase",
+    "object_id": "04309bc2e3674b80a81b85de516a00cb",
+    "target_index": 8,
+    "instance_id": 12,
+    "target_name": "post",
+    "n_target": 134,
+    "n_anchor": 1246,
+    "n_free": 668,
+    "control_indices": [
+      118,
+      1121
+    ],
+    "controls_outside_gt": 0,
+    "distinct_controls": 2,
+    "max_xyz_snap_distance_over_height": 0.012398127590851649,
+    "unconstrained_components": [],
+    "excluded_empty_anchor": false
+  },
+  {
+    "category": "Bookcase",
+    "object_id": "04309bc2e3674b80a81b85de516a00cb",
+    "target_index": 9,
+    "instance_id": 13,
+    "target_name": "post",
+    "n_target": 148,
+    "n_anchor": 1247,
+    "n_free": 653,
+    "control_indices": [
+      1184,
+      1929
+    ],
+    "controls_outside_gt": 0,
+    "distinct_controls": 2,
+    "max_xyz_snap_distance_over_height": 0.014813056976604084,
+    "unconstrained_components": [],
+    "excluded_empty_anchor": false
+  },
+  {
+    "category": "Bookcase",
+    "object_id": "04309bc2e3674b80a81b85de516a00cb",
+    "target_index": 10,
+    "instance_id": 14,
+    "target_name": "post",
+    "n_target": 138,
+    "n_anchor": 1173,
+    "n_free": 737,
+    "control_indices": [
+      454,
+      551
+    ],
+    "controls_outside_gt": 0,
+    "distinct_controls": 2,
+    "max_xyz_snap_distance_over_height": 0.014105891183809078,
+    "unconstrained_components": [],
+    "excluded_empty_anchor": false
+  },
+  {
+    "category": "Bookcase",
+    "object_id": "04424177a85045d7907a0ca26d1b05fa",
+    "target_index": 0,
+    "instance_id": 5,
+    "target_name": "bottom panel",
+    "n_target": 196,
+    "n_anchor": 1628,
+    "n_free": 224,
+    "control_indices": [
+      1125,
+      1271
+    ],
+    "controls_outside_gt": 0,
+    "distinct_controls": 2,
+    "max_xyz_snap_distance_over_height": 0.022181011478403765,
+    "unconstrained_components": [],
+    "excluded_empty_anchor": false
+  },
+  {
+    "category": "Bookcase",
+    "object_id": "04424177a85045d7907a0ca26d1b05fa",
+    "target_index": 1,
+    "instance_id": 0,
+    "target_name": "shelf body",
+    "n_target": 163,
+    "n_anchor": 1515,
+    "n_free": 370,
+    "control_indices": [
+      1683,
+      1706
+    ],
+    "controls_outside_gt": 0,
+    "distinct_controls": 2,
+    "max_xyz_snap_distance_over_height": 0.033552185144111416,
+    "unconstrained_components": [],
+    "excluded_empty_anchor": false
+  },
+  {
+    "category": "Bookcase",
+    "object_id": "04424177a85045d7907a0ca26d1b05fa",
+    "target_index": 2,
+    "instance_id": 6,
+    "target_name": "shelf body",
+    "n_target": 163,
+    "n_anchor": 1514,
+    "n_free": 371,
+    "control_indices": [
+      1365,
+      659
+    ],
+    "controls_outside_gt": 0,
+    "distinct_controls": 2,
+    "max_xyz_snap_distance_over_height": 0.016042637833647733,
+    "unconstrained_components": [],
+    "excluded_empty_anchor": false
+  },
+  {
+    "category": "Bookcase",
+    "object_id": "04424177a85045d7907a0ca26d1b05fa",
+    "target_index": 3,
+    "instance_id": 7,
+    "target_name": "shelf body",
+    "n_target": 176,
+    "n_anchor": 1496,
+    "n_free": 376,
+    "control_indices": [
+      999,
+      859
+    ],
+    "controls_outside_gt": 0,
+    "distinct_controls": 2,
+    "max_xyz_snap_distance_over_height": 0.021910502878513514,
+    "unconstrained_components": [],
+    "excluded_empty_anchor": false
+  },
+  {
+    "category": "Bookcase",
+    "object_id": "04424177a85045d7907a0ca26d1b05fa",
+    "target_index": 4,
+    "instance_id": 1,
+    "target_name": "side panel",
+    "n_target": 218,
+    "n_anchor": 1469,
+    "n_free": 361,
+    "control_indices": [
+      1908,
+      921
+    ],
+    "controls_outside_gt": 0,
+    "distinct_controls": 2,
+    "max_xyz_snap_distance_over_height": 0.03989719938932263,
+    "unconstrained_components": [],
+    "excluded_empty_anchor": false
+  },
+  {
+    "category": "Bookcase",
+    "object_id": "04424177a85045d7907a0ca26d1b05fa",
+    "target_index": 5,
+    "instance_id": 2,
+    "target_name": "side panel",
+    "n_target": 237,
+    "n_anchor": 1423,
+    "n_free": 387,
+    "control_indices": [
+      439,
+      968
+    ],
+    "controls_outside_gt": 1,
+    "distinct_controls": 2,
+    "max_xyz_snap_distance_over_height": 0.01929600181472748,
+    "unconstrained_components": [],
+    "excluded_empty_anchor": false
+  },
+  {
+    "category": "Bookcase",
+    "object_id": "04424177a85045d7907a0ca26d1b05fa",
+    "target_index": 6,
+    "instance_id": 3,
+    "target_name": "top panel",
+    "n_target": 199,
+    "n_anchor": 1620,
+    "n_free": 229,
+    "control_indices": [
+      202,
+      1976
+    ],
+    "controls_outside_gt": 0,
+    "distinct_controls": 2,
+    "max_xyz_snap_distance_over_height": 0.03740100823599574,
+    "unconstrained_components": [],
+    "excluded_empty_anchor": false
+  },
+  {
+    "category": "Bookcase",
+    "object_id": "04424177a85045d7907a0ca26d1b05fa",
+    "target_index": 7,
+    "instance_id": 4,
+    "target_name": "back panel",
+    "n_target": 696,
+    "n_anchor": 579,
+    "n_free": 773,
+    "control_indices": [
+      1009,
+      811
+    ],
+    "controls_outside_gt": 0,
+    "distinct_controls": 2,
+    "max_xyz_snap_distance_over_height": 0.026115869553075977,
+    "unconstrained_components": [],
+    "excluded_empty_anchor": false
+  },
+  {
+    "category": "Bookcase",
+    "object_id": "08fa0400ebad48b8913bf9c0902d9df7",
+    "target_index": 0,
+    "instance_id": 5,
+    "target_name": "shelf body",
+    "n_target": 481,
+    "n_anchor": 1500,
+    "n_free": 67,
+    "control_indices": [
+      668,
+      1597
+    ],
+    "controls_outside_gt": 0,
+    "distinct_controls": 2,
+    "max_xyz_snap_distance_over_height": 0.03107367191324651,
+    "unconstrained_components": [],
+    "excluded_empty_anchor": false
+  },
+  {
+    "category": "Bookcase",
+    "object_id": "08fa0400ebad48b8913bf9c0902d9df7",
+    "target_index": 1,
+    "instance_id": 6,
+    "target_name": "shelf body",
+    "n_target": 448,
+    "n_anchor": 1522,
+    "n_free": 78,
+    "control_indices": [
+      180,
+      642
+    ],
+    "controls_outside_gt": 0,
+    "distinct_controls": 2,
+    "max_xyz_snap_distance_over_height": 0.022435324706206274,
+    "unconstrained_components": [],
+    "excluded_empty_anchor": false
+  },
+  {
+    "category": "Bookcase",
+    "object_id": "08fa0400ebad48b8913bf9c0902d9df7",
+    "target_index": 2,
+    "instance_id": 7,
+    "target_name": "shelf body",
+    "n_target": 429,
+    "n_anchor": 1580,
+    "n_free": 39,
+    "control_indices": [
+      495,
+      114
+    ],
+    "controls_outside_gt": 0,
+    "distinct_controls": 2,
+    "max_xyz_snap_distance_over_height": 0.040790155579200425,
+    "unconstrained_components": [],
+    "excluded_empty_anchor": false
+  },
+  {
+    "category": "Bookcase",
+    "object_id": "08fa0400ebad48b8913bf9c0902d9df7",
+    "target_index": 3,
+    "instance_id": 0,
+    "target_name": "top panel",
+    "n_target": 461,
+    "n_anchor": 1550,
+    "n_free": 37,
+    "control_indices": [
+      1983,
+      1861
+    ],
+    "controls_outside_gt": 0,
+    "distinct_controls": 2,
+    "max_xyz_snap_distance_over_height": 0.009433160530554055,
+    "unconstrained_components": [],
+    "excluded_empty_anchor": false
+  },
+  {
+    "category": "Bookcase",
+    "object_id": "08fa0400ebad48b8913bf9c0902d9df7",
+    "target_index": 4,
+    "instance_id": 1,
+    "target_name": "post",
+    "n_target": 51,
+    "n_anchor": 1891,
+    "n_free": 106,
+    "control_indices": [
+      1828,
+      1
+    ],
+    "controls_outside_gt": 0,
+    "distinct_controls": 2,
+    "max_xyz_snap_distance_over_height": 0.018472237386745333,
+    "unconstrained_components": [],
+    "excluded_empty_anchor": false
+  },
+  {
+    "category": "Bookcase",
+    "object_id": "08fa0400ebad48b8913bf9c0902d9df7",
+    "target_index": 5,
+    "instance_id": 2,
+    "target_name": "post",
+    "n_target": 54,
+    "n_anchor": 1867,
+    "n_free": 126,
+    "control_indices": [
+      1847,
+      1037
+    ],
+    "controls_outside_gt": 1,
+    "distinct_controls": 2,
+    "max_xyz_snap_distance_over_height": 0.018298126767959052,
+    "unconstrained_components": [],
+    "excluded_empty_anchor": false
+  },
+  {
+    "category": "Bookcase",
+    "object_id": "08fa0400ebad48b8913bf9c0902d9df7",
+    "target_index": 6,
+    "instance_id": 3,
+    "target_name": "post",
+    "n_target": 66,
+    "n_anchor": 1863,
+    "n_free": 119,
+    "control_indices": [
+      456,
+      1982
+    ],
+    "controls_outside_gt": 0,
+    "distinct_controls": 2,
+    "max_xyz_snap_distance_over_height": 0.015090593026888007,
+    "unconstrained_components": [],
+    "excluded_empty_anchor": false
+  },
+  {
+    "category": "Bookcase",
+    "object_id": "08fa0400ebad48b8913bf9c0902d9df7",
+    "target_index": 7,
+    "instance_id": 4,
+    "target_name": "post",
+    "n_target": 58,
+    "n_anchor": 1861,
+    "n_free": 129,
+    "control_indices": [
+      1446,
+      1222
+    ],
+    "controls_outside_gt": 0,
+    "distinct_controls": 2,
+    "max_xyz_snap_distance_over_height": 0.013846681721697363,
+    "unconstrained_components": [],
+    "excluded_empty_anchor": false
+  },
+  {
+    "category": "Chair",
+    "object_id": "02585eec86ad4c1c9a6e33a41bda89f5",
+    "target_index": 0,
+    "instance_id": 0,
+    "target_name": "back cushion",
+    "n_target": 546,
+    "n_anchor": 1263,
+    "n_free": 239,
+    "control_indices": [
+      1543,
+      951
+    ],
+    "controls_outside_gt": 0,
+    "distinct_controls": 2,
+    "max_xyz_snap_distance_over_height": 0.01613586277038269,
+    "unconstrained_components": [],
+    "excluded_empty_anchor": false
+  },
+  {
+    "category": "Chair",
+    "object_id": "02585eec86ad4c1c9a6e33a41bda89f5",
+    "target_index": 1,
+    "instance_id": 2,
+    "target_name": "back frame vertical rod",
+    "n_target": 40,
+    "n_anchor": 1652,
+    "n_free": 356,
+    "control_indices": [
+      1171,
+      1367
+    ],
+    "controls_outside_gt": 0,
+    "distinct_controls": 2,
+    "max_xyz_snap_distance_over_height": 0.030306620954275314,
+    "unconstrained_components": [],
+    "excluded_empty_anchor": false
+  },
+  {
+    "category": "Chair",
+    "object_id": "02585eec86ad4c1c9a6e33a41bda89f5",
+    "target_index": 2,
+    "instance_id": 11,
+    "target_name": "back frame vertical rod",
+    "n_target": 52,
+    "n_anchor": 1651,
+    "n_free": 345,
+    "control_indices": [
+      988,
+      1763
+    ],
+    "controls_outside_gt": 0,
+    "distinct_controls": 2,
+    "max_xyz_snap_distance_over_height": 0.021975292857130208,
+    "unconstrained_components": [],
+    "excluded_empty_anchor": false
+  },
+  {
+    "category": "Chair",
+    "object_id": "02585eec86ad4c1c9a6e33a41bda89f5",
+    "target_index": 3,
+    "instance_id": 1,
+    "target_name": "cushion",
+    "n_target": 695,
+    "n_anchor": 915,
+    "n_free": 438,
+    "control_indices": [
+      1145,
+      1974
+    ],
+    "controls_outside_gt": 0,
+    "distinct_controls": 2,
+    "max_xyz_snap_distance_over_height": 0.012797236921227369,
+    "unconstrained_components": [],
+    "excluded_empty_anchor": false
+  },
+  {
+    "category": "Chair",
+    "object_id": "02585eec86ad4c1c9a6e33a41bda89f5",
+    "target_index": 4,
+    "instance_id": 7,
+    "target_name": "leg",
+    "n_target": 107,
+    "n_anchor": 1744,
+    "n_free": 197,
+    "control_indices": [
+      1693,
+      1693
+    ],
+    "controls_outside_gt": 0,
+    "distinct_controls": 1,
+    "max_xyz_snap_distance_over_height": 0.027923550953956443,
+    "unconstrained_components": [],
+    "excluded_empty_anchor": false
+  },
+  {
+    "category": "Chair",
+    "object_id": "02585eec86ad4c1c9a6e33a41bda89f5",
+    "target_index": 5,
+    "instance_id": 8,
+    "target_name": "leg",
+    "n_target": 91,
+    "n_anchor": 1830,
+    "n_free": 127,
+    "control_indices": [
+      1514,
+      1905
+    ],
+    "controls_outside_gt": 0,
+    "distinct_controls": 2,
+    "max_xyz_snap_distance_over_height": 0.014181602094890569,
+    "unconstrained_components": [],
+    "excluded_empty_anchor": false
+  },
+  {
+    "category": "Chair",
+    "object_id": "02585eec86ad4c1c9a6e33a41bda89f5",
+    "target_index": 6,
+    "instance_id": 9,
+    "target_name": "leg",
+    "n_target": 85,
+    "n_anchor": 1818,
+    "n_free": 145,
+    "control_indices": [
+      59,
+      364
+    ],
+    "controls_outside_gt": 0,
+    "distinct_controls": 2,
+    "max_xyz_snap_distance_over_height": 0.03114558689298019,
+    "unconstrained_components": [],
+    "excluded_empty_anchor": false
+  },
+  {
+    "category": "Chair",
+    "object_id": "02585eec86ad4c1c9a6e33a41bda89f5",
+    "target_index": 7,
+    "instance_id": 10,
+    "target_name": "leg",
+    "n_target": 93,
+    "n_anchor": 1779,
+    "n_free": 176,
+    "control_indices": [
+      212,
+      737
+    ],
+    "controls_outside_gt": 0,
+    "distinct_controls": 2,
+    "max_xyz_snap_distance_over_height": 0.01757545277463156,
+    "unconstrained_components": [],
+    "excluded_empty_anchor": false
+  },
+  {
+    "category": "Chair",
+    "object_id": "02585eec86ad4c1c9a6e33a41bda89f5",
+    "target_index": 8,
+    "instance_id": 3,
+    "target_name": "support rod",
+    "n_target": 91,
+    "n_anchor": 1615,
+    "n_free": 342,
+    "control_indices": [
+      1812,
+      1106
+    ],
+    "controls_outside_gt": 0,
+    "distinct_controls": 2,
+    "max_xyz_snap_distance_over_height": 0.022309543675008082,
+    "unconstrained_components": [],
+    "excluded_empty_anchor": false
+  },
+  {
+    "category": "Chair",
+    "object_id": "02585eec86ad4c1c9a6e33a41bda89f5",
+    "target_index": 9,
+    "instance_id": 4,
+    "target_name": "support rod",
+    "n_target": 98,
+    "n_anchor": 1752,
+    "n_free": 198,
+    "control_indices": [
+      1448,
+      768
+    ],
+    "controls_outside_gt": 0,
+    "distinct_controls": 2,
+    "max_xyz_snap_distance_over_height": 0.004131983224878792,
+    "unconstrained_components": [],
+    "excluded_empty_anchor": false
+  },
+  {
+    "category": "Chair",
+    "object_id": "02585eec86ad4c1c9a6e33a41bda89f5",
+    "target_index": 10,
+    "instance_id": 5,
+    "target_name": "support rod",
+    "n_target": 71,
+    "n_anchor": 1560,
+    "n_free": 417,
+    "control_indices": [
+      102,
+      1380
+    ],
+    "controls_outside_gt": 0,
+    "distinct_controls": 2,
+    "max_xyz_snap_distance_over_height": 0.026017472553284068,
+    "unconstrained_components": [],
+    "excluded_empty_anchor": false
+  },
+  {
+    "category": "Chair",
+    "object_id": "02585eec86ad4c1c9a6e33a41bda89f5",
+    "target_index": 11,
+    "instance_id": 6,
+    "target_name": "support rod",
+    "n_target": 79,
+    "n_anchor": 1551,
+    "n_free": 418,
+    "control_indices": [
+      1322,
+      695
+    ],
+    "controls_outside_gt": 0,
+    "distinct_controls": 2,
+    "max_xyz_snap_distance_over_height": 0.024549540167304998,
+    "unconstrained_components": [],
+    "excluded_empty_anchor": false
+  },
+  {
+    "category": "Chair",
+    "object_id": "07f9f0e5c32541bf9a1e22ed4b46b535",
+    "target_index": 0,
+    "instance_id": 0,
+    "target_name": "back cushion",
+    "n_target": 516,
+    "n_anchor": 1198,
+    "n_free": 334,
+    "control_indices": [
+      1853,
+      1127
+    ],
+    "controls_outside_gt": 0,
+    "distinct_controls": 2,
+    "max_xyz_snap_distance_over_height": 0.01903145197965477,
+    "unconstrained_components": [],
+    "excluded_empty_anchor": false
+  },
+  {
+    "category": "Chair",
+    "object_id": "07f9f0e5c32541bf9a1e22ed4b46b535",
+    "target_index": 1,
+    "instance_id": 6,
+    "target_name": "back frame vertical rod",
+    "n_target": 52,
+    "n_anchor": 1660,
+    "n_free": 335,
+    "control_indices": [
+      1120,
+      1775
+    ],
+    "controls_outside_gt": 1,
+    "distinct_controls": 2,
+    "max_xyz_snap_distance_over_height": 0.022200332083503145,
+    "unconstrained_components": [],
+    "excluded_empty_anchor": false
+  },
+  {
+    "category": "Chair",
+    "object_id": "07f9f0e5c32541bf9a1e22ed4b46b535",
+    "target_index": 2,
+    "instance_id": 7,
+    "target_name": "back frame vertical rod",
+    "n_target": 55,
+    "n_anchor": 1666,
+    "n_free": 327,
+    "control_indices": [
+      155,
+      1589
+    ],
+    "controls_outside_gt": 0,
+    "distinct_controls": 2,
+    "max_xyz_snap_distance_over_height": 0.017707102657916376,
+    "unconstrained_components": [],
+    "excluded_empty_anchor": false
+  },
+  {
+    "category": "Chair",
+    "object_id": "07f9f0e5c32541bf9a1e22ed4b46b535",
+    "target_index": 3,
+    "instance_id": 1,
+    "target_name": "cushion",
+    "n_target": 757,
+    "n_anchor": 886,
+    "n_free": 405,
+    "control_indices": [
+      1794,
+      1338
+    ],
+    "controls_outside_gt": 0,
+    "distinct_controls": 2,
+    "max_xyz_snap_distance_over_height": 0.01010043642091943,
+    "unconstrained_components": [],
+    "excluded_empty_anchor": false
+  },
+  {
+    "category": "Chair",
+    "object_id": "07f9f0e5c32541bf9a1e22ed4b46b535",
+    "target_index": 4,
+    "instance_id": 8,
+    "target_name": "leg",
+    "n_target": 114,
+    "n_anchor": 1688,
+    "n_free": 246,
+    "control_indices": [
+      1622,
+      1279
+    ],
+    "controls_outside_gt": 0,
+    "distinct_controls": 2,
+    "max_xyz_snap_distance_over_height": 0.017856660543180122,
+    "unconstrained_components": [],
+    "excluded_empty_anchor": false
+  },
+  {
+    "category": "Chair",
+    "object_id": "07f9f0e5c32541bf9a1e22ed4b46b535",
+    "target_index": 5,
+    "instance_id": 9,
+    "target_name": "leg",
+    "n_target": 109,
+    "n_anchor": 1727,
+    "n_free": 212,
+    "control_indices": [
+      321,
+      1578
+    ],
+    "controls_outside_gt": 0,
+    "distinct_controls": 2,
+    "max_xyz_snap_distance_over_height": 0.013413263312618303,
+    "unconstrained_components": [],
+    "excluded_empty_anchor": false
+  },
+  {
+    "category": "Chair",
+    "object_id": "07f9f0e5c32541bf9a1e22ed4b46b535",
+    "target_index": 6,
+    "instance_id": 10,
+    "target_name": "leg",
+    "n_target": 101,
+    "n_anchor": 1771,
+    "n_free": 176,
+    "control_indices": [
+      15,
+      1056
+    ],
+    "controls_outside_gt": 0,
+    "distinct_controls": 2,
+    "max_xyz_snap_distance_over_height": 0.01630517761326166,
+    "unconstrained_components": [],
+    "excluded_empty_anchor": false
+  },
+  {
+    "category": "Chair",
+    "object_id": "07f9f0e5c32541bf9a1e22ed4b46b535",
+    "target_index": 7,
+    "instance_id": 11,
+    "target_name": "leg",
+    "n_target": 92,
+    "n_anchor": 1786,
+    "n_free": 170,
+    "control_indices": [
+      1088,
+      625
+    ],
+    "controls_outside_gt": 0,
+    "distinct_controls": 2,
+    "max_xyz_snap_distance_over_height": 0.006396998003027062,
+    "unconstrained_components": [],
+    "excluded_empty_anchor": false
+  },
+  {
+    "category": "Chair",
+    "object_id": "07f9f0e5c32541bf9a1e22ed4b46b535",
+    "target_index": 8,
+    "instance_id": 2,
+    "target_name": "support rod",
+    "n_target": 52,
+    "n_anchor": 1793,
+    "n_free": 203,
+    "control_indices": [
+      457,
+      1285
+    ],
+    "controls_outside_gt": 0,
+    "distinct_controls": 2,
+    "max_xyz_snap_distance_over_height": 0.008257403326091636,
+    "unconstrained_components": [],
+    "excluded_empty_anchor": false
+  },
+  {
+    "category": "Chair",
+    "object_id": "07f9f0e5c32541bf9a1e22ed4b46b535",
+    "target_index": 9,
+    "instance_id": 3,
+    "target_name": "support rod",
+    "n_target": 57,
+    "n_anchor": 1798,
+    "n_free": 193,
+    "control_indices": [
+      2032,
+      371
+    ],
+    "controls_outside_gt": 0,
+    "distinct_controls": 2,
+    "max_xyz_snap_distance_over_height": 0.012752729463589867,
+    "unconstrained_components": [],
+    "excluded_empty_anchor": false
+  },
+  {
+    "category": "Chair",
+    "object_id": "07f9f0e5c32541bf9a1e22ed4b46b535",
+    "target_index": 10,
+    "instance_id": 4,
+    "target_name": "support rod",
+    "n_target": 52,
+    "n_anchor": 1843,
+    "n_free": 153,
+    "control_indices": [
+      566,
+      1609
+    ],
+    "controls_outside_gt": 0,
+    "distinct_controls": 2,
+    "max_xyz_snap_distance_over_height": 0.019561773034963075,
+    "unconstrained_components": [],
+    "excluded_empty_anchor": false
+  },
+  {
+    "category": "Chair",
+    "object_id": "07f9f0e5c32541bf9a1e22ed4b46b535",
+    "target_index": 11,
+    "instance_id": 5,
+    "target_name": "support rod",
+    "n_target": 91,
+    "n_anchor": 1778,
+    "n_free": 179,
+    "control_indices": [
+      525,
+      525
+    ],
+    "controls_outside_gt": 0,
+    "distinct_controls": 1,
+    "max_xyz_snap_distance_over_height": 0.010094404323392111,
+    "unconstrained_components": [],
+    "excluded_empty_anchor": false
+  },
+  {
+    "category": "Chair",
+    "object_id": "0a10028c97e14f769978603ba84e7a52",
+    "target_index": 0,
+    "instance_id": 0,
+    "target_name": "back cushion",
+    "n_target": 319,
+    "n_anchor": 1086,
+    "n_free": 643,
+    "control_indices": [
+      282,
+      1940
+    ],
+    "controls_outside_gt": 0,
+    "distinct_controls": 2,
+    "max_xyz_snap_distance_over_height": 0.022257878025031312,
+    "unconstrained_components": [],
+    "excluded_empty_anchor": false
+  },
+  {
+    "category": "Chair",
+    "object_id": "0a10028c97e14f769978603ba84e7a52",
+    "target_index": 1,
+    "instance_id": 1,
+    "target_name": "integrated frame",
+    "n_target": 427,
+    "n_anchor": 975,
+    "n_free": 646,
+    "control_indices": [
+      157,
+      998
+    ],
+    "controls_outside_gt": 0,
+    "distinct_controls": 2,
+    "max_xyz_snap_distance_over_height": 0.016547851416964524,
+    "unconstrained_components": [],
+    "excluded_empty_anchor": false
+  },
+  {
+    "category": "Chair",
+    "object_id": "0a10028c97e14f769978603ba84e7a52",
+    "target_index": 2,
+    "instance_id": 4,
+    "target_name": "cushion",
+    "n_target": 567,
+    "n_anchor": 549,
+    "n_free": 932,
+    "control_indices": [
+      2032,
+      1980
+    ],
+    "controls_outside_gt": 0,
+    "distinct_controls": 2,
+    "max_xyz_snap_distance_over_height": 0.025237331695739846,
+    "unconstrained_components": [],
+    "excluded_empty_anchor": false
+  },
+  {
+    "category": "Chair",
+    "object_id": "0a10028c97e14f769978603ba84e7a52",
+    "target_index": 3,
+    "instance_id": 2,
+    "target_name": "armrest horizontal rod",
+    "n_target": 49,
+    "n_anchor": 1668,
+    "n_free": 331,
+    "control_indices": [
+      1968,
+      1720
+    ],
+    "controls_outside_gt": 0,
+    "distinct_controls": 2,
+    "max_xyz_snap_distance_over_height": 0.010832136328566385,
+    "unconstrained_components": [],
+    "excluded_empty_anchor": false
+  },
+  {
+    "category": "Chair",
+    "object_id": "0a10028c97e14f769978603ba84e7a52",
+    "target_index": 4,
+    "instance_id": 3,
+    "target_name": "armrest horizontal rod",
+    "n_target": 268,
+    "n_anchor": 1082,
+    "n_free": 698,
+    "control_indices": [
+      1892,
+      308
+    ],
+    "controls_outside_gt": 0,
+    "distinct_controls": 2,
+    "max_xyz_snap_distance_over_height": 0.02632875353442508,
+    "unconstrained_components": [],
+    "excluded_empty_anchor": false
+  },
+  {
+    "category": "Chair",
+    "object_id": "0a10028c97e14f769978603ba84e7a52",
+    "target_index": 5,
+    "instance_id": 5,
+    "target_name": "leg",
+    "n_target": 80,
+    "n_anchor": 1613,
+    "n_free": 355,
+    "control_indices": [
+      1799,
+      1109
+    ],
+    "controls_outside_gt": 0,
+    "distinct_controls": 2,
+    "max_xyz_snap_distance_over_height": 0.02285893674351186,
+    "unconstrained_components": [],
+    "excluded_empty_anchor": false
+  },
+  {
+    "category": "Chair",
+    "object_id": "0a10028c97e14f769978603ba84e7a52",
+    "target_index": 6,
+    "instance_id": 6,
+    "target_name": "leg",
+    "n_target": 66,
+    "n_anchor": 1615,
+    "n_free": 367,
+    "control_indices": [
+      94,
+      820
+    ],
+    "controls_outside_gt": 0,
+    "distinct_controls": 2,
+    "max_xyz_snap_distance_over_height": 0.016506450374938267,
+    "unconstrained_components": [],
+    "excluded_empty_anchor": false
+  },
+  {
+    "category": "Chair",
+    "object_id": "0a10028c97e14f769978603ba84e7a52",
+    "target_index": 7,
+    "instance_id": 7,
+    "target_name": "leg",
+    "n_target": 89,
+    "n_anchor": 1515,
+    "n_free": 444,
+    "control_indices": [
+      706,
+      636
+    ],
+    "controls_outside_gt": 0,
+    "distinct_controls": 2,
+    "max_xyz_snap_distance_over_height": 0.019681820746177716,
+    "unconstrained_components": [],
+    "excluded_empty_anchor": false
+  },
+  {
+    "category": "Chair",
+    "object_id": "0a10028c97e14f769978603ba84e7a52",
+    "target_index": 8,
+    "instance_id": 8,
+    "target_name": "leg",
+    "n_target": 66,
+    "n_anchor": 1609,
+    "n_free": 373,
+    "control_indices": [
+      950,
+      614
+    ],
+    "controls_outside_gt": 0,
+    "distinct_controls": 2,
+    "max_xyz_snap_distance_over_height": 0.013777838759262626,
+    "unconstrained_components": [],
+    "excluded_empty_anchor": false
+  },
+  {
+    "category": "Chair",
+    "object_id": "0a10028c97e14f769978603ba84e7a52",
+    "target_index": 9,
+    "instance_id": 9,
+    "target_name": "support rod",
+    "n_target": 117,
+    "n_anchor": 1384,
+    "n_free": 546,
+    "control_indices": [
+      1733,
+      1605
+    ],
+    "controls_outside_gt": 1,
+    "distinct_controls": 2,
+    "max_xyz_snap_distance_over_height": 0.025717004877741527,
+    "unconstrained_components": [],
+    "excluded_empty_anchor": false
+  },
+  {
+    "category": "Lamp",
+    "object_id": "06579eef87e949efacfc795eadab03ed",
+    "target_index": 0,
+    "instance_id": 0,
+    "target_name": "base",
+    "n_target": 476,
+    "n_anchor": 1524,
+    "n_free": 48,
+    "control_indices": [
+      1173,
+      1127
+    ],
+    "controls_outside_gt": 0,
+    "distinct_controls": 2,
+    "max_xyz_snap_distance_over_height": 0.011473547059894524,
+    "unconstrained_components": [],
+    "excluded_empty_anchor": false
+  },
+  {
+    "category": "Lamp",
+    "object_id": "06579eef87e949efacfc795eadab03ed",
+    "target_index": 1,
+    "instance_id": 1,
+    "target_name": "pole",
+    "n_target": 310,
+    "n_anchor": 986,
+    "n_free": 752,
+    "control_indices": [
+      1380,
+      359
+    ],
+    "controls_outside_gt": 0,
+    "distinct_controls": 2,
+    "max_xyz_snap_distance_over_height": 0.010820016660947208,
+    "unconstrained_components": [],
+    "excluded_empty_anchor": false
+  },
+  {
+    "category": "Lamp",
+    "object_id": "06579eef87e949efacfc795eadab03ed",
+    "target_index": 2,
+    "instance_id": 5,
+    "target_name": "straight arm",
+    "n_target": 189,
+    "n_anchor": 1271,
+    "n_free": 588,
+    "control_indices": [
+      1318,
+      814
+    ],
+    "controls_outside_gt": 0,
+    "distinct_controls": 2,
+    "max_xyz_snap_distance_over_height": 0.002517025667985212,
+    "unconstrained_components": [],
+    "excluded_empty_anchor": false
+  },
+  {
+    "category": "Lamp",
+    "object_id": "06579eef87e949efacfc795eadab03ed",
+    "target_index": 3,
+    "instance_id": 6,
+    "target_name": "straight arm",
+    "n_target": 377,
+    "n_anchor": 1054,
+    "n_free": 617,
+    "control_indices": [
+      1174,
+      1008
+    ],
+    "controls_outside_gt": 0,
+    "distinct_controls": 2,
+    "max_xyz_snap_distance_over_height": 0.003181723547379047,
+    "unconstrained_components": [],
+    "excluded_empty_anchor": false
+  },
+  {
+    "category": "Lamp",
+    "object_id": "06579eef87e949efacfc795eadab03ed",
+    "target_index": 4,
+    "instance_id": 7,
+    "target_name": "connection part",
+    "n_target": 49,
+    "n_anchor": 1719,
+    "n_free": 280,
+    "control_indices": [
+      1500,
+      321
+    ],
+    "controls_outside_gt": 0,
+    "distinct_controls": 2,
+    "max_xyz_snap_distance_over_height": 0.007348475235115264,
+    "unconstrained_components": [],
+    "excluded_empty_anchor": false
+  },
+  {
+    "category": "Lamp",
+    "object_id": "06579eef87e949efacfc795eadab03ed",
+    "target_index": 5,
+    "instance_id": 2,
+    "target_name": "bulb",
+    "n_target": 222,
+    "n_anchor": 1118,
+    "n_free": 708,
+    "control_indices": [
+      62,
+      1434
+    ],
+    "controls_outside_gt": 0,
+    "distinct_controls": 2,
+    "max_xyz_snap_distance_over_height": 0.0039933045343813105,
+    "unconstrained_components": [],
+    "excluded_empty_anchor": false
+  },
+  {
+    "category": "Lamp",
+    "object_id": "06579eef87e949efacfc795eadab03ed",
+    "target_index": 6,
+    "instance_id": 3,
+    "target_name": "bulb",
+    "n_target": 211,
+    "n_anchor": 1762,
+    "n_free": 75,
+    "control_indices": [
+      591,
+      1890
+    ],
+    "controls_outside_gt": 0,
+    "distinct_controls": 2,
+    "max_xyz_snap_distance_over_height": 0.003570694296702482,
+    "unconstrained_components": [],
+    "excluded_empty_anchor": false
+  },
+  {
+    "category": "Lamp",
+    "object_id": "06579eef87e949efacfc795eadab03ed",
+    "target_index": 7,
+    "instance_id": 4,
+    "target_name": "bulb",
+    "n_target": 214,
+    "n_anchor": 1746,
+    "n_free": 88,
+    "control_indices": [
+      499,
+      1982
+    ],
+    "controls_outside_gt": 0,
+    "distinct_controls": 2,
+    "max_xyz_snap_distance_over_height": 0.008202564912610177,
+    "unconstrained_components": [],
+    "excluded_empty_anchor": false
+  },
+  {
+    "category": "Lamp",
+    "object_id": "0ad968e0816444f8b03383f117c59c1e",
+    "target_index": 0,
+    "instance_id": 0,
+    "target_name": "base",
+    "n_target": 25,
+    "n_anchor": 2021,
+    "n_free": 2,
+    "control_indices": [
+      897,
+      897
+    ],
+    "controls_outside_gt": 0,
+    "distinct_controls": 1,
+    "max_xyz_snap_distance_over_height": 0.018563451191340757,
+    "unconstrained_components": [],
+    "excluded_empty_anchor": false
+  },
+  {
+    "category": "Lamp",
+    "object_id": "0ae39f4bee8c481b9f3b87b16431b772",
+    "target_index": 0,
+    "instance_id": 0,
+    "target_name": "base",
+    "n_target": 438,
+    "n_anchor": 1551,
+    "n_free": 59,
+    "control_indices": [
+      229,
+      820
+    ],
+    "controls_outside_gt": 0,
+    "distinct_controls": 2,
+    "max_xyz_snap_distance_over_height": 0.01688356876402436,
+    "unconstrained_components": [],
+    "excluded_empty_anchor": false
+  },
+  {
+    "category": "Lamp",
+    "object_id": "0ae39f4bee8c481b9f3b87b16431b772",
+    "target_index": 1,
+    "instance_id": 3,
+    "target_name": "pole",
+    "n_target": 199,
+    "n_anchor": 1482,
+    "n_free": 367,
+    "control_indices": [
+      989,
+      1177
+    ],
+    "controls_outside_gt": 0,
+    "distinct_controls": 2,
+    "max_xyz_snap_distance_over_height": 0.010419992076520758,
+    "unconstrained_components": [],
+    "excluded_empty_anchor": false
+  },
+  {
+    "category": "Lamp",
+    "object_id": "0ae39f4bee8c481b9f3b87b16431b772",
+    "target_index": 2,
+    "instance_id": 2,
+    "target_name": "straight arm",
+    "n_target": 70,
+    "n_anchor": 1559,
+    "n_free": 419,
+    "control_indices": [
+      1685,
+      251
+    ],
+    "controls_outside_gt": 0,
+    "distinct_controls": 2,
+    "max_xyz_snap_distance_over_height": 0.007282667956358259,
+    "unconstrained_components": [],
+    "excluded_empty_anchor": false
+  },
+  {
+    "category": "Lamp",
+    "object_id": "0ae39f4bee8c481b9f3b87b16431b772",
+    "target_index": 3,
+    "instance_id": 6,
+    "target_name": "connection part",
+    "n_target": 24,
+    "n_anchor": 1559,
+    "n_free": 465,
+    "control_indices": [
+      1620,
+      277
+    ],
+    "controls_outside_gt": 0,
+    "distinct_controls": 2,
+    "max_xyz_snap_distance_over_height": 0.007464717309943592,
+    "unconstrained_components": [],
+    "excluded_empty_anchor": false
+  },
+  {
+    "category": "Lamp",
+    "object_id": "0ae39f4bee8c481b9f3b87b16431b772",
+    "target_index": 4,
+    "instance_id": 5,
+    "target_name": "shade cover",
+    "n_target": 1284,
+    "n_anchor": 639,
+    "n_free": 125,
+    "control_indices": [
+      1412,
+      1338
+    ],
+    "controls_outside_gt": 0,
+    "distinct_controls": 2,
+    "max_xyz_snap_distance_over_height": 0.009539038756605528,
+    "unconstrained_components": [],
+    "excluded_empty_anchor": false
+  },
+  {
+    "category": "Mug",
+    "object_id": "0c0d1ef46bc54af68585343ec35b0f94",
+    "target_index": 0,
+    "instance_id": 1,
+    "target_name": "main body",
+    "n_target": 890,
+    "n_anchor": 33,
+    "n_free": 1125,
+    "control_indices": [
+      218,
+      100
+    ],
+    "controls_outside_gt": 0,
+    "distinct_controls": 2,
+    "max_xyz_snap_distance_over_height": 0.035562374640581325,
+    "unconstrained_components": [],
+    "excluded_empty_anchor": false
+  },
+  {
+    "category": "Mug",
+    "object_id": "0c0d1ef46bc54af68585343ec35b0f94",
+    "target_index": 1,
+    "instance_id": 0,
+    "target_name": "heat ring",
+    "n_target": 881,
+    "n_anchor": 504,
+    "n_free": 662,
+    "control_indices": [
+      1922,
+      716
+    ],
+    "controls_outside_gt": 1,
+    "distinct_controls": 2,
+    "max_xyz_snap_distance_over_height": 0.021560429241493803,
+    "unconstrained_components": [],
+    "excluded_empty_anchor": false
+  },
+  {
+    "category": "Mug",
+    "object_id": "0c0d1ef46bc54af68585343ec35b0f94",
+    "target_index": 2,
+    "instance_id": 2,
+    "target_name": "lid",
+    "n_target": 277,
+    "n_anchor": 1601,
+    "n_free": 170,
+    "control_indices": [
+      314,
+      799
+    ],
+    "controls_outside_gt": 0,
+    "distinct_controls": 2,
+    "max_xyz_snap_distance_over_height": 0.01863649596073447,
+    "unconstrained_components": [],
+    "excluded_empty_anchor": false
+  },
+  {
+    "category": "Mug",
+    "object_id": "10918bcb33234e84addda63db1a29ea9",
+    "target_index": 0,
+    "instance_id": 1,
+    "target_name": "handle",
+    "n_target": 73,
+    "n_anchor": 1832,
+    "n_free": 142,
+    "control_indices": [
+      1045,
+      2007
+    ],
+    "controls_outside_gt": 1,
+    "distinct_controls": 2,
+    "max_xyz_snap_distance_over_height": 0.03157225494925165,
+    "unconstrained_components": [],
+    "excluded_empty_anchor": false
+  },
+  {
+    "category": "Mug",
+    "object_id": "10df3910c4744e48afa7d536615c5777",
+    "target_index": 0,
+    "instance_id": 2,
+    "target_name": "main body",
+    "n_target": 1131,
+    "n_anchor": 37,
+    "n_free": 880,
+    "control_indices": [
+      1938,
+      2047
+    ],
+    "controls_outside_gt": 0,
+    "distinct_controls": 2,
+    "max_xyz_snap_distance_over_height": 0.019738938346690934,
+    "unconstrained_components": [],
+    "excluded_empty_anchor": false
+  },
+  {
+    "category": "Mug",
+    "object_id": "10df3910c4744e48afa7d536615c5777",
+    "target_index": 1,
+    "instance_id": 0,
+    "target_name": "lid",
+    "n_target": 864,
+    "n_anchor": 697,
+    "n_free": 487,
+    "control_indices": [
+      375,
+      930
+    ],
+    "controls_outside_gt": 0,
+    "distinct_controls": 2,
+    "max_xyz_snap_distance_over_height": 0.005439344384142409,
+    "unconstrained_components": [],
+    "excluded_empty_anchor": false
+  },
+  {
+    "category": "Mug",
+    "object_id": "10df3910c4744e48afa7d536615c5777",
+    "target_index": 2,
+    "instance_id": 1,
+    "target_name": "straw",
+    "n_target": 53,
+    "n_anchor": 1542,
+    "n_free": 453,
+    "control_indices": [
+      456,
+      1480
+    ],
+    "controls_outside_gt": 0,
+    "distinct_controls": 2,
+    "max_xyz_snap_distance_over_height": 0.017872410658483343,
+    "unconstrained_components": [],
+    "excluded_empty_anchor": false
+  },
+  {
+    "category": "Sofa",
+    "object_id": "1a06af059dec4e14b09e3e9def0f4ad3",
+    "target_index": 0,
+    "instance_id": 5,
+    "target_name": "backrest cushion",
+    "n_target": 100,
+    "n_anchor": 1815,
+    "n_free": 133,
+    "control_indices": [
+      1026,
+      1026
+    ],
+    "controls_outside_gt": 0,
+    "distinct_controls": 1,
+    "max_xyz_snap_distance_over_height": 0.06592015215503319,
+    "unconstrained_components": [],
+    "excluded_empty_anchor": false
+  },
+  {
+    "category": "Sofa",
+    "object_id": "1a06af059dec4e14b09e3e9def0f4ad3",
+    "target_index": 1,
+    "instance_id": 6,
+    "target_name": "backrest cushion",
+    "n_target": 126,
+    "n_anchor": 1820,
+    "n_free": 102,
+    "control_indices": [
+      1038,
+      480
+    ],
+    "controls_outside_gt": 0,
+    "distinct_controls": 2,
+    "max_xyz_snap_distance_over_height": 0.08324060260804479,
+    "unconstrained_components": [],
+    "excluded_empty_anchor": false
+  },
+  {
+    "category": "Sofa",
+    "object_id": "1a06af059dec4e14b09e3e9def0f4ad3",
+    "target_index": 2,
+    "instance_id": 7,
+    "target_name": "backrest cushion",
+    "n_target": 114,
+    "n_anchor": 1836,
+    "n_free": 98,
+    "control_indices": [
+      586,
+      2027
+    ],
+    "controls_outside_gt": 0,
+    "distinct_controls": 2,
+    "max_xyz_snap_distance_over_height": 0.13498312929027617,
+    "unconstrained_components": [],
+    "excluded_empty_anchor": false
+  },
+  {
+    "category": "Sofa",
+    "object_id": "1a06af059dec4e14b09e3e9def0f4ad3",
+    "target_index": 3,
+    "instance_id": 8,
+    "target_name": "backrest cushion",
+    "n_target": 96,
+    "n_anchor": 1820,
+    "n_free": 132,
+    "control_indices": [
+      1674,
+      493
+    ],
+    "controls_outside_gt": 0,
+    "distinct_controls": 2,
+    "max_xyz_snap_distance_over_height": 0.05909287573770941,
+    "unconstrained_components": [],
+    "excluded_empty_anchor": false
+  },
+  {
+    "category": "Sofa",
+    "object_id": "1a06af059dec4e14b09e3e9def0f4ad3",
+    "target_index": 4,
+    "instance_id": 10,
+    "target_name": "backrest frame",
+    "n_target": 319,
+    "n_anchor": 1516,
+    "n_free": 213,
+    "control_indices": [
+      464,
+      281
+    ],
+    "controls_outside_gt": 0,
+    "distinct_controls": 2,
+    "max_xyz_snap_distance_over_height": 0.07871321399461342,
+    "unconstrained_components": [],
+    "excluded_empty_anchor": false
+  },
+  {
+    "category": "Sofa",
+    "object_id": "1a06af059dec4e14b09e3e9def0f4ad3",
+    "target_index": 5,
+    "instance_id": 9,
+    "target_name": "armrest support box",
+    "n_target": 95,
+    "n_anchor": 1902,
+    "n_free": 51,
+    "control_indices": [
+      1530,
+      225
+    ],
+    "controls_outside_gt": 0,
+    "distinct_controls": 2,
+    "max_xyz_snap_distance_over_height": 0.08455084436217272,
+    "unconstrained_components": [],
+    "excluded_empty_anchor": false
+  },
+  {
+    "category": "Sofa",
+    "object_id": "1a06af059dec4e14b09e3e9def0f4ad3",
+    "target_index": 6,
+    "instance_id": 4,
+    "target_name": "seat cushion support box",
+    "n_target": 428,
+    "n_anchor": 1349,
+    "n_free": 271,
+    "control_indices": [
+      1035,
+      1364
+    ],
+    "controls_outside_gt": 0,
+    "distinct_controls": 2,
+    "max_xyz_snap_distance_over_height": 0.12292214838949428,
+    "unconstrained_components": [],
+    "excluded_empty_anchor": false
+  },
+  {
+    "category": "Sofa",
+    "object_id": "1a06af059dec4e14b09e3e9def0f4ad3",
+    "target_index": 7,
+    "instance_id": 2,
+    "target_name": "seat cushion",
+    "n_target": 259,
+    "n_anchor": 1505,
+    "n_free": 284,
+    "control_indices": [
+      1023,
+      743
+    ],
+    "controls_outside_gt": 0,
+    "distinct_controls": 2,
+    "max_xyz_snap_distance_over_height": 0.06178065210538877,
+    "unconstrained_components": [],
+    "excluded_empty_anchor": false
+  },
+  {
+    "category": "Sofa",
+    "object_id": "1a06af059dec4e14b09e3e9def0f4ad3",
+    "target_index": 8,
+    "instance_id": 3,
+    "target_name": "seat cushion",
+    "n_target": 249,
+    "n_anchor": 1469,
+    "n_free": 330,
+    "control_indices": [
+      810,
+      340
+    ],
+    "controls_outside_gt": 0,
+    "distinct_controls": 2,
+    "max_xyz_snap_distance_over_height": 0.08655224524018443,
+    "unconstrained_components": [],
+    "excluded_empty_anchor": false
+  },
+  {
+    "category": "Sofa",
+    "object_id": "1a06af059dec4e14b09e3e9def0f4ad3",
+    "target_index": 9,
+    "instance_id": 1,
+    "target_name": "seat cushion support box",
+    "n_target": 104,
+    "n_anchor": 1843,
+    "n_free": 101,
+    "control_indices": [
+      501,
+      1832
+    ],
+    "controls_outside_gt": 0,
+    "distinct_controls": 2,
+    "max_xyz_snap_distance_over_height": 0.030417281462532215,
+    "unconstrained_components": [],
+    "excluded_empty_anchor": false
+  },
+  {
+    "category": "Sofa",
+    "object_id": "1a06af059dec4e14b09e3e9def0f4ad3",
+    "target_index": 10,
+    "instance_id": 0,
+    "target_name": "seat cushion",
+    "n_target": 158,
+    "n_anchor": 1770,
+    "n_free": 120,
+    "control_indices": [
+      1759,
+      1844
+    ],
+    "controls_outside_gt": 0,
+    "distinct_controls": 2,
+    "max_xyz_snap_distance_over_height": 0.11811356557556431,
+    "unconstrained_components": [],
+    "excluded_empty_anchor": false
+  },
+  {
+    "category": "Sofa",
+    "object_id": "1b626ff2bc4d3f08834bcd739bba2251",
+    "target_index": 0,
+    "instance_id": 2,
+    "target_name": "seat cushion",
+    "n_target": 664,
+    "n_anchor": 1203,
+    "n_free": 181,
+    "control_indices": [
+      339,
+      288
+    ],
+    "controls_outside_gt": 0,
+    "distinct_controls": 2,
+    "max_xyz_snap_distance_over_height": 0.02475251119199628,
+    "unconstrained_components": [],
+    "excluded_empty_anchor": false
+  },
+  {
+    "category": "Sofa",
+    "object_id": "1b626ff2bc4d3f08834bcd739bba2251",
+    "target_index": 1,
+    "instance_id": 0,
+    "target_name": "backrest cushion",
+    "n_target": 659,
+    "n_anchor": 1227,
+    "n_free": 162,
+    "control_indices": [
+      29,
+      1638
+    ],
+    "controls_outside_gt": 0,
+    "distinct_controls": 2,
+    "max_xyz_snap_distance_over_height": 0.03479231645311478,
+    "unconstrained_components": [],
+    "excluded_empty_anchor": false
+  },
+  {
+    "category": "Sofa",
+    "object_id": "1b626ff2bc4d3f08834bcd739bba2251",
+    "target_index": 2,
+    "instance_id": 1,
+    "target_name": "armrest cushion",
+    "n_target": 725,
+    "n_anchor": 1149,
+    "n_free": 174,
+    "control_indices": [
+      1652,
+      66
+    ],
+    "controls_outside_gt": 0,
+    "distinct_controls": 2,
+    "max_xyz_snap_distance_over_height": 0.03529162891965029,
+    "unconstrained_components": [],
+    "excluded_empty_anchor": false
+  },
+  {
+    "category": "Sofa",
+    "object_id": "1d1b823c3f534cab81b83a4b4f67b820",
+    "target_index": 0,
+    "instance_id": 2,
+    "target_name": "backrest cushion",
+    "n_target": 739,
+    "n_anchor": 772,
+    "n_free": 536,
+    "control_indices": [
+      830,
+      1322
+    ],
+    "controls_outside_gt": 1,
+    "distinct_controls": 2,
+    "max_xyz_snap_distance_over_height": 0.03854036717180688,
+    "unconstrained_components": [],
+    "excluded_empty_anchor": false
+  },
+  {
+    "category": "Sofa",
+    "object_id": "1d1b823c3f534cab81b83a4b4f67b820",
+    "target_index": 1,
+    "instance_id": 3,
+    "target_name": "armrest cushion",
+    "n_target": 240,
+    "n_anchor": 1532,
+    "n_free": 276,
+    "control_indices": [
+      1111,
+      599
+    ],
+    "controls_outside_gt": 0,
+    "distinct_controls": 2,
+    "max_xyz_snap_distance_over_height": 0.018289078271371165,
+    "unconstrained_components": [],
+    "excluded_empty_anchor": false
+  },
+  {
+    "category": "Sofa",
+    "object_id": "1d1b823c3f534cab81b83a4b4f67b820",
+    "target_index": 2,
+    "instance_id": 4,
+    "target_name": "armrest cushion",
+    "n_target": 222,
+    "n_anchor": 1582,
+    "n_free": 244,
+    "control_indices": [
+      768,
+      1833
+    ],
+    "controls_outside_gt": 0,
+    "distinct_controls": 2,
+    "max_xyz_snap_distance_over_height": 0.026233238468575906,
+    "unconstrained_components": [],
+    "excluded_empty_anchor": false
+  },
+  {
+    "category": "Sofa",
+    "object_id": "1d1b823c3f534cab81b83a4b4f67b820",
+    "target_index": 3,
+    "instance_id": 5,
+    "target_name": "seat cushion support box",
+    "n_target": 260,
+    "n_anchor": 1472,
+    "n_free": 316,
+    "control_indices": [
+      59,
+      1793
+    ],
+    "controls_outside_gt": 0,
+    "distinct_controls": 2,
+    "max_xyz_snap_distance_over_height": 0.04217540947957973,
+    "unconstrained_components": [],
+    "excluded_empty_anchor": false
+  },
+  {
+    "category": "Sofa",
+    "object_id": "1d1b823c3f534cab81b83a4b4f67b820",
+    "target_index": 4,
+    "instance_id": 1,
+    "target_name": "seat cushion",
+    "n_target": 269,
+    "n_anchor": 1259,
+    "n_free": 519,
+    "control_indices": [
+      1411,
+      1357
+    ],
+    "controls_outside_gt": 1,
+    "distinct_controls": 2,
+    "max_xyz_snap_distance_over_height": 0.03417770285409683,
+    "unconstrained_components": [],
+    "excluded_empty_anchor": false
+  },
+  {
+    "category": "Sofa",
+    "object_id": "1d1b823c3f534cab81b83a4b4f67b820",
+    "target_index": 5,
+    "instance_id": 0,
+    "target_name": "throw pillow",
+    "n_target": 247,
+    "n_anchor": 1226,
+    "n_free": 575,
+    "control_indices": [
+      967,
+      1980
+    ],
+    "controls_outside_gt": 0,
+    "distinct_controls": 2,
+    "max_xyz_snap_distance_over_height": 0.02248794722825208,
+    "unconstrained_components": [],
+    "excluded_empty_anchor": false
+  },
+  {
+    "category": "Table",
+    "object_id": "01ba3527d9b44f18bd6aa68111f56832",
+    "target_index": 0,
+    "instance_id": 0,
+    "target_name": "surface panel",
+    "n_target": 1285,
+    "n_anchor": 497,
+    "n_free": 266,
+    "control_indices": [
+      1006,
+      487
+    ],
+    "controls_outside_gt": 0,
+    "distinct_controls": 2,
+    "max_xyz_snap_distance_over_height": 0.04273293687373461,
+    "unconstrained_components": [],
+    "excluded_empty_anchor": false
+  },
+  {
+    "category": "Table",
+    "object_id": "01ba3527d9b44f18bd6aa68111f56832",
+    "target_index": 1,
+    "instance_id": 9,
+    "target_name": "leg",
+    "n_target": 108,
+    "n_anchor": 1827,
+    "n_free": 113,
+    "control_indices": [
+      360,
+      870
+    ],
+    "controls_outside_gt": 0,
+    "distinct_controls": 2,
+    "max_xyz_snap_distance_over_height": 0.02518500676351618,
+    "unconstrained_components": [],
+    "excluded_empty_anchor": false
+  },
+  {
+    "category": "Table",
+    "object_id": "01ba3527d9b44f18bd6aa68111f56832",
+    "target_index": 2,
+    "instance_id": 10,
+    "target_name": "leg",
+    "n_target": 106,
+    "n_anchor": 1816,
+    "n_free": 126,
+    "control_indices": [
+      976,
+      1848
+    ],
+    "controls_outside_gt": 0,
+    "distinct_controls": 2,
+    "max_xyz_snap_distance_over_height": 0.04062147026315828,
+    "unconstrained_components": [],
+    "excluded_empty_anchor": false
+  },
+  {
+    "category": "Table",
+    "object_id": "01ba3527d9b44f18bd6aa68111f56832",
+    "target_index": 3,
+    "instance_id": 11,
+    "target_name": "leg",
+    "n_target": 95,
+    "n_anchor": 1854,
+    "n_free": 99,
+    "control_indices": [
+      1324,
+      995
+    ],
+    "controls_outside_gt": 0,
+    "distinct_controls": 2,
+    "max_xyz_snap_distance_over_height": 0.0386956917724304,
+    "unconstrained_components": [],
+    "excluded_empty_anchor": false
+  },
+  {
+    "category": "Table",
+    "object_id": "01ba3527d9b44f18bd6aa68111f56832",
+    "target_index": 4,
+    "instance_id": 12,
+    "target_name": "leg",
+    "n_target": 112,
+    "n_anchor": 1807,
+    "n_free": 129,
+    "control_indices": [
+      833,
+      339
+    ],
+    "controls_outside_gt": 0,
+    "distinct_controls": 2,
+    "max_xyz_snap_distance_over_height": 0.025851472196905062,
+    "unconstrained_components": [],
+    "excluded_empty_anchor": false
+  },
+  {
+    "category": "Table",
+    "object_id": "01ba3527d9b44f18bd6aa68111f56832",
+    "target_index": 5,
+    "instance_id": 7,
+    "target_name": "support rod",
+    "n_target": 33,
+    "n_anchor": 1958,
+    "n_free": 57,
+    "control_indices": [
+      83,
+      1579
+    ],
+    "controls_outside_gt": 0,
+    "distinct_controls": 2,
+    "max_xyz_snap_distance_over_height": 0.03719583647639714,
+    "unconstrained_components": [],
+    "excluded_empty_anchor": false
+  },
+  {
+    "category": "Table",
+    "object_id": "01ba3527d9b44f18bd6aa68111f56832",
+    "target_index": 6,
+    "instance_id": 8,
+    "target_name": "support rod",
+    "n_target": 67,
+    "n_anchor": 1902,
+    "n_free": 79,
+    "control_indices": [
+      1595,
+      442
+    ],
+    "controls_outside_gt": 0,
+    "distinct_controls": 2,
+    "max_xyz_snap_distance_over_height": 0.027076465619332128,
+    "unconstrained_components": [],
+    "excluded_empty_anchor": false
+  },
+  {
+    "category": "Table",
+    "object_id": "01ba3527d9b44f18bd6aa68111f56832",
+    "target_index": 7,
+    "instance_id": 1,
+    "target_name": "support structure",
+    "n_target": 44,
+    "n_anchor": 1717,
+    "n_free": 287,
+    "control_indices": [
+      1888,
+      841
+    ],
+    "controls_outside_gt": 0,
+    "distinct_controls": 2,
+    "max_xyz_snap_distance_over_height": 0.028230293097138773,
+    "unconstrained_components": [],
+    "excluded_empty_anchor": false
+  },
+  {
+    "category": "Table",
+    "object_id": "01ba3527d9b44f18bd6aa68111f56832",
+    "target_index": 8,
+    "instance_id": 2,
+    "target_name": "support structure",
+    "n_target": 55,
+    "n_anchor": 1687,
+    "n_free": 305,
+    "control_indices": [
+      765,
+      1441
+    ],
+    "controls_outside_gt": 1,
+    "distinct_controls": 2,
+    "max_xyz_snap_distance_over_height": 0.03604038620473372,
+    "unconstrained_components": [],
+    "excluded_empty_anchor": false
+  },
+  {
+    "category": "Table",
+    "object_id": "01ba3527d9b44f18bd6aa68111f56832",
+    "target_index": 9,
+    "instance_id": 3,
+    "target_name": "support structure",
+    "n_target": 63,
+    "n_anchor": 1669,
+    "n_free": 316,
+    "control_indices": [
+      187,
+      512
+    ],
+    "controls_outside_gt": 0,
+    "distinct_controls": 2,
+    "max_xyz_snap_distance_over_height": 0.028446400298426995,
+    "unconstrained_components": [],
+    "excluded_empty_anchor": false
+  },
+  {
+    "category": "Table",
+    "object_id": "01ba3527d9b44f18bd6aa68111f56832",
+    "target_index": 10,
+    "instance_id": 4,
+    "target_name": "support structure",
+    "n_target": 43,
+    "n_anchor": 1698,
+    "n_free": 307,
+    "control_indices": [
+      1995,
+      1314
+    ],
+    "controls_outside_gt": 0,
+    "distinct_controls": 2,
+    "max_xyz_snap_distance_over_height": 0.010580005414987294,
+    "unconstrained_components": [],
+    "excluded_empty_anchor": false
+  },
+  {
+    "category": "Table",
+    "object_id": "020cd6ada05249d988368376959878e7",
+    "target_index": 0,
+    "instance_id": 0,
+    "target_name": "surface panel",
+    "n_target": 996,
+    "n_anchor": 769,
+    "n_free": 283,
+    "control_indices": [
+      1579,
+      1748
+    ],
+    "controls_outside_gt": 0,
+    "distinct_controls": 2,
+    "max_xyz_snap_distance_over_height": 0.024985703559017577,
+    "unconstrained_components": [],
+    "excluded_empty_anchor": false
+  },
+  {
+    "category": "Table",
+    "object_id": "020cd6ada05249d988368376959878e7",
+    "target_index": 1,
+    "instance_id": 1,
+    "target_name": "leg",
+    "n_target": 378,
+    "n_anchor": 1568,
+    "n_free": 102,
+    "control_indices": [
+      1075,
+      68
+    ],
+    "controls_outside_gt": 0,
+    "distinct_controls": 2,
+    "max_xyz_snap_distance_over_height": 0.04172440335470879,
+    "unconstrained_components": [],
+    "excluded_empty_anchor": false
+  },
+  {
+    "category": "Table",
+    "object_id": "020cd6ada05249d988368376959878e7",
+    "target_index": 2,
+    "instance_id": 2,
+    "target_name": "leg",
+    "n_target": 386,
+    "n_anchor": 1558,
+    "n_free": 104,
+    "control_indices": [
+      204,
+      1302
+    ],
+    "controls_outside_gt": 0,
+    "distinct_controls": 2,
+    "max_xyz_snap_distance_over_height": 0.03034471064926134,
+    "unconstrained_components": [],
+    "excluded_empty_anchor": false
+  },
+  {
+    "category": "Table",
+    "object_id": "020cd6ada05249d988368376959878e7",
+    "target_index": 3,
+    "instance_id": 3,
+    "target_name": "support plate",
+    "n_target": 288,
+    "n_anchor": 1339,
+    "n_free": 421,
+    "control_indices": [
+      849,
+      1524
+    ],
+    "controls_outside_gt": 0,
+    "distinct_controls": 2,
+    "max_xyz_snap_distance_over_height": 0.04257852757470765,
+    "unconstrained_components": [],
+    "excluded_empty_anchor": false
+  },
+  {
+    "category": "Table",
+    "object_id": "02302fca239e4d7a9d26ce5cc46225e5",
+    "target_index": 0,
+    "instance_id": 0,
+    "target_name": "surface panel",
+    "n_target": 1171,
+    "n_anchor": 818,
+    "n_free": 59,
+    "control_indices": [
+      1698,
+      482
+    ],
+    "controls_outside_gt": 0,
+    "distinct_controls": 2,
+    "max_xyz_snap_distance_over_height": 0.0347838721499093,
+    "unconstrained_components": [],
+    "excluded_empty_anchor": false
+  },
+  {
+    "category": "Table",
+    "object_id": "02302fca239e4d7a9d26ce5cc46225e5",
+    "target_index": 1,
+    "instance_id": 3,
+    "target_name": "leg",
+    "n_target": 157,
+    "n_anchor": 1711,
+    "n_free": 180,
+    "control_indices": [
+      624,
+      1809
+    ],
+    "controls_outside_gt": 0,
+    "distinct_controls": 2,
+    "max_xyz_snap_distance_over_height": 0.06560586408146295,
+    "unconstrained_components": [],
+    "excluded_empty_anchor": false
+  },
+  {
+    "category": "Table",
+    "object_id": "02302fca239e4d7a9d26ce5cc46225e5",
+    "target_index": 2,
+    "instance_id": 4,
+    "target_name": "leg",
+    "n_target": 138,
+    "n_anchor": 1722,
+    "n_free": 188,
+    "control_indices": [
+      253,
+      1989
+    ],
+    "controls_outside_gt": 0,
+    "distinct_controls": 2,
+    "max_xyz_snap_distance_over_height": 0.048075612648468644,
+    "unconstrained_components": [],
+    "excluded_empty_anchor": false
+  },
+  {
+    "category": "Table",
+    "object_id": "02302fca239e4d7a9d26ce5cc46225e5",
+    "target_index": 3,
+    "instance_id": 1,
+    "target_name": "foot",
+    "n_target": 144,
+    "n_anchor": 1865,
+    "n_free": 39,
+    "control_indices": [
+      797,
+      98
+    ],
+    "controls_outside_gt": 0,
+    "distinct_controls": 2,
+    "max_xyz_snap_distance_over_height": 0.024016172878444927,
+    "unconstrained_components": [],
+    "excluded_empty_anchor": false
+  },
+  {
+    "category": "Table",
+    "object_id": "02302fca239e4d7a9d26ce5cc46225e5",
+    "target_index": 4,
+    "instance_id": 2,
+    "target_name": "foot",
+    "n_target": 141,
+    "n_anchor": 1864,
+    "n_free": 43,
+    "control_indices": [
+      1176,
+      836
+    ],
+    "controls_outside_gt": 0,
+    "distinct_controls": 2,
+    "max_xyz_snap_distance_over_height": 0.0351203223543208,
+    "unconstrained_components": [],
+    "excluded_empty_anchor": false
+  },
+  {
+    "category": "Table",
+    "object_id": "02302fca239e4d7a9d26ce5cc46225e5",
+    "target_index": 5,
+    "instance_id": 5,
+    "target_name": "support rod",
+    "n_target": 294,
+    "n_anchor": 1603,
+    "n_free": 151,
+    "control_indices": [
+      642,
+      943
+    ],
+    "controls_outside_gt": 0,
+    "distinct_controls": 2,
+    "max_xyz_snap_distance_over_height": 0.02122815295862142,
+    "unconstrained_components": [],
+    "excluded_empty_anchor": false
+  }
+]

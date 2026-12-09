@@ -1,0 +1,13 @@
+protocol,group,metric,main_mean,pointsam_mean,mean_difference,unit,interpretation
+text,seen,iou,0.5199925500295014,0.38090216503769625,0.13909038499180515,fraction difference,Mean ordering only; no paired superiority claim
+text,seen,precision,0.5899349328727732,0.44769248441232756,0.14224244846044565,fraction difference,Mean ordering only; no paired superiority claim
+text,seen,recall,0.7478426770858911,0.6107331199406012,0.13710955714528994,fraction difference,Mean ordering only; no paired superiority claim
+text,unseen,iou,0.2616521804710068,0.258238937654417,0.003413242816589779,fraction difference,Mean ordering only; no paired superiority claim
+text,unseen,precision,0.33964736456192857,0.2806964833156459,0.05895088124628267,fraction difference,Mean ordering only; no paired superiority claim
+text,unseen,recall,0.6268252523514953,0.7146491338723726,-0.08782388152087728,fraction difference,Mean ordering only; no paired superiority claim
+click,seen,iou,0.5968524514649151,0.570497728884487,0.026354722580428036,fraction difference,Mean ordering only; no paired superiority claim
+click,seen,precision,0.6868661661712667,0.6781045058748241,0.008761660296442653,fraction difference,Mean ordering only; no paired superiority claim
+click,seen,recall,0.7809227166441981,0.7847598742912448,-0.0038371576470467295,fraction difference,Mean ordering only; no paired superiority claim
+click,unseen,iou,0.4162913795480019,0.40116932274755707,0.015122056800444816,fraction difference,Mean ordering only; no paired superiority claim
+click,unseen,precision,0.5376335571824797,0.4868316655171835,0.05080189166529625,fraction difference,Mean ordering only; no paired superiority claim
+click,unseen,recall,0.6872340703622921,0.824490392342245,-0.13725632197995286,fraction difference,Mean ordering only; no paired superiority claim

@@ -1,0 +1,86 @@
+{
+  "final_coordinates_part001.tar.gz": {
+    "sha256": "f8b63a4a9ec0168e591c91477d8493d4183f3322d4cf15750a0ad8089724623a",
+    "size_bytes": 1261205373,
+    "source_bytes": 1316555024,
+    "source_files": 32
+  },
+  "final_coordinates_part002.tar.gz": {
+    "sha256": "05a7b1ee704a65f04addd25dc78a5d9e849568da93a8d83c6b20f11401c1d7f0",
+    "size_bytes": 1220988898,
+    "source_bytes": 1321277068,
+    "source_files": 34
+  },
+  "final_coordinates_part003.tar.gz": {
+    "sha256": "e3d06ef1f10e6bf819a916b20ff3f2b209761161a28d1a00ec218f4eff8c024a",
+    "size_bytes": 1240650222,
+    "source_bytes": 1302409316,
+    "source_files": 38
+  },
+  "final_coordinates_part004.tar.gz": {
+    "sha256": "7254fb3423b1dff70729aa57b7bd07d1341c53b53c4c732c9345f574df7cd06a",
+    "size_bytes": 1230926061,
+    "source_bytes": 1325987198,
+    "source_files": 29
+  },
+  "final_coordinates_part005.tar.gz": {
+    "sha256": "e20b6cec8a2a2a17676321134b4591d1f66f6ad8de5076cd6983c2e536d3f9d9",
+    "size_bytes": 1238293266,
+    "source_bytes": 1311843192,
+    "source_files": 36
+  },
+  "final_coordinates_part006.tar.gz": {
+    "sha256": "e4ae025bebd31169ec54de7c39b3ed7ac1f1c1f139eb0db12bf6daa4dab29440",
+    "size_bytes": 1212599382,
+    "source_bytes": 1297678762,
+    "source_files": 31
+  },
+  "final_coordinates_part007.tar.gz": {
+    "sha256": "72e0525912733e062b749e1df0ca68da2878d3bd6ad004c64b354a758e398e0f",
+    "size_bytes": 1220542805,
+    "source_bytes": 1302405912,
+    "source_files": 36
+  },
+  "final_coordinates_part008.tar.gz": {
+    "sha256": "318ab484f9c3625735084761e43066abd3193b3a7db5dc0033e0a9c5ba186c5b",
+    "size_bytes": 1245005001,
+    "source_bytes": 1325990602,
+    "source_files": 31
+  },
+  "final_coordinates_part009.tar.gz": {
+    "sha256": "8fc14a9eb34125769cfe8224645b5d883a6af406754fa4246030f22d0d6e86b4",
+    "size_bytes": 1204376415,
+    "source_bytes": 1311839788,
+    "source_files": 34
+  },
+  "final_coordinates_part010.tar.gz": {
+    "sha256": "0c9d026c0ae20089b819a8d7961b44fd5975bba04bdec0e8a6d5470759c51f30",
+    "size_bytes": 1265806508,
+    "source_bytes": 1330717752,
+    "source_files": 36
+  },
+  "final_coordinates_part011.tar.gz": {
+    "sha256": "cb33890d14352218100f235ddf8cfab80ddfc3ac3224b75be3e24bb12ffec036",
+    "size_bytes": 1065049339,
+    "source_bytes": 1323645610,
+    "source_files": 43
+  },
+  "final_coordinates_part012.tar.gz": {
+    "sha256": "3c4079bf91bee69dc5f96b050ace2d355a581cce749fc8350c5c3edb3df2fc75",
+    "size_bytes": 802780128,
+    "source_bytes": 1303292420,
+    "source_files": 107
+  },
+  "final_coordinates_part013.tar.gz": {
+    "sha256": "d0e8fda7c54460b8030d3709d31f56dfe03a7d81bfc994df0d350d709b9c2119",
+    "size_bytes": 657641166,
+    "source_bytes": 1000424396,
+    "source_files": 53
+  },
+  "final_metadata.tar.gz": {
+    "sha256": "4c0bce0e2ea8b17de084838d1c1e5ca3306bcf60f2fda8063a82fbee189e034a",
+    "size_bytes": 25195951,
+    "source_bytes": 144508328,
+    "source_files": 542
+  }
+}

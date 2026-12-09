@@ -1,0 +1,53 @@
+{
+  "scope": "complete ORIGINAL seen-val only; no original test or new held-out array access",
+  "expected_objects": 55,
+  "expected_valid_targets": 459,
+  "repair_seeds": [
+    0,
+    1,
+    2
+  ],
+  "editing_seeds": [
+    0,
+    1,
+    2
+  ],
+  "methods": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "A",
+    "B"
+  ],
+  "source_sha256": {
+    "src/srepair/edit/c_input_adapter.py": "9793a2b10ae9930e7a3dd7d2c6497023441f5cd18efda907471a37b38f87ef10",
+    "scripts/c_edit/rehearse_read_adapter.py": "8147d8381d2677b5d782128eb0d0964a4506389e3dd38a2cc32bbe5454e66c3c"
+  },
+  "input_parity": {
+    "objects": 55,
+    "valid_targets": 459,
+    "feature_matrices_bitwise_checked": 44064,
+    "all_equal": true,
+    "adapter_reads_simulator": false,
+    "heldout_read": false
+  },
+  "synthetic": {
+    "synthetic_schema": true,
+    "no_simulator_file_exists": true,
+    "features": [
+      75,
+      78
+    ],
+    "references_checked": true,
+    "wrong_protocol_rejected": true,
+    "real_heldout_read": false
+  },
+  "metric_tolerance": 1e-05,
+  "coordinate_tolerance_drag_units": 1e-05,
+  "geometry_metric_tolerance": 1e-12,
+  "geometry_original_coordinate_arrays_available": false,
+  "geometry_coordinate_evidence": "new capture of exact unchanged public API; compare native API/constraints and archived metrics, not missing historical arrays",
+  "C4": "reuse all accepted seen-val cached coordinates, verify exact body hashes; no C4 recompute",
+  "next_steps": "Only after this registration: complete six-checkpoint and geometric seen-val rehearsal; no held-out release."
+}

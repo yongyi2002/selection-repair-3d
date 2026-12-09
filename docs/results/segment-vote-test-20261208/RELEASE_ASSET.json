@@ -1,0 +1,10 @@
+{
+  "file": "segvote_aws_test_user_direct_v1_public.tar.gz",
+  "bytes": 6379892,
+  "sha256": "1e955ed26a96adcd844cd944ce7f030f2813a0fd905e8cc08ad97a11cf13fa19",
+  "public_files_manifest_sha256": "64fda0ce66ae2ef100358c903f8deaef471f811c5d4435de2db5a38bc699409e",
+  "raw_download_archive_sha256": "71d308d248d73ac6f6161612a651d6f0ac5086dfee8e82092c5075422053cf20",
+  "raw_aws_identity_published": false,
+  "execution_tag": "supplement-segvote-user-direct-2026-12-08-v1",
+  "execution_commit": "14802663ed9a1e37dde2a9388ebfc690a598eb93"
+}

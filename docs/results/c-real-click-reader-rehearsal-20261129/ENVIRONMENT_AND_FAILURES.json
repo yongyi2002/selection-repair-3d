@@ -1,0 +1,62 @@
+{
+  "status": "FULL_REHEARSAL_RUNNING_NOT_ADAPTER_FREEZE",
+  "first_layer_acceptance": {
+    "commit": "37113e2",
+    "delivery_decision_commit": "3446546",
+    "release": "b-b02-holdout-v3-20261129",
+    "archive_sha256": "48e44edf5d7e7bc63aae33d2ddf01f3457326d91a4aee03411cd558fdeb525ea",
+    "receipt_sha256": "b48fab2d60513a89a3c2db46ca4e287096b3a076633ccab6f80c50cb91c6dc41",
+    "probability_manifest_sha256": "3c17ee7f69ee57a784a75911abfcabac58cdd2fe9fd8e9eda31b968a382e5b44"
+  },
+  "development_failed_launches": [
+    {
+      "attempt": "geometry",
+      "reason": "VECLIB_MAXIMUM_THREADS was not explicitly set to 1; fixed existing thread gate rejected before worker start",
+      "log_sha256": "7d22328429c42a86126cfb1091fe58e95649203c3322db0e2c5a203df6ccd31a",
+      "completed_coordinate_files": 0
+    },
+    {
+      "attempt": "geometry_attempt2",
+      "reason": "OpenMP shared-memory initialization unavailable inside sandbox; no completed object outputs",
+      "log_sha256": "5618a1ba2bd8318e144bcc6bb90dfc2b83fa9574957fff39dde7e2f24a0ae105",
+      "completed_coordinate_files": 0
+    }
+  ],
+  "successful_geometry_launch_candidate": {
+    "output": "geometry_attempt3",
+    "environment_permission": "shared memory allowed (outside restrictive sandbox)",
+    "numerical_source_changed": false,
+    "input_or_method_settings_changed": false,
+    "workers": 6,
+    "OMP_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "VECLIB_MAXIMUM_THREADS": "1",
+    "Torch_threads_per_worker": 1,
+    "complete": true
+  },
+  "network_launch": {
+    "OMP_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "VECLIB_MAXIMUM_THREADS_inherited": null,
+    "Torch_threads": 2
+  },
+  "future_environment_rule": "Before any held-out release, bind the completed successful rehearsal environment per numerical path. Match shared-memory access and thread settings; no silent host/library/thread change. Current record is not held-out authorization.",
+  "new_heldout_C4_or_edit_eval_authorized": false,
+  "successful_geometry_environment_actual": {
+    "numpy": "1.26.4",
+    "scipy": "1.15.3",
+    "torch": "2.5.1",
+    "python": "3.12.14",
+    "platform": "macOS-26.5.1-arm64-arm-64bit",
+    "threads": {
+      "OMP_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1",
+      "VECLIB_MAXIMUM_THREADS": "1"
+    }
+  },
+  "successful_geometry_registration_sha256": "8d352a734b65e5be31631d5bf7a7bdbac9708144db72cd1187900aa9f5a727cf",
+  "successful_geometry_completion_sha256": "44a0a8184eebf55a0621d5bfbe5ca5baa44bd42c1a113ecdaf7c2e52d38b3742"
+}

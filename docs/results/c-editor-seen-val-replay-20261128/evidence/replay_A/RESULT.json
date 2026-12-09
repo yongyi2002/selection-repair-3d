@@ -1,0 +1,3654 @@
+{
+  "schema": "srepair_c_editor_checkpoint_replay_v1",
+  "complete": true,
+  "created_utc": "2026-11-28T17:49:11.526498+00:00",
+  "scope": "Only original seen val; no model training, original test, or new held-out arrays/forward.",
+  "original_AWS_coordinates_comparison_available": false,
+  "strict_original_coordinate_replay_admission": false,
+  "original_coordinate_maximum_error": null,
+  "original_coordinate_RMS_error": null,
+  "reason": "Original AWS raw/clamped coordinate arrays were not saved/provided; metric comparisons do not recover them.",
+  "summaries": {
+    "A_seed0": {
+      "aggregate": {
+        "mean": {
+          "background_error": 0.21341881890848344,
+          "balanced_error": 0.17767400830262312,
+          "completion": 0.9169575024209905,
+          "completion_deviation": 0.0854726952158309,
+          "control_error": 0.0,
+          "control_error_max": 0.0,
+          "far_background_displacement": 0.16610982714020975,
+          "local_distortion": 0.040995079172643945,
+          "raw_control_error": 0.09728651158286661,
+          "raw_control_error_max": 0.10000670604053587,
+          "target_error": 0.14192919769676285
+        },
+        "category_macro": {
+          "background_error": 0.21341881890848344,
+          "balanced_error": 0.17767400830262312,
+          "completion": 0.9169575024209905,
+          "completion_deviation": 0.0854726952158309,
+          "control_error": 0.0,
+          "control_error_max": 0.0,
+          "far_background_displacement": 0.16610982714020975,
+          "local_distortion": 0.040995079172643945,
+          "raw_control_error": 0.09728651158286661,
+          "raw_control_error_max": 0.10000670604053587,
+          "target_error": 0.14192919769676285
+        },
+        "objects": {
+          "055cacaf382b497699fb000688cbb250": {
+            "category": "Lamp",
+            "n_targets": 6,
+            "metrics": {
+              "background_error": 0.27296539780166623,
+              "balanced_error": 0.17767886149095222,
+              "completion": 0.9626872503947307,
+              "completion_deviation": 0.04200536735003299,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.2146745114872859,
+              "local_distortion": 0.07601518087039619,
+              "raw_control_error": 0.10265281511604746,
+              "raw_control_error_max": 0.10507636647321454,
+              "target_error": 0.08239232518023817
+            }
+          },
+          "093797045da136b49eff3a68424e2d91": {
+            "category": "Table",
+            "n_targets": 7,
+            "metrics": {
+              "background_error": 0.1809559921088183,
+              "balanced_error": 0.13406253154873057,
+              "completion": 0.9504572524142268,
+              "completion_deviation": 0.05391858670487982,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.16920458089943524,
+              "local_distortion": 0.021394043033637292,
+              "raw_control_error": 0.10014760771481845,
+              "raw_control_error_max": 0.10197481746155947,
+              "target_error": 0.08716907098864289
+            }
+          },
+          "0e4747ecac2542a9862d4fc164ac95f1": {
+            "category": "Table",
+            "n_targets": 10,
+            "metrics": {
+              "background_error": 0.22631389405874391,
+              "balanced_error": 0.1864140024564993,
+              "completion": 0.9036090972360471,
+              "completion_deviation": 0.0989498460834664,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.17608279622526,
+              "local_distortion": 0.024327424756717963,
+              "raw_control_error": 0.10177794730488403,
+              "raw_control_error_max": 0.10385896079767785,
+              "target_error": 0.14651411085425473
+            }
+          },
+          "0f59fe0c3bf04ba98bc7d2224417bff6": {
+            "category": "Bookcase",
+            "n_targets": 9,
+            "metrics": {
+              "background_error": 0.2640525306063,
+              "balanced_error": 0.2531847273217005,
+              "completion": 0.8360193415036662,
+              "completion_deviation": 0.16469319900227739,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.20975980203870417,
+              "local_distortion": 0.05092869162228748,
+              "raw_control_error": 0.09627426443020191,
+              "raw_control_error_max": 0.10069875463530654,
+              "target_error": 0.24231692403710095
+            }
+          },
+          "12ffb567de914caf9b2c2798ca6fd7a9": {
+            "category": "Bookcase",
+            "n_targets": 12,
+            "metrics": {
+              "background_error": 0.20693673099883306,
+              "balanced_error": 0.21686810523319847,
+              "completion": 0.8429646556147664,
+              "completion_deviation": 0.15944517959296892,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.18105041592973492,
+              "local_distortion": 0.02682278350490713,
+              "raw_control_error": 0.09708187674221756,
+              "raw_control_error_max": 0.09986590650644783,
+              "target_error": 0.22679947946756387
+            }
+          },
+          "13c0f1b28b5341338b8a95f09639f65c": {
+            "category": "Mug",
+            "n_targets": 2,
+            "metrics": {
+              "background_error": 0.0971622838068142,
+              "balanced_error": 0.07413071098491424,
+              "completion": 0.9806385497556157,
+              "completion_deviation": 0.02296686443296257,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.07243786111188588,
+              "local_distortion": 0.04045137738453745,
+              "raw_control_error": 0.09026081581614435,
+              "raw_control_error_max": 0.09476131097520679,
+              "target_error": 0.05109913816301426
+            }
+          },
+          "15da01af95784043880f2ab9107ef76a": {
+            "category": "Sofa",
+            "n_targets": 11,
+            "metrics": {
+              "background_error": 0.29886398605497405,
+              "balanced_error": 0.30177097251212,
+              "completion": 0.785798401003733,
+              "completion_deviation": 0.21476755448754226,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.26734094477469106,
+              "local_distortion": 0.028891915794475132,
+              "raw_control_error": 0.09863389364114057,
+              "raw_control_error_max": 0.10299980854811758,
+              "target_error": 0.3046779589692658
+            }
+          },
+          "214242c1de024978a9db5a7c032b9845": {
+            "category": "Lamp",
+            "n_targets": 5,
+            "metrics": {
+              "background_error": 0.3213068146031923,
+              "balanced_error": 0.20095433827121015,
+              "completion": 0.9636895437804774,
+              "completion_deviation": 0.038886432204996664,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.2979698048152584,
+              "local_distortion": 0.06300929987831123,
+              "raw_control_error": 0.09870587247939215,
+              "raw_control_error_max": 0.1008521123243843,
+              "target_error": 0.08060186193922797
+            }
+          },
+          "22be1a9e8b774af2b2ef1845ace1a81c": {
+            "category": "Chair",
+            "n_targets": 8,
+            "metrics": {
+              "background_error": 0.2733857090518231,
+              "balanced_error": 0.1950085560748752,
+              "completion": 0.9413711698589768,
+              "completion_deviation": 0.060937756363450855,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.2150817465964482,
+              "local_distortion": 0.08476755293913442,
+              "raw_control_error": 0.10017616161959202,
+              "raw_control_error_max": 0.10330280161063976,
+              "target_error": 0.11663140309792723
+            }
+          },
+          "23b9a85f8b124a5eb7646188b9052c66": {
+            "category": "Table",
+            "n_targets": 6,
+            "metrics": {
+              "background_error": 0.1638201846460561,
+              "balanced_error": 0.12729725937386202,
+              "completion": 0.9605174596996887,
+              "completion_deviation": 0.04451045979319803,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.15927780896100788,
+              "local_distortion": 0.00898830114603878,
+              "raw_control_error": 0.10001277549438387,
+              "raw_control_error_max": 0.10131799343776543,
+              "target_error": 0.09077433410166792
+            }
+          },
+          "2972c0ae70fd443e9a291cad1c1678b1": {
+            "category": "Sofa",
+            "n_targets": 10,
+            "metrics": {
+              "background_error": 0.25720174609551066,
+              "balanced_error": 0.20038179079712762,
+              "completion": 0.9215374365074798,
+              "completion_deviation": 0.0785401829257537,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.22876344885211516,
+              "local_distortion": 0.03212019620493864,
+              "raw_control_error": 0.0951706590912067,
+              "raw_control_error_max": 0.0976447750557683,
+              "target_error": 0.14356183549874457
+            }
+          },
+          "2a89f1488de54100a6f4e0019bd6e57b": {
+            "category": "Lamp",
+            "n_targets": 31,
+            "metrics": {
+              "background_error": 0.1890323341122934,
+              "balanced_error": 0.15580428253726467,
+              "completion": 0.9351625235407718,
+              "completion_deviation": 0.07019521643499545,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.16815726883934742,
+              "local_distortion": 0.03912756781345919,
+              "raw_control_error": 0.10256291829359554,
+              "raw_control_error_max": 0.1046790667320416,
+              "target_error": 0.12257623096223595
+            }
+          },
+          "2e8a975a64be4831955fd11039ea17ab": {
+            "category": "Table",
+            "n_targets": 2,
+            "metrics": {
+              "background_error": 0.2810438828206263,
+              "balanced_error": 0.3379278066854657,
+              "completion": 0.7000979768745895,
+              "completion_deviation": 0.2999020231254105,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.20243117519718193,
+              "local_distortion": 0.024629968125014844,
+              "raw_control_error": 0.09018140242327921,
+              "raw_control_error_max": 0.09310439163553841,
+              "target_error": 0.394811730550305
+            }
+          },
+          "3cedf6c5c7b54bf3a28e74e64897f380": {
+            "category": "Bookcase",
+            "n_targets": 9,
+            "metrics": {
+              "background_error": 0.2745419658494878,
+              "balanced_error": 0.2831850174763344,
+              "completion": 0.8041199180666321,
+              "completion_deviation": 0.19654792128544227,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.22719567333785362,
+              "local_distortion": 0.06760416656087587,
+              "raw_control_error": 0.0999438109007224,
+              "raw_control_error_max": 0.10279899901333023,
+              "target_error": 0.2918280691031809
+            }
+          },
+          "3e6934e9364f4dafb6874647a37b568a": {
+            "category": "Chair",
+            "n_targets": 6,
+            "metrics": {
+              "background_error": 0.25958801496441836,
+              "balanced_error": 0.19353051073076696,
+              "completion": 0.940013754666385,
+              "completion_deviation": 0.06162463431105247,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.21908222331063718,
+              "local_distortion": 0.044653707642819694,
+              "raw_control_error": 0.09501728166066227,
+              "raw_control_error_max": 0.09683359761610909,
+              "target_error": 0.12747300649711554
+            }
+          },
+          "45ff7d0f4fb249e488c6c43d1b3e2d4d": {
+            "category": "Chair",
+            "n_targets": 6,
+            "metrics": {
+              "background_error": 0.18702649458786547,
+              "balanced_error": 0.19998115255841553,
+              "completion": 0.8761601567564087,
+              "completion_deviation": 0.12383984324359139,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.11873758931253497,
+              "local_distortion": 0.03333265383638075,
+              "raw_control_error": 0.09000961317722304,
+              "raw_control_error_max": 0.09369690681893762,
+              "target_error": 0.21293581052896557
+            }
+          },
+          "4ce1fce3c493421aa5f81ece8a21afa7": {
+            "category": "Bookcase",
+            "n_targets": 7,
+            "metrics": {
+              "background_error": 0.2536909974981814,
+              "balanced_error": 0.17886260661662848,
+              "completion": 0.9474343784324666,
+              "completion_deviation": 0.05446539221188598,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.20315412472882147,
+              "local_distortion": 0.03504155657800125,
+              "raw_control_error": 0.10376470076343829,
+              "raw_control_error_max": 0.10528930067877257,
+              "target_error": 0.10403421573507554
+            }
+          },
+          "4e2580ccf4de4967b60c0dc766e8dadd": {
+            "category": "Sofa",
+            "n_targets": 8,
+            "metrics": {
+              "background_error": 0.20683586502086973,
+              "balanced_error": 0.1633801518467973,
+              "completion": 0.9371889357460198,
+              "completion_deviation": 0.06281106425398017,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.18775512591063925,
+              "local_distortion": 0.026091286958208035,
+              "raw_control_error": 0.08649565299801125,
+              "raw_control_error_max": 0.0888789354853391,
+              "target_error": 0.11992443867272486
+            }
+          },
+          "50b737da9f19495aa590e48c658e6fd5": {
+            "category": "Lamp",
+            "n_targets": 5,
+            "metrics": {
+              "background_error": 0.22171073955680964,
+              "balanced_error": 0.17712054019345824,
+              "completion": 0.9224544048208361,
+              "completion_deviation": 0.08605899498885787,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.1748137346982945,
+              "local_distortion": 0.041798053354688364,
+              "raw_control_error": 0.10005382594595232,
+              "raw_control_error_max": 0.10121290016430022,
+              "target_error": 0.13253034083010679
+            }
+          },
+          "52f2b488ac2a42739ee84b8c17537536": {
+            "category": "Table",
+            "n_targets": 6,
+            "metrics": {
+              "background_error": 0.18361312360750515,
+              "balanced_error": 0.11717308914814227,
+              "completion": 0.9852770534223768,
+              "completion_deviation": 0.02067799278533654,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.16952915095587637,
+              "local_distortion": 0.021021163792984753,
+              "raw_control_error": 0.10432295954554106,
+              "raw_control_error_max": 0.1114912821532419,
+              "target_error": 0.050733054688779367
+            }
+          },
+          "5bec38a8fc654dd2ba84da694dbfb2a1": {
+            "category": "Sofa",
+            "n_targets": 8,
+            "metrics": {
+              "background_error": 0.2803706764012351,
+              "balanced_error": 0.1941450456040578,
+              "completion": 0.9430605142006625,
+              "completion_deviation": 0.05811596298394398,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.23783448373477842,
+              "local_distortion": 0.05162511379758187,
+              "raw_control_error": 0.09663466152665005,
+              "raw_control_error_max": 0.09888424403231556,
+              "target_error": 0.1079194148068806
+            }
+          },
+          "5df1b0fc91a44885b6b7fcc12a5b739f": {
+            "category": "Chair",
+            "n_targets": 13,
+            "metrics": {
+              "background_error": 0.1558390334558312,
+              "balanced_error": 0.1554098269578245,
+              "completion": 0.9133402689193973,
+              "completion_deviation": 0.08799673940162676,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.10538619368898904,
+              "local_distortion": 0.030567949925260112,
+              "raw_control_error": 0.09467412591938913,
+              "raw_control_error_max": 0.09628269601618138,
+              "target_error": 0.15498062045981775
+            }
+          },
+          "64556062aa99333aae2abd214a499099": {
+            "category": "Chair",
+            "n_targets": 12,
+            "metrics": {
+              "background_error": 0.2247186571370812,
+              "balanced_error": 0.13928219526723196,
+              "completion": 0.9819994126779017,
+              "completion_deviation": 0.02365945330836991,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.18808666023164755,
+              "local_distortion": 0.02945436070094028,
+              "raw_control_error": 0.10316767026907642,
+              "raw_control_error_max": 0.10601285166926326,
+              "target_error": 0.05384573339738267
+            }
+          },
+          "66cdb93bf6514d76877eb2d472899368": {
+            "category": "Lamp",
+            "n_targets": 5,
+            "metrics": {
+              "background_error": 0.18194150378600193,
+              "balanced_error": 0.13728487007456605,
+              "completion": 0.9641553765491407,
+              "completion_deviation": 0.037775644090914814,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.11958134504024924,
+              "local_distortion": 0.035700462167925016,
+              "raw_control_error": 0.10146060294835497,
+              "raw_control_error_max": 0.10296568150515613,
+              "target_error": 0.09262823636313022
+            }
+          },
+          "6900f81723554b89ad2a2c7b605ae459": {
+            "category": "Mug",
+            "n_targets": 2,
+            "metrics": {
+              "background_error": 0.20123129933426567,
+              "balanced_error": 0.2332696749385036,
+              "completion": 0.8308718885526534,
+              "completion_deviation": 0.17034503523919534,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.12437805939999703,
+              "local_distortion": 0.006212542686254344,
+              "raw_control_error": 0.08910509834687219,
+              "raw_control_error_max": 0.09195031931702015,
+              "target_error": 0.2653080505427415
+            }
+          },
+          "6bb810f4f5964f348e3c9dbe43d8f194": {
+            "category": "Chair",
+            "n_targets": 15,
+            "metrics": {
+              "background_error": 0.1725314580074948,
+              "balanced_error": 0.12498503012040592,
+              "completion": 0.9593306741969755,
+              "completion_deviation": 0.0427775776796799,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.12090265621497988,
+              "local_distortion": 0.034470701807571696,
+              "raw_control_error": 0.09292706702603076,
+              "raw_control_error_max": 0.09465912209137943,
+              "target_error": 0.07743860223331701
+            }
+          },
+          "6d4d127633d94e859098846360223e6d": {
+            "category": "Lamp",
+            "n_targets": 4,
+            "metrics": {
+              "background_error": 0.06521655976401627,
+              "balanced_error": 0.046284342977330445,
+              "completion": 0.9924556080131924,
+              "completion_deviation": 0.012801707449089858,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.025104374381162087,
+              "local_distortion": 0.04513166900032773,
+              "raw_control_error": 0.09546941883338751,
+              "raw_control_error_max": 0.09608829796140461,
+              "target_error": 0.027352126190644616
+            }
+          },
+          "785751798841432886e26f14c8a9ced6": {
+            "category": "Table",
+            "n_targets": 9,
+            "metrics": {
+              "background_error": 0.1498105064778432,
+              "balanced_error": 0.14209168984722323,
+              "completion": 0.9296757674410943,
+              "completion_deviation": 0.07124021205230256,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.12569139308965246,
+              "local_distortion": 0.023664686012125957,
+              "raw_control_error": 0.10131261200453005,
+              "raw_control_error_max": 0.10453411029682201,
+              "target_error": 0.1343728732166033
+            }
+          },
+          "7ad0230242373ce681a726a7a871905c": {
+            "category": "Chair",
+            "n_targets": 11,
+            "metrics": {
+              "background_error": 0.12347915974650607,
+              "balanced_error": 0.10315523502786846,
+              "completion": 0.9705098164631587,
+              "completion_deviation": 0.03303181716504724,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.05336628525869267,
+              "local_distortion": 0.044951309694162396,
+              "raw_control_error": 0.10510620018708945,
+              "raw_control_error_max": 0.10684188834607193,
+              "target_error": 0.08283131030923084
+            }
+          },
+          "7bff0ce0c1aa4604b7e2cdd4d1fdd80f": {
+            "category": "Chair",
+            "n_targets": 7,
+            "metrics": {
+              "background_error": 0.25328660499739203,
+              "balanced_error": 0.23565322293151872,
+              "completion": 0.8652739643342624,
+              "completion_deviation": 0.13480448176447388,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.19442804144555326,
+              "local_distortion": 0.07007160179353895,
+              "raw_control_error": 0.10557680135292484,
+              "raw_control_error_max": 0.11243190444838873,
+              "target_error": 0.21801984086564544
+            }
+          },
+          "800b983bd8774011bb741d380897319c": {
+            "category": "Table",
+            "n_targets": 8,
+            "metrics": {
+              "background_error": 0.11751858758716666,
+              "balanced_error": 0.1264756372592977,
+              "completion": 0.9215654675918774,
+              "completion_deviation": 0.08262136041248927,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.08474422759340401,
+              "local_distortion": 0.013135393787165594,
+              "raw_control_error": 0.10192300456572445,
+              "raw_control_error_max": 0.10426465692170071,
+              "target_error": 0.13543268693142876
+            }
+          },
+          "84262ca01f724be08c2368ba829f9f30": {
+            "category": "Lamp",
+            "n_targets": 5,
+            "metrics": {
+              "background_error": 0.6308824091419472,
+              "balanced_error": 0.33355455087544844,
+              "completion": 0.9855674139681875,
+              "completion_deviation": 0.017150048601684044,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.6034827112126986,
+              "local_distortion": 0.0737258814480905,
+              "raw_control_error": 0.09277887844881383,
+              "raw_control_error_max": 0.09416649663658927,
+              "target_error": 0.036226692608949757
+            }
+          },
+          "852cb1eb6ddc4f8ab25446204f9ea685": {
+            "category": "Sofa",
+            "n_targets": 5,
+            "metrics": {
+              "background_error": 0.2057906496108685,
+              "balanced_error": 0.1928220926438922,
+              "completion": 0.9141278774470049,
+              "completion_deviation": 0.08587212255299514,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.14589577493714398,
+              "local_distortion": 0.038164410563945685,
+              "raw_control_error": 0.09196652452640003,
+              "raw_control_error_max": 0.09398951416857482,
+              "target_error": 0.17985353567691584
+            }
+          },
+          "86368620ff8d42b38a610af0c7e143f4": {
+            "category": "Chair",
+            "n_targets": 7,
+            "metrics": {
+              "background_error": 0.19111464204922987,
+              "balanced_error": 0.19579265677165958,
+              "completion": 0.8695841599366766,
+              "completion_deviation": 0.1304192211152024,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.08013919627038571,
+              "local_distortion": 0.05401764660052363,
+              "raw_control_error": 0.09934842789682702,
+              "raw_control_error_max": 0.10372249560794351,
+              "target_error": 0.20047067149408926
+            }
+          },
+          "95fe6a8daebb4ea5846ace8c0806d108": {
+            "category": "Mug",
+            "n_targets": 2,
+            "metrics": {
+              "background_error": 0.09360570316204524,
+              "balanced_error": 0.06965749666217019,
+              "completion": 0.9886854325287106,
+              "completion_deviation": 0.013810669339113573,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.01156046407392363,
+              "local_distortion": 0.05903161193189388,
+              "raw_control_error": 0.09674173569114636,
+              "raw_control_error_max": 0.10120368584223104,
+              "target_error": 0.04570929016229516
+            }
+          },
+          "97c48abb8c494d31a3fa603a601227e9": {
+            "category": "Table",
+            "n_targets": 5,
+            "metrics": {
+              "background_error": 0.06865157109535681,
+              "balanced_error": 0.08004732549473179,
+              "completion": 0.941286320646238,
+              "completion_deviation": 0.062060696064612536,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.009989390857017047,
+              "local_distortion": 0.013786784795773005,
+              "raw_control_error": 0.10099904263931374,
+              "raw_control_error_max": 0.10194008511080965,
+              "target_error": 0.09144307989410676
+            }
+          },
+          "9aa1b9199de448f7bcf4e781f0722865": {
+            "category": "Table",
+            "n_targets": 5,
+            "metrics": {
+              "background_error": 0.225813585593443,
+              "balanced_error": 0.22998349468060528,
+              "completion": 0.8549450814214362,
+              "completion_deviation": 0.14758026332890586,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.12316863309851774,
+              "local_distortion": 0.026499630713625367,
+              "raw_control_error": 0.1008010181054023,
+              "raw_control_error_max": 0.10200487614464994,
+              "target_error": 0.2341534037677675
+            }
+          },
+          "a2670fb3a45542a99252517110d5ffb7": {
+            "category": "Table",
+            "n_targets": 6,
+            "metrics": {
+              "background_error": 0.18433662516604174,
+              "balanced_error": 0.12305420809132124,
+              "completion": 0.9708753730119078,
+              "completion_deviation": 0.029970954884643655,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.13104080052942974,
+              "local_distortion": 0.0583084316407354,
+              "raw_control_error": 0.09775156452357296,
+              "raw_control_error_max": 0.0999273094527342,
+              "target_error": 0.06177179101660076
+            }
+          },
+          "aa9eea230614467cb0e73d10090a48b2": {
+            "category": "Mug",
+            "n_targets": 3,
+            "metrics": {
+              "background_error": 0.2640173687798142,
+              "balanced_error": 0.21046051127985307,
+              "completion": 0.900888529070606,
+              "completion_deviation": 0.0991114709293941,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.28344219521187114,
+              "local_distortion": 0.06822806998549917,
+              "raw_control_error": 0.09848205642312315,
+              "raw_control_error_max": 0.10043395783613031,
+              "target_error": 0.15690365377989193
+            }
+          },
+          "b0537ad1162e4887b638c0c2302035ae": {
+            "category": "Table",
+            "n_targets": 6,
+            "metrics": {
+              "background_error": 0.1612560407450192,
+              "balanced_error": 0.1232848725553969,
+              "completion": 0.9507784929606314,
+              "completion_deviation": 0.057098980510846366,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.1437186819455406,
+              "local_distortion": 0.018100124662692466,
+              "raw_control_error": 0.10124598437126481,
+              "raw_control_error_max": 0.10392284819201504,
+              "target_error": 0.08531370436577464
+            }
+          },
+          "b638427a661a46c183929f821e720270": {
+            "category": "Chair",
+            "n_targets": 6,
+            "metrics": {
+              "background_error": 0.10229780709776133,
+              "balanced_error": 0.09005311622196481,
+              "completion": 0.9601862827786225,
+              "completion_deviation": 0.04258937686818135,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.01615946106448163,
+              "local_distortion": 0.025865499293988573,
+              "raw_control_error": 0.09499878985706128,
+              "raw_control_error_max": 0.09731406367513835,
+              "target_error": 0.07780842534616825
+            }
+          },
+          "bc87c19215c04967a2ceb496ff29c404": {
+            "category": "Lamp",
+            "n_targets": 10,
+            "metrics": {
+              "background_error": 0.22633484355439715,
+              "balanced_error": 0.1259438703896136,
+              "completion": 0.9976906944389619,
+              "completion_deviation": 0.012666993462237685,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.22624427287066903,
+              "local_distortion": 0.0292681618448969,
+              "raw_control_error": 0.09720947650536964,
+              "raw_control_error_max": 0.09893585553514722,
+              "target_error": 0.025552897224830076
+            }
+          },
+          "c24559223285443f886c73a06874423d": {
+            "category": "Lamp",
+            "n_targets": 2,
+            "metrics": {
+              "background_error": 0.2935742969912849,
+              "balanced_error": 0.27433728405053476,
+              "completion": 0.8167575599441257,
+              "completion_deviation": 0.18904191697794928,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.055396726024635225,
+              "local_distortion": 0.03757128364685156,
+              "raw_control_error": 0.09244710528787509,
+              "raw_control_error_max": 0.09481973187159852,
+              "target_error": 0.2551002711097848
+            }
+          },
+          "c85003f990cf4c27a63199be2af22622": {
+            "category": "Table",
+            "n_targets": 12,
+            "metrics": {
+              "background_error": 0.2259264956702668,
+              "balanced_error": 0.18325064142537117,
+              "completion": 0.9087100907939692,
+              "completion_deviation": 0.09254406437941691,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.1998412121949754,
+              "local_distortion": 0.05041283909742276,
+              "raw_control_error": 0.10145649178437764,
+              "raw_control_error_max": 0.10424180683092087,
+              "target_error": 0.14057478718047559
+            }
+          },
+          "cba81032ee3f4a05aa4a75549719ee14": {
+            "category": "Chair",
+            "n_targets": 14,
+            "metrics": {
+              "background_error": 0.23084534115505637,
+              "balanced_error": 0.14142418302205675,
+              "completion": 0.9849129437330683,
+              "completion_deviation": 0.021448196675414827,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.19147515619570252,
+              "local_distortion": 0.07405602485924538,
+              "raw_control_error": 0.10296219257588253,
+              "raw_control_error_max": 0.10553076595159032,
+              "target_error": 0.05200302488905715
+            }
+          },
+          "d0898c2a5a8e4858a365a4d1bbcbe4ab": {
+            "category": "Lamp",
+            "n_targets": 1,
+            "metrics": {
+              "background_error": 0.046704622769137706,
+              "balanced_error": 0.03793091956511963,
+              "completion": 0.9878602438976366,
+              "completion_deviation": 0.013577815404577797,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.005374022125009466,
+              "local_distortion": 0.019667772123974917,
+              "raw_control_error": 0.08915500575236295,
+              "raw_control_error_max": 0.091717897063696,
+              "target_error": 0.029157216361101565
+            }
+          },
+          "d82775c6d7d941d6b84483c2a481ea4b": {
+            "category": "Sofa",
+            "n_targets": 9,
+            "metrics": {
+              "background_error": 0.30041865621774905,
+              "balanced_error": 0.26377570208509055,
+              "completion": 0.8715785022584736,
+              "completion_deviation": 0.12851583029831998,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.25389450519299794,
+              "local_distortion": 0.04389997192498221,
+              "raw_control_error": 0.10219917501403679,
+              "raw_control_error_max": 0.10535753541221254,
+              "target_error": 0.22713274795243202
+            }
+          },
+          "da78a50bd6d24973ba76c316a7b1b873": {
+            "category": "Chair",
+            "n_targets": 17,
+            "metrics": {
+              "background_error": 0.17498155231919088,
+              "balanced_error": 0.12504525036969347,
+              "completion": 0.9679000153824054,
+              "completion_deviation": 0.03612275127472658,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.14966781465598622,
+              "local_distortion": 0.0352025651301047,
+              "raw_control_error": 0.10254794920305177,
+              "raw_control_error_max": 0.10448199397586554,
+              "target_error": 0.0751089484201961
+            }
+          },
+          "dd3bbfa5c90f418da87aa0ecdd2f14e6": {
+            "category": "Chair",
+            "n_targets": 10,
+            "metrics": {
+              "background_error": 0.24734781298177466,
+              "balanced_error": 0.1542711524261109,
+              "completion": 0.9687629626298729,
+              "completion_deviation": 0.031619090461279906,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.202145679668469,
+              "local_distortion": 0.060946554106407536,
+              "raw_control_error": 0.09019932569926332,
+              "raw_control_error_max": 0.09236968767668759,
+              "target_error": 0.061194491870447086
+            }
+          },
+          "e22c75e3e1784cf282d0a521cc4a4679": {
+            "category": "Chair",
+            "n_targets": 17,
+            "metrics": {
+              "background_error": 0.14850296120697673,
+              "balanced_error": 0.10540387019164837,
+              "completion": 0.9812148964770705,
+              "completion_deviation": 0.023212355911963658,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.09351653915035163,
+              "local_distortion": 0.04841016424339754,
+              "raw_control_error": 0.10533857112476608,
+              "raw_control_error_max": 0.10811352968596623,
+              "target_error": 0.06230477917632001
+            }
+          },
+          "e2b0bc9174b3467da5ffaeddc44fca8f": {
+            "category": "Mug",
+            "n_targets": 2,
+            "metrics": {
+              "background_error": 0.10942906314294998,
+              "balanced_error": 0.1294371480853723,
+              "completion": 0.9405543567287457,
+              "completion_deviation": 0.06182233524139898,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.013245289553003007,
+              "local_distortion": 0.04354581498176959,
+              "raw_control_error": 0.09735275901159963,
+              "raw_control_error_max": 0.10240221999598857,
+              "target_error": 0.14944523302779464
+            }
+          },
+          "e3d4c24f546140e090b94ecae4b98e81": {
+            "category": "Bookcase",
+            "n_targets": 21,
+            "metrics": {
+              "background_error": 0.25713017851044806,
+              "balanced_error": 0.24240560763977795,
+              "completion": 0.8445531959408389,
+              "completion_deviation": 0.15729245445654982,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.20779735706757627,
+              "local_distortion": 0.06595956320130598,
+              "raw_control_error": 0.09428335429772734,
+              "raw_control_error_max": 0.09621063088924826,
+              "target_error": 0.2276810367691078
+            }
+          },
+          "e4362ba0c0b44dbe8a30664df4aa9008": {
+            "category": "Sofa",
+            "n_targets": 16,
+            "metrics": {
+              "background_error": 0.22762131907071648,
+              "balanced_error": 0.1634887143622772,
+              "completion": 0.9525934724871455,
+              "completion_deviation": 0.0484758383390396,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.21675923845191616,
+              "local_distortion": 0.020146850204751543,
+              "raw_control_error": 0.09733197535384279,
+              "raw_control_error_max": 0.10002912328441722,
+              "target_error": 0.0993561096538379
+            }
+          },
+          "e4e8e9a7ab654957844fc66a2a29bb51": {
+            "category": "Table",
+            "n_targets": 9,
+            "metrics": {
+              "background_error": 0.20239339640631016,
+              "balanced_error": 0.1464214555618196,
+              "completion": 0.9444661493926287,
+              "completion_deviation": 0.06138816252255017,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.14382542294481107,
+              "local_distortion": 0.020228738492019047,
+              "raw_control_error": 0.0973862235473909,
+              "raw_control_error_max": 0.09873187887178402,
+              "target_error": 0.0904495147173291
+            }
+          },
+          "f190ec93ac804951bd51f5d4fb4f5101": {
+            "category": "Table",
+            "n_targets": 9,
+            "metrics": {
+              "background_error": 0.16600378498452298,
+              "balanced_error": 0.11886388285374228,
+              "completion": 0.9631203059118326,
+              "completion_deviation": 0.03933673565572493,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.14764015955019172,
+              "local_distortion": 0.022306572341875792,
+              "raw_control_error": 0.09512546682434266,
+              "raw_control_error_max": 0.09764370422848513,
+              "target_error": 0.07172398072296159
+            }
+          }
+        },
+        "categories": {
+          "Bookcase": {
+            "n_objects": 5,
+            "metrics": {
+              "background_error": 0.25127048069265007,
+              "balanced_error": 0.23490121285752794,
+              "completion": 0.8550182979116739,
+              "completion_deviation": 0.14648882930982488,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.2057914746205381,
+              "local_distortion": 0.04927135229347555,
+              "raw_control_error": 0.0982696014268615,
+              "raw_control_error_max": 0.1009727183446211,
+              "target_error": 0.21853194502240583
+            }
+          },
+          "Chair": {
+            "n_objects": 14,
+            "metrics": {
+              "background_error": 0.19606751776845727,
+              "balanced_error": 0.15421399704800295,
+              "completion": 0.9414686056293701,
+              "completion_deviation": 0.06100594968171865,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.1391553745046328,
+              "local_distortion": 0.0479120208981054,
+              "raw_control_error": 0.0987178698263457,
+              "raw_control_error_max": 0.10154245037072589,
+              "target_error": 0.11236047632754854
+            }
+          },
+          "Lamp": {
+            "n_objects": 10,
+            "metrics": {
+              "background_error": 0.24496695220807468,
+              "balanced_error": 0.16668938604254982,
+              "completion": 0.9528480619348059,
+              "completion_deviation": 0.05201601369653366,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.18907987714946098,
+              "local_distortion": 0.04610153321489216,
+              "raw_control_error": 0.09724959196111513,
+              "raw_control_error_max": 0.09905144062675325,
+              "target_error": 0.088411819877025
+            }
+          },
+          "Mug": {
+            "n_objects": 5,
+            "metrics": {
+              "background_error": 0.15308914364517787,
+              "balanced_error": 0.1433911083901627,
+              "completion": 0.9283277513272662,
+              "completion_deviation": 0.0736112750364129,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.10101277387013614,
+              "local_distortion": 0.04349388339399089,
+              "raw_control_error": 0.09438849305777713,
+              "raw_control_error_max": 0.09815029879331537,
+              "target_error": 0.1336930731351475
+            }
+          },
+          "Sofa": {
+            "n_objects": 7,
+            "metrics": {
+              "background_error": 0.25387184263884627,
+              "balanced_error": 0.2113949242644804,
+              "completion": 0.9036978770929313,
+              "completion_deviation": 0.096728365120225,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.2197490745506117,
+              "local_distortion": 0.03441996363555473,
+              "raw_control_error": 0.09549036316446972,
+              "raw_control_error_max": 0.09825484799810645,
+              "target_error": 0.16891800589011455
+            }
+          },
+          "Table": {
+            "n_objects": 14,
+            "metrics": {
+              "background_error": 0.1812469764976943,
+              "balanced_error": 0.15545342121301495,
+              "completion": 0.920384420629896,
+              "completion_deviation": 0.08298573845027025,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.14187038814587866,
+              "local_distortion": 0.02477172159984493,
+              "raw_control_error": 0.09960315006063045,
+              "raw_control_error_max": 0.10206848010969319,
+              "target_error": 0.12965986592833553
+            }
+          }
+        },
+        "counts": {
+          "records": 22032,
+          "objects": 55,
+          "targets": 459,
+          "drags_per_target": 16,
+          "repair_input_seeds": [
+            "0",
+            "1",
+            "2"
+          ],
+          "editing_network_seeds": [
+            "0"
+          ],
+          "excluded_zero_valid_target_objects": []
+        },
+        "coverage": {
+          "common_expected_targets_supplied": true,
+          "expected_categories_supplied": false,
+          "complete_conditions": true
+        },
+        "aggregation": "drags -> targets -> repair-input seeds -> editing seeds -> objects within category -> equal categories",
+        "bootstrap_performed": false
+      },
+      "metric_comparison_with_archived_AWS": {
+        "balanced_error": {
+          "maximum_absolute_error": 2.6307388847901514e-07,
+          "RMS_error": 2.6500862093411673e-08,
+          "rows": 22032
+        },
+        "target_error": {
+          "maximum_absolute_error": 4.76534421034458e-07,
+          "RMS_error": 4.15501983256671e-08,
+          "rows": 22032
+        },
+        "background_error": {
+          "maximum_absolute_error": 6.756105357386133e-07,
+          "RMS_error": 3.9868807941394673e-08,
+          "rows": 22032
+        },
+        "completion": {
+          "maximum_absolute_error": 4.0036062443071785e-07,
+          "RMS_error": 3.367419024876815e-08,
+          "rows": 22032
+        },
+        "completion_deviation": {
+          "maximum_absolute_error": 4.0036062443071785e-07,
+          "RMS_error": 3.367419024869488e-08,
+          "rows": 22032
+        },
+        "far_background_displacement": {
+          "maximum_absolute_error": 6.398140994234858e-07,
+          "RMS_error": 4.4162733411746925e-08,
+          "rows": 22032
+        },
+        "local_distortion": {
+          "maximum_absolute_error": 1.547069852780858e-07,
+          "RMS_error": 9.110304270650313e-09,
+          "rows": 22032
+        },
+        "control_error": {
+          "maximum_absolute_error": 0.0,
+          "RMS_error": 0.0,
+          "rows": 22032
+        },
+        "control_error_max": {
+          "maximum_absolute_error": 0.0,
+          "RMS_error": 0.0,
+          "rows": 22032
+        },
+        "raw_control_error": {
+          "maximum_absolute_error": 4.960176680224304e-07,
+          "RMS_error": 7.914898187138585e-08,
+          "rows": 22032
+        },
+        "raw_control_error_max": {
+          "maximum_absolute_error": 6.278209077337227e-07,
+          "RMS_error": 1.0918930788374224e-07,
+          "rows": 22032
+        }
+      },
+      "metric_tolerance_passed": true,
+      "same_host_repeat": {
+        "scope": "First predeclared val target / repair0, all 16 drags; same-host repeat, not original AWS output",
+        "maximum_normalized_error": 0.0,
+        "RMS_normalized_error": 0.0
+      },
+      "checkpoint_path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-editor-replay-20261128/outputs/c_editor_replay_20261128/extracted/edit_runs/stage1/A_lr3e-4_seed0/updates_20000/checkpoint.pt",
+      "checkpoint_sha256": "3d100e909ecc72d2b68d26e535c92e0dbc622fa34a42e019773ed29366c79e90",
+      "network": "A",
+      "seed": 0,
+      "source_commit": "1a6454542c22208984288db32b73d6579edff4f5"
+    },
+    "A_seed1": {
+      "aggregate": {
+        "mean": {
+          "background_error": 0.20483955428572242,
+          "balanced_error": 0.17796611880380753,
+          "completion": 0.910343014968595,
+          "completion_deviation": 0.09438769142533511,
+          "control_error": 0.0,
+          "control_error_max": 0.0,
+          "far_background_displacement": 0.15884840203488257,
+          "local_distortion": 0.04364366585822554,
+          "raw_control_error": 0.06192547748461835,
+          "raw_control_error_max": 0.06496590740370886,
+          "target_error": 0.15109268332189268
+        },
+        "category_macro": {
+          "background_error": 0.20483955428572242,
+          "balanced_error": 0.17796611880380753,
+          "completion": 0.910343014968595,
+          "completion_deviation": 0.09438769142533511,
+          "control_error": 0.0,
+          "control_error_max": 0.0,
+          "far_background_displacement": 0.15884840203488257,
+          "local_distortion": 0.04364366585822554,
+          "raw_control_error": 0.06192547748461835,
+          "raw_control_error_max": 0.06496590740370886,
+          "target_error": 0.15109268332189268
+        },
+        "objects": {
+          "055cacaf382b497699fb000688cbb250": {
+            "category": "Lamp",
+            "n_targets": 6,
+            "metrics": {
+              "background_error": 0.21942679421260136,
+              "balanced_error": 0.1763789399320831,
+              "completion": 0.9340111649360829,
+              "completion_deviation": 0.0747722881937417,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.16252529038455132,
+              "local_distortion": 0.07217796403702013,
+              "raw_control_error": 0.0609145457459242,
+              "raw_control_error_max": 0.06268420049419446,
+              "target_error": 0.1333310856515648
+            }
+          },
+          "093797045da136b49eff3a68424e2d91": {
+            "category": "Table",
+            "n_targets": 7,
+            "metrics": {
+              "background_error": 0.2096657672610567,
+              "balanced_error": 0.16686985088285244,
+              "completion": 0.9156088949640009,
+              "completion_deviation": 0.08711354656220972,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.20045734072203655,
+              "local_distortion": 0.024180344400239865,
+              "raw_control_error": 0.046810164242901554,
+              "raw_control_error_max": 0.04871179515063335,
+              "target_error": 0.1240739345046482
+            }
+          },
+          "0e4747ecac2542a9862d4fc164ac95f1": {
+            "category": "Table",
+            "n_targets": 10,
+            "metrics": {
+              "background_error": 0.2561758375203224,
+              "balanced_error": 0.1909879186441128,
+              "completion": 0.9167515276908119,
+              "completion_deviation": 0.08547272780639688,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.20667049859564512,
+              "local_distortion": 0.02938215360477057,
+              "raw_control_error": 0.05451360832665539,
+              "raw_control_error_max": 0.058001704800878656,
+              "target_error": 0.12579999976790313
+            }
+          },
+          "0f59fe0c3bf04ba98bc7d2224417bff6": {
+            "category": "Bookcase",
+            "n_targets": 9,
+            "metrics": {
+              "background_error": 0.23025603595056696,
+              "balanced_error": 0.235418034325243,
+              "completion": 0.8375810785403294,
+              "completion_deviation": 0.16241892145967066,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.18096701715404817,
+              "local_distortion": 0.059482142797831476,
+              "raw_control_error": 0.07459110586247397,
+              "raw_control_error_max": 0.07796342338024997,
+              "target_error": 0.240580032699919
+            }
+          },
+          "12ffb567de914caf9b2c2798ca6fd7a9": {
+            "category": "Bookcase",
+            "n_targets": 12,
+            "metrics": {
+              "background_error": 0.23306111766407664,
+              "balanced_error": 0.21891225592502203,
+              "completion": 0.865802119800651,
+              "completion_deviation": 0.13832304316527552,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.21298001692038218,
+              "local_distortion": 0.0341978420259358,
+              "raw_control_error": 0.059667911854434284,
+              "raw_control_error_max": 0.06185925402364092,
+              "target_error": 0.20476339418596737
+            }
+          },
+          "13c0f1b28b5341338b8a95f09639f65c": {
+            "category": "Mug",
+            "n_targets": 2,
+            "metrics": {
+              "background_error": 0.11272022931761437,
+              "balanced_error": 0.1187613133551364,
+              "completion": 0.941770384721558,
+              "completion_deviation": 0.07164347364553393,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.07292153563800745,
+              "local_distortion": 0.03793361771969319,
+              "raw_control_error": 0.06708910922254188,
+              "raw_control_error_max": 0.06768678974920672,
+              "target_error": 0.12480239739265842
+            }
+          },
+          "15da01af95784043880f2ab9107ef76a": {
+            "category": "Sofa",
+            "n_targets": 11,
+            "metrics": {
+              "background_error": 0.281666845247526,
+              "balanced_error": 0.3034121440391401,
+              "completion": 0.767872754948439,
+              "completion_deviation": 0.23306682780310037,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.24084539281465975,
+              "local_distortion": 0.029169678531566975,
+              "raw_control_error": 0.06410149582909454,
+              "raw_control_error_max": 0.06798739689040892,
+              "target_error": 0.32515744283075404
+            }
+          },
+          "214242c1de024978a9db5a7c032b9845": {
+            "category": "Lamp",
+            "n_targets": 5,
+            "metrics": {
+              "background_error": 0.1892632329596106,
+              "balanced_error": 0.1385530796529782,
+              "completion": 0.9685908421975743,
+              "completion_deviation": 0.03665376159504028,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.1499249930204329,
+              "local_distortion": 0.04193126602229035,
+              "raw_control_error": 0.07531207635569954,
+              "raw_control_error_max": 0.07994791168854791,
+              "target_error": 0.08784292634634581
+            }
+          },
+          "22be1a9e8b774af2b2ef1845ace1a81c": {
+            "category": "Chair",
+            "n_targets": 8,
+            "metrics": {
+              "background_error": 0.28114575752696064,
+              "balanced_error": 0.22365998570238266,
+              "completion": 0.9112086382323511,
+              "completion_deviation": 0.09055450746893585,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.255885332960567,
+              "local_distortion": 0.07636613472483293,
+              "raw_control_error": 0.06065163816893382,
+              "raw_control_error_max": 0.06474911507096122,
+              "target_error": 0.1661742138778046
+            }
+          },
+          "23b9a85f8b124a5eb7646188b9052c66": {
+            "category": "Table",
+            "n_targets": 6,
+            "metrics": {
+              "background_error": 0.1668958738991134,
+              "balanced_error": 0.13557644287246917,
+              "completion": 0.9536364049770839,
+              "completion_deviation": 0.05547734191406644,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.16236701572098297,
+              "local_distortion": 0.008481648872634489,
+              "raw_control_error": 0.05040991755627303,
+              "raw_control_error_max": 0.05259687635364261,
+              "target_error": 0.10425701184582492
+            }
+          },
+          "2972c0ae70fd443e9a291cad1c1678b1": {
+            "category": "Sofa",
+            "n_targets": 10,
+            "metrics": {
+              "background_error": 0.2162888843364729,
+              "balanced_error": 0.1931958076798557,
+              "completion": 0.8958018238246801,
+              "completion_deviation": 0.10419817617531996,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.18559538615926177,
+              "local_distortion": 0.028740445260363526,
+              "raw_control_error": 0.053148172946297034,
+              "raw_control_error_max": 0.05583084494467442,
+              "target_error": 0.1701027310232385
+            }
+          },
+          "2a89f1488de54100a6f4e0019bd6e57b": {
+            "category": "Lamp",
+            "n_targets": 31,
+            "metrics": {
+              "background_error": 0.20379152575559853,
+              "balanced_error": 0.1580948239962083,
+              "completion": 0.9470240072079285,
+              "completion_deviation": 0.062289539803364956,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.1897782404821161,
+              "local_distortion": 0.06345372443251802,
+              "raw_control_error": 0.05107811112645277,
+              "raw_control_error_max": 0.05357694551083931,
+              "target_error": 0.11239812223681807
+            }
+          },
+          "2e8a975a64be4831955fd11039ea17ab": {
+            "category": "Table",
+            "n_targets": 2,
+            "metrics": {
+              "background_error": 0.3129380533208201,
+              "balanced_error": 0.36568819063889446,
+              "completion": 0.6496150916987352,
+              "completion_deviation": 0.35038490830126473,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.22094348774646688,
+              "local_distortion": 0.03080017636744102,
+              "raw_control_error": 0.058416448627464736,
+              "raw_control_error_max": 0.06257287919525388,
+              "target_error": 0.4184383279569686
+            }
+          },
+          "3cedf6c5c7b54bf3a28e74e64897f380": {
+            "category": "Bookcase",
+            "n_targets": 9,
+            "metrics": {
+              "background_error": 0.22384760944410065,
+              "balanced_error": 0.30324107449588306,
+              "completion": 0.7054860107286406,
+              "completion_deviation": 0.29451398927135947,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.1523475438745583,
+              "local_distortion": 0.07056144123456735,
+              "raw_control_error": 0.07156678726690988,
+              "raw_control_error_max": 0.0781110054393433,
+              "target_error": 0.3826345395476656
+            }
+          },
+          "3e6934e9364f4dafb6874647a37b568a": {
+            "category": "Chair",
+            "n_targets": 6,
+            "metrics": {
+              "background_error": 0.2484307785670676,
+              "balanced_error": 0.18867866609159498,
+              "completion": 0.933510991218997,
+              "completion_deviation": 0.0687564120788333,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.21305813273786667,
+              "local_distortion": 0.04804049132322044,
+              "raw_control_error": 0.06148640950820183,
+              "raw_control_error_max": 0.0642925731686622,
+              "target_error": 0.12892655361612235
+            }
+          },
+          "45ff7d0f4fb249e488c6c43d1b3e2d4d": {
+            "category": "Chair",
+            "n_targets": 6,
+            "metrics": {
+              "background_error": 0.23538332294754852,
+              "balanced_error": 0.18532936749344386,
+              "completion": 0.9185707095849059,
+              "completion_deviation": 0.08231062921654382,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.2014980213052675,
+              "local_distortion": 0.04002762641239143,
+              "raw_control_error": 0.05895355209398747,
+              "raw_control_error_max": 0.0620483296060545,
+              "target_error": 0.13527541203933932
+            }
+          },
+          "4ce1fce3c493421aa5f81ece8a21afa7": {
+            "category": "Bookcase",
+            "n_targets": 7,
+            "metrics": {
+              "background_error": 0.27247725951543916,
+              "balanced_error": 0.18857806800353596,
+              "completion": 0.9426503527226812,
+              "completion_deviation": 0.05849201512419972,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.22690358615004325,
+              "local_distortion": 0.0364860882606988,
+              "raw_control_error": 0.06610776675217223,
+              "raw_control_error_max": 0.06887808948485093,
+              "target_error": 0.10467887649163277
+            }
+          },
+          "4e2580ccf4de4967b60c0dc766e8dadd": {
+            "category": "Sofa",
+            "n_targets": 8,
+            "metrics": {
+              "background_error": 0.19735734585555018,
+              "balanced_error": 0.16228377794072366,
+              "completion": 0.9291501201948974,
+              "completion_deviation": 0.0708498798051026,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.17588702954317634,
+              "local_distortion": 0.026129523849690278,
+              "raw_control_error": 0.05484637164092452,
+              "raw_control_error_max": 0.057181087014123444,
+              "target_error": 0.12721021002589714
+            }
+          },
+          "50b737da9f19495aa590e48c658e6fd5": {
+            "category": "Lamp",
+            "n_targets": 5,
+            "metrics": {
+              "background_error": 0.19284203956135693,
+              "balanced_error": 0.16452427044071613,
+              "completion": 0.9428403953059897,
+              "completion_deviation": 0.07738594418067794,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.12927436479692114,
+              "local_distortion": 0.058727468779093385,
+              "raw_control_error": 0.07352066593716026,
+              "raw_control_error_max": 0.07582501061036692,
+              "target_error": 0.1362065013200753
+            }
+          },
+          "52f2b488ac2a42739ee84b8c17537536": {
+            "category": "Table",
+            "n_targets": 6,
+            "metrics": {
+              "background_error": 0.16680587866372923,
+              "balanced_error": 0.11081318145753886,
+              "completion": 0.9702572021180984,
+              "completion_deviation": 0.03362817553977666,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.1492757479255522,
+              "local_distortion": 0.0199099481303109,
+              "raw_control_error": 0.05137222275076073,
+              "raw_control_error_max": 0.05707285529377343,
+              "target_error": 0.05482048425134845
+            }
+          },
+          "5bec38a8fc654dd2ba84da694dbfb2a1": {
+            "category": "Sofa",
+            "n_targets": 8,
+            "metrics": {
+              "background_error": 0.2748404427059065,
+              "balanced_error": 0.19110163933570554,
+              "completion": 0.941045780193682,
+              "completion_deviation": 0.06056244088900951,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.23282182279027927,
+              "local_distortion": 0.054171248923395005,
+              "raw_control_error": 0.06088676915822044,
+              "raw_control_error_max": 0.06223620282774678,
+              "target_error": 0.10736283596550454
+            }
+          },
+          "5df1b0fc91a44885b6b7fcc12a5b739f": {
+            "category": "Chair",
+            "n_targets": 13,
+            "metrics": {
+              "background_error": 0.14877322742444768,
+              "balanced_error": 0.13463559367570502,
+              "completion": 0.9415510606116392,
+              "completion_deviation": 0.06162559824889594,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.10663780590812687,
+              "local_distortion": 0.03748685849499651,
+              "raw_control_error": 0.0631400119542004,
+              "raw_control_error_max": 0.06415207792077253,
+              "target_error": 0.12049795992696233
+            }
+          },
+          "64556062aa99333aae2abd214a499099": {
+            "category": "Chair",
+            "n_targets": 12,
+            "metrics": {
+              "background_error": 0.20199478163664353,
+              "balanced_error": 0.12655362883524712,
+              "completion": 0.9809325513289342,
+              "completion_deviation": 0.022536670272419474,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.16297384451179922,
+              "local_distortion": 0.030223454472160113,
+              "raw_control_error": 0.051974355087893616,
+              "raw_control_error_max": 0.05423671877552085,
+              "target_error": 0.05111247603385071
+            }
+          },
+          "66cdb93bf6514d76877eb2d472899368": {
+            "category": "Lamp",
+            "n_targets": 5,
+            "metrics": {
+              "background_error": 0.1646511650897233,
+              "balanced_error": 0.14984693798366944,
+              "completion": 0.939313291181965,
+              "completion_deviation": 0.06312551027440037,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.09853609557645887,
+              "local_distortion": 0.035779873880386955,
+              "raw_control_error": 0.08120320181181702,
+              "raw_control_error_max": 0.0826457392410267,
+              "target_error": 0.13504271087761555
+            }
+          },
+          "6900f81723554b89ad2a2c7b605ae459": {
+            "category": "Mug",
+            "n_targets": 2,
+            "metrics": {
+              "background_error": 0.23638558423378306,
+              "balanced_error": 0.23563914467834843,
+              "completion": 0.8618362832389311,
+              "completion_deviation": 0.14557173945831692,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.16562185692167328,
+              "local_distortion": 0.0077355112354392614,
+              "raw_control_error": 0.054986588359695256,
+              "raw_control_error_max": 0.056808864661613175,
+              "target_error": 0.2348927051229138
+            }
+          },
+          "6bb810f4f5964f348e3c9dbe43d8f194": {
+            "category": "Chair",
+            "n_targets": 15,
+            "metrics": {
+              "background_error": 0.17204464552415585,
+              "balanced_error": 0.12596030482573167,
+              "completion": 0.9667546633505077,
+              "completion_deviation": 0.04146334236838827,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.12180987293391032,
+              "local_distortion": 0.03642100965066171,
+              "raw_control_error": 0.06869828058507656,
+              "raw_control_error_max": 0.07195926810792637,
+              "target_error": 0.07987596412730748
+            }
+          },
+          "6d4d127633d94e859098846360223e6d": {
+            "category": "Lamp",
+            "n_targets": 4,
+            "metrics": {
+              "background_error": 0.12777638996890087,
+              "balanced_error": 0.0943633446714988,
+              "completion": 0.9772800452530136,
+              "completion_deviation": 0.03408854805750582,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.07727027797835112,
+              "local_distortion": 0.1102390590890372,
+              "raw_control_error": 0.0608858469923807,
+              "raw_control_error_max": 0.06208907709633926,
+              "target_error": 0.06095029937409674
+            }
+          },
+          "785751798841432886e26f14c8a9ced6": {
+            "category": "Table",
+            "n_targets": 9,
+            "metrics": {
+              "background_error": 0.15141323144329535,
+              "balanced_error": 0.13223529894182148,
+              "completion": 0.9498047574155563,
+              "completion_deviation": 0.050542012499212564,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.12208868758595726,
+              "local_distortion": 0.02651259653414972,
+              "raw_control_error": 0.05540212948498341,
+              "raw_control_error_max": 0.05894132094162998,
+              "target_error": 0.11305736644034765
+            }
+          },
+          "7ad0230242373ce681a726a7a871905c": {
+            "category": "Chair",
+            "n_targets": 11,
+            "metrics": {
+              "background_error": 0.123869766905363,
+              "balanced_error": 0.1001810767743943,
+              "completion": 0.9695414593778583,
+              "completion_deviation": 0.03190001860868994,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.055299534925073966,
+              "local_distortion": 0.04851673908001073,
+              "raw_control_error": 0.05573495244946163,
+              "raw_control_error_max": 0.05842199127001096,
+              "target_error": 0.07649238664342559
+            }
+          },
+          "7bff0ce0c1aa4604b7e2cdd4d1fdd80f": {
+            "category": "Chair",
+            "n_targets": 7,
+            "metrics": {
+              "background_error": 0.2653972187411695,
+              "balanced_error": 0.2361652085819972,
+              "completion": 0.8755084887021684,
+              "completion_deviation": 0.12449151129783172,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.18948907708350463,
+              "local_distortion": 0.07550069144971867,
+              "raw_control_error": 0.05445151610228149,
+              "raw_control_error_max": 0.058629340162786814,
+              "target_error": 0.20693319842282487
+            }
+          },
+          "800b983bd8774011bb741d380897319c": {
+            "category": "Table",
+            "n_targets": 8,
+            "metrics": {
+              "background_error": 0.15003330067304785,
+              "balanced_error": 0.1387092072703993,
+              "completion": 0.9303659540188093,
+              "completion_deviation": 0.07572489681544864,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.12871718387345674,
+              "local_distortion": 0.014683056152469185,
+              "raw_control_error": 0.06209112480883114,
+              "raw_control_error_max": 0.06581193819397245,
+              "target_error": 0.12738511386775067
+            }
+          },
+          "84262ca01f724be08c2368ba829f9f30": {
+            "category": "Lamp",
+            "n_targets": 5,
+            "metrics": {
+              "background_error": 0.3953019264621436,
+              "balanced_error": 0.24972312372637262,
+              "completion": 0.9441537917272599,
+              "completion_deviation": 0.056627868504684035,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.37232564456458334,
+              "local_distortion": 0.07821003077939392,
+              "raw_control_error": 0.06470176169337157,
+              "raw_control_error_max": 0.06648661052356669,
+              "target_error": 0.10414432099060163
+            }
+          },
+          "852cb1eb6ddc4f8ab25446204f9ea685": {
+            "category": "Sofa",
+            "n_targets": 5,
+            "metrics": {
+              "background_error": 0.21182321122016434,
+              "balanced_error": 0.19635686495394186,
+              "completion": 0.9113634099355573,
+              "completion_deviation": 0.08874738414790924,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.14958593465531356,
+              "local_distortion": 0.037665248805907804,
+              "raw_control_error": 0.0682512697999254,
+              "raw_control_error_max": 0.07174421180621361,
+              "target_error": 0.18089051868771935
+            }
+          },
+          "86368620ff8d42b38a610af0c7e143f4": {
+            "category": "Chair",
+            "n_targets": 7,
+            "metrics": {
+              "background_error": 0.2209191877342976,
+              "balanced_error": 0.20751138437747577,
+              "completion": 0.8660135254155982,
+              "completion_deviation": 0.13398647458440172,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.09388201617369703,
+              "local_distortion": 0.059373735283764696,
+              "raw_control_error": 0.066701199245359,
+              "raw_control_error_max": 0.0710214677023485,
+              "target_error": 0.19410358102065395
+            }
+          },
+          "95fe6a8daebb4ea5846ace8c0806d108": {
+            "category": "Mug",
+            "n_targets": 2,
+            "metrics": {
+              "background_error": 0.10556504610058243,
+              "balanced_error": 0.08154262961535512,
+              "completion": 0.993085717481227,
+              "completion_deviation": 0.027785806874697516,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.016658558264216045,
+              "local_distortion": 0.06213599423904528,
+              "raw_control_error": 0.07288744637184642,
+              "raw_control_error_max": 0.07661559126298352,
+              "target_error": 0.05752021313012782
+            }
+          },
+          "97c48abb8c494d31a3fa603a601227e9": {
+            "category": "Table",
+            "n_targets": 5,
+            "metrics": {
+              "background_error": 0.055602735713530395,
+              "balanced_error": 0.06656799100263726,
+              "completion": 0.9553043062663443,
+              "completion_deviation": 0.04973800691933663,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.012336526496084821,
+              "local_distortion": 0.015556386118037434,
+              "raw_control_error": 0.05555719304255715,
+              "raw_control_error_max": 0.0567121013561605,
+              "target_error": 0.07753324629174409
+            }
+          },
+          "9aa1b9199de448f7bcf4e781f0722865": {
+            "category": "Table",
+            "n_targets": 5,
+            "metrics": {
+              "background_error": 0.22476169447976058,
+              "balanced_error": 0.22658873829791157,
+              "completion": 0.865857025756056,
+              "completion_deviation": 0.1385842942313454,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.12541266078190427,
+              "local_distortion": 0.027783928573744163,
+              "raw_control_error": 0.06695140794072223,
+              "raw_control_error_max": 0.06797287896114901,
+              "target_error": 0.2284157821160626
+            }
+          },
+          "a2670fb3a45542a99252517110d5ffb7": {
+            "category": "Table",
+            "n_targets": 6,
+            "metrics": {
+              "background_error": 0.20985388492972878,
+              "balanced_error": 0.16808177407279168,
+              "completion": 0.9269469164436885,
+              "completion_deviation": 0.07305308355631157,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.11756926191166212,
+              "local_distortion": 0.05704789311308863,
+              "raw_control_error": 0.058024181147673826,
+              "raw_control_error_max": 0.06209285483697317,
+              "target_error": 0.12630966321585466
+            }
+          },
+          "aa9eea230614467cb0e73d10090a48b2": {
+            "category": "Mug",
+            "n_targets": 3,
+            "metrics": {
+              "background_error": 0.227286385992442,
+              "balanced_error": 0.22334549097368295,
+              "completion": 0.8442477790525894,
+              "completion_deviation": 0.1557522209474106,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.22094520209702598,
+              "local_distortion": 0.0644609971313232,
+              "raw_control_error": 0.06010214754947688,
+              "raw_control_error_max": 0.06415024297251465,
+              "target_error": 0.21940459595492398
+            }
+          },
+          "b0537ad1162e4887b638c0c2302035ae": {
+            "category": "Table",
+            "n_targets": 6,
+            "metrics": {
+              "background_error": 0.17686685472358854,
+              "balanced_error": 0.18024200317275105,
+              "completion": 0.861921537288596,
+              "completion_deviation": 0.14821549111908724,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.14445307824403777,
+              "local_distortion": 0.015521184853735518,
+              "raw_control_error": 0.05503153140839676,
+              "raw_control_error_max": 0.06128364870861669,
+              "target_error": 0.18361715162191358
+            }
+          },
+          "b638427a661a46c183929f821e720270": {
+            "category": "Chair",
+            "n_targets": 6,
+            "metrics": {
+              "background_error": 0.11897506241838113,
+              "balanced_error": 0.11209454400352208,
+              "completion": 0.9401411799398,
+              "completion_deviation": 0.06253046747885405,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.015283571217494756,
+              "local_distortion": 0.023376462718092905,
+              "raw_control_error": 0.055016938636636925,
+              "raw_control_error_max": 0.057648674340830604,
+              "target_error": 0.10521402558866298
+            }
+          },
+          "bc87c19215c04967a2ceb496ff29c404": {
+            "category": "Lamp",
+            "n_targets": 10,
+            "metrics": {
+              "background_error": 0.3149691425874363,
+              "balanced_error": 0.18813446699937017,
+              "completion": 0.9905182936699105,
+              "completion_deviation": 0.03540574735071391,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.31691028391427845,
+              "local_distortion": 0.03755947233927774,
+              "raw_control_error": 0.07840881900721113,
+              "raw_control_error_max": 0.0814776505593714,
+              "target_error": 0.06129979141130406
+            }
+          },
+          "c24559223285443f886c73a06874423d": {
+            "category": "Lamp",
+            "n_targets": 2,
+            "metrics": {
+              "background_error": 0.10762404678591682,
+              "balanced_error": 0.09468823718452718,
+              "completion": 0.9458787501018694,
+              "completion_deviation": 0.06022281221721685,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.07199035314545087,
+              "local_distortion": 0.03501035548392484,
+              "raw_control_error": 0.05032547531958583,
+              "raw_control_error_max": 0.0519693208607794,
+              "target_error": 0.08175242758313754
+            }
+          },
+          "c85003f990cf4c27a63199be2af22622": {
+            "category": "Table",
+            "n_targets": 12,
+            "metrics": {
+              "background_error": 0.20719779427988227,
+              "balanced_error": 0.17474837768273954,
+              "completion": 0.9064350950133684,
+              "completion_deviation": 0.09612896167447112,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.1618257848713427,
+              "local_distortion": 0.04409057537708086,
+              "raw_control_error": 0.05864740427643847,
+              "raw_control_error_max": 0.06146718879104183,
+              "target_error": 0.14229896108559678
+            }
+          },
+          "cba81032ee3f4a05aa4a75549719ee14": {
+            "category": "Chair",
+            "n_targets": 14,
+            "metrics": {
+              "background_error": 0.21418800493568999,
+              "balanced_error": 0.13624310827042682,
+              "completion": 0.9809380851674158,
+              "completion_deviation": 0.023253542258475885,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.1748007470054311,
+              "local_distortion": 0.0718063028379,
+              "raw_control_error": 0.05765905888349445,
+              "raw_control_error_max": 0.06124454225185691,
+              "target_error": 0.05829821160516362
+            }
+          },
+          "d0898c2a5a8e4858a365a4d1bbcbe4ab": {
+            "category": "Lamp",
+            "n_targets": 1,
+            "metrics": {
+              "background_error": 0.05033135732953636,
+              "balanced_error": 0.044805321450744284,
+              "completion": 0.9771679452469333,
+              "completion_deviation": 0.0228320547530667,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.004591216019732078,
+              "local_distortion": 0.017686049843429075,
+              "raw_control_error": 0.05148479390463532,
+              "raw_control_error_max": 0.05551734969031744,
+              "target_error": 0.0392792855719522
+            }
+          },
+          "d82775c6d7d941d6b84483c2a481ea4b": {
+            "category": "Sofa",
+            "n_targets": 9,
+            "metrics": {
+              "background_error": 0.28300310396608824,
+              "balanced_error": 0.2698470573051673,
+              "completion": 0.844980625883155,
+              "completion_deviation": 0.15517845569989935,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.2283698458882573,
+              "local_distortion": 0.04444961614318923,
+              "raw_control_error": 0.05640962551220057,
+              "raw_control_error_max": 0.060964872053401536,
+              "target_error": 0.25669101064424654
+            }
+          },
+          "da78a50bd6d24973ba76c316a7b1b873": {
+            "category": "Chair",
+            "n_targets": 17,
+            "metrics": {
+              "background_error": 0.20221060482139644,
+              "balanced_error": 0.1379439728990632,
+              "completion": 0.9687192413100395,
+              "completion_deviation": 0.03482796687766936,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.17676134959447373,
+              "local_distortion": 0.039536720749437045,
+              "raw_control_error": 0.055350386665631635,
+              "raw_control_error_max": 0.057138846602260075,
+              "target_error": 0.07367734097672993
+            }
+          },
+          "dd3bbfa5c90f418da87aa0ecdd2f14e6": {
+            "category": "Chair",
+            "n_targets": 10,
+            "metrics": {
+              "background_error": 0.19185423085334943,
+              "balanced_error": 0.12792856326445198,
+              "completion": 0.9762684863482188,
+              "completion_deviation": 0.0331639964334996,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.1484288154686846,
+              "local_distortion": 0.058176430147098966,
+              "raw_control_error": 0.07224973117537475,
+              "raw_control_error_max": 0.07490292059033556,
+              "target_error": 0.06400289567555448
+            }
+          },
+          "e22c75e3e1784cf282d0a521cc4a4679": {
+            "category": "Chair",
+            "n_targets": 17,
+            "metrics": {
+              "background_error": 0.1539895305623354,
+              "balanced_error": 0.10786026181766574,
+              "completion": 0.9785195696787179,
+              "completion_deviation": 0.025444137054334234,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.09580469065918311,
+              "local_distortion": 0.052092030209124195,
+              "raw_control_error": 0.05835622489872797,
+              "raw_control_error_max": 0.06135833065546225,
+              "target_error": 0.061730993072996086
+            }
+          },
+          "e2b0bc9174b3467da5ffaeddc44fca8f": {
+            "category": "Mug",
+            "n_targets": 2,
+            "metrics": {
+              "background_error": 0.08981382552338858,
+              "balanced_error": 0.10396071508308653,
+              "completion": 0.9626097255737239,
+              "completion_deviation": 0.0454054099527523,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.024654628816818656,
+              "local_distortion": 0.04445154332056603,
+              "raw_control_error": 0.07283966561792718,
+              "raw_control_error_max": 0.07794043613146381,
+              "target_error": 0.11810760464278446
+            }
+          },
+          "e3d4c24f546140e090b94ecae4b98e81": {
+            "category": "Bookcase",
+            "n_targets": 21,
+            "metrics": {
+              "background_error": 0.26188152438865153,
+              "balanced_error": 0.2361458020760138,
+              "completion": 0.8646464579246101,
+              "completion_deviation": 0.13949125982833036,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.21954721810166708,
+              "local_distortion": 0.06915003809160025,
+              "raw_control_error": 0.059627976903900294,
+              "raw_control_error_max": 0.062240795142521586,
+              "target_error": 0.2104100797633761
+            }
+          },
+          "e4362ba0c0b44dbe8a30664df4aa9008": {
+            "category": "Sofa",
+            "n_targets": 16,
+            "metrics": {
+              "background_error": 0.2448373441536683,
+              "balanced_error": 0.16831276542280796,
+              "completion": 0.9488155471743774,
+              "completion_deviation": 0.05178999467138647,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.23481883932275374,
+              "local_distortion": 0.02218826992267378,
+              "raw_control_error": 0.05316190156170558,
+              "raw_control_error_max": 0.05606671420248132,
+              "target_error": 0.09178818669194766
+            }
+          },
+          "e4e8e9a7ab654957844fc66a2a29bb51": {
+            "category": "Table",
+            "n_targets": 9,
+            "metrics": {
+              "background_error": 0.198593519732567,
+              "balanced_error": 0.16413832124192154,
+              "completion": 0.9125502811816032,
+              "completion_deviation": 0.09228330792737033,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.12563988722122785,
+              "local_distortion": 0.014737566731064739,
+              "raw_control_error": 0.05523440948060524,
+              "raw_control_error_max": 0.05673510217298198,
+              "target_error": 0.12968312275127605
+            }
+          },
+          "f190ec93ac804951bd51f5d4fb4f5101": {
+            "category": "Table",
+            "n_targets": 9,
+            "metrics": {
+              "background_error": 0.18731405802691714,
+              "balanced_error": 0.1178586590321097,
+              "completion": 0.9788250029947335,
+              "completion_deviation": 0.023507964090914796,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.17373777153763667,
+              "local_distortion": 0.021855747315512413,
+              "raw_control_error": 0.057767264077887154,
+              "raw_control_error_max": 0.06191590036996925,
+              "target_error": 0.0484032600373023
+            }
+          }
+        },
+        "categories": {
+          "Bookcase": {
+            "n_objects": 5,
+            "metrics": {
+              "background_error": 0.244304709392567,
+              "balanced_error": 0.23645904696513959,
+              "completion": 0.8432332039433824,
+              "completion_deviation": 0.15864784576976715,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.1985490764401398,
+              "local_distortion": 0.053975510482126746,
+              "raw_control_error": 0.06631230972797814,
+              "raw_control_error_max": 0.06981051349412135,
+              "target_error": 0.22861338453771216
+            }
+          },
+          "Chair": {
+            "n_objects": 14,
+            "metrics": {
+              "background_error": 0.1985125800427719,
+              "balanced_error": 0.15362469047236446,
+              "completion": 0.9434413321619396,
+              "completion_deviation": 0.05977466244626951,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.14368662946322006,
+              "local_distortion": 0.04978176339667217,
+              "raw_control_error": 0.060030303961090103,
+              "raw_control_error_max": 0.06298601401612781,
+              "target_error": 0.10873680090195702
+            }
+          },
+          "Lamp": {
+            "n_objects": 10,
+            "metrics": {
+              "background_error": 0.1965977620712825,
+              "balanced_error": 0.1459112546038168,
+              "completion": 0.9566778526828525,
+              "completion_deviation": 0.052340407493041266,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.15731267598828763,
+              "local_distortion": 0.05507752646863716,
+              "raw_control_error": 0.06478352978942384,
+              "raw_control_error_max": 0.06722198162753494,
+              "target_error": 0.09522474713635115
+            }
+          },
+          "Mug": {
+            "n_objects": 5,
+            "metrics": {
+              "background_error": 0.15435421423356208,
+              "balanced_error": 0.15264985874112189,
+              "completion": 0.9207099780136059,
+              "completion_deviation": 0.08923173017574224,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.10016035634754827,
+              "local_distortion": 0.04334353272921339,
+              "raw_control_error": 0.06558099142429752,
+              "raw_control_error_max": 0.06864038495555638,
+              "target_error": 0.1509455032486817
+            }
+          },
+          "Sofa": {
+            "n_objects": 7,
+            "metrics": {
+              "background_error": 0.24425959678362524,
+              "balanced_error": 0.2120728652396203,
+              "completion": 0.8912900088792555,
+              "completion_deviation": 0.10919902274167535,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.2068463215962431,
+              "local_distortion": 0.03464486163382666,
+              "raw_control_error": 0.05868651520690973,
+              "raw_control_error_max": 0.06171590424843571,
+              "target_error": 0.1798861336956154
+            }
+          },
+          "Table": {
+            "n_objects": 14,
+            "metrics": {
+              "background_error": 0.19100846319052572,
+              "balanced_error": 0.1670789968007822,
+              "completion": 0.9067057141305348,
+              "completion_deviation": 0.09713247992551521,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.1465353523738567,
+              "local_distortion": 0.025038800438877105,
+              "raw_control_error": 0.05615921479801077,
+              "raw_control_error_max": 0.05942064608047691,
+              "target_error": 0.1431495304110387
+            }
+          }
+        },
+        "counts": {
+          "records": 22032,
+          "objects": 55,
+          "targets": 459,
+          "drags_per_target": 16,
+          "repair_input_seeds": [
+            "0",
+            "1",
+            "2"
+          ],
+          "editing_network_seeds": [
+            "1"
+          ],
+          "excluded_zero_valid_target_objects": []
+        },
+        "coverage": {
+          "common_expected_targets_supplied": true,
+          "expected_categories_supplied": false,
+          "complete_conditions": true
+        },
+        "aggregation": "drags -> targets -> repair-input seeds -> editing seeds -> objects within category -> equal categories",
+        "bootstrap_performed": false
+      },
+      "metric_comparison_with_archived_AWS": {
+        "balanced_error": {
+          "maximum_absolute_error": 4.1500371411595793e-07,
+          "RMS_error": 2.7710102945463547e-08,
+          "rows": 22032
+        },
+        "target_error": {
+          "maximum_absolute_error": 6.066596480169828e-07,
+          "RMS_error": 4.558648563975229e-08,
+          "rows": 22032
+        },
+        "background_error": {
+          "maximum_absolute_error": 8.245690635289016e-07,
+          "RMS_error": 3.4010281858280425e-08,
+          "rows": 22032
+        },
+        "completion": {
+          "maximum_absolute_error": 4.864411712324213e-07,
+          "RMS_error": 3.858360796578526e-08,
+          "rows": 22032
+        },
+        "completion_deviation": {
+          "maximum_absolute_error": 4.864411712324213e-07,
+          "RMS_error": 3.8583607965799606e-08,
+          "rows": 22032
+        },
+        "far_background_displacement": {
+          "maximum_absolute_error": 9.931264468576728e-07,
+          "RMS_error": 3.7816865564002057e-08,
+          "rows": 22032
+        },
+        "local_distortion": {
+          "maximum_absolute_error": 1.8711329863307924e-07,
+          "RMS_error": 9.823613856436168e-09,
+          "rows": 22032
+        },
+        "control_error": {
+          "maximum_absolute_error": 0.0,
+          "RMS_error": 0.0,
+          "rows": 22032
+        },
+        "control_error_max": {
+          "maximum_absolute_error": 0.0,
+          "RMS_error": 0.0,
+          "rows": 22032
+        },
+        "raw_control_error": {
+          "maximum_absolute_error": 3.47559993070512e-07,
+          "RMS_error": 7.404080813618711e-08,
+          "rows": 22032
+        },
+        "raw_control_error_max": {
+          "maximum_absolute_error": 5.266969395761878e-07,
+          "RMS_error": 1.0351483714415563e-07,
+          "rows": 22032
+        }
+      },
+      "metric_tolerance_passed": true,
+      "same_host_repeat": {
+        "scope": "First predeclared val target / repair0, all 16 drags; same-host repeat, not original AWS output",
+        "maximum_normalized_error": 0.0,
+        "RMS_normalized_error": 0.0
+      },
+      "checkpoint_path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-editor-replay-20261128/outputs/c_editor_replay_20261128/extracted/edit_runs/stage2/A_lr3e-4_20000_seed1/updates_20000/checkpoint.pt",
+      "checkpoint_sha256": "3df9d42c8b139347e1e421b3d85734ab7e08b173a0e0866fec3d086e571203e4",
+      "network": "A",
+      "seed": 1,
+      "source_commit": "1a6454542c22208984288db32b73d6579edff4f5"
+    },
+    "A_seed2": {
+      "aggregate": {
+        "mean": {
+          "background_error": 0.22458050360962367,
+          "balanced_error": 0.17585916335461318,
+          "completion": 0.9269553890620598,
+          "completion_deviation": 0.07674856015583705,
+          "control_error": 0.0,
+          "control_error_max": 0.0,
+          "far_background_displacement": 0.1840349489025801,
+          "local_distortion": 0.044606468466216014,
+          "raw_control_error": 0.06222233541978639,
+          "raw_control_error_max": 0.065571729547185,
+          "target_error": 0.12713782309960267
+        },
+        "category_macro": {
+          "background_error": 0.22458050360962367,
+          "balanced_error": 0.17585916335461318,
+          "completion": 0.9269553890620598,
+          "completion_deviation": 0.07674856015583705,
+          "control_error": 0.0,
+          "control_error_max": 0.0,
+          "far_background_displacement": 0.1840349489025801,
+          "local_distortion": 0.044606468466216014,
+          "raw_control_error": 0.06222233541978639,
+          "raw_control_error_max": 0.065571729547185,
+          "target_error": 0.12713782309960267
+        },
+        "objects": {
+          "055cacaf382b497699fb000688cbb250": {
+            "category": "Lamp",
+            "n_targets": 6,
+            "metrics": {
+              "background_error": 0.3207572502313841,
+              "balanced_error": 0.21465716262236786,
+              "completion": 0.9467437873637737,
+              "completion_deviation": 0.06366591314110305,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.26662501419681206,
+              "local_distortion": 0.06579299857755153,
+              "raw_control_error": 0.06113535893736372,
+              "raw_control_error_max": 0.0647380515150947,
+              "target_error": 0.10855707501335166
+            }
+          },
+          "093797045da136b49eff3a68424e2d91": {
+            "category": "Table",
+            "n_targets": 7,
+            "metrics": {
+              "background_error": 0.20808922470170813,
+              "balanced_error": 0.1613888552519189,
+              "completion": 0.925894906923519,
+              "completion_deviation": 0.08153392502334139,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.1977542477037483,
+              "local_distortion": 0.025587462419838763,
+              "raw_control_error": 0.0497115872377504,
+              "raw_control_error_max": 0.05239620395125228,
+              "target_error": 0.11468848580212959
+            }
+          },
+          "0e4747ecac2542a9862d4fc164ac95f1": {
+            "category": "Table",
+            "n_targets": 10,
+            "metrics": {
+              "background_error": 0.23511689998649754,
+              "balanced_error": 0.18258327003928287,
+              "completion": 0.9122050477899242,
+              "completion_deviation": 0.08995271658126154,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.17463828519554458,
+              "local_distortion": 0.026666292825980834,
+              "raw_control_error": 0.05782967047699828,
+              "raw_control_error_max": 0.06115348540474317,
+              "target_error": 0.1300496400920682
+            }
+          },
+          "0f59fe0c3bf04ba98bc7d2224417bff6": {
+            "category": "Bookcase",
+            "n_targets": 9,
+            "metrics": {
+              "background_error": 0.2688162910753496,
+              "balanced_error": 0.2123479525646629,
+              "completion": 0.9052040685768454,
+              "completion_deviation": 0.09658696446801833,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.24633316153153215,
+              "local_distortion": 0.07079739222467289,
+              "raw_control_error": 0.06802336663990421,
+              "raw_control_error_max": 0.07037307637606792,
+              "target_error": 0.15587961405397618
+            }
+          },
+          "12ffb567de914caf9b2c2798ca6fd7a9": {
+            "category": "Bookcase",
+            "n_targets": 12,
+            "metrics": {
+              "background_error": 0.22182719018883254,
+              "balanced_error": 0.21895166457938206,
+              "completion": 0.853134733673588,
+              "completion_deviation": 0.15035354663137934,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.20135115238148807,
+              "local_distortion": 0.024835727352796804,
+              "raw_control_error": 0.05361653030423616,
+              "raw_control_error_max": 0.0573504952863661,
+              "target_error": 0.2160761389699316
+            }
+          },
+          "13c0f1b28b5341338b8a95f09639f65c": {
+            "category": "Mug",
+            "n_targets": 2,
+            "metrics": {
+              "background_error": 0.14824989640698893,
+              "balanced_error": 0.0942133473170919,
+              "completion": 0.9836525395906861,
+              "completion_deviation": 0.022673047800723045,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.10500554151858371,
+              "local_distortion": 0.04049795812846236,
+              "raw_control_error": 0.050733117165702814,
+              "raw_control_error_max": 0.05514769906006256,
+              "target_error": 0.04017679822719481
+            }
+          },
+          "15da01af95784043880f2ab9107ef76a": {
+            "category": "Sofa",
+            "n_targets": 11,
+            "metrics": {
+              "background_error": 0.30910311563646514,
+              "balanced_error": 0.306376523492456,
+              "completion": 0.7850284990153565,
+              "completion_deviation": 0.21549170378307791,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.27588926479864473,
+              "local_distortion": 0.03273139779740212,
+              "raw_control_error": 0.05746903809705598,
+              "raw_control_error_max": 0.06143772126627969,
+              "target_error": 0.3036499313484467
+            }
+          },
+          "214242c1de024978a9db5a7c032b9845": {
+            "category": "Lamp",
+            "n_targets": 5,
+            "metrics": {
+              "background_error": 0.3123594834308967,
+              "balanced_error": 0.2162779723732453,
+              "completion": 0.9360661939811238,
+              "completion_deviation": 0.06700721906384578,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.291805188266956,
+              "local_distortion": 0.04425465756758771,
+              "raw_control_error": 0.06490857453556902,
+              "raw_control_error_max": 0.06766454567282,
+              "target_error": 0.12019646131559385
+            }
+          },
+          "22be1a9e8b774af2b2ef1845ace1a81c": {
+            "category": "Chair",
+            "n_targets": 8,
+            "metrics": {
+              "background_error": 0.2766928933364234,
+              "balanced_error": 0.21062726118201716,
+              "completion": 0.9219433128667635,
+              "completion_deviation": 0.07903145403752654,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.2524518087435306,
+              "local_distortion": 0.08229781968176468,
+              "raw_control_error": 0.07059538923809626,
+              "raw_control_error_max": 0.0759044628126797,
+              "target_error": 0.14456162902761097
+            }
+          },
+          "23b9a85f8b124a5eb7646188b9052c66": {
+            "category": "Table",
+            "n_targets": 6,
+            "metrics": {
+              "background_error": 0.16094278634662137,
+              "balanced_error": 0.11496344420568448,
+              "completion": 0.9676616908668336,
+              "completion_deviation": 0.03543133683827602,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.15501151884054967,
+              "local_distortion": 0.01067105972537913,
+              "raw_control_error": 0.06431265912659469,
+              "raw_control_error_max": 0.06745291615064204,
+              "target_error": 0.06898410206474755
+            }
+          },
+          "2972c0ae70fd443e9a291cad1c1678b1": {
+            "category": "Sofa",
+            "n_targets": 10,
+            "metrics": {
+              "background_error": 0.24835745629678238,
+              "balanced_error": 0.1903460466837262,
+              "completion": 0.9231120856172833,
+              "completion_deviation": 0.07710363392867389,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.2272913117224357,
+              "local_distortion": 0.03385308740772171,
+              "raw_control_error": 0.06004886768214279,
+              "raw_control_error_max": 0.06327386567124088,
+              "target_error": 0.13233463707067006
+            }
+          },
+          "2a89f1488de54100a6f4e0019bd6e57b": {
+            "category": "Lamp",
+            "n_targets": 31,
+            "metrics": {
+              "background_error": 0.19705910790737022,
+              "balanced_error": 0.1669486319610558,
+              "completion": 0.9281825129667572,
+              "completion_deviation": 0.08060094692164681,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.18331294791085795,
+              "local_distortion": 0.04366923584159598,
+              "raw_control_error": 0.0577725209682766,
+              "raw_control_error_max": 0.0612539325201902,
+              "target_error": 0.1368381560147414
+            }
+          },
+          "2e8a975a64be4831955fd11039ea17ab": {
+            "category": "Table",
+            "n_targets": 2,
+            "metrics": {
+              "background_error": 0.31840205816153566,
+              "balanced_error": 0.3296801769088383,
+              "completion": 0.7555846363542021,
+              "completion_deviation": 0.2451252479738256,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.255891708238176,
+              "local_distortion": 0.03172862676174701,
+              "raw_control_error": 0.05873868262463363,
+              "raw_control_error_max": 0.06433776138892955,
+              "target_error": 0.34095829565614083
+            }
+          },
+          "3cedf6c5c7b54bf3a28e74e64897f380": {
+            "category": "Bookcase",
+            "n_targets": 9,
+            "metrics": {
+              "background_error": 0.2729559805539827,
+              "balanced_error": 0.28717000088337424,
+              "completion": 0.7894232239269799,
+              "completion_deviation": 0.2111230762398627,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.21917528152910323,
+              "local_distortion": 0.10255175024510575,
+              "raw_control_error": 0.06788077594031876,
+              "raw_control_error_max": 0.07195834000265043,
+              "target_error": 0.30138402121276575
+            }
+          },
+          "3e6934e9364f4dafb6874647a37b568a": {
+            "category": "Chair",
+            "n_targets": 6,
+            "metrics": {
+              "background_error": 0.25484527389095707,
+              "balanced_error": 0.19177617827660512,
+              "completion": 0.9237691388965624,
+              "completion_deviation": 0.07777646136776105,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.20864889931984162,
+              "local_distortion": 0.045771382223360545,
+              "raw_control_error": 0.05575559833310717,
+              "raw_control_error_max": 0.05930208612912352,
+              "target_error": 0.12870708266225317
+            }
+          },
+          "45ff7d0f4fb249e488c6c43d1b3e2d4d": {
+            "category": "Chair",
+            "n_targets": 6,
+            "metrics": {
+              "background_error": 0.2131517804687468,
+              "balanced_error": 0.17009559202413224,
+              "completion": 0.9285346755462819,
+              "completion_deviation": 0.072283653410269,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.18204643447023927,
+              "local_distortion": 0.04098785241263794,
+              "raw_control_error": 0.06497889568362068,
+              "raw_control_error_max": 0.06758954584592086,
+              "target_error": 0.12703940357951768
+            }
+          },
+          "4ce1fce3c493421aa5f81ece8a21afa7": {
+            "category": "Bookcase",
+            "n_targets": 7,
+            "metrics": {
+              "background_error": 0.29073427101233357,
+              "balanced_error": 0.1848980315180624,
+              "completion": 0.9601047422226131,
+              "completion_deviation": 0.040697501706924204,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.2471816810586971,
+              "local_distortion": 0.03572978652084016,
+              "raw_control_error": 0.06361748623726156,
+              "raw_control_error_max": 0.06789658008387485,
+              "target_error": 0.0790617920237912
+            }
+          },
+          "4e2580ccf4de4967b60c0dc766e8dadd": {
+            "category": "Sofa",
+            "n_targets": 8,
+            "metrics": {
+              "background_error": 0.2074881685770358,
+              "balanced_error": 0.16309524273864995,
+              "completion": 0.9440823879603295,
+              "completion_deviation": 0.055917612039670474,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.1882790395505456,
+              "local_distortion": 0.027271794410986688,
+              "raw_control_error": 0.06279170976084239,
+              "raw_control_error_max": 0.0654026239222919,
+              "target_error": 0.11870231690026407
+            }
+          },
+          "50b737da9f19495aa590e48c658e6fd5": {
+            "category": "Lamp",
+            "n_targets": 5,
+            "metrics": {
+              "background_error": 0.19569089386306915,
+              "balanced_error": 0.12938862352647656,
+              "completion": 0.9730696455252397,
+              "completion_deviation": 0.0362363038683822,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.14702106381091304,
+              "local_distortion": 0.04709114835428244,
+              "raw_control_error": 0.06890577293236848,
+              "raw_control_error_max": 0.0702097196569806,
+              "target_error": 0.06308635318988397
+            }
+          },
+          "52f2b488ac2a42739ee84b8c17537536": {
+            "category": "Table",
+            "n_targets": 6,
+            "metrics": {
+              "background_error": 0.18982777164788034,
+              "balanced_error": 0.14133319031351718,
+              "completion": 0.9503419487119203,
+              "completion_deviation": 0.057623903169863634,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.148186938080218,
+              "local_distortion": 0.026692441976224474,
+              "raw_control_error": 0.06089511987244171,
+              "raw_control_error_max": 0.06263534465139757,
+              "target_error": 0.09283860897915404
+            }
+          },
+          "5bec38a8fc654dd2ba84da694dbfb2a1": {
+            "category": "Sofa",
+            "n_targets": 8,
+            "metrics": {
+              "background_error": 0.27211051436692024,
+              "balanced_error": 0.22490365037068058,
+              "completion": 0.8862423164652569,
+              "completion_deviation": 0.11634378144597192,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.19752951772888946,
+              "local_distortion": 0.046227152158810035,
+              "raw_control_error": 0.052685666476088,
+              "raw_control_error_max": 0.05593911911672283,
+              "target_error": 0.17769678637444095
+            }
+          },
+          "5df1b0fc91a44885b6b7fcc12a5b739f": {
+            "category": "Chair",
+            "n_targets": 13,
+            "metrics": {
+              "background_error": 0.16665940418422498,
+              "balanced_error": 0.14417685693329277,
+              "completion": 0.9375025160356459,
+              "completion_deviation": 0.0645332451580769,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.13190094647318773,
+              "local_distortion": 0.0366895375059312,
+              "raw_control_error": 0.06629843345033205,
+              "raw_control_error_max": 0.06770572873898385,
+              "target_error": 0.12169430968236057
+            }
+          },
+          "64556062aa99333aae2abd214a499099": {
+            "category": "Chair",
+            "n_targets": 12,
+            "metrics": {
+              "background_error": 0.21960103882549709,
+              "balanced_error": 0.13310583180788768,
+              "completion": 0.9872187433747163,
+              "completion_deviation": 0.020518178522546643,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.18256692114941464,
+              "local_distortion": 0.03323315308895631,
+              "raw_control_error": 0.054432672393105674,
+              "raw_control_error_max": 0.05649493498540468,
+              "target_error": 0.04661062479027831
+            }
+          },
+          "66cdb93bf6514d76877eb2d472899368": {
+            "category": "Lamp",
+            "n_targets": 5,
+            "metrics": {
+              "background_error": 0.18841082922694397,
+              "balanced_error": 0.1464219184856976,
+              "completion": 0.9543307097330027,
+              "completion_deviation": 0.04812852948627803,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.12704156306809675,
+              "local_distortion": 0.03847461880491455,
+              "raw_control_error": 0.0600358631599515,
+              "raw_control_error_max": 0.06109366520914863,
+              "target_error": 0.10443300774445126
+            }
+          },
+          "6900f81723554b89ad2a2c7b605ae459": {
+            "category": "Mug",
+            "n_targets": 2,
+            "metrics": {
+              "background_error": 0.226479826343197,
+              "balanced_error": 0.21445383768668166,
+              "completion": 0.8751871340089522,
+              "completion_deviation": 0.12941698798851345,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.16463967229943802,
+              "local_distortion": 0.00846792983615744,
+              "raw_control_error": 0.05604978476660627,
+              "raw_control_error_max": 0.05708791287576304,
+              "target_error": 0.2024278490301663
+            }
+          },
+          "6bb810f4f5964f348e3c9dbe43d8f194": {
+            "category": "Chair",
+            "n_targets": 15,
+            "metrics": {
+              "background_error": 0.1899224984400836,
+              "balanced_error": 0.12389298374536745,
+              "completion": 0.9738239604463068,
+              "completion_deviation": 0.03107214954236835,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.15267546105516838,
+              "local_distortion": 0.03788166878141603,
+              "raw_control_error": 0.07202251290754377,
+              "raw_control_error_max": 0.07435778774100728,
+              "target_error": 0.05786346905065124
+            }
+          },
+          "6d4d127633d94e859098846360223e6d": {
+            "category": "Lamp",
+            "n_targets": 4,
+            "metrics": {
+              "background_error": 0.2497465701466399,
+              "balanced_error": 0.1330472103905318,
+              "completion": 0.9995376106660153,
+              "completion_deviation": 0.007001883577861305,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.24547124321334854,
+              "local_distortion": 0.07263956403504239,
+              "raw_control_error": 0.06332669482667373,
+              "raw_control_error_max": 0.06365290088131931,
+              "target_error": 0.0163478506344237
+            }
+          },
+          "785751798841432886e26f14c8a9ced6": {
+            "category": "Table",
+            "n_targets": 9,
+            "metrics": {
+              "background_error": 0.16552890978542104,
+              "balanced_error": 0.12479348765861083,
+              "completion": 0.9634836564778976,
+              "completion_deviation": 0.03892365990489403,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.14699376197337832,
+              "local_distortion": 0.02799546561887037,
+              "raw_control_error": 0.0620759952113435,
+              "raw_control_error_max": 0.0658260952220784,
+              "target_error": 0.08405806553180066
+            }
+          },
+          "7ad0230242373ce681a726a7a871905c": {
+            "category": "Chair",
+            "n_targets": 11,
+            "metrics": {
+              "background_error": 0.13777676385200785,
+              "balanced_error": 0.11346395492448717,
+              "completion": 0.966222220420384,
+              "completion_deviation": 0.03634873417622148,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.06624590757637112,
+              "local_distortion": 0.04415129163261463,
+              "raw_control_error": 0.05978358828124136,
+              "raw_control_error_max": 0.0628871530913417,
+              "target_error": 0.08915114599696654
+            }
+          },
+          "7bff0ce0c1aa4604b7e2cdd4d1fdd80f": {
+            "category": "Chair",
+            "n_targets": 7,
+            "metrics": {
+              "background_error": 0.2680794729823078,
+              "balanced_error": 0.25519237925469973,
+              "completion": 0.8397690031400918,
+              "completion_deviation": 0.16091594272551898,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.202521268435729,
+              "local_distortion": 0.07074532859592052,
+              "raw_control_error": 0.07031203356109189,
+              "raw_control_error_max": 0.08119488819651051,
+              "target_error": 0.2423052855270916
+            }
+          },
+          "800b983bd8774011bb741d380897319c": {
+            "category": "Table",
+            "n_targets": 8,
+            "metrics": {
+              "background_error": 0.1427094463667398,
+              "balanced_error": 0.126893791357514,
+              "completion": 0.9378693224885745,
+              "completion_deviation": 0.06496304769727405,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.11789477779671974,
+              "local_distortion": 0.015125697576478067,
+              "raw_control_error": 0.07000656020435735,
+              "raw_control_error_max": 0.07183027993748947,
+              "target_error": 0.11107813634828818
+            }
+          },
+          "84262ca01f724be08c2368ba829f9f30": {
+            "category": "Lamp",
+            "n_targets": 5,
+            "metrics": {
+              "background_error": 0.6392661743338208,
+              "balanced_error": 0.33455452294747356,
+              "completion": 0.9919765137685621,
+              "completion_deviation": 0.011645216927863217,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.6173258788090341,
+              "local_distortion": 0.08469309557265127,
+              "raw_control_error": 0.07416533866707663,
+              "raw_control_error_max": 0.076240138348135,
+              "target_error": 0.029842871561126413
+            }
+          },
+          "852cb1eb6ddc4f8ab25446204f9ea685": {
+            "category": "Sofa",
+            "n_targets": 5,
+            "metrics": {
+              "background_error": 0.20034982314078179,
+              "balanced_error": 0.1885211434954852,
+              "completion": 0.9149723816468542,
+              "completion_deviation": 0.08553097673995763,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.137266796591393,
+              "local_distortion": 0.037648990388989334,
+              "raw_control_error": 0.07253463509357634,
+              "raw_control_error_max": 0.07525576154066912,
+              "target_error": 0.17669246385018864
+            }
+          },
+          "86368620ff8d42b38a610af0c7e143f4": {
+            "category": "Chair",
+            "n_targets": 7,
+            "metrics": {
+              "background_error": 0.2450099451289899,
+              "balanced_error": 0.22110117084153488,
+              "completion": 0.8678950352945357,
+              "completion_deviation": 0.13217984305199407,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.15819605632862874,
+              "local_distortion": 0.06482511287940297,
+              "raw_control_error": 0.0609080007458771,
+              "raw_control_error_max": 0.06571262588875275,
+              "target_error": 0.19719239655407986
+            }
+          },
+          "95fe6a8daebb4ea5846ace8c0806d108": {
+            "category": "Mug",
+            "n_targets": 2,
+            "metrics": {
+              "background_error": 0.11787180891347476,
+              "balanced_error": 0.07210165954221102,
+              "completion": 0.9991379912917724,
+              "completion_deviation": 0.007107952865463365,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.01998113379775154,
+              "local_distortion": 0.0638702006234265,
+              "raw_control_error": 0.07368782245358318,
+              "raw_control_error_max": 0.0798716840400619,
+              "target_error": 0.026331510170947297
+            }
+          },
+          "97c48abb8c494d31a3fa603a601227e9": {
+            "category": "Table",
+            "n_targets": 5,
+            "metrics": {
+              "background_error": 0.06431360765281967,
+              "balanced_error": 0.04686020950139504,
+              "completion": 0.9947937683505303,
+              "completion_deviation": 0.012081617296199635,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.013590368160497739,
+              "local_distortion": 0.015639596716801523,
+              "raw_control_error": 0.06469367096471532,
+              "raw_control_error_max": 0.06802994178202838,
+              "target_error": 0.0294068113499704
+            }
+          },
+          "9aa1b9199de448f7bcf4e781f0722865": {
+            "category": "Table",
+            "n_targets": 5,
+            "metrics": {
+              "background_error": 0.26712229107548896,
+              "balanced_error": 0.2623658694016214,
+              "completion": 0.8225010705296697,
+              "completion_deviation": 0.17920862411777708,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.13625953825482995,
+              "local_distortion": 0.04164123170648692,
+              "raw_control_error": 0.06732385420939864,
+              "raw_control_error_max": 0.06855851875023897,
+              "target_error": 0.2576094477277538
+            }
+          },
+          "a2670fb3a45542a99252517110d5ffb7": {
+            "category": "Table",
+            "n_targets": 6,
+            "metrics": {
+              "background_error": 0.18582941275439094,
+              "balanced_error": 0.14009658171571593,
+              "completion": 0.9524374428771627,
+              "completion_deviation": 0.04889528039501998,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.12622403042036132,
+              "local_distortion": 0.05907334398841777,
+              "raw_control_error": 0.0534162424139118,
+              "raw_control_error_max": 0.05752139576043524,
+              "target_error": 0.09436375067704088
+            }
+          },
+          "aa9eea230614467cb0e73d10090a48b2": {
+            "category": "Mug",
+            "n_targets": 3,
+            "metrics": {
+              "background_error": 0.2841137940489386,
+              "balanced_error": 0.17628696291841042,
+              "completion": 0.9668363540761993,
+              "completion_deviation": 0.03515033712533245,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.3537375118245878,
+              "local_distortion": 0.06207406834509238,
+              "raw_control_error": 0.0699805583108649,
+              "raw_control_error_max": 0.07355559622342447,
+              "target_error": 0.06846013178788224
+            }
+          },
+          "b0537ad1162e4887b638c0c2302035ae": {
+            "category": "Table",
+            "n_targets": 6,
+            "metrics": {
+              "background_error": 0.18113197510106646,
+              "balanced_error": 0.17031995552069826,
+              "completion": 0.8915794097298573,
+              "completion_deviation": 0.11739803747971123,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.1448290547258624,
+              "local_distortion": 0.01762405867846656,
+              "raw_control_error": 0.06038975794533768,
+              "raw_control_error_max": 0.0641199619128784,
+              "target_error": 0.15950793594033005
+            }
+          },
+          "b638427a661a46c183929f821e720270": {
+            "category": "Chair",
+            "n_targets": 6,
+            "metrics": {
+              "background_error": 0.09633998408631557,
+              "balanced_error": 0.07908874309506238,
+              "completion": 0.9725926746589336,
+              "completion_deviation": 0.032586464024501265,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.01931831473032432,
+              "local_distortion": 0.025494867926142837,
+              "raw_control_error": 0.06923870786716302,
+              "raw_control_error_max": 0.07108652223093348,
+              "target_error": 0.06183750210380915
+            }
+          },
+          "bc87c19215c04967a2ceb496ff29c404": {
+            "category": "Lamp",
+            "n_targets": 10,
+            "metrics": {
+              "background_error": 0.31053665213782483,
+              "balanced_error": 0.17111763292722895,
+              "completion": 1.0009444793181037,
+              "completion_deviation": 0.012379236735597286,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.3125813344152699,
+              "local_distortion": 0.03506654626478902,
+              "raw_control_error": 0.07423363757050205,
+              "raw_control_error_max": 0.07530928450426218,
+              "target_error": 0.03169861371663318
+            }
+          },
+          "c24559223285443f886c73a06874423d": {
+            "category": "Lamp",
+            "n_targets": 2,
+            "metrics": {
+              "background_error": 0.11220783158063204,
+              "balanced_error": 0.10310389344336325,
+              "completion": 0.9528661936168525,
+              "completion_deviation": 0.058843298741409956,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.04962355344760683,
+              "local_distortion": 0.05977015859148444,
+              "raw_control_error": 0.057280177741825956,
+              "raw_control_error_max": 0.060195598687052466,
+              "target_error": 0.09399995530609447
+            }
+          },
+          "c85003f990cf4c27a63199be2af22622": {
+            "category": "Table",
+            "n_targets": 12,
+            "metrics": {
+              "background_error": 0.19789376367729325,
+              "balanced_error": 0.16862477934209766,
+              "completion": 0.9115314302915435,
+              "completion_deviation": 0.09154297993249473,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.1609510477714695,
+              "local_distortion": 0.046746416800691144,
+              "raw_control_error": 0.053594587075684326,
+              "raw_control_error_max": 0.05816229679721597,
+              "target_error": 0.13935579500690207
+            }
+          },
+          "cba81032ee3f4a05aa4a75549719ee14": {
+            "category": "Chair",
+            "n_targets": 14,
+            "metrics": {
+              "background_error": 0.19672001202407738,
+              "balanced_error": 0.12144615694541765,
+              "completion": 0.9858268014731064,
+              "completion_deviation": 0.01839681258961214,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.14869291879629123,
+              "local_distortion": 0.06952008040554453,
+              "raw_control_error": 0.061834074632192204,
+              "raw_control_error_max": 0.06472376811013743,
+              "target_error": 0.04617230186675788
+            }
+          },
+          "d0898c2a5a8e4858a365a4d1bbcbe4ab": {
+            "category": "Lamp",
+            "n_targets": 1,
+            "metrics": {
+              "background_error": 0.05302181720690851,
+              "balanced_error": 0.04333361747095227,
+              "completion": 0.9886765775439956,
+              "completion_deviation": 0.018406457354542088,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.008499126423108891,
+              "local_distortion": 0.01852199687006018,
+              "raw_control_error": 0.06194357758697325,
+              "raw_control_error_max": 0.06354126268400166,
+              "target_error": 0.03364541773499601
+            }
+          },
+          "d82775c6d7d941d6b84483c2a481ea4b": {
+            "category": "Sofa",
+            "n_targets": 9,
+            "metrics": {
+              "background_error": 0.2751324942946424,
+              "balanced_error": 0.25588675503082947,
+              "completion": 0.8624474981991863,
+              "completion_deviation": 0.13844147824446423,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.2167238888851639,
+              "local_distortion": 0.037938796774191465,
+              "raw_control_error": 0.04667508196217146,
+              "raw_control_error_max": 0.05088391226247605,
+              "target_error": 0.2366410157670166
+            }
+          },
+          "da78a50bd6d24973ba76c316a7b1b873": {
+            "category": "Chair",
+            "n_targets": 17,
+            "metrics": {
+              "background_error": 0.2164022168470794,
+              "balanced_error": 0.13520741276107187,
+              "completion": 0.9807917698332718,
+              "completion_deviation": 0.02565547747518966,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.1911883175658998,
+              "local_distortion": 0.045184805648361276,
+              "raw_control_error": 0.05639134599956145,
+              "raw_control_error_max": 0.05810957116799192,
+              "target_error": 0.054012608675064334
+            }
+          },
+          "dd3bbfa5c90f418da87aa0ecdd2f14e6": {
+            "category": "Chair",
+            "n_targets": 10,
+            "metrics": {
+              "background_error": 0.2054982263701025,
+              "balanced_error": 0.12900305814765925,
+              "completion": 0.9735635798009185,
+              "completion_deviation": 0.0270397398435627,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.16057225431092173,
+              "local_distortion": 0.055474054441023046,
+              "raw_control_error": 0.06477646700569507,
+              "raw_control_error_max": 0.0674520724193678,
+              "target_error": 0.05250788992521597
+            }
+          },
+          "e22c75e3e1784cf282d0a521cc4a4679": {
+            "category": "Chair",
+            "n_targets": 17,
+            "metrics": {
+              "background_error": 0.15997342096145392,
+              "balanced_error": 0.10621592369015359,
+              "completion": 0.9873325472583286,
+              "completion_deviation": 0.019111158624266197,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.11023176113291766,
+              "local_distortion": 0.049426024992338134,
+              "raw_control_error": 0.05614224194908408,
+              "raw_control_error_max": 0.05914679096109935,
+              "target_error": 0.05245842641885331
+            }
+          },
+          "e2b0bc9174b3467da5ffaeddc44fca8f": {
+            "category": "Mug",
+            "n_targets": 2,
+            "metrics": {
+              "background_error": 0.10555081786928013,
+              "balanced_error": 0.10776845843287192,
+              "completion": 0.9660634861599572,
+              "completion_deviation": 0.03762867882191651,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.029157977648839428,
+              "local_distortion": 0.04489417152798212,
+              "raw_control_error": 0.07500446541012583,
+              "raw_control_error_max": 0.08242710273064412,
+              "target_error": 0.10998609899646365
+            }
+          },
+          "e3d4c24f546140e090b94ecae4b98e81": {
+            "category": "Bookcase",
+            "n_targets": 21,
+            "metrics": {
+              "background_error": 0.2859080006001949,
+              "balanced_error": 0.24253677182283961,
+              "completion": 0.8696077458525736,
+              "completion_deviation": 0.1320044224771361,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.2537367104737233,
+              "local_distortion": 0.07475118294146592,
+              "raw_control_error": 0.057558140670006204,
+              "raw_control_error_max": 0.061157130803842885,
+              "target_error": 0.19916554304548428
+            }
+          },
+          "e4362ba0c0b44dbe8a30664df4aa9008": {
+            "category": "Sofa",
+            "n_targets": 16,
+            "metrics": {
+              "background_error": 0.21439378241257878,
+              "balanced_error": 0.16720244773442905,
+              "completion": 0.9351651318156643,
+              "completion_deviation": 0.06558230400390651,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.20148896110857506,
+              "local_distortion": 0.018407591827733244,
+              "raw_control_error": 0.05901383951898751,
+              "raw_control_error_max": 0.06210212048958084,
+              "target_error": 0.12001111305627936
+            }
+          },
+          "e4e8e9a7ab654957844fc66a2a29bb51": {
+            "category": "Table",
+            "n_targets": 9,
+            "metrics": {
+              "background_error": 0.19505356745504132,
+              "balanced_error": 0.15398226449137467,
+              "completion": 0.9283685266202726,
+              "completion_deviation": 0.07861798505823407,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.11731819857366438,
+              "local_distortion": 0.015859551062745628,
+              "raw_control_error": 0.059210563860537,
+              "raw_control_error_max": 0.0612995908036644,
+              "target_error": 0.11291096152770802
+            }
+          },
+          "f190ec93ac804951bd51f5d4fb4f5101": {
+            "category": "Table",
+            "n_targets": 9,
+            "metrics": {
+              "background_error": 0.21855563792031515,
+              "balanced_error": 0.12879473840593933,
+              "completion": 0.988375674174136,
+              "completion_deviation": 0.01814834340458313,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.20532821485665823,
+              "local_distortion": 0.022371405196183688,
+              "raw_control_error": 0.05615332699559003,
+              "raw_control_error_max": 0.059872834090438386,
+              "target_error": 0.03903383889156354
+            }
+          }
+        },
+        "categories": {
+          "Bookcase": {
+            "n_objects": 5,
+            "metrics": {
+              "background_error": 0.26804834668613864,
+              "balanced_error": 0.2291808842736643,
+              "completion": 0.87549490285052,
+              "completion_deviation": 0.12615310230466414,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.23355559739490878,
+              "local_distortion": 0.0617331678569763,
+              "raw_control_error": 0.06213925995834537,
+              "raw_control_error_max": 0.06574712451056045,
+              "target_error": 0.1903134218611898
+            }
+          },
+          "Chair": {
+            "n_objects": 14,
+            "metrics": {
+              "background_error": 0.20333378081416195,
+              "balanced_error": 0.15245667883067063,
+              "completion": 0.9461989985032747,
+              "completion_deviation": 0.05696066532495821,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.15480409072060472,
+              "local_distortion": 0.050120212872529615,
+              "raw_control_error": 0.06310499728912228,
+              "raw_control_error_max": 0.06654770987994676,
+              "target_error": 0.10157957684717933
+            }
+          },
+          "Lamp": {
+            "n_objects": 10,
+            "metrics": {
+              "background_error": 0.25790566100654905,
+              "balanced_error": 0.1658851186148393,
+              "completion": 0.9672394224483426,
+              "completion_deviation": 0.040391500581852965,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.22493069135620042,
+              "local_distortion": 0.050997402047995945,
+              "raw_control_error": 0.06437075169265809,
+              "raw_control_error_max": 0.06638990996790048,
+              "target_error": 0.0738645762231296
+            }
+          },
+          "Mug": {
+            "n_objects": 5,
+            "metrics": {
+              "background_error": 0.17645322871637587,
+              "balanced_error": 0.1329648531794534,
+              "completion": 0.9581755010255135,
+              "completion_deviation": 0.04639540092038976,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.13450436741784008,
+              "local_distortion": 0.04396086569222416,
+              "raw_control_error": 0.0650911496213766,
+              "raw_control_error_max": 0.06961799898599122,
+              "target_error": 0.08947647764253086
+            }
+          },
+          "Sofa": {
+            "n_objects": 7,
+            "metrics": {
+              "background_error": 0.2467050506750295,
+              "balanced_error": 0.2137616870780366,
+              "completion": 0.893007185817133,
+              "completion_deviation": 0.1077730700265318,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.20635268291223535,
+              "local_distortion": 0.03343983010940494,
+              "raw_control_error": 0.0587455483701235,
+              "raw_control_error_max": 0.06204216060989448,
+              "target_error": 0.1808183234810438
+            }
+          },
+          "Table": {
+            "n_objects": 14,
+            "metrics": {
+              "background_error": 0.1950369537594871,
+              "balanced_error": 0.1609057581510149,
+              "completion": 0.9216163237275745,
+              "completion_deviation": 0.08281762177662542,
+              "control_error": 0.0,
+              "control_error_max": 0.0,
+              "far_background_displacement": 0.15006226361369127,
+              "local_distortion": 0.027387332218165132,
+              "raw_control_error": 0.05988230558709246,
+              "raw_control_error_max": 0.0630854733288166,
+              "target_error": 0.12677456254254268
+            }
+          }
+        },
+        "counts": {
+          "records": 22032,
+          "objects": 55,
+          "targets": 459,
+          "drags_per_target": 16,
+          "repair_input_seeds": [
+            "0",
+            "1",
+            "2"
+          ],
+          "editing_network_seeds": [
+            "2"
+          ],
+          "excluded_zero_valid_target_objects": []
+        },
+        "coverage": {
+          "common_expected_targets_supplied": true,
+          "expected_categories_supplied": false,
+          "complete_conditions": true
+        },
+        "aggregation": "drags -> targets -> repair-input seeds -> editing seeds -> objects within category -> equal categories",
+        "bootstrap_performed": false
+      },
+      "metric_comparison_with_archived_AWS": {
+        "balanced_error": {
+          "maximum_absolute_error": 7.350878183931542e-07,
+          "RMS_error": 2.9217028535513498e-08,
+          "rows": 22032
+        },
+        "target_error": {
+          "maximum_absolute_error": 9.64230185529491e-07,
+          "RMS_error": 4.5868507233163895e-08,
+          "rows": 22032
+        },
+        "background_error": {
+          "maximum_absolute_error": 5.893466323847463e-07,
+          "RMS_error": 3.606079513163839e-08,
+          "rows": 22032
+        },
+        "completion": {
+          "maximum_absolute_error": 7.811555303716133e-07,
+          "RMS_error": 4.271738200641268e-08,
+          "rows": 22032
+        },
+        "completion_deviation": {
+          "maximum_absolute_error": 7.811555303716133e-07,
+          "RMS_error": 4.271738200639951e-08,
+          "rows": 22032
+        },
+        "far_background_displacement": {
+          "maximum_absolute_error": 6.333199277230861e-07,
+          "RMS_error": 3.97270432861417e-08,
+          "rows": 22032
+        },
+        "local_distortion": {
+          "maximum_absolute_error": 1.3744763793788195e-07,
+          "RMS_error": 9.567714437468868e-09,
+          "rows": 22032
+        },
+        "control_error": {
+          "maximum_absolute_error": 0.0,
+          "RMS_error": 0.0,
+          "rows": 22032
+        },
+        "control_error_max": {
+          "maximum_absolute_error": 0.0,
+          "RMS_error": 0.0,
+          "rows": 22032
+        },
+        "raw_control_error": {
+          "maximum_absolute_error": 4.485880235535755e-07,
+          "RMS_error": 8.445592105302088e-08,
+          "rows": 22032
+        },
+        "raw_control_error_max": {
+          "maximum_absolute_error": 5.979199238503874e-07,
+          "RMS_error": 1.1644374862656503e-07,
+          "rows": 22032
+        }
+      },
+      "metric_tolerance_passed": true,
+      "same_host_repeat": {
+        "scope": "First predeclared val target / repair0, all 16 drags; same-host repeat, not original AWS output",
+        "maximum_normalized_error": 0.0,
+        "RMS_normalized_error": 0.0
+      },
+      "checkpoint_path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-editor-replay-20261128/outputs/c_editor_replay_20261128/extracted/edit_runs/stage2/A_lr3e-4_20000_seed2/updates_20000/checkpoint.pt",
+      "checkpoint_sha256": "ee2fc074428351efc795a12a5b223c74fbd08590dbb121ced3bf4a27417405e1",
+      "network": "A",
+      "seed": 2,
+      "source_commit": "1a6454542c22208984288db32b73d6579edff4f5"
+    }
+  },
+  "independent_metric_checks": 4131,
+  "coordinate_output_files_sha256": {
+    "coordinates/A_seed0/055cacaf382b497699fb000688cbb250.npz": "62cd0c40835d8f6b09e3eb3ae4e46ddc59a9952a7560683ea54cb5e413808ac1",
+    "coordinates/A_seed1/055cacaf382b497699fb000688cbb250.npz": "15917ca93fb7ee265ad9ae5c66c07173e108e3b44fa4891a947f235c87362141",
+    "coordinates/A_seed2/055cacaf382b497699fb000688cbb250.npz": "946fb9936c82d54b0cb4cc91e91826a16179c329b1c377578059df17f9ca014c",
+    "coordinates/A_seed0/093797045da136b49eff3a68424e2d91.npz": "d15e4d4fc5fcff87897dadf97295ada7d573c44270791ddcdac2b84c54bda9ca",
+    "coordinates/A_seed1/093797045da136b49eff3a68424e2d91.npz": "f0b9d97fd2169a0606300951fb575f4f7942d165eb59dc8c7f65267947bb176e",
+    "coordinates/A_seed2/093797045da136b49eff3a68424e2d91.npz": "f7cff6465ecde9f21cc89d69596b3000983dceab7f6679fb016d9e340360d9f9",
+    "coordinates/A_seed0/0e4747ecac2542a9862d4fc164ac95f1.npz": "46fd867e98fe2b5f4523a503ec502d7e57e3365fffa45bb6fa901b8341541813",
+    "coordinates/A_seed1/0e4747ecac2542a9862d4fc164ac95f1.npz": "c274989bcfe93c06210a5b87641a81047a7dc841e9c6b5bb53b1e58160421c61",
+    "coordinates/A_seed2/0e4747ecac2542a9862d4fc164ac95f1.npz": "470ec0ea3c3d77912aac86b74625d3a6979adbc0f61284365d13e3d3ee7ffa3a",
+    "coordinates/A_seed0/0f59fe0c3bf04ba98bc7d2224417bff6.npz": "7dbc8fe7690020948d9b3153262081f493a46431951dca9a4e7e6d3e4c532b75",
+    "coordinates/A_seed1/0f59fe0c3bf04ba98bc7d2224417bff6.npz": "7f79e1633767a0a7d010b3ba8a3deaf0416584ab74650523e3d3f25ce2f1a2fc",
+    "coordinates/A_seed2/0f59fe0c3bf04ba98bc7d2224417bff6.npz": "9e849a05e516d5a65c69b1dee188f4c991c11d5832966f2438f32eeb088d3cf4",
+    "coordinates/A_seed0/12ffb567de914caf9b2c2798ca6fd7a9.npz": "46ee8f712a1407b878f579b79a622638dc0844ce14f5d4a4aa168e22d713deb6",
+    "coordinates/A_seed1/12ffb567de914caf9b2c2798ca6fd7a9.npz": "1c97064c525edbbd7e5a3572fb1be151e454fc81f96478c1e876c2eb7b0bc39a",
+    "coordinates/A_seed2/12ffb567de914caf9b2c2798ca6fd7a9.npz": "e069f13db3260d80b50b0c2cc391f9d5dd73dbf74e27fbb1d85a9e18b5838a50",
+    "coordinates/A_seed0/13c0f1b28b5341338b8a95f09639f65c.npz": "78bca0a8d830cef337ae5b41cc99323b11e550775128f399892fc82e42a338a3",
+    "coordinates/A_seed1/13c0f1b28b5341338b8a95f09639f65c.npz": "10a10412cd5a0b9f0e5c9bb8512f0f50296518cf51543b571f70f868176849e6",
+    "coordinates/A_seed2/13c0f1b28b5341338b8a95f09639f65c.npz": "90f55510c9d2e4e78ae699575f5d42b436d930ea6a8c689ee8daaa7f85599fca",
+    "coordinates/A_seed0/15da01af95784043880f2ab9107ef76a.npz": "55a75fb9594e8db8e4e74d52fbb6ecf28821238d322117f9d6901d9b077d0955",
+    "coordinates/A_seed1/15da01af95784043880f2ab9107ef76a.npz": "a9f0978c8a1fa8e343333198b455f1d4b54032c6ef4137850fdc2a9e5013f584",
+    "coordinates/A_seed2/15da01af95784043880f2ab9107ef76a.npz": "677df00adbec40fe059955113306312405f392fcbf2165f997b87adf04ac866d",
+    "coordinates/A_seed0/214242c1de024978a9db5a7c032b9845.npz": "aedf632c7546385bf29a0902d6a1decb67a5c0f3306e2cf428878e4ccb489771",
+    "coordinates/A_seed1/214242c1de024978a9db5a7c032b9845.npz": "754aa439acb95463ddcd1487eed239fc01085a5f47da812183278dce8339a053",
+    "coordinates/A_seed2/214242c1de024978a9db5a7c032b9845.npz": "736410b7ee3dd08c87e64ba28f47911ba8887e34f85c49af5b488634189acad1",
+    "coordinates/A_seed0/22be1a9e8b774af2b2ef1845ace1a81c.npz": "5bd144c88915369228b037fe399fa98bba7c9d4909f5dcf1d25ed821fa156ca9",
+    "coordinates/A_seed1/22be1a9e8b774af2b2ef1845ace1a81c.npz": "18d657618c1e33b16a42efa3d5112da61b03d4218ba70d283063c24e4999ee68",
+    "coordinates/A_seed2/22be1a9e8b774af2b2ef1845ace1a81c.npz": "e18110dfb6ab5b7cb46e9649d24cc86d27f81a27ad9a843df243e6315c67ba72",
+    "coordinates/A_seed0/23b9a85f8b124a5eb7646188b9052c66.npz": "d43f571a8e9648153527aaca162a6e5c09cffde70848632704d059d5406d0cc2",
+    "coordinates/A_seed1/23b9a85f8b124a5eb7646188b9052c66.npz": "918ee40121cef99994e613649eadaf6f0ccf8c4f32496e3bef281c2009e3cb04",
+    "coordinates/A_seed2/23b9a85f8b124a5eb7646188b9052c66.npz": "e9d255dab30bd45a31679d4cb6a2b2e6482d58795d3d8d05d645564434ff260d",
+    "coordinates/A_seed0/2972c0ae70fd443e9a291cad1c1678b1.npz": "bb2f38f4689c6a0104ccf392eeba545b4e04c5b17ca14886d535ea0f1c60bc29",
+    "coordinates/A_seed1/2972c0ae70fd443e9a291cad1c1678b1.npz": "9ced6da77f55450f78b8939c7c129cb99343ee01b65f7bfa248319613e9cb673",
+    "coordinates/A_seed2/2972c0ae70fd443e9a291cad1c1678b1.npz": "122ac1bc37e79fc4998b34d8ad09f2ee40ab750ab6d28bc37b1f5bb8b5d7ee22",
+    "coordinates/A_seed0/2a89f1488de54100a6f4e0019bd6e57b.npz": "c78654dc22e52f1e005edc4a01b861d13188ca68cf1406c0753c262e36d5b2c0",
+    "coordinates/A_seed1/2a89f1488de54100a6f4e0019bd6e57b.npz": "89dd1d5d321a49799a12ade49ca77f8eb18a2638af6d03b5e55c0ab90568902c",
+    "coordinates/A_seed2/2a89f1488de54100a6f4e0019bd6e57b.npz": "e45bc8d12e4ce5bed0d5f536ba0d6258b9cfc7c920086a93e57de013912f63b4",
+    "coordinates/A_seed0/2e8a975a64be4831955fd11039ea17ab.npz": "3d4f3dc140806bd34430283b2825cd7c08458632232535646c6818be278bf2f6",
+    "coordinates/A_seed1/2e8a975a64be4831955fd11039ea17ab.npz": "923b80d531e393f2c746aad856fc8f49c0bb2aff4ba579fea49d099268ef3cb5",
+    "coordinates/A_seed2/2e8a975a64be4831955fd11039ea17ab.npz": "5d7713a05695df281b66ff910c9eaeb9f7791c2607c41f8632be22d2dc5b6ab1",
+    "coordinates/A_seed0/3cedf6c5c7b54bf3a28e74e64897f380.npz": "87883388184a71557ea78f26f9b25e3e5d48dac6c47eafa106823ec51903e2c2",
+    "coordinates/A_seed1/3cedf6c5c7b54bf3a28e74e64897f380.npz": "bce6294244a01ad1605a767580e61c53f377fdccfb5c5f00c826f2dbafbd7809",
+    "coordinates/A_seed2/3cedf6c5c7b54bf3a28e74e64897f380.npz": "ea0d1de75e1a51881432ca7862779f9b0d0aaa970731424b6c1b18ebe424708c",
+    "coordinates/A_seed0/3e6934e9364f4dafb6874647a37b568a.npz": "cd2febb951bbec8ed1dac032d0d848d5028f840122489fe7ee93b243814f3895",
+    "coordinates/A_seed1/3e6934e9364f4dafb6874647a37b568a.npz": "f97f7d6eabfad0644b0fb1cd1d86970b465754069a4913c65beafcb9873c5275",
+    "coordinates/A_seed2/3e6934e9364f4dafb6874647a37b568a.npz": "5261a9b9b90c8b6cf4b1653b74669a27fb2a792ec88f942340b97d3fb4972e1e",
+    "coordinates/A_seed0/45ff7d0f4fb249e488c6c43d1b3e2d4d.npz": "043cccdc815c936f7a0dd8b131220e4337903257db89e4ea2dadaccef7e80c68",
+    "coordinates/A_seed1/45ff7d0f4fb249e488c6c43d1b3e2d4d.npz": "1b924dc8fb59c49f5d9518ac2242e84b4caba875a287a92e96ea49e33a12486f",
+    "coordinates/A_seed2/45ff7d0f4fb249e488c6c43d1b3e2d4d.npz": "24e01110edf0bf2af7992ef74e5756383dbca91fa75fd7138e366a9b4039bd70",
+    "coordinates/A_seed0/4ce1fce3c493421aa5f81ece8a21afa7.npz": "df63f06335b50a7b1882161a1462a8998713394b974546efb1eece5135aa58de",
+    "coordinates/A_seed1/4ce1fce3c493421aa5f81ece8a21afa7.npz": "d94795968586c496e3dab54b2909c810d3e98c7684f22fed0357ab231575a68d",
+    "coordinates/A_seed2/4ce1fce3c493421aa5f81ece8a21afa7.npz": "54f7b06d24ae1500440d47ebb5aab840737f47f74c229216ddda9de8d571f12d",
+    "coordinates/A_seed0/4e2580ccf4de4967b60c0dc766e8dadd.npz": "7b4b9de446befa832726a139240ac9832308e99a290e86c1a71eae50085389b3",
+    "coordinates/A_seed1/4e2580ccf4de4967b60c0dc766e8dadd.npz": "ee9ff83b19a637d14920880f2ab84f97d3a25c949151b88e2cd9ce250772471e",
+    "coordinates/A_seed2/4e2580ccf4de4967b60c0dc766e8dadd.npz": "3b71fac23c78fe1bf202dfe84818dd3f073cdf7a859c6cbbd217f75f1514d974",
+    "coordinates/A_seed0/50b737da9f19495aa590e48c658e6fd5.npz": "8cece72d3b101999535507e2dc73309d8494500b83c5e28030c2e7f1c9426092",
+    "coordinates/A_seed1/50b737da9f19495aa590e48c658e6fd5.npz": "e5ee921ecd3dd55773db75ed641c927a61d4970c0438c83170b07869c86ef1ab",
+    "coordinates/A_seed2/50b737da9f19495aa590e48c658e6fd5.npz": "06078d4dabfca9fe4602496e846782031ee7531f75a3454dc3c3e75cb71b2705",
+    "coordinates/A_seed0/52f2b488ac2a42739ee84b8c17537536.npz": "f2c67d8bec06019b0c014927481eefe6e899006553a78423e903993d396e3b03",
+    "coordinates/A_seed1/52f2b488ac2a42739ee84b8c17537536.npz": "f7e899d9b793343e506015a6ad1bcac7e3682eade1b51e46337e5999f26bdd52",
+    "coordinates/A_seed2/52f2b488ac2a42739ee84b8c17537536.npz": "799b05a4b4d7b260341ca8d5011bdbd29603c57b7b0efd48d3ee22ae88030975",
+    "coordinates/A_seed0/5bec38a8fc654dd2ba84da694dbfb2a1.npz": "4adfc06ec50790581e7477466063b6be51f5af0d86dadd7fd5ec0616434917bd",
+    "coordinates/A_seed1/5bec38a8fc654dd2ba84da694dbfb2a1.npz": "575a1845b83235033f6efad76d708fd4dd622b9835de0ed8282274003d1f4a8d",
+    "coordinates/A_seed2/5bec38a8fc654dd2ba84da694dbfb2a1.npz": "649c9ad036d0484571b81aa481de3565e741481b9d9d28533c8d90f9bc85850a",
+    "coordinates/A_seed0/5df1b0fc91a44885b6b7fcc12a5b739f.npz": "a86d03f9ba1ce0a38d156e8032f61af2938839558c8ace5f3f2360f49eed57dd",
+    "coordinates/A_seed1/5df1b0fc91a44885b6b7fcc12a5b739f.npz": "c531e35edad8606ad8840b0af7ad03428a67482c5a1f51d33870e7e26f920074",
+    "coordinates/A_seed2/5df1b0fc91a44885b6b7fcc12a5b739f.npz": "d9ef4b97b939346502b842b4c3bbb89ce18a13f17d90f2395ba5b3fb68e15d6e",
+    "coordinates/A_seed0/64556062aa99333aae2abd214a499099.npz": "ffa673d0d75e825d2eb5f95571ea4bba6dd9646a4a78ddb83a427878bae9c451",
+    "coordinates/A_seed1/64556062aa99333aae2abd214a499099.npz": "4d9296a6736464ef0066b0b511848824a33afb8046685ba06f92cb53411e91a8",
+    "coordinates/A_seed2/64556062aa99333aae2abd214a499099.npz": "ee4b81dff96b28ae1d9a36acacf20048f17114d79b5bbe6fbf9b1ca313b48449",
+    "coordinates/A_seed0/66cdb93bf6514d76877eb2d472899368.npz": "17f22c054d327495113e7562b32dd3ef76498865a37d245b4220bee03c25688c",
+    "coordinates/A_seed1/66cdb93bf6514d76877eb2d472899368.npz": "e529b2d823635c9da6c3ce34195f2ac3bd2c20fafb5deb4e9dbceda0085730b0",
+    "coordinates/A_seed2/66cdb93bf6514d76877eb2d472899368.npz": "a6806f651b4509a3d7e0f6a5420de9f64749aa4d155df9dd270db1c2e8cbf5a3",
+    "coordinates/A_seed0/6900f81723554b89ad2a2c7b605ae459.npz": "6d7bc5c066bf615e08b71a16e8dc02abb732e21e63fc5974d53d1648d08a6d12",
+    "coordinates/A_seed1/6900f81723554b89ad2a2c7b605ae459.npz": "2b4e3e067e2dfddb3a34beccc14de5e86c604481b32d7a459a751b39272e6f4b",
+    "coordinates/A_seed2/6900f81723554b89ad2a2c7b605ae459.npz": "20d029e22435263065556c9ab9380371f21750342564f9979c38a93e6e8a7524",
+    "coordinates/A_seed0/6bb810f4f5964f348e3c9dbe43d8f194.npz": "8ff529edc7de355a092d5a2216f8a697464b9b41587045fdefa0b8b58e2a27ce",
+    "coordinates/A_seed1/6bb810f4f5964f348e3c9dbe43d8f194.npz": "47f1c1b56ac4ccbaad1e17c7d8cd4397f3f16f8d10caef7d7e32495f732f5c3b",
+    "coordinates/A_seed2/6bb810f4f5964f348e3c9dbe43d8f194.npz": "92c1ee51675d45f6e003cdba1d81aa69fb24e7a1dc2e8cda19050dcca2ac5dbb",
+    "coordinates/A_seed0/6d4d127633d94e859098846360223e6d.npz": "3ef6b70a9779d4bef69e6d1c628e923b167963569c2d11ede571c4a8c95931fd",
+    "coordinates/A_seed1/6d4d127633d94e859098846360223e6d.npz": "ed7ffdf663a65ac795ccff28fac0f3150c2a23e141c4947238fa7dcfec28de7e",
+    "coordinates/A_seed2/6d4d127633d94e859098846360223e6d.npz": "abf25564586c7aed3c6f936d5c4aa629b2dcdb56eb3ef2476dd5a118dbfcedb3",
+    "coordinates/A_seed0/785751798841432886e26f14c8a9ced6.npz": "8d35d7e3cc56ff2c51351f2f6809f0f0235ee8e034227a54a2c53794accb0459",
+    "coordinates/A_seed1/785751798841432886e26f14c8a9ced6.npz": "6b17a042c351054364645d9edf407615f90d2b467bd9913d6a24a65bbf656200",
+    "coordinates/A_seed2/785751798841432886e26f14c8a9ced6.npz": "def48293f458d6c508c8f186c1739121f943ad5b9a648b311c7deb847375fce9",
+    "coordinates/A_seed0/7ad0230242373ce681a726a7a871905c.npz": "6f701d19d871add0f604d1d4e2d978acfd7a3fdabad003bb15aca0fca885c76f",
+    "coordinates/A_seed1/7ad0230242373ce681a726a7a871905c.npz": "551e6046f4c1d441164969de0f40a995d5305ef30371a925c892a9445ee3ed1d",
+    "coordinates/A_seed2/7ad0230242373ce681a726a7a871905c.npz": "69294990fb9d8096da7ed66c5f6c322b555eabba7e69ad2c8085f2e96f3cf8f4",
+    "coordinates/A_seed0/7bff0ce0c1aa4604b7e2cdd4d1fdd80f.npz": "f75033352040c50b83a5096f7b78da086fde9c4af471486f0584f6a66a961cdb",
+    "coordinates/A_seed1/7bff0ce0c1aa4604b7e2cdd4d1fdd80f.npz": "ca8c77e37c0c7c513a3c67003563d5924bd8552a66c022ec4ad3feb779692913",
+    "coordinates/A_seed2/7bff0ce0c1aa4604b7e2cdd4d1fdd80f.npz": "2ecb6c1090e7b41cc92f335b5ecf3beb24e9f439c0fa7b7c70dc4265530d32b1",
+    "coordinates/A_seed0/800b983bd8774011bb741d380897319c.npz": "5d0bc1499dcb3c4ad2ff8245e4dca838f3321d4bc3a0b74014a7444cfca8abe4",
+    "coordinates/A_seed1/800b983bd8774011bb741d380897319c.npz": "aa89ce74c46ac9a430d0f05dd5ae3d2ad4124140e18dcb3ff6d96e76fea1a3c6",
+    "coordinates/A_seed2/800b983bd8774011bb741d380897319c.npz": "e30b570c0337a154682e865dc75b068af75ef31f46e1d18468bc9853b18fb103",
+    "coordinates/A_seed0/84262ca01f724be08c2368ba829f9f30.npz": "cf2c94464dfbd1ef79cdf467676806c030489ad4e2aaf01f6a8f8300694d81c9",
+    "coordinates/A_seed1/84262ca01f724be08c2368ba829f9f30.npz": "df2fccf78e2f03c1b507b97e62c7e5e7cc271bd963983cc65dd3ef86bf61626c",
+    "coordinates/A_seed2/84262ca01f724be08c2368ba829f9f30.npz": "bc155db583d8468be77b95a5b08ce1c447097117c569d4c9babd8167b6d43d0f",
+    "coordinates/A_seed0/852cb1eb6ddc4f8ab25446204f9ea685.npz": "ed7b82614bb48eed4c9294d85c36821db658e172049e119a366b983a0a769858",
+    "coordinates/A_seed1/852cb1eb6ddc4f8ab25446204f9ea685.npz": "f63e416eb9add25e9db88307563c559493e580ca2a80dd9bda69d14f82e2f1c8",
+    "coordinates/A_seed2/852cb1eb6ddc4f8ab25446204f9ea685.npz": "e17783e2ae7d64fc73a869356ea64416bf435552b5eaeaf9622c5bab777c3bbb",
+    "coordinates/A_seed0/86368620ff8d42b38a610af0c7e143f4.npz": "11b310d85fa9b91451e7e16e4ff59aaf59817489ae33d79b118a713f0d0c8f59",
+    "coordinates/A_seed1/86368620ff8d42b38a610af0c7e143f4.npz": "643ac189d3562ac5a36a2049d87406c7aecf78d8f80ee24ad10df68d49fcf51f",
+    "coordinates/A_seed2/86368620ff8d42b38a610af0c7e143f4.npz": "afc788a04bfbc339b1045757ec79c33043d3c79f76c92e99ef05593d1ed221b8",
+    "coordinates/A_seed0/95fe6a8daebb4ea5846ace8c0806d108.npz": "011f35b9f264ab35342fe68edf9ec00868711c3f29cf7f7d66b3a68c0f257134",
+    "coordinates/A_seed1/95fe6a8daebb4ea5846ace8c0806d108.npz": "8b81d79774b1a34d782a0864a8d761be3350c4a40446cbe8d65cb1e9cc149393",
+    "coordinates/A_seed2/95fe6a8daebb4ea5846ace8c0806d108.npz": "d4124cf701a77f1ab13b460502746f7a652a2038481a69b49a6e9c7dc3cf7eb7",
+    "coordinates/A_seed0/97c48abb8c494d31a3fa603a601227e9.npz": "fae423bda9ea4b5dfd2fc260c74410092b0a45be92e62831fa93436dbb8d131a",
+    "coordinates/A_seed1/97c48abb8c494d31a3fa603a601227e9.npz": "fadf1be8960013f25393e42a38ad1dd78b08050817b2436e088632fc329855b6",
+    "coordinates/A_seed2/97c48abb8c494d31a3fa603a601227e9.npz": "8484406315c3eb15127397140120c7f188ffc03025b93352c9f709427478ddf0",
+    "coordinates/A_seed0/9aa1b9199de448f7bcf4e781f0722865.npz": "6b58a26ebb5632d86bfbc8a2fc02a142acca3b7f42c287bb11aa44a9ce59d580",
+    "coordinates/A_seed1/9aa1b9199de448f7bcf4e781f0722865.npz": "757ef6b8f70dd8246824771765f0be73f2de21706d8800ae4b07764f8626ed28",
+    "coordinates/A_seed2/9aa1b9199de448f7bcf4e781f0722865.npz": "667afd1aa79198d9f083d697a7cabae67f1218205c4df379098f91edb3273597",
+    "coordinates/A_seed0/a2670fb3a45542a99252517110d5ffb7.npz": "976bc04c57b57b73ea12834bca7f1ced073b4f0307a8d73e211cc25e2c6f3584",
+    "coordinates/A_seed1/a2670fb3a45542a99252517110d5ffb7.npz": "b758e0a0fd888e8503238c3dc0365203ab03b133a91c7a6be28fb14039abf785",
+    "coordinates/A_seed2/a2670fb3a45542a99252517110d5ffb7.npz": "f542946c01d7eca8161cfcda70593378514d6a6435c73c177239115b7e0d25a8",
+    "coordinates/A_seed0/aa9eea230614467cb0e73d10090a48b2.npz": "d312f2f18fce545be0a8c83f3fd4a91f57aa2c1362a7eaa3c64ea030fe73c4ef",
+    "coordinates/A_seed1/aa9eea230614467cb0e73d10090a48b2.npz": "77f6d2f25ed92d0081e1dc568f557b34deb19a059c8b88da467bf36677147202",
+    "coordinates/A_seed2/aa9eea230614467cb0e73d10090a48b2.npz": "b8ebd631451cc290b9d5add2d66bafe4cd272be81059b0f3f83dc04daece87b5",
+    "coordinates/A_seed0/b0537ad1162e4887b638c0c2302035ae.npz": "a037b4daa8df7fe9457e201363793eb52e7fc1e3ae643c05a1d15ae0940808b0",
+    "coordinates/A_seed1/b0537ad1162e4887b638c0c2302035ae.npz": "de6f7322170b1382b00bde96a76edd5e7bd6431708aff8bd8e2644db1b27f8a4",
+    "coordinates/A_seed2/b0537ad1162e4887b638c0c2302035ae.npz": "8ab776f19b260770c28ee0797efba9744b80a355083a9d5d6d253649b03081e3",
+    "coordinates/A_seed0/b638427a661a46c183929f821e720270.npz": "124ca542fb3f3ee4a102dc0b7036692f5babc9dcd02318ed3a48f1a8b9cb882a",
+    "coordinates/A_seed1/b638427a661a46c183929f821e720270.npz": "f18944e2642fe3b8f705e0b8094642d3b891538edba38a369f4bd60bec5b3e68",
+    "coordinates/A_seed2/b638427a661a46c183929f821e720270.npz": "65378d5b2fb643d99f672c41b0c8f11133b164e4184ddf15c7c1966aab96810d",
+    "coordinates/A_seed0/bc87c19215c04967a2ceb496ff29c404.npz": "50a2f96d7e580678a61392774dc3ab508f22913b5858f4c100b4810b9f02b199",
+    "coordinates/A_seed1/bc87c19215c04967a2ceb496ff29c404.npz": "fc29e375f5321955992d55facde90b05636db1fdde7a7d537a29769ab47a8941",
+    "coordinates/A_seed2/bc87c19215c04967a2ceb496ff29c404.npz": "e8195df31673f356ebf6ede33ab1408b3fd5b582f31f0a328aa3687c4ac4a3f8",
+    "coordinates/A_seed0/c24559223285443f886c73a06874423d.npz": "42274982b8c63afd64e07a3b3cd3fcd7eafc404a930d6c18a858c7bb7052a03a",
+    "coordinates/A_seed1/c24559223285443f886c73a06874423d.npz": "a898404d69ba37f73fd71bd2256ddd39f8d9008b93c93f220572bc92306c238a",
+    "coordinates/A_seed2/c24559223285443f886c73a06874423d.npz": "8252fbb0a7d9000bbd6f73be3eea27d96bc6162b02617b41bfd5cb22d416755e",
+    "coordinates/A_seed0/c85003f990cf4c27a63199be2af22622.npz": "78234a7cf97cba45e20a89a2e21327c0f0518704c00c6c0a63bd8adb2d56a5c7",
+    "coordinates/A_seed1/c85003f990cf4c27a63199be2af22622.npz": "a38df0919e9b8ceefec65ca39c79ed2d93069da12a1fa06bdce04fa6a60c2147",
+    "coordinates/A_seed2/c85003f990cf4c27a63199be2af22622.npz": "f944ed55b225f6c615ee5cd962556b22b53391ba187d6bc4aeaa653c535915c5",
+    "coordinates/A_seed0/cba81032ee3f4a05aa4a75549719ee14.npz": "28a7f9cdd5c48979026c56ee8b8b3f4443f8bb1ba00a2a4a6bd5a95e467032fb",
+    "coordinates/A_seed1/cba81032ee3f4a05aa4a75549719ee14.npz": "851b5f78205c78963a70e8cf0ca5a5ea6b6fa8abdadfaee5b039bcd424a9c4a7",
+    "coordinates/A_seed2/cba81032ee3f4a05aa4a75549719ee14.npz": "84b6244f9a4dbbe89ced03b0921985cb69a931930f9acf21fe9e6f0b25260856",
+    "coordinates/A_seed0/d0898c2a5a8e4858a365a4d1bbcbe4ab.npz": "b02bc22d32bb16e68305340066e61effb7b16b35dea60e25aa2ed972124eb16c",
+    "coordinates/A_seed1/d0898c2a5a8e4858a365a4d1bbcbe4ab.npz": "13871dc7e394470f265796f5d10960ad230db16c4c9755accccb98891a7a7d70",
+    "coordinates/A_seed2/d0898c2a5a8e4858a365a4d1bbcbe4ab.npz": "77f1848d5e81ff0d295519cc5202b2cbe5dfd003bb0f4f514ccb6c5f0eb6c32d",
+    "coordinates/A_seed0/d82775c6d7d941d6b84483c2a481ea4b.npz": "35bc4e8e66a2e7e89e362fe6de6e8a9b2bf7c09758c9a939f85d9f7b8ff4019c",
+    "coordinates/A_seed1/d82775c6d7d941d6b84483c2a481ea4b.npz": "7895ce0ef1b9a3d4b7b57b2e4d66b9744db33ab9b23284a01e76faa0242abb41",
+    "coordinates/A_seed2/d82775c6d7d941d6b84483c2a481ea4b.npz": "91d8e81c666350fabced1031e08db6246ce5abcf99687395fcc76e387f56d5ca",
+    "coordinates/A_seed0/da78a50bd6d24973ba76c316a7b1b873.npz": "f17b41090fcc05da8642cdcf323f294d6a6011c69049475bf320a22ddf5b876f",
+    "coordinates/A_seed1/da78a50bd6d24973ba76c316a7b1b873.npz": "b02097ad41213015a2395d120816d40d60719e087a9058f24aa7b8a7e26c5dd4",
+    "coordinates/A_seed2/da78a50bd6d24973ba76c316a7b1b873.npz": "75a485dcd831956bea01e44a453582118b8d86009f5aaf83e3c03f903bc4581c",
+    "coordinates/A_seed0/dd3bbfa5c90f418da87aa0ecdd2f14e6.npz": "dc100ef587a7750e1813d78de5e2286d733af8ce6cb2562d7b14231cd88af196",
+    "coordinates/A_seed1/dd3bbfa5c90f418da87aa0ecdd2f14e6.npz": "b173ed37cc1b7a6594c4827fffc29a04c4e7cce57e7afefc1877418bb5d33c9e",
+    "coordinates/A_seed2/dd3bbfa5c90f418da87aa0ecdd2f14e6.npz": "01a19f82df5d746e1197efd32678229fd9a16df92db637b8d657b12c27d2df5c",
+    "coordinates/A_seed0/e22c75e3e1784cf282d0a521cc4a4679.npz": "404a3a4acb01700892de7b20ee50b1159906c77c9fc041713c2a812c96ee4585",
+    "coordinates/A_seed1/e22c75e3e1784cf282d0a521cc4a4679.npz": "2730a79a82cf8694ab774dcf16f0bcbb6aa10034c8d988da806b8c9b1c226d9e",
+    "coordinates/A_seed2/e22c75e3e1784cf282d0a521cc4a4679.npz": "4fbbaac0d90af7edf18d657d5013388ce9b0fb5e12cc1955c0f3a1df72fb539d",
+    "coordinates/A_seed0/e2b0bc9174b3467da5ffaeddc44fca8f.npz": "05d59ef125e8ca1397a66c3e665646aa46e1d78d92b837eff2d0b6940b6f932e",
+    "coordinates/A_seed1/e2b0bc9174b3467da5ffaeddc44fca8f.npz": "602a027031beb485f61b23c72806d26a5ac12aa275137c1e8d1293912ef2bb57",
+    "coordinates/A_seed2/e2b0bc9174b3467da5ffaeddc44fca8f.npz": "d1cb750d20a8ba68d98063bfd036918f52010bbf243dd2689098f234593cf81a",
+    "coordinates/A_seed0/e3d4c24f546140e090b94ecae4b98e81.npz": "8657444ce31fcee4c6acccfe46251591f8b27ac4418a5d8beab0b6e4f38c03c0",
+    "coordinates/A_seed1/e3d4c24f546140e090b94ecae4b98e81.npz": "2697d3c64dfa21140a049301b28ca57c3e89fc08b38caa71e6185234d15371f9",
+    "coordinates/A_seed2/e3d4c24f546140e090b94ecae4b98e81.npz": "dc9d5c2df0c6eeaa807991ef7513332e12379eed5a847b8d3914d9581e43521e",
+    "coordinates/A_seed0/e4362ba0c0b44dbe8a30664df4aa9008.npz": "00e4d330d99936133642fc583bbd8b8b7f3c0e5495366450039e082bb863ece8",
+    "coordinates/A_seed1/e4362ba0c0b44dbe8a30664df4aa9008.npz": "54f4fa579b472431a2bafb09297fc4f4f0b1f9bc0a42ffa6a63014dee0b86299",
+    "coordinates/A_seed2/e4362ba0c0b44dbe8a30664df4aa9008.npz": "5fdd81a74354cbb974d9593b24b6418a9791eba0fb46ff2212841a3a44498ba7",
+    "coordinates/A_seed0/e4e8e9a7ab654957844fc66a2a29bb51.npz": "765a75352c1a44e0f7a95a9d48ec1c83e728b6a8ad78008f715c3201b295d3b4",
+    "coordinates/A_seed1/e4e8e9a7ab654957844fc66a2a29bb51.npz": "16812f5dadbc41caca104a93312937bbf38efec522e90fc1a5851566500c84c7",
+    "coordinates/A_seed2/e4e8e9a7ab654957844fc66a2a29bb51.npz": "987de63d3d6045f68407b369f551406c21e1c051fa12b476d570deef8cd1c659",
+    "coordinates/A_seed0/f190ec93ac804951bd51f5d4fb4f5101.npz": "21deae2180875d3cdecad25b26f5f717a161d78a0172c0a2047c44dd467d25da",
+    "coordinates/A_seed1/f190ec93ac804951bd51f5d4fb4f5101.npz": "a4bbbd38ca8aa71bf392d64af8dca3cc4792c4d8dcb2398f36d46307874ce83e",
+    "coordinates/A_seed2/f190ec93ac804951bd51f5d4fb4f5101.npz": "ea91f59f18a8423b4bfd6d0072cc7fed9941accddbd46a8ad1d25a535bc95b8d"
+  },
+  "environment": {
+    "torch": "2.5.1",
+    "numpy": "1.26.4",
+    "python": "3.12.14",
+    "platform": "macOS-26.5.1-arm64-arm-64bit",
+    "torch_threads": 2
+  },
+  "elapsed_seconds": 810.3149391249754
+}

@@ -1,0 +1,34 @@
+{
+  "A": {
+    "commit": "7fb41820f94fce4c7bb6faade96a0699719ea7a0",
+    "source_zip_sha256": "a23a5f561b787e2d8a298c220b7d72f1cb31e94070a317a48a871dfc142e8930"
+  },
+  "B": {
+    "commit": "79dfa29c3fe0a70264bc7b2e05655af07e53d8be",
+    "source_zip_sha256": "0bdbba3e669cc5bf990b05f4a52e886cf17783b54686b1ea018498662a066c9f",
+    "owned_files_imported_verbatim": {
+      "src/srepair/model/README.md": "653df420a61efe12ef972599d86a6ee3b5d02a22815d63ca39fbf18598f8f25b",
+      "src/srepair/model/__init__.py": "8ebc78d523938eaecfc6263e2c4c93189f820f8818d916919a8897a8dad30d7d",
+      "src/srepair/model/baseline_audit.py": "cec06c9e9e2271cae4756ff1828effa42bbd5c566527094cf12122888adcd984",
+      "src/srepair/model/configuration.py": "2dd61e25e0dfd84626709b99802bc47225b6df14e5cb182998e6b1e824794bed",
+      "src/srepair/model/data.py": "dedc98525d128a078064340d8930bd7faf93ec70795cfbd29bc3dd0ed05b2828",
+      "src/srepair/model/diagnose.py": "a30a0f903318c2e52864033d5e9147821db781475d9a0851c53484d8842acf12",
+      "src/srepair/model/dice_arch_exp.py": "02db396e0f13a2dc1d85190a2c1d3f878c41900e8148250d4cc2534a3d6c57aa",
+      "src/srepair/model/dino_smoke.py": "2078480dd9e52bb6ebd4314ceaee8448c3889843f1ca8c76bbffdd38269b7e02",
+      "src/srepair/model/e1.py": "44a33aed1c96c47195db660eec2942e8dd11603456770760ce726ef6b595e90f",
+      "src/srepair/model/example_config.json": "4c1d4a67306aa5557cc88498f4dfa078011db32627b3f075a3a3f7eee7c455cc",
+      "src/srepair/model/experiment.py": "441da655f129e83ae1be1ae3a2d5fe63c3307cb4d2df213589cdf87679ccb12d",
+      "src/srepair/model/exposure_train_exp.py": "dedff54c177245397d5ab59cc23c0ca53863f2a5918dd5838ff59a559a2c03d2",
+      "src/srepair/model/loss_exp.py": "a46b72d83d3ad55557475cd71c4e9554d547cccf23ca43b0b6d4cdb3d55ffe7c",
+      "src/srepair/model/networks.py": "eb7470a7ed3776650e8bc60c81ee56db5e0722e4c9b7adfdbbb86b1a99bfc29e",
+      "src/srepair/model/pointnet2.py": "1894b7406d619f85df2dede1d69085e3eb6f6651f991451141412633e9992bce",
+      "src/srepair/model/predict.py": "139dac886ef568f1e51434a26babc50c23a7807842d3147d5ce06c8e3baa98d5",
+      "src/srepair/model/representations.py": "ea8be955639bfad1297fcc7f5f150539f8e1654c1327878bc65f68efbfca4ede",
+      "src/srepair/model/residual_exp.py": "42f1844b0d285fd43b758664f681c55133cc883d581ee246cb27cbd83a051ae6",
+      "src/srepair/model/scale_train_exp.py": "e8c95301d41459782ec6f557e5d5d00e4c0af8ccb3f2f58a63a3c1682f9c96d5",
+      "src/srepair/model/suites.py": "0aaf88471ad269b3c20461bfa7e2bde0f376190b508aef6c78ca1a31405593c2",
+      "src/srepair/model/train.py": "274e9d50af3efddac9e3d4308700f2a31c985eb283f8a7a04080b0fc6da4a516"
+    }
+  },
+  "C_previous_commit": "ca480aae8d4eb2dcb05c8d1efb8dad06030b9312"
+}

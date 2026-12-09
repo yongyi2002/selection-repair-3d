@@ -1,0 +1,95 @@
+{
+  "cached_http_checks": [
+    {
+      "object_id": "0f59fe0c3bf04ba98bc7d2224417bff6",
+      "protocol": "text",
+      "bitwise_equal": true,
+      "server_log": "eac7cb5dfaae433ea967e42a32af9877"
+    },
+    {
+      "object_id": "22be1a9e8b774af2b2ef1845ace1a81c",
+      "protocol": "text",
+      "bitwise_equal": true,
+      "server_log": "8ac6c5b0c30e40d384be9cd4291013b0"
+    },
+    {
+      "object_id": "055cacaf382b497699fb000688cbb250",
+      "protocol": "text",
+      "bitwise_equal": true,
+      "server_log": "337606ce9f5945a2aecf4b24c704d8be"
+    },
+    {
+      "object_id": "13c0f1b28b5341338b8a95f09639f65c",
+      "protocol": "text",
+      "bitwise_equal": true,
+      "server_log": "81fdf30808f84e269c31b429da77218e"
+    },
+    {
+      "object_id": "15da01af95784043880f2ab9107ef76a",
+      "protocol": "text",
+      "bitwise_equal": true,
+      "server_log": "edaf1bf7fa8f4a5485dc6171d8185368"
+    },
+    {
+      "object_id": "093797045da136b49eff3a68424e2d91",
+      "protocol": "text",
+      "bitwise_equal": true,
+      "server_log": "d5e2f3b55d25489087054f04a873b121"
+    },
+    {
+      "object_id": "0f59fe0c3bf04ba98bc7d2224417bff6",
+      "protocol": "click",
+      "bitwise_equal": true,
+      "server_log": "7e876a89c7b44576936eed9a57beab1d"
+    },
+    {
+      "object_id": "22be1a9e8b774af2b2ef1845ace1a81c",
+      "protocol": "click",
+      "bitwise_equal": true,
+      "server_log": "a31febacb994466d92d553134f062d46"
+    },
+    {
+      "object_id": "055cacaf382b497699fb000688cbb250",
+      "protocol": "click",
+      "bitwise_equal": true,
+      "server_log": "15c1a63a501e41e98ad402ffd7021ce3"
+    },
+    {
+      "object_id": "13c0f1b28b5341338b8a95f09639f65c",
+      "protocol": "click",
+      "bitwise_equal": true,
+      "server_log": "45c7ec623c46448f9d8b8b0eb6938721"
+    },
+    {
+      "object_id": "15da01af95784043880f2ab9107ef76a",
+      "protocol": "click",
+      "bitwise_equal": true,
+      "server_log": "92288bf15b7849d5b7d5c5df68201504"
+    },
+    {
+      "object_id": "093797045da136b49eff3a68424e2d91",
+      "protocol": "click",
+      "bitwise_equal": true,
+      "server_log": "0ada7af7e8dc481b8276d39e6b4a91a1"
+    }
+  ],
+  "live_mug_replay": {
+    "raw_and_repaired_bitwise_equal": true,
+    "server_log": "f597f9c8529d4a71931368c3ac0df7ae",
+    "timings": {
+      "cached_input_load": 0.0020843748934566975,
+      "lifting": 0.004046167014166713,
+      "repair_forward": 0.03819725010544062,
+      "repair_model_load": 7.080379873514175e-07,
+      "repair_prepare": 0.015269957948476076,
+      "sam_image_encode": 22.730395291931927,
+      "sam_mask_decode": 0.07560816605109721,
+      "sam_model_load": 8.75799474993255,
+      "total_server": 31.629627875052392
+    },
+    "cache_hits": [
+      false
+    ]
+  },
+  "test_arrays_read": false
+}

@@ -1,0 +1,289 @@
+protocol,group,category,n_objects,method,label,metric,mean_percent
+text,seen,Bookcase,5,raw,Raw prompt,iou,49.50386646236334
+text,seen,Bookcase,5,raw,Raw prompt,precision,62.18527686831965
+text,seen,Bookcase,5,raw,Raw prompt,recall,75.74229249447362
+text,seen,Bookcase,5,smooth16,Smooth16,iou,52.46114274468934
+text,seen,Bookcase,5,smooth16,Smooth16,precision,61.35766227094274
+text,seen,Bookcase,5,smooth16,Smooth16,recall,87.87712621088247
+text,seen,Bookcase,5,segvote,Geometric segment voting,iou,56.79897217513361
+text,seen,Bookcase,5,segvote,Geometric segment voting,precision,63.055695204185824
+text,seen,Bookcase,5,segvote,Geometric segment voting,recall,93.03989675586237
+text,seen,Bookcase,5,pointsam_mask,Point-SAM,iou,29.102107973176068
+text,seen,Bookcase,5,pointsam_mask,Point-SAM,precision,45.10683807726058
+text,seen,Bookcase,5,pointsam_mask,Point-SAM,recall,46.545617532735704
+text,seen,Bookcase,5,main,Repair network,iou,52.29283716662933
+text,seen,Bookcase,5,main,Repair network,precision,61.860791169955476
+text,seen,Bookcase,5,main,Repair network,recall,74.87929401849875
+text,seen,Bookcase,5,segvote_oracle,GT-instance voting (oracle diagnostic),iou,60.89521375699392
+text,seen,Bookcase,5,segvote_oracle,GT-instance voting (oracle diagnostic),precision,64.29171365408104
+text,seen,Bookcase,5,segvote_oracle,GT-instance voting (oracle diagnostic),recall,88.63707579296349
+text,seen,Chair,14,raw,Raw prompt,iou,38.56001907555368
+text,seen,Chair,14,raw,Raw prompt,precision,48.69791989307047
+text,seen,Chair,14,raw,Raw prompt,recall,63.24252777044013
+text,seen,Chair,14,smooth16,Smooth16,iou,40.53650998604518
+text,seen,Chair,14,smooth16,Smooth16,precision,48.21429606615402
+text,seen,Chair,14,smooth16,Smooth16,recall,70.3701004693044
+text,seen,Chair,14,segvote,Geometric segment voting,iou,38.43943231811618
+text,seen,Chair,14,segvote,Geometric segment voting,precision,47.137281282028276
+text,seen,Chair,14,segvote,Geometric segment voting,recall,67.62519243029355
+text,seen,Chair,14,pointsam_mask,Point-SAM,iou,38.337347386396424
+text,seen,Chair,14,pointsam_mask,Point-SAM,precision,42.74435707526224
+text,seen,Chair,14,pointsam_mask,Point-SAM,recall,62.477718932858
+text,seen,Chair,14,main,Repair network,iou,41.959677812061884
+text,seen,Chair,14,main,Repair network,precision,46.417076165660234
+text,seen,Chair,14,main,Repair network,recall,73.10428652665915
+text,seen,Chair,14,segvote_oracle,GT-instance voting (oracle diagnostic),iou,48.39857867305167
+text,seen,Chair,14,segvote_oracle,GT-instance voting (oracle diagnostic),precision,54.30933778816015
+text,seen,Chair,14,segvote_oracle,GT-instance voting (oracle diagnostic),recall,67.18247852075585
+text,seen,Lamp,10,raw,Raw prompt,iou,38.69827956421037
+text,seen,Lamp,10,raw,Raw prompt,precision,57.280563115268116
+text,seen,Lamp,10,raw,Raw prompt,recall,47.55147244289184
+text,seen,Lamp,10,smooth16,Smooth16,iou,47.27212780778136
+text,seen,Lamp,10,smooth16,Smooth16,precision,56.41188231165513
+text,seen,Lamp,10,smooth16,Smooth16,recall,63.58507353067091
+text,seen,Lamp,10,segvote,Geometric segment voting,iou,50.85204545392524
+text,seen,Lamp,10,segvote,Geometric segment voting,precision,58.6152899739555
+text,seen,Lamp,10,segvote,Geometric segment voting,recall,66.62908180125844
+text,seen,Lamp,10,pointsam_mask,Point-SAM,iou,43.61107393850115
+text,seen,Lamp,10,pointsam_mask,Point-SAM,precision,48.65392913286518
+text,seen,Lamp,10,pointsam_mask,Point-SAM,recall,67.40125867532912
+text,seen,Lamp,10,main,Repair network,iou,48.874527836918155
+text,seen,Lamp,10,main,Repair network,precision,60.24836843250638
+text,seen,Lamp,10,main,Repair network,recall,66.15368343053419
+text,seen,Lamp,10,segvote_oracle,GT-instance voting (oracle diagnostic),iou,54.885170566362106
+text,seen,Lamp,10,segvote_oracle,GT-instance voting (oracle diagnostic),precision,58.30351318380404
+text,seen,Lamp,10,segvote_oracle,GT-instance voting (oracle diagnostic),recall,62.6994196556703
+text,seen,Mug,5,raw,Raw prompt,iou,49.77444843311941
+text,seen,Mug,5,raw,Raw prompt,precision,66.45134729648865
+text,seen,Mug,5,raw,Raw prompt,recall,77.2385078737495
+text,seen,Mug,5,smooth16,Smooth16,iou,55.788165689091606
+text,seen,Mug,5,smooth16,Smooth16,precision,57.93094006839035
+text,seen,Mug,5,smooth16,Smooth16,recall,96.42591049794372
+text,seen,Mug,5,segvote,Geometric segment voting,iou,53.63410745059005
+text,seen,Mug,5,segvote,Geometric segment voting,precision,62.55088244274908
+text,seen,Mug,5,segvote,Geometric segment voting,recall,89.84732428300728
+text,seen,Mug,5,pointsam_mask,Point-SAM,iou,43.940454747088374
+text,seen,Mug,5,pointsam_mask,Point-SAM,precision,45.604489333185256
+text,seen,Mug,5,pointsam_mask,Point-SAM,recall,61.37127903079479
+text,seen,Mug,5,main,Repair network,iou,87.88171875398078
+text,seen,Mug,5,main,Repair network,precision,94.9364105923521
+text,seen,Mug,5,main,Repair network,recall,92.66334006329208
+text,seen,Mug,5,segvote_oracle,GT-instance voting (oracle diagnostic),iou,96.37044270833334
+text,seen,Mug,5,segvote_oracle,GT-instance voting (oracle diagnostic),precision,96.37044270833334
+text,seen,Mug,5,segvote_oracle,GT-instance voting (oracle diagnostic),recall,100.0
+text,seen,Sofa,7,raw,Raw prompt,iou,20.965853748956057
+text,seen,Sofa,7,raw,Raw prompt,precision,30.683007477968843
+text,seen,Sofa,7,raw,Raw prompt,recall,34.67011900953504
+text,seen,Sofa,7,smooth16,Smooth16,iou,20.93652535825476
+text,seen,Sofa,7,smooth16,Smooth16,precision,29.432969493320254
+text,seen,Sofa,7,smooth16,Smooth16,recall,41.18873393532402
+text,seen,Sofa,7,segvote,Geometric segment voting,iou,19.53183505794745
+text,seen,Sofa,7,segvote,Geometric segment voting,precision,28.966435419570768
+text,seen,Sofa,7,segvote,Geometric segment voting,recall,38.77650728241298
+text,seen,Sofa,7,pointsam_mask,Point-SAM,iou,22.675705761380343
+text,seen,Sofa,7,pointsam_mask,Point-SAM,precision,28.214747961027726
+text,seen,Sofa,7,pointsam_mask,Point-SAM,recall,48.342608785122586
+text,seen,Sofa,7,main,Repair network,iou,22.914006553427033
+text,seen,Sofa,7,main,Repair network,precision,28.060674434750855
+text,seen,Sofa,7,main,Repair network,recall,56.75201926813405
+text,seen,Sofa,7,segvote_oracle,GT-instance voting (oracle diagnostic),iou,28.585609958459884
+text,seen,Sofa,7,segvote_oracle,GT-instance voting (oracle diagnostic),precision,31.040774780610057
+text,seen,Sofa,7,segvote_oracle,GT-instance voting (oracle diagnostic),recall,37.834485642422855
+text,seen,Table,14,raw,Raw prompt,iou,54.61038978969175
+text,seen,Table,14,raw,Raw prompt,precision,64.63594098702828
+text,seen,Table,14,raw,Raw prompt,recall,75.85360258203552
+text,seen,Table,14,smooth16,Smooth16,iou,56.224308601515084
+text,seen,Table,14,smooth16,Smooth16,precision,62.03464545964581
+text,seen,Table,14,smooth16,Smooth16,recall,86.59138135623964
+text,seen,Table,14,segvote,Geometric segment voting,iou,54.06536385517765
+text,seen,Table,14,segvote,Geometric segment voting,precision,60.99728741393166
+text,seen,Table,14,segvote,Geometric segment voting,recall,84.65033214179172
+text,seen,Table,14,pointsam_mask,Point-SAM,iou,50.87460921607537
+text,seen,Table,14,pointsam_mask,Point-SAM,precision,58.29112906779559
+text,seen,Table,14,pointsam_mask,Point-SAM,recall,80.30138900752048
+text,seen,Table,14,main,Repair network,iou,58.0727618946837
+text,seen,Table,14,main,Repair network,precision,62.43763892843883
+text,seen,Table,14,main,Repair network,recall,85.1529829444164
+text,seen,Table,14,segvote_oracle,GT-instance voting (oracle diagnostic),iou,63.48500370631457
+text,seen,Table,14,segvote_oracle,GT-instance voting (oracle diagnostic),precision,67.52014687106328
+text,seen,Table,14,segvote_oracle,GT-instance voting (oracle diagnostic),recall,88.74824576933518
+text,unseen,Bed,50,raw,Raw prompt,iou,27.21731823722122
+text,unseen,Bed,50,raw,Raw prompt,precision,38.510421811455224
+text,unseen,Bed,50,raw,Raw prompt,recall,46.52948926173249
+text,unseen,Bed,50,smooth16,Smooth16,iou,29.096514378230882
+text,unseen,Bed,50,smooth16,Smooth16,precision,37.26497050725436
+text,unseen,Bed,50,smooth16,Smooth16,recall,61.14633917938189
+text,unseen,Bed,50,segvote,Geometric segment voting,iou,25.19352979990189
+text,unseen,Bed,50,segvote,Geometric segment voting,precision,33.353281109433055
+text,unseen,Bed,50,segvote,Geometric segment voting,recall,55.80116499340085
+text,unseen,Bed,50,pointsam_mask,Point-SAM,iou,24.56912017956609
+text,unseen,Bed,50,pointsam_mask,Point-SAM,precision,27.772571549550058
+text,unseen,Bed,50,pointsam_mask,Point-SAM,recall,67.01480832267856
+text,unseen,Bed,50,main,Repair network,iou,26.715207074857993
+text,unseen,Bed,50,main,Repair network,precision,35.29623401958095
+text,unseen,Bed,50,main,Repair network,recall,58.96509225997306
+text,unseen,Bed,50,segvote_oracle,GT-instance voting (oracle diagnostic),iou,36.79370933547297
+text,unseen,Bed,50,segvote_oracle,GT-instance voting (oracle diagnostic),precision,40.95563728611783
+text,unseen,Bed,50,segvote_oracle,GT-instance voting (oracle diagnostic),recall,58.415974329412435
+text,unseen,Guitar,50,raw,Raw prompt,iou,24.34270960414348
+text,unseen,Guitar,50,raw,Raw prompt,precision,31.25025070563005
+text,unseen,Guitar,50,raw,Raw prompt,recall,67.12568163112422
+text,unseen,Guitar,50,smooth16,Smooth16,iou,28.27149751197931
+text,unseen,Guitar,50,smooth16,Smooth16,precision,31.085283128185182
+text,unseen,Guitar,50,smooth16,Smooth16,recall,82.12082710782467
+text,unseen,Guitar,50,segvote,Geometric segment voting,iou,29.421612740685454
+text,unseen,Guitar,50,segvote,Geometric segment voting,precision,30.531405413605135
+text,unseen,Guitar,50,segvote,Geometric segment voting,recall,84.12517614538865
+text,unseen,Guitar,50,pointsam_mask,Point-SAM,iou,27.07866735131731
+text,unseen,Guitar,50,pointsam_mask,Point-SAM,precision,28.366725113579122
+text,unseen,Guitar,50,pointsam_mask,Point-SAM,recall,75.91501845179596
+text,unseen,Guitar,50,main,Repair network,iou,25.61522901934337
+text,unseen,Guitar,50,main,Repair network,precision,32.63323889280477
+text,unseen,Guitar,50,main,Repair network,recall,66.399958210326
+text,unseen,Guitar,50,segvote_oracle,GT-instance voting (oracle diagnostic),iou,35.46857105474347
+text,unseen,Guitar,50,segvote_oracle,GT-instance voting (oracle diagnostic),precision,35.48743231865579
+text,unseen,Guitar,50,segvote_oracle,GT-instance voting (oracle diagnostic),recall,84.18077601410936
+click,seen,Bookcase,5,raw,Raw prompt,iou,26.774340800506693
+click,seen,Bookcase,5,raw,Raw prompt,precision,62.21946151125144
+click,seen,Bookcase,5,raw,Raw prompt,recall,37.53090345203787
+click,seen,Bookcase,5,smooth16,Smooth16,iou,51.2368809336393
+click,seen,Bookcase,5,smooth16,Smooth16,precision,55.995248347498695
+click,seen,Bookcase,5,smooth16,Smooth16,recall,91.64907052500203
+click,seen,Bookcase,5,segvote,Geometric segment voting,iou,51.2561554218365
+click,seen,Bookcase,5,segvote,Geometric segment voting,precision,57.02523605919288
+click,seen,Bookcase,5,segvote,Geometric segment voting,recall,91.15158089648536
+click,seen,Bookcase,5,pointsam_mask,Point-SAM,iou,65.5130579443532
+click,seen,Bookcase,5,pointsam_mask,Point-SAM,precision,82.37739760429807
+click,seen,Bookcase,5,pointsam_mask,Point-SAM,recall,79.86336791761687
+click,seen,Bookcase,5,main,Repair network,iou,52.604241769574834
+click,seen,Bookcase,5,main,Repair network,precision,63.41610168260645
+click,seen,Bookcase,5,main,Repair network,recall,67.46308346723606
+click,seen,Bookcase,5,segvote_oracle,GT-instance voting (oracle diagnostic),iou,62.95989160650672
+click,seen,Bookcase,5,segvote_oracle,GT-instance voting (oracle diagnostic),precision,62.95989160650672
+click,seen,Bookcase,5,segvote_oracle,GT-instance voting (oracle diagnostic),recall,94.30555555555556
+click,seen,Chair,14,raw,Raw prompt,iou,29.054989313002988
+click,seen,Chair,14,raw,Raw prompt,precision,62.58146554596401
+click,seen,Chair,14,raw,Raw prompt,recall,44.19299970453118
+click,seen,Chair,14,smooth16,Smooth16,iou,46.96260612604228
+click,seen,Chair,14,smooth16,Smooth16,precision,56.27931947650989
+click,seen,Chair,14,smooth16,Smooth16,recall,85.60786789987598
+click,seen,Chair,14,segvote,Geometric segment voting,iou,38.59466605376502
+click,seen,Chair,14,segvote,Geometric segment voting,precision,48.56600803742383
+click,seen,Chair,14,segvote,Geometric segment voting,recall,79.39497847045915
+click,seen,Chair,14,pointsam_mask,Point-SAM,iou,55.04101186742976
+click,seen,Chair,14,pointsam_mask,Point-SAM,precision,66.15930447683779
+click,seen,Chair,14,pointsam_mask,Point-SAM,recall,83.23580331218726
+click,seen,Chair,14,main,Repair network,iou,54.233322245123894
+click,seen,Chair,14,main,Repair network,precision,62.63815030765932
+click,seen,Chair,14,main,Repair network,recall,77.28162176350949
+click,seen,Chair,14,segvote_oracle,GT-instance voting (oracle diagnostic),iou,57.8171248382226
+click,seen,Chair,14,segvote_oracle,GT-instance voting (oracle diagnostic),precision,57.8171248382226
+click,seen,Chair,14,segvote_oracle,GT-instance voting (oracle diagnostic),recall,96.47829351176206
+click,seen,Lamp,10,raw,Raw prompt,iou,30.640935068556
+click,seen,Lamp,10,raw,Raw prompt,precision,80.23204906071089
+click,seen,Lamp,10,raw,Raw prompt,recall,36.39624194370394
+click,seen,Lamp,10,smooth16,Smooth16,iou,53.49874870167229
+click,seen,Lamp,10,smooth16,Smooth16,precision,71.89123673847853
+click,seen,Lamp,10,smooth16,Smooth16,recall,71.92349836735634
+click,seen,Lamp,10,segvote,Geometric segment voting,iou,59.825303316663295
+click,seen,Lamp,10,segvote,Geometric segment voting,precision,66.77991348609052
+click,seen,Lamp,10,segvote,Geometric segment voting,recall,81.40731167558057
+click,seen,Lamp,10,pointsam_mask,Point-SAM,iou,66.69476226451071
+click,seen,Lamp,10,pointsam_mask,Point-SAM,precision,71.38550823405016
+click,seen,Lamp,10,pointsam_mask,Point-SAM,recall,90.25495110485441
+click,seen,Lamp,10,main,Repair network,iou,61.67565767842873
+click,seen,Lamp,10,main,Repair network,precision,71.98875767096729
+click,seen,Lamp,10,main,Repair network,recall,77.54152367269829
+click,seen,Lamp,10,segvote_oracle,GT-instance voting (oracle diagnostic),iou,76.36103328277646
+click,seen,Lamp,10,segvote_oracle,GT-instance voting (oracle diagnostic),precision,76.36103328277646
+click,seen,Lamp,10,segvote_oracle,GT-instance voting (oracle diagnostic),recall,93.74509803921569
+click,seen,Mug,5,raw,Raw prompt,iou,36.71494851329016
+click,seen,Mug,5,raw,Raw prompt,precision,97.13682298963231
+click,seen,Mug,5,raw,Raw prompt,recall,37.30456246204666
+click,seen,Mug,5,smooth16,Smooth16,iou,66.82601719334438
+click,seen,Mug,5,smooth16,Smooth16,precision,90.56172363972067
+click,seen,Mug,5,smooth16,Smooth16,recall,74.60320236555424
+click,seen,Mug,5,segvote,Geometric segment voting,iou,64.18295610376435
+click,seen,Mug,5,segvote,Geometric segment voting,precision,84.94188584421394
+click,seen,Mug,5,segvote,Geometric segment voting,recall,76.40541736168223
+click,seen,Mug,5,pointsam_mask,Point-SAM,iou,46.235255956425306
+click,seen,Mug,5,pointsam_mask,Point-SAM,precision,47.9825951221933
+click,seen,Mug,5,pointsam_mask,Point-SAM,recall,65.98973630896269
+click,seen,Mug,5,main,Repair network,iou,86.07471820207842
+click,seen,Mug,5,main,Repair network,precision,88.11330768135865
+click,seen,Mug,5,main,Repair network,recall,97.60233674933383
+click,seen,Mug,5,segvote_oracle,GT-instance voting (oracle diagnostic),iou,98.5268255313626
+click,seen,Mug,5,segvote_oracle,GT-instance voting (oracle diagnostic),precision,98.5268255313626
+click,seen,Mug,5,segvote_oracle,GT-instance voting (oracle diagnostic),recall,100.0
+click,seen,Sofa,7,raw,Raw prompt,iou,38.14253662213334
+click,seen,Sofa,7,raw,Raw prompt,precision,72.26344573261231
+click,seen,Sofa,7,raw,Raw prompt,recall,48.64492443230562
+click,seen,Sofa,7,smooth16,Smooth16,iou,43.660472126538785
+click,seen,Sofa,7,smooth16,Smooth16,precision,56.417074320642456
+click,seen,Sofa,7,smooth16,Smooth16,recall,74.00115606495652
+click,seen,Sofa,7,segvote,Geometric segment voting,iou,34.33834385288765
+click,seen,Sofa,7,segvote,Geometric segment voting,precision,45.77569880616782
+click,seen,Sofa,7,segvote,Geometric segment voting,recall,76.33747185519046
+click,seen,Sofa,7,pointsam_mask,Point-SAM,iou,50.76929996229417
+click,seen,Sofa,7,pointsam_mask,Point-SAM,precision,65.80837093892073
+click,seen,Sofa,7,pointsam_mask,Point-SAM,recall,71.91964818769605
+click,seen,Sofa,7,main,Repair network,iou,52.59839088431192
+click,seen,Sofa,7,main,Repair network,precision,68.12818222856997
+click,seen,Sofa,7,main,Repair network,recall,72.15560393944888
+click,seen,Sofa,7,segvote_oracle,GT-instance voting (oracle diagnostic),iou,64.40683696514272
+click,seen,Sofa,7,segvote_oracle,GT-instance voting (oracle diagnostic),precision,64.40683696514272
+click,seen,Sofa,7,segvote_oracle,GT-instance voting (oracle diagnostic),recall,97.9591836734694
+click,seen,Table,14,raw,Raw prompt,iou,29.198095206510537
+click,seen,Table,14,raw,Raw prompt,precision,60.20530876966007
+click,seen,Table,14,raw,Raw prompt,recall,43.92679936100416
+click,seen,Table,14,smooth16,Smooth16,iou,47.574841555267135
+click,seen,Table,14,smooth16,Smooth16,precision,54.12292171487181
+click,seen,Table,14,smooth16,Smooth16,recall,89.14587162836739
+click,seen,Table,14,segvote,Geometric segment voting,iou,41.864678706130846
+click,seen,Table,14,segvote,Geometric segment voting,precision,49.438248476489186
+click,seen,Table,14,segvote,Geometric segment voting,recall,84.30878615524571
+click,seen,Table,14,pointsam_mask,Point-SAM,iou,58.04524933567904
+click,seen,Table,14,pointsam_mask,Point-SAM,precision,73.1495271485944
+click,seen,Table,14,pointsam_mask,Point-SAM,recall,79.59241774342964
+click,seen,Table,14,main,Repair network,iou,50.92514009943129
+click,seen,Table,14,main,Repair network,precision,57.83520013159834
+click,seen,Table,14,main,Repair network,recall,76.5094603942923
+click,seen,Table,14,segvote_oracle,GT-instance voting (oracle diagnostic),iou,55.585117710548126
+click,seen,Table,14,segvote_oracle,GT-instance voting (oracle diagnostic),precision,55.585117710548126
+click,seen,Table,14,segvote_oracle,GT-instance voting (oracle diagnostic),recall,96.57287157287158
+click,unseen,Bed,50,raw,Raw prompt,iou,30.719688953259627
+click,unseen,Bed,50,raw,Raw prompt,precision,61.91290734030163
+click,unseen,Bed,50,raw,Raw prompt,recall,45.01679072329334
+click,unseen,Bed,50,smooth16,Smooth16,iou,36.53451095026746
+click,unseen,Bed,50,smooth16,Smooth16,precision,45.97341002377042
+click,unseen,Bed,50,smooth16,Smooth16,recall,77.32976003540104
+click,unseen,Bed,50,segvote,Geometric segment voting,iou,26.344492056478693
+click,unseen,Bed,50,segvote,Geometric segment voting,precision,32.27493463339604
+click,unseen,Bed,50,segvote,Geometric segment voting,recall,72.9168417598407
+click,unseen,Bed,50,pointsam_mask,Point-SAM,iou,36.24067805594273
+click,unseen,Bed,50,pointsam_mask,Point-SAM,precision,47.3559195799328
+click,unseen,Bed,50,pointsam_mask,Point-SAM,recall,76.31912980804115
+click,unseen,Bed,50,main,Repair network,iou,42.40844133208763
+click,unseen,Bed,50,main,Repair network,precision,54.0649612355656
+click,unseen,Bed,50,main,Repair network,recall,71.28224838131506
+click,unseen,Bed,50,segvote_oracle,GT-instance voting (oracle diagnostic),iou,58.55941920760436
+click,unseen,Bed,50,segvote_oracle,GT-instance voting (oracle diagnostic),precision,58.55941920760436
+click,unseen,Bed,50,segvote_oracle,GT-instance voting (oracle diagnostic),recall,97.77539682539683
+click,unseen,Guitar,50,raw,Raw prompt,iou,28.462359599783916
+click,unseen,Guitar,50,raw,Raw prompt,precision,65.64711716582364
+click,unseen,Guitar,50,raw,Raw prompt,recall,39.33898896692001
+click,unseen,Guitar,50,smooth16,Smooth16,iou,41.88549714528203
+click,unseen,Guitar,50,smooth16,Smooth16,precision,57.20246166744045
+click,unseen,Guitar,50,smooth16,Smooth16,recall,75.01780580908704
+click,unseen,Guitar,50,segvote,Geometric segment voting,iou,41.90675691744013
+click,unseen,Guitar,50,segvote,Geometric segment voting,precision,50.915729471418345
+click,unseen,Guitar,50,segvote,Geometric segment voting,recall,73.86630108226605
+click,unseen,Guitar,50,pointsam_mask,Point-SAM,iou,43.99318649356868
+click,unseen,Guitar,50,pointsam_mask,Point-SAM,precision,50.01041352350389
+click,unseen,Guitar,50,pointsam_mask,Point-SAM,recall,88.57894866040785
+click,unseen,Guitar,50,main,Repair network,iou,40.849834577512745
+click,unseen,Guitar,50,main,Repair network,precision,53.46175020093036
+click,unseen,Guitar,50,main,Repair network,recall,66.16456569114335
+click,unseen,Guitar,50,segvote_oracle,GT-instance voting (oracle diagnostic),iou,64.25962068853322
+click,unseen,Guitar,50,segvote_oracle,GT-instance voting (oracle diagnostic),precision,64.25962068853322
+click,unseen,Guitar,50,segvote_oracle,GT-instance voting (oracle diagnostic),recall,95.93333333333332

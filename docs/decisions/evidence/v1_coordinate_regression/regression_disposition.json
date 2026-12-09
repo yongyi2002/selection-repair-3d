@@ -1,0 +1,18 @@
+{
+  "approved_local_date": "2026-11-24",
+  "approved_by": "team via user",
+  "disposition": "accepted_explained_coordinate_serialization_difference",
+  "strict_regression_pass": false,
+  "probability_atol": 1e-06,
+  "pilot_authorized": true,
+  "bulk_authorized": false,
+  "coordinate_source": "stored points.npy",
+  "coordinate_dtype": "float32",
+  "evidence_sha256": {
+    "regression_report.json": "3960c5061153e2cf8f478762bf18ccc030077ed61a96f536e876ebadd09a28bd",
+    "precision_all.json": "989c58bcf83c2cbf1b5d0fd21bf3058e6b0c61b690f3c786c4cb81a4fd9d42c4",
+    "regression_summary.html": "0b8b2713a2853ce0875e6f1e1634a4bcc58da9278bfaebcf8137d0d4df154e54"
+  },
+  "query_sha256": "2ff1d6107379dd741ed85941314983eb303019dcb1796388a74ab07cd7c2da05",
+  "selection_rules_sha256": "4af403dea97aea4bf77d30b621b4f17dcd5e09f0b886674fd9a510755645bb00"
+}

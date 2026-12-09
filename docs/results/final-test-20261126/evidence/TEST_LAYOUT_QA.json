@@ -1,0 +1,17 @@
+{
+  "complete": true,
+  "input_scope": "Completed final-test downstream JSON only after root authorization",
+  "original_GT_geometry_probability_arrays_loaded": false,
+  "PNG_count": 5,
+  "PDF_count": 5,
+  "e4_method_panel_rows": 16,
+  "E5_all_target_method_tau_rows": 320,
+  "continuous_rows_exactly_copied": 192,
+  "all_figures_hash_verified": true,
+  "visual_inspection": [
+    "e4_iou_test.png",
+    "e5_bend_soft_test.png"
+  ],
+  "visual_result": "Four seen/unseen panels complete; labels, intervals, all methods, all five tolerances and original0.002 line readable.",
+  "new_statistics_bootstrap_or_threshold_selection": false
+}

@@ -1,0 +1,240 @@
+{
+  "cases": [
+    {
+      "object_id": "0f59fe0c3bf04ba98bc7d2224417bff6",
+      "category": "Bookcase",
+      "stats": {
+        "source_faces": 240,
+        "welded_vertices": 128,
+        "sampled_faces": 157,
+        "seed_vertices": 127,
+        "vertices_from_nearest_point": 0,
+        "max_point_face_distance": 1.856521037918018e-08
+      },
+      "seconds": 0.004503665957599878,
+      "threshold_checks": [
+        {
+          "protocol": "click",
+          "mode": "hard",
+          "threshold": 0.1,
+          "vertices": 128
+        },
+        {
+          "protocol": "click",
+          "mode": "soft",
+          "threshold": 0.1,
+          "vertices": 128
+        },
+        {
+          "protocol": "text",
+          "mode": "hard",
+          "threshold": 0.5,
+          "vertices": 128
+        },
+        {
+          "protocol": "text",
+          "mode": "soft",
+          "threshold": 0.5,
+          "vertices": 128
+        }
+      ]
+    },
+    {
+      "object_id": "22be1a9e8b774af2b2ef1845ace1a81c",
+      "category": "Chair",
+      "stats": {
+        "source_faces": 78200,
+        "welded_vertices": 39190,
+        "sampled_faces": 1799,
+        "seed_vertices": 4047,
+        "vertices_from_nearest_point": 7244,
+        "max_point_face_distance": 1.3501487050388615e-08
+      },
+      "seconds": 0.12824187509249896,
+      "threshold_checks": [
+        {
+          "protocol": "click",
+          "mode": "hard",
+          "threshold": 0.1,
+          "vertices": 39190
+        },
+        {
+          "protocol": "click",
+          "mode": "soft",
+          "threshold": 0.1,
+          "vertices": 39190
+        },
+        {
+          "protocol": "text",
+          "mode": "hard",
+          "threshold": 0.5,
+          "vertices": 39190
+        },
+        {
+          "protocol": "text",
+          "mode": "soft",
+          "threshold": 0.5,
+          "vertices": 39190
+        }
+      ]
+    },
+    {
+      "object_id": "055cacaf382b497699fb000688cbb250",
+      "category": "Lamp",
+      "stats": {
+        "source_faces": 22784,
+        "welded_vertices": 11430,
+        "sampled_faces": 1298,
+        "seed_vertices": 2583,
+        "vertices_from_nearest_point": 0,
+        "max_point_face_distance": 3.909962577314277e-08
+      },
+      "seconds": 0.032374291913583875,
+      "threshold_checks": [
+        {
+          "protocol": "click",
+          "mode": "hard",
+          "threshold": 0.1,
+          "vertices": 11430
+        },
+        {
+          "protocol": "click",
+          "mode": "soft",
+          "threshold": 0.1,
+          "vertices": 11430
+        },
+        {
+          "protocol": "text",
+          "mode": "hard",
+          "threshold": 0.5,
+          "vertices": 11430
+        },
+        {
+          "protocol": "text",
+          "mode": "soft",
+          "threshold": 0.5,
+          "vertices": 11430
+        }
+      ]
+    },
+    {
+      "object_id": "13c0f1b28b5341338b8a95f09639f65c",
+      "category": "Mug",
+      "stats": {
+        "source_faces": 1262,
+        "welded_vertices": 631,
+        "sampled_faces": 863,
+        "seed_vertices": 601,
+        "vertices_from_nearest_point": 0,
+        "max_point_face_distance": 1.7628967705935206e-08
+      },
+      "seconds": 0.004767750040628016,
+      "threshold_checks": [
+        {
+          "protocol": "click",
+          "mode": "hard",
+          "threshold": 0.1,
+          "vertices": 631
+        },
+        {
+          "protocol": "click",
+          "mode": "soft",
+          "threshold": 0.1,
+          "vertices": 631
+        },
+        {
+          "protocol": "text",
+          "mode": "hard",
+          "threshold": 0.5,
+          "vertices": 631
+        },
+        {
+          "protocol": "text",
+          "mode": "soft",
+          "threshold": 0.5,
+          "vertices": 631
+        }
+      ]
+    },
+    {
+      "object_id": "15da01af95784043880f2ab9107ef76a",
+      "category": "Sofa",
+      "stats": {
+        "source_faces": 5099,
+        "welded_vertices": 2664,
+        "sampled_faces": 624,
+        "seed_vertices": 1002,
+        "vertices_from_nearest_point": 3,
+        "max_point_face_distance": 8.461853429183283e-08
+      },
+      "seconds": 0.010675417026504874,
+      "threshold_checks": [
+        {
+          "protocol": "click",
+          "mode": "hard",
+          "threshold": 0.1,
+          "vertices": 2664
+        },
+        {
+          "protocol": "click",
+          "mode": "soft",
+          "threshold": 0.1,
+          "vertices": 2664
+        },
+        {
+          "protocol": "text",
+          "mode": "hard",
+          "threshold": 0.5,
+          "vertices": 2664
+        },
+        {
+          "protocol": "text",
+          "mode": "soft",
+          "threshold": 0.5,
+          "vertices": 2664
+        }
+      ]
+    },
+    {
+      "object_id": "093797045da136b49eff3a68424e2d91",
+      "category": "Table",
+      "stats": {
+        "source_faces": 526,
+        "welded_vertices": 304,
+        "sampled_faces": 130,
+        "seed_vertices": 167,
+        "vertices_from_nearest_point": 0,
+        "max_point_face_distance": 5.8928773236100437e-08
+      },
+      "seconds": 0.004948084009811282,
+      "threshold_checks": [
+        {
+          "protocol": "click",
+          "mode": "hard",
+          "threshold": 0.1,
+          "vertices": 304
+        },
+        {
+          "protocol": "click",
+          "mode": "soft",
+          "threshold": 0.1,
+          "vertices": 304
+        },
+        {
+          "protocol": "text",
+          "mode": "hard",
+          "threshold": 0.5,
+          "vertices": 304
+        },
+        {
+          "protocol": "text",
+          "mode": "soft",
+          "threshold": 0.5,
+          "vertices": 304
+        }
+      ]
+    }
+  ],
+  "scope": "Fixed six seen-val display meshes; no test or new scientific metrics",
+  "graph": "Unique undirected edges; position-welded vertices; Euclidean fallback for unseeded components"
+}

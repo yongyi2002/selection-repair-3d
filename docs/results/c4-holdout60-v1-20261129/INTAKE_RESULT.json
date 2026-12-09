@@ -1,0 +1,34 @@
+{
+  "status": "C_ACCEPTS_COMPLETED_C4_CACHE_BATCH",
+  "scope": "cache intake only, no method scoring",
+  "execution_commit": "87b90dfea2ec9f880e9b5f65cd713da72e32da76",
+  "execution_checkout_clean": true,
+  "objects": 60,
+  "valid_targets": 496,
+  "repair_seeds": [
+    0,
+    1,
+    2
+  ],
+  "position_files_verified": 1488,
+  "drag_conditions": 23808,
+  "float64_coordinate_values_format_checked": 146276352,
+  "all_cache_shapes_finite_and_controls_exact": true,
+  "payload_manifest_hashes_verified": 1551,
+  "admitted_input_hashes_reverified": 859,
+  "log_events": [
+    "started",
+    "finished"
+  ],
+  "generation_elapsed_seconds": 718.305973,
+  "cache_manifest_sha256": "0ee3083bc988a6cf607ba7968f2dc4d1ae165ecbd8865ca861dc387a2739c368",
+  "receipt_sha256": "e5e55469d555d6f0c63c33b27857c951670a46ee805278d8208502c1fd2b2acf",
+  "preflight_sha256": "4f8bc8a065329612c9f2fc0c29f7e49010578fe663ded88d7380efa55ea1a99a",
+  "batch_log_sha256": "3a537f78a695f10f62292b01dcd135ec304551aef6d711022cef4d69f6b01d0c",
+  "plan_sha256": "344a693882ec9226b8a7ebc0ab07209f0e41c248a929601af829ab001fe49df9",
+  "teacher_reference_positions_loaded_for_this_audit": false,
+  "model_solver_or_scorer_called_for_this_audit": false,
+  "final_editing_evaluation_run": false,
+  "original_test_access": false,
+  "reference_constraints_only_read": true
+}

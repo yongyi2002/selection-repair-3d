@@ -1,0 +1,98 @@
+[
+  {
+    "object_id": "0f59fe0c3bf04ba98bc7d2224417bff6",
+    "faces": 240,
+    "protocols": [
+      {
+        "protocol": "click",
+        "raw_threshold": 0.1,
+        "repair_threshold": 0.4
+      },
+      {
+        "protocol": "text",
+        "raw_threshold": 0.5,
+        "repair_threshold": 0.2
+      }
+    ]
+  },
+  {
+    "object_id": "22be1a9e8b774af2b2ef1845ace1a81c",
+    "faces": 78200,
+    "protocols": [
+      {
+        "protocol": "click",
+        "raw_threshold": 0.1,
+        "repair_threshold": 0.4
+      },
+      {
+        "protocol": "text",
+        "raw_threshold": 0.5,
+        "repair_threshold": 0.2
+      }
+    ]
+  },
+  {
+    "object_id": "055cacaf382b497699fb000688cbb250",
+    "faces": 22784,
+    "protocols": [
+      {
+        "protocol": "click",
+        "raw_threshold": 0.1,
+        "repair_threshold": 0.4
+      },
+      {
+        "protocol": "text",
+        "raw_threshold": 0.5,
+        "repair_threshold": 0.2
+      }
+    ]
+  },
+  {
+    "object_id": "13c0f1b28b5341338b8a95f09639f65c",
+    "faces": 1262,
+    "protocols": [
+      {
+        "protocol": "click",
+        "raw_threshold": 0.1,
+        "repair_threshold": 0.4
+      },
+      {
+        "protocol": "text",
+        "raw_threshold": 0.5,
+        "repair_threshold": 0.2
+      }
+    ]
+  },
+  {
+    "object_id": "15da01af95784043880f2ab9107ef76a",
+    "faces": 5099,
+    "protocols": [
+      {
+        "protocol": "click",
+        "raw_threshold": 0.1,
+        "repair_threshold": 0.4
+      },
+      {
+        "protocol": "text",
+        "raw_threshold": 0.5,
+        "repair_threshold": 0.2
+      }
+    ]
+  },
+  {
+    "object_id": "093797045da136b49eff3a68424e2d91",
+    "faces": 526,
+    "protocols": [
+      {
+        "protocol": "click",
+        "raw_threshold": 0.1,
+        "repair_threshold": 0.4
+      },
+      {
+        "protocol": "text",
+        "raw_threshold": 0.5,
+        "repair_threshold": 0.2
+      }
+    ]
+  }
+]

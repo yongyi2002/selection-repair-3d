@@ -1,0 +1,143 @@
+{
+  "bytes": 4245280,
+  "extraction_script_sha256": "9c5404506b7b78d2b665b66257f7a269c1f0b8972c945cd4d40893c689a86305",
+  "file": "/Users/twentee/Documents/Codex/2026-11-20/genj/outputs/segment_vote_registration_20261208/stats_review/frozen_references.json",
+  "objects": 155,
+  "protocol_counts": {
+    "click": {
+      "groups": {
+        "seen": {
+          "n_objects": 55,
+          "n_targets": 470
+        },
+        "unseen": {
+          "n_objects": 100,
+          "n_targets": 678
+        }
+      },
+      "n_objects": 155,
+      "n_targets": 1148
+    },
+    "text": {
+      "groups": {
+        "seen": {
+          "n_objects": 55,
+          "n_targets": 224
+        },
+        "unseen": {
+          "n_objects": 100,
+          "n_targets": 450
+        }
+      },
+      "n_objects": 155,
+      "n_targets": 674
+    }
+  },
+  "schema": "segment_vote_frozen_references_v1",
+  "sha256": "6c726d0bd6e8854bea91bcb4a82df1460e720c11e89fc865b4f3bd83611fa655",
+  "source_json_sha256": {
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-final-20261126/outputs/final_freeze_20261126/test/downstream/SUMMARY.json": "256dcfaa67fe2289820eccaab9cecb572492dae2f7ddd0b2fc1dac24a0787e8b",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-final-20261126/outputs/final_freeze_20261126/test/downstream/c_evaluation/click/seed0/click/records.json": "a1d412abcd3cb4e6057049bab87386456ba8cac0711b2eb80462fb0da1579e76",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-final-20261126/outputs/final_freeze_20261126/test/downstream/c_evaluation/click/seed0/config.json": "f3db272fb0a9e3d2c1d77b40c7213e8c88d233d24bc22ce75d60bad4d133c1cd",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-final-20261126/outputs/final_freeze_20261126/test/downstream/c_evaluation/click/seed1/click/records.json": "1fdbe7f461b43182d1e25f28cc00b1ca8a8c7bce814b39c652f4b687e4487670",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-final-20261126/outputs/final_freeze_20261126/test/downstream/c_evaluation/click/seed1/config.json": "bb0a8e22b0ed0e6a5a2babfd38a08e4ce9599fd0916f5cd6163e8557348778da",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-final-20261126/outputs/final_freeze_20261126/test/downstream/c_evaluation/click/seed2/click/records.json": "e230827164187b83112ce36d367e06f8614f0e5f2ece4d997998f724b5a271c2",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-final-20261126/outputs/final_freeze_20261126/test/downstream/c_evaluation/click/seed2/config.json": "31fa8454e8203ca9ea65915e5219feb3bac8e2ba7d3dc0279d2f72e1490b3e81",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-final-20261126/outputs/final_freeze_20261126/test/downstream/c_evaluation/text/seed0/config.json": "11e3b48b0edde1c6225b361b1b69b4da03f50c889b9aac46667cf4277f3c2053",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-final-20261126/outputs/final_freeze_20261126/test/downstream/c_evaluation/text/seed0/text/records.json": "04de0a39f3891162f20c3954fa8018d6817d14d30ec85abd206aeb0ac497b38f",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-final-20261126/outputs/final_freeze_20261126/test/downstream/c_evaluation/text/seed1/config.json": "681ec6f0368bcfd0752242f437fa7691bd492410129a68be44802fd36f284178",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-final-20261126/outputs/final_freeze_20261126/test/downstream/c_evaluation/text/seed1/text/records.json": "370e7292b6a96ca3ffa7af7b5a58b320e9a01bb437c9857aca3388649a06fba8",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-final-20261126/outputs/final_freeze_20261126/test/downstream/c_evaluation/text/seed2/config.json": "c60cc53f09fd318dcb1da7db83a808448c65cdd4d60d72e934dabd7fa0a0f088",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-final-20261126/outputs/final_freeze_20261126/test/downstream/c_evaluation/text/seed2/text/records.json": "c9283beb5d419e3a31ac17feebfd2e308f4ef34e283bd4041d008522495e1f92",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-final-20261126/outputs/final_freeze_20261126/test/downstream/stages/evaluate_click_seed0.json": "dce62608ac6337fb11ebf5477d72ff4e54d61ad8d1540b5766736c59b77f6cf8",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-final-20261126/outputs/final_freeze_20261126/test/downstream/stages/evaluate_click_seed1.json": "da6e8fc5e382f8d4506f6a2e726d24483a65bf7b6fc9d8c8c36d602527a9220f",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-final-20261126/outputs/final_freeze_20261126/test/downstream/stages/evaluate_click_seed2.json": "90bba4b15eb7ce62b8d3c2664df264132c607d71a26593f2dbc41326d787259d",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-final-20261126/outputs/final_freeze_20261126/test/downstream/stages/evaluate_text_seed0.json": "36036dac10ec10938d1a644aea836f5c1d4229ee1e6e8ac393c919b25cd7cad8",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-final-20261126/outputs/final_freeze_20261126/test/downstream/stages/evaluate_text_seed1.json": "cf782c9ac2503809a071afa1dde605082107c379b4ff35581886df6d341ee9ec",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-final-20261126/outputs/final_freeze_20261126/test/downstream/stages/evaluate_text_seed2.json": "d2fcc4869842da7118393787ed055311c3b1d15f2ae081ed6eb261db064d80c4",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-final-20261126/outputs/final_freeze_20261126/test/native/SUMMARY.json": "9227c79f4f861502fe75885c1b1dd9758f90cb6d1992f0fda43dc53e702854ff",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-final-20261126/outputs/final_freeze_20261126/test/native/predictions/B01_seed0/test/identity/config.json": "5fccf8670a4995ea64ec306334a45a604093160aeeb140f0b2ff4520470bd99c",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-final-20261126/outputs/final_freeze_20261126/test/native/predictions/B01_seed0/test/identity/metrics.json": "8f7fbc5c4fbf88404f6e2eff956240116fe2e65286d2ad515b7ff9b3abbf47dd",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-final-20261126/outputs/final_freeze_20261126/test/native/predictions/B01_seed1/test/identity/config.json": "8ab5748f34a87a632704b7d29d0365c5ef41d9edf8a180325c9284424ed3b9d0",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-final-20261126/outputs/final_freeze_20261126/test/native/predictions/B01_seed1/test/identity/metrics.json": "648876bbdfec5e47de3124305e3508b35c11fce93c9ad301cbb02cd623aeeb0b",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-final-20261126/outputs/final_freeze_20261126/test/native/predictions/B01_seed2/test/identity/config.json": "4aeded6bbbe0e4d9e8a48ade3d57294cc2dddb1b2ce9fa4d495b7e3d5e334ff1",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-final-20261126/outputs/final_freeze_20261126/test/native/predictions/B01_seed2/test/identity/metrics.json": "ee858a31b7aae43ab2d571831be180443be1dc2fa4fa6fc89d0c7f1c7fa77af6",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-final-20261126/outputs/final_freeze_20261126/test/native/predictions/B02_seed0/test/identity/config.json": "2a766f3377692bd7b455b9a66b453c4d989a02d55a8a34eb927839029516b48d",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-final-20261126/outputs/final_freeze_20261126/test/native/predictions/B02_seed0/test/identity/metrics.json": "a450d1a95dbe611e40568817d5e7c751cdc1dc55a5a45ffb127173ce90ec7138",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-final-20261126/outputs/final_freeze_20261126/test/native/predictions/B02_seed1/test/identity/config.json": "e215b53478a690dcde4a922c9e546955fe541511b2df99930d8c4ee195568dbd",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-final-20261126/outputs/final_freeze_20261126/test/native/predictions/B02_seed1/test/identity/metrics.json": "74be7cd00fb1c4aa1ae7f991a902ee404b84a1ef7d925830b8f2f8effbda4bf7",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-final-20261126/outputs/final_freeze_20261126/test/native/predictions/B02_seed2/test/identity/config.json": "4ff2c15bbbbfa78152c35d2558fa8e2d41501ba7aa4a92ca9055d6015eedbe2d",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-final-20261126/outputs/final_freeze_20261126/test/native/predictions/B02_seed2/test/identity/metrics.json": "0bac3df89134e0adee53930bb85a12272554a19aaf1121b23279bbd062452748",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-final-20261126/outputs/final_freeze_20261126/test/native/runs/B01_seed0.json": "c2b603850f28a634025860e9ce2743656791907dfb4d625179a15e70715289f7",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-final-20261126/outputs/final_freeze_20261126/test/native/runs/B01_seed1.json": "e79b68faf10ace6888fbf25a0293e2e0e00be9b068cd836d3902932794690ae5",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-final-20261126/outputs/final_freeze_20261126/test/native/runs/B01_seed2.json": "fbc786a967ab01c8b76cbb3a391aa8c99b3ba37d1485c85220d942f558fd2fd4",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-final-20261126/outputs/final_freeze_20261126/test/native/runs/B02_seed0.json": "ccc6338f04ea5335aa0c31dffb4eacdcfbc5f21faa887cfc0098239b82418692",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-final-20261126/outputs/final_freeze_20261126/test/native/runs/B02_seed1.json": "ceaa54ab57c2bdd82ede96c6f929c32310b115cc4a279df149c0ac37d41e90c8",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-final-20261126/outputs/final_freeze_20261126/test/native/runs/B02_seed2.json": "7fd8e689dadfe669ea14a0593cb07f41215372e10c961ba90f8202e553470f5a"
+  },
+  "verification": {
+    "deterministic_rows_identical_across_original_seed_tasks": true,
+    "native_main_matches_downstream": [
+      {
+        "checkpoint_sha256": "37843d1b70930e63b9d9018b4479002470db3d285d7c5f00f41a2c5fcea8bd8c",
+        "kind": "native_main_matches_downstream",
+        "max_abs_metric_difference": 0.0,
+        "output_threshold": 0.2,
+        "protocol": "text",
+        "rows": 674,
+        "seed": 0
+      },
+      {
+        "checkpoint_sha256": "9358571400c0eb057ff2f9ec982fa5116bb97297fc8f7af18a987f5b978a2ad7",
+        "kind": "native_main_matches_downstream",
+        "max_abs_metric_difference": 0.0,
+        "output_threshold": 0.3,
+        "protocol": "text",
+        "rows": 674,
+        "seed": 1
+      },
+      {
+        "checkpoint_sha256": "dd8c773cc6071977a28ef10d47b7fac363bfcddb7ebfe29cc75a82e3183a63c0",
+        "kind": "native_main_matches_downstream",
+        "max_abs_metric_difference": 0.0,
+        "output_threshold": 0.3,
+        "protocol": "text",
+        "rows": 674,
+        "seed": 2
+      },
+      {
+        "checkpoint_sha256": "96531e6b7230dbae0eed40758ac98863f5fc0458e879e2a6ce995072cc50f287",
+        "kind": "native_main_matches_downstream",
+        "max_abs_metric_difference": 0.0,
+        "output_threshold": 0.4,
+        "protocol": "click",
+        "rows": 1148,
+        "seed": 0
+      },
+      {
+        "checkpoint_sha256": "ad0dde2fe1381056ad6ff53ef76b7e5746fb02fa302ae65d1c58482c784c3d18",
+        "kind": "native_main_matches_downstream",
+        "max_abs_metric_difference": 0.0,
+        "output_threshold": 0.3,
+        "protocol": "click",
+        "rows": 1148,
+        "seed": 1
+      },
+      {
+        "checkpoint_sha256": "b93eaecc9f04bda0b5e6eb08db5b65af48439599c08f644f1f6dd958fa54ac2d",
+        "kind": "native_main_matches_downstream",
+        "max_abs_metric_difference": 0.0,
+        "output_threshold": 0.2,
+        "protocol": "click",
+        "rows": 1148,
+        "seed": 2
+      }
+    ],
+    "new_bootstrap": false,
+    "new_inference": false,
+    "published_macro_max_abs_difference": 2.220446049250313e-16,
+    "published_macro_means_checked": 48,
+    "raw_test_arrays_loaded": false,
+    "source_json_hashes_match_original_runner_receipts": true
+  }
+}

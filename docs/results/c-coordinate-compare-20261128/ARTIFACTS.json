@@ -1,0 +1,15 @@
+{
+  "schema": "srepair_c_coordinate_release_artifact_v1",
+  "created_utc": "2026-11-28T20:30:50.182345+00:00",
+  "name": "c_coordinate_audit_v1_20261128.tar.gz",
+  "sha256": "2063fb046047da7923567c38472875384d20fae7826cfdb0712ba1d1f3a0c74a",
+  "bytes": 16907824,
+  "tar_payload_files": 80,
+  "archive_readback_verified": true,
+  "summary_sha256": "7206c35cab838037d68e7be3d96da15d42920009ef8043b4a8f605da5b3c37bf",
+  "independent_final_audit_sha256": "c63380cdbb0eb1e555da01d4f0d05a3d766d6d431be0494a8a2600e0510a3e69",
+  "upstream_release": "https://github.com/yongyi2002/selection-repair/releases/tag/a-edit-coord-reexport-v1-20261128",
+  "publication_release": "https://github.com/yongyi2002/selection-repair/releases/tag/c-coordinate-replay-v1-20261128",
+  "coordinate_arrays_repacked": false,
+  "heldout_or_model_or_solver_run": false
+}

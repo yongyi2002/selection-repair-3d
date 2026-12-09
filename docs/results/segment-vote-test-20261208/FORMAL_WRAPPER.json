@@ -1,0 +1,32 @@
+{
+  "command": [
+    "timeout",
+    "--signal=INT",
+    "1800",
+    "env",
+    "OMP_NUM_THREADS=1",
+    "MKL_NUM_THREADS=1",
+    "OPENBLAS_NUM_THREADS=1",
+    "NUMEXPR_NUM_THREADS=1",
+    "PYTHONPATH=src",
+    "/home/cloudshell-user/segvote_supplement_20261208/env/bin/python",
+    "scripts/run_segment_vote_supplement.py",
+    "--mode",
+    "test",
+    "--plan",
+    "docs/plans/segment-vote-test-20261208/REGISTRATION.json",
+    "--release",
+    "/home/cloudshell-user/segvote_supplement_20261208/USER_DIRECT_RELEASE.json",
+    "--objects",
+    "/home/cloudshell-user/segvote_supplement_20261208/inputs/objects",
+    "--output",
+    "/home/cloudshell-user/segvote_supplement_20261208/outputs/test-user-direct-v1",
+    "--batch-log",
+    "/home/cloudshell-user/segvote_supplement_20261208/logs/test-user-direct-v1.jsonl",
+    "--references",
+    "docs/plans/segment-vote-test-20261208/frozen-references.json.gz"
+  ],
+  "started": "2026-12-09T00:33:25.843770+00:00",
+  "finished": "2026-12-09T00:34:13.079176+00:00",
+  "exit_code": 0
+}

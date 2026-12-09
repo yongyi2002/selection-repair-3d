@@ -1,0 +1,15 @@
+{
+  "README.txt": "a6a1f1492676848efdd000a10a7a7880ddfc000f5c44388bfceba1b37a46715f",
+  "audit.json": "a1830f8bbf8821341e0888cd7a53b377d3e0f03ce1666ac7de171cd7c96d2f3c",
+  "candidate_internal_dedup.json": "14f86dba1c3eaf912f8ec535951a68c06a3203c784e76e2525b1339c86ba1512",
+  "candidate_plan.json": "b6ca23e947dc1894143d81da843ec2f9b29d4b520f9e8b791b3d46e0a8597dfd",
+  "candidate_signatures.json": "61bb7afac2cc14819fbe72e1ce5042a87e32976f45440a057300d60ff722e680",
+  "dedup_source.py": "65365da57a75a2c59310f98415da85a42eb71aab9b292190419ae0e274e3e0f6",
+  "frozen_holdout60.json": "fad4e6ce5232a58fda63024fb15e0bfbef593d6338bac9b9f3b558e0421e8b4c",
+  "original_geometry_hashes.json": "7a492c65fc268bb9ce87c0e52182958fd2e230bd77241351d2b7c25841b35a73",
+  "original_signatures.json": "b44eaf165390578e178792ec01c319f1fc23df0a666f45033047222ad6081f80",
+  "registration.json": "9b3114feed457e17060fb36d9c875dc001c6b2f98c7c10562c503bbb6233dfec",
+  "selected60_pending_freeze.json": "7413c1396f08222688fab2955c9eb071179958c2ba727bd8c49b4b109f1afc89",
+  "status.json": "39f483fcf47887d3bd82d893320f898c63bc4dbe60ff0ac85c44af2e0c44420b",
+  "status_clarification.json": "e34c240979b523352f41e73a61a5b6af8c066dc15bdc7f0daf3276c2547cba45"
+}

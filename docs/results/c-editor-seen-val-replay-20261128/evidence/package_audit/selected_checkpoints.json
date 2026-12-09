@@ -1,0 +1,83 @@
+{
+  "source_commit": "1a6454542c22208984288db32b73d6579edff4f5",
+  "selected_checkpoints": [
+    {
+      "network": "A",
+      "editing_seed": 0,
+      "updates": 20000,
+      "lr": 0.0003,
+      "path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-editor-replay-20261128/outputs/c_editor_replay_20261128/extracted/edit_runs/stage1/A_lr3e-4_seed0/updates_20000/checkpoint.pt",
+      "relative_path": "stage1/A_lr3e-4_seed0/updates_20000/checkpoint.pt",
+      "sha256": "3d100e909ecc72d2b68d26e535c92e0dbc622fa34a42e019773ed29366c79e90",
+      "parameters": 179011,
+      "tensor_count": 26,
+      "weights_only_load": true,
+      "finite_weights": true
+    },
+    {
+      "network": "A",
+      "editing_seed": 1,
+      "updates": 20000,
+      "lr": 0.0003,
+      "path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-editor-replay-20261128/outputs/c_editor_replay_20261128/extracted/edit_runs/stage2/A_lr3e-4_20000_seed1/updates_20000/checkpoint.pt",
+      "relative_path": "stage2/A_lr3e-4_20000_seed1/updates_20000/checkpoint.pt",
+      "sha256": "3df9d42c8b139347e1e421b3d85734ab7e08b173a0e0866fec3d086e571203e4",
+      "parameters": 179011,
+      "tensor_count": 26,
+      "weights_only_load": true,
+      "finite_weights": true
+    },
+    {
+      "network": "A",
+      "editing_seed": 2,
+      "updates": 20000,
+      "lr": 0.0003,
+      "path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-editor-replay-20261128/outputs/c_editor_replay_20261128/extracted/edit_runs/stage2/A_lr3e-4_20000_seed2/updates_20000/checkpoint.pt",
+      "relative_path": "stage2/A_lr3e-4_20000_seed2/updates_20000/checkpoint.pt",
+      "sha256": "ee2fc074428351efc795a12a5b223c74fbd08590dbb121ced3bf4a27417405e1",
+      "parameters": 179011,
+      "tensor_count": 26,
+      "weights_only_load": true,
+      "finite_weights": true
+    },
+    {
+      "network": "B",
+      "editing_seed": 0,
+      "updates": 20000,
+      "lr": 0.0003,
+      "path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-editor-replay-20261128/outputs/c_editor_replay_20261128/extracted/edit_runs/stage1/B_lr3e-4_seed0/updates_20000/checkpoint.pt",
+      "relative_path": "stage1/B_lr3e-4_seed0/updates_20000/checkpoint.pt",
+      "sha256": "02b89b0de77398bc7665213ecb5918f4ae49f7e74367a4c51b26af427797e5f8",
+      "parameters": 179299,
+      "tensor_count": 26,
+      "weights_only_load": true,
+      "finite_weights": true
+    },
+    {
+      "network": "B",
+      "editing_seed": 1,
+      "updates": 20000,
+      "lr": 0.0003,
+      "path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-editor-replay-20261128/outputs/c_editor_replay_20261128/extracted/edit_runs/stage2/B_lr3e-4_20000_seed1/updates_20000/checkpoint.pt",
+      "relative_path": "stage2/B_lr3e-4_20000_seed1/updates_20000/checkpoint.pt",
+      "sha256": "46e3412ff329dc0615a148ce6ad445857192272443b4457508303b301f075a02",
+      "parameters": 179299,
+      "tensor_count": 26,
+      "weights_only_load": true,
+      "finite_weights": true
+    },
+    {
+      "network": "B",
+      "editing_seed": 2,
+      "updates": 20000,
+      "lr": 0.0003,
+      "path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-editor-replay-20261128/outputs/c_editor_replay_20261128/extracted/edit_runs/stage2/B_lr3e-4_20000_seed2/updates_20000/checkpoint.pt",
+      "relative_path": "stage2/B_lr3e-4_20000_seed2/updates_20000/checkpoint.pt",
+      "sha256": "353db6eb45e36a56d0d69690585f1f06a160aac1ec6411a83af63c80e0c7bdf7",
+      "parameters": 179299,
+      "tensor_count": 26,
+      "weights_only_load": true,
+      "finite_weights": true
+    }
+  ]
+}

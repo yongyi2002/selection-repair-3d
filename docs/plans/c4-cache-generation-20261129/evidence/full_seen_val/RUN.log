@@ -1,0 +1,20 @@
+{
+  "scope": "seen-val only",
+  "complete": true,
+  "objects": 55,
+  "valid_targets": 459,
+  "files": 1377,
+  "drags": 22032,
+  "maximum_drag_normalized_L2": 0.0,
+  "identical_cache_files": 1377,
+  "all_files_compared_byte_for_byte": true,
+  "teacher_positions_used_for_generation": false,
+  "reference": "C previously rebuilt and accepted seen-val C4 cache, not original AWS bodies",
+  "lambda": [
+    100,
+    1
+  ],
+  "iterations": 20,
+  "scoring": false,
+  "elapsed_seconds": 607.3864104161039
+}

@@ -1,0 +1,158 @@
+{
+  "scope": "Post-hoc exploratory seen-val analysis after previous local-correction results; six fixed cases, not formal test or human study. No tuning after these outcomes.",
+  "click_rule": "Reuse exactly the prior largest-visible-error-component oracle clicks. No new choice based on signed-SAM results. GT-assisted positive/negative point projected into the original view; pixel coordinates = projected pixel-center coordinates minus 0.5. Mug has no eligible error and no extra click.",
+  "budget": "Original stored positive clicks plus at most ONE signed click; no mask input, no subsequent correction rounds. Same click supplied to both SAM-only and SAM+repair arms.",
+  "SAM": "Pinned ViT-H, multimask_output=True, candidate selected by argmax SAM quality; no GT candidate selection. Original positive clicks retained.",
+  "lifting": "Original stored float32 points, original view visibility and original logit_mean lifting; no visibility or DINO changes.",
+  "thresholds": "SAM/lifted raw 0.5, repaired saved seed-0 threshold. No threshold sweep.",
+  "comparisons": [
+    "Original SAM raw",
+    "Original repaired",
+    "Signed-click SAM raw",
+    "Signed-click SAM followed by frozen repair"
+  ],
+  "metrics": "IoU, precision, recall, hard/soft stretch/bend completion, target NRMSE and background RMS. All six cases retained. No mesh guarantees.",
+  "baseline_replay": "Recompute original SAM prompt with same image embedding before correction; report max absolute differences and exact equality. Refuse quantitative correction if raw or repaired differs by >1e-6.",
+  "cases": [
+    {
+      "object_id": "0f59fe0c3bf04ba98bc7d2224417bff6",
+      "category": "Bookcase",
+      "view": 5,
+      "original_clicks": [
+        [
+          118.0,
+          341.0
+        ],
+        [
+          102.0,
+          337.0
+        ]
+      ],
+      "extra": {
+        "pixel_xy": [
+          220.10924588660063,
+          347.8763166156201
+        ],
+        "label": 1,
+        "point_index": 1075,
+        "GT_assisted": true
+      }
+    },
+    {
+      "object_id": "22be1a9e8b774af2b2ef1845ace1a81c",
+      "category": "Chair",
+      "view": 2,
+      "original_clicks": [
+        [
+          223.0,
+          130.0
+        ],
+        [
+          260.0,
+          90.0
+        ]
+      ],
+      "extra": {
+        "pixel_xy": [
+          227.032938653229,
+          200.38564221602712
+        ],
+        "label": 0,
+        "point_index": 746,
+        "GT_assisted": true
+      }
+    },
+    {
+      "object_id": "055cacaf382b497699fb000688cbb250",
+      "category": "Lamp",
+      "view": 0,
+      "original_clicks": [
+        [
+          223.0,
+          68.0
+        ],
+        [
+          223.0,
+          97.0
+        ]
+      ],
+      "extra": {
+        "pixel_xy": [
+          227.77562542612313,
+          128.42158520912008
+        ],
+        "label": 0,
+        "point_index": 745,
+        "GT_assisted": true
+      }
+    },
+    {
+      "object_id": "13c0f1b28b5341338b8a95f09639f65c",
+      "category": "Mug",
+      "view": 3,
+      "original_clicks": [
+        [
+          223.0,
+          252.0
+        ],
+        [
+          103.0,
+          264.0
+        ]
+      ],
+      "extra": null
+    },
+    {
+      "object_id": "15da01af95784043880f2ab9107ef76a",
+      "category": "Sofa",
+      "view": 2,
+      "original_clicks": [
+        [
+          103.0,
+          207.0
+        ],
+        [
+          167.0,
+          228.0
+        ]
+      ],
+      "extra": {
+        "pixel_xy": [
+          254.9071900613064,
+          243.26772780133822
+        ],
+        "label": 0,
+        "point_index": 722,
+        "GT_assisted": true
+      }
+    },
+    {
+      "object_id": "093797045da136b49eff3a68424e2d91",
+      "category": "Table",
+      "view": 3,
+      "original_clicks": [
+        [
+          220.0,
+          203.0
+        ],
+        [
+          165.0,
+          216.0
+        ]
+      ],
+      "extra": {
+        "pixel_xy": [
+          294.1250190503944,
+          262.4364463576821
+        ],
+        "label": 0,
+        "point_index": 437,
+        "GT_assisted": true
+      }
+    }
+  ],
+  "prior_click_results_sha256": "50d724d5077df33ca0439847866c173d3c9f7ef90bdea5164f1924070d44ad94",
+  "baseline_results_sha256": "d75c560d9fd955aa0b51cc4bf734cab65698be5e660821fa0a0c21e1d70aa884",
+  "weights_manifest_sha256": "d3e12b9135ac0db2a2ce91483fd2925ff5c1dc28b10c19335b3f999adb62fd22",
+  "code_sha256": "a27e2f98c57c7b970ed70d2cf7246617386cca7152097b3c3fa5e3c1596651d0"
+}

@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "source": "Original seen-val object copied and metadata converted to a synthetic held-out schema; no actual held-out object",
+  "network_calls": 18,
+  "drags_per_call": 16,
+  "conditions": 448,
+  "all_metrics_identical_to_val": true,
+  "all_network_coordinates_identical_to_val": true,
+  "C4_recomputed": false
+}

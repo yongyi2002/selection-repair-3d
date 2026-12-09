@@ -1,0 +1,78 @@
+{
+  "schema": "srepair_pure_synthetic_worker_integration_registration_v1",
+  "created_utc": "2026-11-28T03:35:02.480794+00:00",
+  "fixture": {
+    "object_id": "fffffffffffffffffffffffffffffff1",
+    "category": "SyntheticFixture",
+    "points": 2048,
+    "construction": "Cartesian grid16x16x8; x,y linspace[-.5,.5],z[-.25,.25]; savefloat32 then readbackfloat64",
+    "target": "originalY>.25",
+    "controls": "firstandlast indices oftarget",
+    "directions": "confirmed8directions inregisteredorder",
+    "lengths": [
+      0.05,
+      0.15
+    ],
+    "repair_probabilities": "three sequential fixedrng20261127 independentnormal(.0,.12) perturbations of.1+.8*GTmask,clipped[0,1],float32"
+  },
+  "expected": {
+    "objects": 1,
+    "targets": 1,
+    "drags": 16,
+    "repair_seeds": [
+      0,
+      1,
+      2
+    ],
+    "lambda_grid": [
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        10
+      ],
+      [
+        1,
+        100
+      ],
+      [
+        10,
+        1
+      ],
+      [
+        10,
+        10
+      ],
+      [
+        10,
+        100
+      ],
+      [
+        100,
+        1
+      ],
+      [
+        100,
+        10
+      ],
+      [
+        100,
+        100
+      ]
+    ],
+    "soft_solve_rows": 432,
+    "iterations_per_solve": 20,
+    "controls_exact": true,
+    "all_metrics_finite": true,
+    "aggregation_crosscheck": "c_metrics.aggregate_records withsameall16dragsand3repairseeds pergridcell; fixed1e-12double-rounding check, no tuning"
+  },
+  "scope": "Directunitworkerintegrationonly. No productionprepare/runplan/selectedlambda/FREEZE. Syntheticreferencesonly; no projectmetadata,models,realval55,oldtest/newholdoutdata.",
+  "source_sha256": {
+    "src/srepair/edit/c_select_lambda.py": "32f137603d2892dfebbd7ef8b8c483c3a250faaaca75976e5ad50375a50da993",
+    "src/srepair/edit/c_comparators.py": "9042b74345a3b9d0aca91d72aee2f208299e45ea6dc110a16d9fa15b42cf1440",
+    "src/srepair/edit/c_metrics.py": "6cfc52958ab229566b414085e88aca3bd622ae3699838f1b5565b7f08c03ba3d",
+    "src/srepair/edit/_frozen_drag_solver.py": "a6aff08819df3d729abbc6cc2cff64c61ee489d42d371469809b5745a75b701a"
+  }
+}

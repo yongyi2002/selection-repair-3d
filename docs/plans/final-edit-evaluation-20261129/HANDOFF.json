@@ -1,0 +1,21 @@
+{
+  "ready_for_B_review": true,
+  "C_confirmation_complete": true,
+  "B_review_pending": true,
+  "A_confirmation_pending": true,
+  "A_separate_release_received": false,
+  "new_heldout_editing_evaluation_started": false,
+  "seen_val_objects": 55,
+  "seen_val_targets": 459,
+  "seen_val_conditions": 205632,
+  "complete_metric_values_compared": 2115072,
+  "maximum_metric_difference": 4.241051954068098e-14,
+  "maximum_coordinate_difference": 0.0,
+  "verified_output_files": 991,
+  "targeted_tests_passed": 33,
+  "synthetic_schema_passed": true,
+  "seen_val_batch_seconds": 1456.888832,
+  "planned_final_conditions": 222208,
+  "execution_commit": "b53f64680eb9c844545d6a853d216c5099d59274",
+  "plan_sha256": "1c35640ea531d778996788f3cf4af5c3c17864e8852cbca13020729723c291c1"
+}

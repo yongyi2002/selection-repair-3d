@@ -1,0 +1,10 @@
+# AWS GPU instance (g5.xlarge, CUDA): rendering, Grounded-SAM, DINOv2, Point-SAM, PointNet++.
+# Install a CUDA build of torch that matches the instance driver first, then:
+-r requirements-local.txt
+transformers        # GroundingDINO + SAM via HuggingFace, avoids compiling the official GroundingDINO ops
+accelerate
+pillow
+opencv-python-headless
+# Renderer: pick one on Day 1 and record it in docs/decisions.md
+# pytorch3d         # used in the course assignments; needs a build matching torch/CUDA
+# Point-SAM: follow the official README (https://github.com/zyc00/Point-SAM); it may need CUDA extensions

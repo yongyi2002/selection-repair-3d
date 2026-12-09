@@ -1,0 +1,97 @@
+{"Bookcase": [6, 6, 6, 6, 6], "Chair": [15, 15, 14, 14, 14], "Lamp": [10, 10, 10, 10, 10], "Mug": [6, 6, 6, 6, 6], "Sofa": [7, 7, 8, 7, 7], "Table": [14, 14, 14, 15, 15]}
+[fold 0] training 8000 updates
+{"step": 500, "loss": 0.8316038846969604, "elapsed_seconds": 48.065102082968224}
+{"step": 1000, "loss": 0.5726721286773682, "elapsed_seconds": 80.81373370799702}
+{"step": 1500, "loss": 0.8551239967346191, "elapsed_seconds": 106.5542688749847}
+{"step": 2000, "loss": 0.30262672901153564, "elapsed_seconds": 132.09690975002013}
+{"step": 2500, "loss": 1.016966700553894, "elapsed_seconds": 158.32138999999734}
+{"step": 3000, "loss": 0.7484782934188843, "elapsed_seconds": 198.3531194999814}
+{"step": 3500, "loss": 0.3076940178871155, "elapsed_seconds": 229.10038391698617}
+{"step": 4000, "loss": 0.3570590615272522, "elapsed_seconds": 254.75045062496793}
+{"step": 4500, "loss": 1.879679799079895, "elapsed_seconds": 280.6368609169731}
+{"step": 5000, "loss": 0.44913607835769653, "elapsed_seconds": 306.18256124999607}
+{"step": 5500, "loss": 0.47135695815086365, "elapsed_seconds": 331.7531420419691}
+{"step": 6000, "loss": 0.781067967414856, "elapsed_seconds": 357.6604215829866}
+{"step": 6500, "loss": 0.3528856635093689, "elapsed_seconds": 392.5609094169922}
+{"step": 7000, "loss": 0.7233607769012451, "elapsed_seconds": 433.2310118749738}
+{"step": 7500, "loss": 0.5210016965866089, "elapsed_seconds": 474.02779829199426}
+{"step": 8000, "loss": 0.7980184555053711, "elapsed_seconds": 514.862898124964}
+[fold 0] trained in 529s
+[fold 0] predicted 58 held-out objects
+[fold 1] training 8000 updates
+{"step": 500, "loss": 1.1252834796905518, "elapsed_seconds": 44.18117900000652}
+{"step": 1000, "loss": 0.8155715465545654, "elapsed_seconds": 70.09194645902608}
+{"step": 1500, "loss": 0.35286572575569153, "elapsed_seconds": 96.17105716699734}
+{"step": 2000, "loss": 0.8514145016670227, "elapsed_seconds": 126.38908170902869}
+{"step": 2500, "loss": 0.9723799824714661, "elapsed_seconds": 168.05816333403345}
+{"step": 3000, "loss": 0.590575098991394, "elapsed_seconds": 209.79255495901452}
+{"step": 3500, "loss": 0.4952160120010376, "elapsed_seconds": 246.56187600002158}
+{"step": 4000, "loss": 0.35210666060447693, "elapsed_seconds": 272.48402541701216}
+{"step": 4500, "loss": 0.8692554235458374, "elapsed_seconds": 298.27477650000947}
+{"step": 5000, "loss": 0.2364518940448761, "elapsed_seconds": 324.0945990420296}
+{"step": 5500, "loss": 0.8312007188796997, "elapsed_seconds": 350.2059615839971}
+{"step": 6000, "loss": 0.4890832304954529, "elapsed_seconds": 391.65526966698235}
+{"step": 6500, "loss": 0.7404888868331909, "elapsed_seconds": 433.4392917919904}
+{"step": 7000, "loss": 0.4573180079460144, "elapsed_seconds": 475.1609207500005}
+{"step": 7500, "loss": 0.7900449633598328, "elapsed_seconds": 505.27864712500013}
+{"step": 8000, "loss": 0.2514925003051758, "elapsed_seconds": 531.1362016670173}
+[fold 1] trained in 545s
+[fold 1] predicted 58 held-out objects
+[fold 2] training 8000 updates
+{"step": 500, "loss": 1.0425498485565186, "elapsed_seconds": 41.26930991699919}
+{"step": 1000, "loss": 0.9185954332351685, "elapsed_seconds": 66.9154930000077}
+{"step": 1500, "loss": 0.9094092845916748, "elapsed_seconds": 92.64018541702535}
+{"step": 2000, "loss": 0.28515881299972534, "elapsed_seconds": 121.28108158404939}
+{"step": 2500, "loss": 0.3842317461967468, "elapsed_seconds": 162.63262329204008}
+{"step": 3000, "loss": 0.92984539270401, "elapsed_seconds": 201.69046575005632}
+{"step": 3500, "loss": 0.175319105386734, "elapsed_seconds": 227.54779150005197}
+{"step": 4000, "loss": 0.7225133180618286, "elapsed_seconds": 253.4392081250553}
+{"step": 4500, "loss": 0.5667775869369507, "elapsed_seconds": 279.3571563750156}
+{"step": 5000, "loss": 0.2341606616973877, "elapsed_seconds": 305.2065250420128}
+{"step": 5500, "loss": 0.5228171348571777, "elapsed_seconds": 335.88193829200463}
+{"step": 6000, "loss": 0.1279321014881134, "elapsed_seconds": 377.1537103340379}
+{"step": 6500, "loss": 0.45238402485847473, "elapsed_seconds": 418.8306875840062}
+{"step": 7000, "loss": 0.4004095494747162, "elapsed_seconds": 460.3425177920144}
+{"step": 7500, "loss": 0.4323960244655609, "elapsed_seconds": 496.2434583340073}
+{"step": 8000, "loss": 0.26791122555732727, "elapsed_seconds": 522.1824390840484}
+[fold 2] trained in 536s
+[fold 2] predicted 58 held-out objects
+[fold 3] training 8000 updates
+{"step": 500, "loss": 0.788407564163208, "elapsed_seconds": 41.38024566601962}
+{"step": 1000, "loss": 0.497497022151947, "elapsed_seconds": 67.22914612502791}
+{"step": 1500, "loss": 0.7756450176239014, "elapsed_seconds": 93.70448679098627}
+{"step": 2000, "loss": 0.41018640995025635, "elapsed_seconds": 135.18232058302965}
+{"step": 2500, "loss": 0.5324600338935852, "elapsed_seconds": 176.50342883297708}
+{"step": 3000, "loss": 0.680397629737854, "elapsed_seconds": 210.91947591601638}
+{"step": 3500, "loss": 0.7995099425315857, "elapsed_seconds": 236.68323987501208}
+{"step": 4000, "loss": 0.2555878162384033, "elapsed_seconds": 262.3072707080282}
+{"step": 4500, "loss": 0.5084269046783447, "elapsed_seconds": 287.97628787497524}
+{"step": 5000, "loss": 0.42539721727371216, "elapsed_seconds": 322.5562184160226}
+{"step": 5500, "loss": 0.48639750480651855, "elapsed_seconds": 364.12213820801117}
+{"step": 6000, "loss": 0.47416502237319946, "elapsed_seconds": 405.539242000028}
+{"step": 6500, "loss": 0.5931882262229919, "elapsed_seconds": 447.2766557080322}
+{"step": 7000, "loss": 0.5450088977813721, "elapsed_seconds": 488.48441237502266}
+{"step": 7500, "loss": 0.4473719596862793, "elapsed_seconds": 518.1112142910133}
+{"step": 8000, "loss": 0.5181857943534851, "elapsed_seconds": 543.8742767500225}
+[fold 3] trained in 559s
+[fold 3] predicted 58 held-out objects
+[fold 4] training 8000 updates
+{"step": 500, "loss": 1.056846022605896, "elapsed_seconds": 41.8869432079955}
+{"step": 1000, "loss": 0.7368557453155518, "elapsed_seconds": 68.33138412499102}
+{"step": 1500, "loss": 0.6412076950073242, "elapsed_seconds": 100.2153299159836}
+{"step": 2000, "loss": 0.6149239540100098, "elapsed_seconds": 142.28402712498792}
+{"step": 2500, "loss": 0.4497199058532715, "elapsed_seconds": 175.92982991598547}
+{"step": 3000, "loss": 0.5114955902099609, "elapsed_seconds": 202.53646699996898}
+{"step": 3500, "loss": 0.443807452917099, "elapsed_seconds": 228.8524993750034}
+{"step": 4000, "loss": 0.5757591724395752, "elapsed_seconds": 255.44220783299534}
+{"step": 4500, "loss": 0.5952047109603882, "elapsed_seconds": 281.8872604999924}
+{"step": 5000, "loss": 0.24512341618537903, "elapsed_seconds": 321.6066047080094}
+{"step": 5500, "loss": 0.2943619191646576, "elapsed_seconds": 363.13816387497354}
+{"step": 6000, "loss": 0.8303576707839966, "elapsed_seconds": 405.13617379101925}
+{"step": 6500, "loss": 0.46353915333747864, "elapsed_seconds": 446.19563820800977}
+{"step": 7000, "loss": 0.376067191362381, "elapsed_seconds": 481.7324064580025}
+{"step": 7500, "loss": 0.4698120355606079, "elapsed_seconds": 508.55717066599755}
+{"step": 8000, "loss": 0.5112407207489014, "elapsed_seconds": 535.1251450409763}
+[fold 4] trained in 549s
+[fold 4] predicted 58 held-out objects
+{"n_objects": 290, "n_targets": 2484}

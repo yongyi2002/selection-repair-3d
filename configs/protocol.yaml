@@ -1,0 +1,48 @@
+# Frozen protocol parameters (spec sections 3 and 4).
+# Values marked TODO are initial guesses. Freeze them at the Day 1 checkpoint,
+# then record the change in docs/decisions.md. Do not edit after freezing.
+
+frozen: false          # set to true at the Day 1 checkpoint
+
+data:
+  source: PartNeXt
+  granularity_level: TODO       # which annotation level defines a "part"
+  points_per_object: 2048
+  first_frozen_objects: 200     # Day 2: split and test list frozen
+  max_objects: 500              # later additions go to train only
+  unseen_categories: [TODO]     # 1-2 categories, test split only
+
+render:
+  num_views_K: 12               # TODO confirm
+  image_size: 512               # TODO confirm
+  elevations_deg: [TODO]
+
+visibility:
+  tau: TODO                     # depth-test threshold, tuned on 10 objects
+
+text_protocol:
+  detector: IDEA-Research/grounding-dino-base   # TODO confirm checkpoint
+  sam: facebook/sam-vit-huge                     # TODO confirm checkpoint
+  box_fusion: per_pixel_max
+  no_detection: zero_and_flag
+  query_table: configs/query_text_v2.json   # frozen 2026-11-24, see docs/decisions.md
+  query_table_sha256: 2ff1d6107379dd741ed85941314983eb303019dcb1796388a74ab07cd7c2da05
+
+click_protocol:
+  views_V: 1                    # 1 or 2
+  clicks_per_view_C: 2          # 1 to 3
+  min_boundary_dist_d_px: TODO
+  first_click: farthest_from_boundary
+
+soft_prob:
+  main: logit_mean
+  secondary: vote
+
+dino:
+  model: dinov2_vits14
+  pca_dim: 64
+  pca_fit_on: matching_train_set_or_subset
+
+training:
+  mixed_sampling: [0.5, 0.5]
+  seeds: [0, 1, 2]

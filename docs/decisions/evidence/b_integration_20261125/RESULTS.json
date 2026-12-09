@@ -1,0 +1,225 @@
+{
+  "B_commit": "79dfa29",
+  "entry": "python -m srepair.model.train --config CONFIG",
+  "subsets": {
+    "p025": {
+      "objects": 74,
+      "train_ids_sha256": "367ea988bc0ea6564794829493966371f58ac7f67d037e2b7a35fdd6f7d827c0",
+      "feature_scale": 10.834393921715472,
+      "direct_numpy_std": 10.834393921715472,
+      "visible_points": 120242,
+      "pca_copied_exactly": true,
+      "cases": [
+        {
+          "protocol": "text",
+          "dino": "none",
+          "input_shape": [
+            2,
+            2048,
+            9
+          ],
+          "finite_loss_and_gradients": true,
+          "parameters_updated": true,
+          "simulator": {
+            "version": "spatial-empirical-v2.1",
+            "calibration_sha256": "629079c179477bd4ac530475f82e9b5288151de664cb534ebc889dd487d30471"
+          }
+        },
+        {
+          "protocol": "text",
+          "dino": "pca64",
+          "input_shape": [
+            2,
+            2048,
+            73
+          ],
+          "finite_loss_and_gradients": true,
+          "parameters_updated": true,
+          "simulator": {
+            "version": "spatial-empirical-v2.1",
+            "calibration_sha256": "629079c179477bd4ac530475f82e9b5288151de664cb534ebc889dd487d30471"
+          }
+        },
+        {
+          "protocol": "click",
+          "dino": "none",
+          "input_shape": [
+            2,
+            2048,
+            9
+          ],
+          "finite_loss_and_gradients": true,
+          "parameters_updated": true,
+          "simulator": {
+            "version": "spatial-empirical-v2.1",
+            "calibration_sha256": "629079c179477bd4ac530475f82e9b5288151de664cb534ebc889dd487d30471"
+          }
+        },
+        {
+          "protocol": "click",
+          "dino": "pca64",
+          "input_shape": [
+            2,
+            2048,
+            73
+          ],
+          "finite_loss_and_gradients": true,
+          "parameters_updated": true,
+          "simulator": {
+            "version": "spatial-empirical-v2.1",
+            "calibration_sha256": "629079c179477bd4ac530475f82e9b5288151de664cb534ebc889dd487d30471"
+          }
+        }
+      ]
+    },
+    "p050": {
+      "objects": 145,
+      "train_ids_sha256": "b2844f4d6198948efa0920e9d5d031e77d6a2627e6804ccc830c647474434962",
+      "feature_scale": 10.55979263767774,
+      "direct_numpy_std": 10.559792637677742,
+      "visible_points": 233791,
+      "pca_copied_exactly": true,
+      "cases": [
+        {
+          "protocol": "text",
+          "dino": "none",
+          "input_shape": [
+            2,
+            2048,
+            9
+          ],
+          "finite_loss_and_gradients": true,
+          "parameters_updated": true,
+          "simulator": {
+            "version": "spatial-empirical-v2.1",
+            "calibration_sha256": "629079c179477bd4ac530475f82e9b5288151de664cb534ebc889dd487d30471"
+          }
+        },
+        {
+          "protocol": "text",
+          "dino": "pca64",
+          "input_shape": [
+            2,
+            2048,
+            73
+          ],
+          "finite_loss_and_gradients": true,
+          "parameters_updated": true,
+          "simulator": {
+            "version": "spatial-empirical-v2.1",
+            "calibration_sha256": "629079c179477bd4ac530475f82e9b5288151de664cb534ebc889dd487d30471"
+          }
+        },
+        {
+          "protocol": "click",
+          "dino": "none",
+          "input_shape": [
+            2,
+            2048,
+            9
+          ],
+          "finite_loss_and_gradients": true,
+          "parameters_updated": true,
+          "simulator": {
+            "version": "spatial-empirical-v2.1",
+            "calibration_sha256": "629079c179477bd4ac530475f82e9b5288151de664cb534ebc889dd487d30471"
+          }
+        },
+        {
+          "protocol": "click",
+          "dino": "pca64",
+          "input_shape": [
+            2,
+            2048,
+            73
+          ],
+          "finite_loss_and_gradients": true,
+          "parameters_updated": true,
+          "simulator": {
+            "version": "spatial-empirical-v2.1",
+            "calibration_sha256": "629079c179477bd4ac530475f82e9b5288151de664cb534ebc889dd487d30471"
+          }
+        }
+      ]
+    },
+    "p100": {
+      "objects": 290,
+      "train_ids_sha256": "cb8552429042cb53e5af3bf7d2e40f568ba15129ccd5c9c9252364e7483399f6",
+      "feature_scale": 10.693102285014964,
+      "direct_numpy_std": 10.69310228501497,
+      "visible_points": 472352,
+      "pca_copied_exactly": true,
+      "cases": [
+        {
+          "protocol": "text",
+          "dino": "none",
+          "input_shape": [
+            2,
+            2048,
+            9
+          ],
+          "finite_loss_and_gradients": true,
+          "parameters_updated": true,
+          "simulator": {
+            "version": "spatial-empirical-v2.1",
+            "calibration_sha256": "629079c179477bd4ac530475f82e9b5288151de664cb534ebc889dd487d30471"
+          }
+        },
+        {
+          "protocol": "text",
+          "dino": "pca64",
+          "input_shape": [
+            2,
+            2048,
+            73
+          ],
+          "finite_loss_and_gradients": true,
+          "parameters_updated": true,
+          "simulator": {
+            "version": "spatial-empirical-v2.1",
+            "calibration_sha256": "629079c179477bd4ac530475f82e9b5288151de664cb534ebc889dd487d30471"
+          }
+        },
+        {
+          "protocol": "click",
+          "dino": "none",
+          "input_shape": [
+            2,
+            2048,
+            9
+          ],
+          "finite_loss_and_gradients": true,
+          "parameters_updated": true,
+          "simulator": {
+            "version": "spatial-empirical-v2.1",
+            "calibration_sha256": "629079c179477bd4ac530475f82e9b5288151de664cb534ebc889dd487d30471"
+          }
+        },
+        {
+          "protocol": "click",
+          "dino": "pca64",
+          "input_shape": [
+            2,
+            2048,
+            73
+          ],
+          "finite_loss_and_gradients": true,
+          "parameters_updated": true,
+          "simulator": {
+            "version": "spatial-empirical-v2.1",
+            "calibration_sha256": "629079c179477bd4ac530475f82e9b5288151de664cb534ebc889dd487d30471"
+          }
+        }
+      ]
+    }
+  },
+  "negative_checks": {
+    "wrong_pca_subset": "PCA was not fitted on the exact training subset",
+    "nontrain_id": "Subset contains nontrain/unseen/unknown objects"
+  },
+  "default_train_matches_p100": true,
+  "optimizer_updates_total": 12,
+  "formal_training": false,
+  "val_or_test_arrays_read": false,
+  "CLI_training_run": false
+}

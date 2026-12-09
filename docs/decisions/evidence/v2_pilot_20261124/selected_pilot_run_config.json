@@ -1,0 +1,93 @@
+{
+  "mode": "v2-pilot",
+  "prompt_version": "v2",
+  "models": {
+    "detector": "IDEA-Research/grounding-dino-base",
+    "detector_revision": "12bdfa3120f3e7ec7b434d90674b3396eccf88eb",
+    "detector_files_sha256": {
+      "config.json": "eda416dae6f49419ff831b1c190ec430a060b19aae688dbaf2425a075b650608",
+      "model.safetensors": "5548f844c928c4b6f411fa8cbcc2bfa8dbbba437cb1d513975519f93c2a9ed21",
+      "preprocessor_config.json": "8454179ba95e2ad22947835aad7b45862a601fc0055ab88bf1ee70892d3aea60",
+      "special_tokens_map.json": "b6d346be366a7d1d48332dbc9fdf3bf8960b5d879522b7799ddba59e76237ee3",
+      "tokenizer.json": "d241a60d5e8f04cc1b2b3e9ef7a4921b27bf526d9f6050ab90f9267a1f9e5c66",
+      "tokenizer_config.json": "d40ab645b68211910b9170d22433d43186a6ec8ee6fd10ba170524b25bf4fb56",
+      "vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3"
+    },
+    "detector_revision_verification": {
+      "method": "hf_local_dir_metadata",
+      "revision": "12bdfa3120f3e7ec7b434d90674b3396eccf88eb",
+      "verified_files": [
+        "config.json",
+        "model.safetensors",
+        "preprocessor_config.json",
+        "special_tokens_map.json",
+        "tokenizer.json",
+        "tokenizer_config.json",
+        "vocab.txt"
+      ]
+    },
+    "sam": "vit_h",
+    "sam_sha256": "a7bf3b02f3ebf1267aba913ff637d9a2d5c33d3173bb679e46d9f338c26f262e",
+    "device": "cuda",
+    "box_threshold": 0.25,
+    "text_threshold": 0.25,
+    "versions": {
+      "torch": "2.10.0+cu128",
+      "transformers": "5.3.0",
+      "numpy": "2.5.4",
+      "scipy": "1.18.1",
+      "segment-anything": "not-installed-as-distribution"
+    },
+    "python": "3.13.18"
+  },
+  "text_policy": "context__non_enclosing__quality",
+  "box_filter": {
+    "containment": 0.9,
+    "area_ratio": 0.5
+  },
+  "selection_rules_sha256": "4af403dea97aea4bf77d30b621b4f17dcd5e09f0b886674fd9a510755645bb00",
+  "query_sha256": "2ff1d6107379dd741ed85941314983eb303019dcb1796388a74ab07cd7c2da05",
+  "manifest_sha256": "70121e9222201eb76cdb7e464b6a202d841cb58b6e7f95564aa7cd420b0c788b",
+  "object_ids": [
+    "bed1a8dcee254e7d86774d3d5858a119",
+    "5d59c748ed7f4809ba97f82f2005961e",
+    "902ba8dad363458b8df115082f4b1446",
+    "0c0d1ef46bc54af68585343ec35b0f94",
+    "fe8ad77ef3c946e19dea7e541981d557",
+    "63ecc2ab01cc482d8c92fc51e1d3d871",
+    "3e76f7646a7b4c7babcdbff639d75018",
+    "7360a05ccf814288a9a7ba34624746bd",
+    "9e56cdd3d1584ffbafed094c7b26afae",
+    "ae3079ea24a6489d9defbf4622daa943",
+    "4a2a6bb347894816aaaa3e77244a8da5",
+    "84e8c22660304a8fb4d73784e949428c",
+    "974a7e2baeff4b74a673947b2fec4221",
+    "e94e66553d02432eb69233d1936d7f8e",
+    "06579eef87e949efacfc795eadab03ed",
+    "7f6292b4511d44d1a30eff3050f7643f",
+    "93adf1b335604f2caf05d2355fd1e536",
+    "f6c6e00b954e48bd939567f705f11618",
+    "65c6b2a568fa46879110348e0f16e383",
+    "703632b5b137449ab0fb736580e5d5f4",
+    "7aa0bc6b99b04a7490be96c0fd766f87",
+    "7bc2b14a48d1413e9375c32a53e3ee6f",
+    "2d97a5e775a342d6ba9f545d15ac7a0c",
+    "408eb682fb584be8ae034ef613f8699d",
+    "4f8b5dea8b5942f391563725cfc45d54",
+    "02302fca239e4d7a9d26ce5cc46225e5",
+    "03e6f9553e6b4b59811cadbbc38b046a",
+    "0bd2788e6e4e4080a341c1cb9ccd9977",
+    "3eea6d450c124323adb827f46266c1cc",
+    "b98c6e01d57646398a9f68b1fc8ac124"
+  ],
+  "approval_sha256": "923337ffdd9a8421aee6579b3f23d47ca22c88c8e5e47af6072e59840380c6d1",
+  "code_sha256": {
+    "scripts/rerun_prompts_v2.py": "a6f6af3d8a926ca1f182ad33e79df3f9bfe24f3a078b20c7e28665eb4cdf26cf",
+    "src/srepair/preprocess/prompt_rerun.py": "afca531fb319e24d4aff32e4142a31e267a24a1d66ca36a39e65c884da51b01a",
+    "src/srepair/preprocess/prompts_text.py": "4814d015f671af899959808ff8cdd6ab09d929c4e3fec9d685d50f9e6830a972",
+    "src/srepair/preprocess/lift.py": "429b0b790336d4803ba01686d69f78719177a6275067523a26ba8a174b5146df",
+    "src/srepair/preprocess/visibility.py": "6ee2effbfbe9658e06fb501e4532c0c512757741c085f38529ff71a4b766aa21",
+    "src/srepair/preprocess/text_candidates.py": "cbf96f72d757862beeb1b9eb07f72e8af848eb4b804226e9a88fc5a6689ed3b5",
+    "src/srepair/preprocess/threshold_selection.py": "bd5f6300ba63359ea0e13db9d47b1322be2e1b6f387a2b97d73f5904686bbd50"
+  }
+}

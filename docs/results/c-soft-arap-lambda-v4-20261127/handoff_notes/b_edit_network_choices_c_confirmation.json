@@ -1,0 +1,24 @@
+{
+  "schema": "srepair_c_edit_network_implementation_choices_confirmation_v1",
+  "confirmed": true,
+  "created_utc": "2026-11-28T04:35:36.494206+00:00",
+  "reviewed_commit": "02c62009a0fa537ac629ad11511a656478a1fea1",
+  "implementation_note_sha256": "7ba3241759acb15145c3d82810958594526de534789fe59d880decb3c49667c5",
+  "choices": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "disclosures": [
+    "Whole-point GT patches retain E1 strengths, not its original visibility-restricted support distribution.",
+    "Prefix equivalence was checked on B's 10-of-20-update smoke case; not independently established on full 10000/20000-update runs.",
+    "Network-forward timing excludes comparator 4 and must not be reported as network B end-to-end runtime."
+  ],
+  "execution_conditions": [
+    "Actual frozen held-out and deduplication artifacts must be bound before either editing network is trained.",
+    "Actual complete C lambda FREEZE must be bound before either editing network is trained and before comparator-4 residual input construction.",
+    "Frozen full-train editor PCA, fixed source plan hash and observed source counts are retained."
+  ],
+  "review_scope": "Read Git source/documentation only; no editing training, inference, solver, partial lambda quality results, original test or new held-out access."
+}

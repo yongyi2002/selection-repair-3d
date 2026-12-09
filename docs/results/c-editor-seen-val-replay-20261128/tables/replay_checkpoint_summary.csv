@@ -1,0 +1,7 @@
+checkpoint,network,editing_seed,rows,worst_metric,maximum_metric_absolute_error,RMS_for_worst_metric,balanced_error_maximum_difference,balanced_error_RMS_difference,registered_absolute_metric_tolerance,metric_tolerance_passed,original_AWS_coordinate_comparison_available
+A_seed0,A,0,22032,background_error,6.756105357386133e-07,3.9868807941394673e-08,2.6307388847901514e-07,2.6500862093411673e-08,1e-05,True,False
+A_seed1,A,1,22032,far_background_displacement,9.931264468576728e-07,3.7816865564002057e-08,4.1500371411595793e-07,2.7710102945463547e-08,1e-05,True,False
+A_seed2,A,2,22032,target_error,9.64230185529491e-07,4.5868507233163895e-08,7.350878183931542e-07,2.9217028535513498e-08,1e-05,True,False
+B_seed0,B,0,22032,far_background_displacement,6.750197530935864e-07,3.5754332149426184e-08,3.608542420430183e-07,2.713190710530502e-08,1e-05,True,False
+B_seed1,B,1,22032,target_error,3.2976753949753856e-07,2.7253396496559304e-08,2.2451794645661494e-07,1.6661904782485645e-08,1e-05,True,False
+B_seed2,B,2,22032,raw_control_error_max,6.63957713198382e-07,4.7644388670294935e-08,3.5311039725538507e-07,2.7523050383097716e-08,1e-05,True,False

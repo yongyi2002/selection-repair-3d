@@ -1,0 +1,51 @@
+{
+  "status": "confirmed_by_C",
+  "role": "C / Yunxiang",
+  "reviewed_record_commit": "76fd4958b6cc7a07729620cea67aa587808dde9a",
+  "reviewed_record_heading": "2026-11-29 — Revision 4 held-out result: the registered success criterion is not met (proposed record)",
+  "reviewed_decisions_file_sha256": "b09cf33000fb920d5fa40ae1e99a1a3e2fa1b194950aa2f4d097a72c19c8b415",
+  "C_report_commit": "8a2cfb0",
+  "scope": "Confirmation of the completed result record within C executed/audited scope; not a substitute for A own confirmation.",
+  "verified": {
+    "six_method_means": true,
+    "rounded_mean_table_cells": 30,
+    "quoted_rounded_difference_CI_values": 21,
+    "stored_rule_reapplied_without_resampling": true,
+    "primary_B_minus_C4_registered_success": false,
+    "secondary_A_minus_C4_registered_success": false,
+    "adverse_guards_for_both": [
+      "target_error",
+      "completion_deviation",
+      "local_distortion"
+    ],
+    "single_started_finished_batch": true,
+    "execution_commit": "b53f64680eb9c844545d6a853d216c5099d59274",
+    "released_plan_sha256": "555e4b946b2f0556ee6492f87be447bfc51cf9752a199f44690db1a717a73ea8",
+    "objects": 60,
+    "valid_targets": 496,
+    "method_condition_records": 222208,
+    "output_hashes_verified": 1081,
+    "coordinate_groups": 13888,
+    "clamped_control_maximum_error": 0.0,
+    "C4_reused_without_solve": true
+  },
+  "claim_boundaries_confirmed": {
+    "new_objects_of_seen_categories_only": [
+      "Bookcase",
+      "Chair",
+      "Lamp",
+      "Mug",
+      "Sofa",
+      "Table"
+    ],
+    "C1_C3_and_A_minus_B_descriptive_only": true,
+    "no_overall_geometric_superiority_claim": true,
+    "no_noninferiority_claim": true,
+    "no_speedup_claim": true,
+    "rev5_development_negative_only": true,
+    "original155_object_test_not_rerun": true
+  },
+  "authorization_provenance": "C received explicit A-release confirmation conveyed by the user (a已放行); no direct A message quoting a registration commit was supplied. B records that distinction accurately; A own confirmation remains A responsibility.",
+  "new_inference_solver_training_or_resampling": false,
+  "scientific_results_or_settings_changed": false
+}

@@ -1,0 +1,49 @@
+{
+  "driver_tests_passed": 2,
+  "bundle_verification": [
+    {
+      "object_id": "0f59fe0c3bf04ba98bc7d2224417bff6",
+      "protocol": "text",
+      "shape": [
+        5,
+        2048
+      ],
+      "all_finite": true,
+      "c_evaluation_probabilities_equal": true
+    },
+    {
+      "object_id": "0f59fe0c3bf04ba98bc7d2224417bff6",
+      "protocol": "click",
+      "shape": [
+        9,
+        2048
+      ],
+      "all_finite": true,
+      "c_evaluation_probabilities_equal": true
+    },
+    {
+      "object_id": "22be1a9e8b774af2b2ef1845ace1a81c",
+      "protocol": "text",
+      "shape": [
+        5,
+        2048
+      ],
+      "all_finite": true,
+      "c_evaluation_probabilities_equal": true
+    },
+    {
+      "object_id": "22be1a9e8b774af2b2ef1845ace1a81c",
+      "protocol": "click",
+      "shape": [
+        8,
+        2048
+      ],
+      "all_finite": true,
+      "c_evaluation_probabilities_equal": true
+    }
+  ],
+  "old_synthetic_data_files_copied_unchanged": 20,
+  "all_old_synthetic_data_files_equal": true,
+  "real_test_arrays_read": false,
+  "synthetic_test": true
+}

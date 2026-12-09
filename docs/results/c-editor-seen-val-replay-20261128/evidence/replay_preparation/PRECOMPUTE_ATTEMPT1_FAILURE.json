@@ -1,0 +1,13 @@
+{
+  "schema": "c_comparator4_precompute_environment_failure_v1",
+  "recorded_utc": "2026-11-28T17:31:38.309538+00:00",
+  "session": 11406,
+  "exit_code": 1,
+  "reason": "macOS sandbox OpenMP shared-memory initialization error #179 followed by BrokenProcessPool; all six children abort before output",
+  "outputs_created": 0,
+  "log": "soft_val_recompute.log",
+  "log_sha256": "1ecd6d14a1f64fb666b27084b0165d69295673e6ee19d38110d4b85ece61595a",
+  "scientific_solver_result_observed": false,
+  "setting_or_input_change": false,
+  "planned_recovery": "Repeat the same config/source/workers/versions with sandbox override allowing local OpenMP shared memory. Keep attempt1 evidence; no file/prediction is silently replaced."
+}

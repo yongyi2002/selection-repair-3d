@@ -1,0 +1,5 @@
+analysis,protocol,group,dino_arm,no_dino_arm,metric,dino_object_macro_mean,no_dino_object_macro_mean,object_macro_gain,primary_category_macro_gain,n_objects,n_targets,n_training_seeds,confidence_interval_available,unit,weighting
+supplementary_descriptive,text,seen,B01,B03,iou,0.500085501771029,0.4565553127851849,0.04353018898584404,0.06953388503438968,55,224,3,False,fraction difference,objects equally weighted after target and frozen-seed averaging
+supplementary_descriptive,text,unseen,B01,B03,iou,0.26165218047100697,0.2713351552190214,-0.009682974748014439,-0.009682974748014606,100,450,3,False,fraction difference,objects equally weighted after target and frozen-seed averaging
+supplementary_descriptive,click,seen,B02,B04,iou,0.5728288337557291,0.5227687884560159,0.050060045299713196,0.05847439550619504,55,470,3,False,fraction difference,objects equally weighted after target and frozen-seed averaging
+supplementary_descriptive,click,unseen,B02,B04,iou,0.4162913795480019,0.4071463486993247,0.009145030848677183,0.009145030848677127,100,678,3,False,fraction difference,objects equally weighted after target and frozen-seed averaging

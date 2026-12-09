@@ -1,0 +1,80 @@
+E7 SUBSETS AND PCA — A TO B, 2026-11-25
+
+Prepared only. No E7 training, configuration selection or test evaluation occurred.
+Use the frozen simulator-v2.1 dataset with calibration hash:
+629079c179477bd4ac530475f82e9b5288151de664cb534ebc889dd487d30471
+Frozen bulk500.json SHA-256:
+70121e9222201eb76cdb7e464b6a202d841cb58b6e7f95564aa7cd420b0c788b
+
+FILES / INTERFACE
+Repository: data/splits/e7_subsets.json
+Counts: p025=74, p050=145, p100=290, all seen train, sorted and nested.
+Seed: 20261125; per-category derived seeds and counts are in the JSON.
+Half-up rounding occurs per category, with at least one object.
+No outcome metrics were used to select objects.
+
+PCA files: pca_p025.npz, pca_p050.npz, pca_p100.npz.
+Sidecars: pca_p025.json, pca_p050.json, pca_p100.json (replace suffix, not append).
+NPZ fields: mean (384,), components (64,384), float64.
+Transform visible points: (dino - mean) @ components.T; invisible points zero.
+All visible points in the matching subset are used, centered, no whitening.
+Use project() for float32 outputs with invisible-zero handling.
+p100 is also suitable for full-train E2; do not use it for p025/p050 training.
+
+CRITICAL HASH ENCODING
+train_ids_sha256 = SHA256 of UTF-8 compact JSON of sorted IDs,
+ensure_ascii=False, separators=(',', ':'), NO trailing newline.
+Import the shared helper to avoid an encoding mismatch:
+  from srepair.preprocess.e7_subsets import train_ids_sha256
+Reject a PCA if this hash differs from the actual training ID list.
+The PCA sidecar also binds the subset JSON, manifest, every DINO/visibility input,
+visible point counts, explained variance, code and runtime versions, and NPZ hash.
+PCA reuse across simulator versions depends on matching the manifest, train IDs,
+NPZ hash and each training object's dino_feat/feat_vis hashes in the sidecar.
+Do NOT use dataset_calibration_sha256 equality as a PCA compatibility gate:
+that field records the historical fit dataset, not the feature identity. Record
+current simulator/calibration separately in the training audit.
+
+TRAINER-SIDE SCALAR SCALING (verified on B commit 79dfa29)
+After PCA projection, B divides all 64 channels by one scalar: the standard
+deviation of the first projected component over this training subset's visible
+points. Compute it separately for each subset, then reuse unchanged for all
+splits. This is not per-channel normalization or whitening. Original NPZ bytes
+and sidecar stay unchanged; B records the scalar in output pca.json.
+Verified convention: population standard deviation (ddof=0) with finite, positive
+scale checks. No val/test points contribute. See b_integration_20261125 evidence.
+
+REPRODUCE FROM REPO ROOT
+  PYTHONPATH=src python -m srepair.preprocess.e7_subsets \
+    --manifest /path/to/data_candidate/bulk500.json \
+    --output /path/to/new/e7_subsets.json --seed 20261125
+  PYTHONPATH=src python -m srepair.preprocess.dino_pca \
+    --objects /path/to/data_candidate/objects \
+    --subsets data/splits/e7_subsets.json --key p025 \
+    --output /path/to/new/pca_p025.npz
+Repeat for p050 and p100. Outputs must not already exist.
+Manifest defaults to <objects parent>/bulk500.json; --manifest can override its
+location, but its bytes must match the subset manifest_sha256.
+
+TRAINER CONFIG (verified B entry: python -m srepair.model.train --config CONFIG)
+  "train_ids": {"file":"data/splits/e7_subsets.json", "key":"p025"}
+  "pca": "/path/to/pca_p025.npz"
+No DINO: pca=null. Full train: omit train_ids or use p100.
+Use E4's selected configuration and seed_registry.md after team selection.
+Keep total optimizer updates identical across sizes. No independently tuned A
+training entry or hyperparameters are supplied.
+
+VERIFICATION
+See verification.json. Checks cover membership, nesting/counts, hashes,
+orthonormal components, signs, visible-point counts and invisible-zero projection.
+p025 mean/components exactly match the existing dino_smoke.pca_fit result on the
+same sorted IDs. B-owned dino_smoke.py remains unchanged; the reusable A-owned
+implementation is now preprocess/dino_pca.py.
+
+SIMULATOR RECORD CORRECTIONS
+The candidate WAS published as simulator-v2-candidate-2026-11-25; old archive
+RESULTS.txt contains an outdated pre-publication sentence. The archive is not
+replaced. Current repository RESULTS.txt has the corrected status and size-bias
+addendum: the teammate measured small visible train-text parts (<100 points)
+with real FN 44.7% vs sim 30.9%, larger parts 29.4% vs 28.9%. This historical v2 decision has been superseded by the explicitly authorized
+v2.1 revision; v2 itself and published archives remain unchanged.

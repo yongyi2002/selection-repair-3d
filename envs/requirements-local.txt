@@ -1,0 +1,10 @@
+# Local machine (CPU): data handling, small-network training, evaluation.
+# Versions are intentionally unpinned for now; pin them once the env works on all three machines.
+numpy
+scipy
+scikit-learn
+torch
+trimesh
+pyyaml
+matplotlib
+tqdm

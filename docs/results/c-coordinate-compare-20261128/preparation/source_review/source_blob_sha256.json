@@ -1,0 +1,215 @@
+{
+  "schema": "c_coordinate_reexport_static_source_review_v1",
+  "scope": "Git source blobs only. No model, solver, AWS, or held-out access.",
+  "sources": {
+    "training": {
+      "commit": "1a6454542c22208984288db32b73d6579edff4f5",
+      "files": {
+        "docs/b_edit_aws_runbook.md": {
+          "git_blob": "a2b3f154ef09d7bf118179c11da84b28f5e1d721",
+          "sha256": "db62fdea8ac907250ff26b21a6f2aac2a4b2d891da348149ef4674020da0ca2a",
+          "bytes": 5815
+        },
+        "src/srepair/edit/b_data.py": {
+          "git_blob": "e45f74106a0870c9d31800e82b89570084d41025",
+          "sha256": "10bb6c11f64424a1e667b754695e5168d47097dffe5530db41d905e602dad97f",
+          "bytes": 8104
+        },
+        "src/srepair/edit/b_networks.py": {
+          "git_blob": "cab9bcf4f64ff4da002e70841d0e87caa8b86c61",
+          "sha256": "7ab0dce8499e46e6e9f8015af7bb99f73c3a3f882f54fc2d29b9222d94bb0c08",
+          "bytes": 2694
+        },
+        "src/srepair/edit/b_train.py": {
+          "git_blob": "7a60151007c0ffe423308335a816ab83385c65ee",
+          "sha256": "024281c0962a62c1c57520c33cd2ad2eddae2860f5fb35c20c3124321038f8e0",
+          "bytes": 14946
+        },
+        "src/srepair/edit/b_soft.py": {
+          "git_blob": "9875e0338395a15ef0ad8929716d9614b191fe55",
+          "sha256": "6d3ee6994b1bbf983125efc0a2c323361b5265abef85f9f4c2212ea047111ce2",
+          "bytes": 6209
+        },
+        "src/srepair/edit/c_metrics.py": {
+          "git_blob": "0c47ad423c80c688e09f2f979fd1bb2a26deea35",
+          "sha256": "6cfc52958ab229566b414085e88aca3bd622ae3699838f1b5565b7f08c03ba3d",
+          "bytes": 16441
+        },
+        "src/srepair/edit/c_comparators.py": {
+          "git_blob": "dab163c2d5edc2973dd2db26675c36c4da61df1f",
+          "sha256": "9042b74345a3b9d0aca91d72aee2f208299e45ea6dc110a16d9fa15b42cf1440",
+          "bytes": 12002
+        },
+        "src/srepair/model/pointnet2.py": {
+          "git_blob": "ba35be50252b04cdb7291517bb484297495ca6e8",
+          "sha256": "1894b7406d619f85df2dede1d69085e3eb6f6651f991451141412633e9992bce",
+          "bytes": 4163
+        },
+        "src/srepair/edit/_frozen_drag_solver.py": {
+          "git_blob": "320b50d2357b904a321659ede6403bb754299d52",
+          "sha256": "a6aff08819df3d729abbc6cc2cff64c61ee489d42d371469809b5745a75b701a",
+          "bytes": 6642
+        },
+        "src/srepair/preprocess/dino_pca.py": {
+          "git_blob": "bdd28ce1ed8d0a89bae7aa5c65692c96eb6f2bf8",
+          "sha256": "6c726b79a419bda6089dfe2e10d75071975ce72b57026455745938c9e842752a",
+          "bytes": 5565
+        },
+        "src/srepair/preprocess/e7_subsets.py": {
+          "git_blob": "0e1747f4fc3b4ec1bcd430cc1b82cb03b0d5aa45",
+          "sha256": "9e08f0a2c515724ce785c6c126e593034af2fe6cfcfe43803129f410025c5b3c",
+          "bytes": 2803
+        },
+        "src/srepair/model/data.py": {
+          "git_blob": "401277f23b27cf08fe4489bcbe3a849b553c3a00",
+          "sha256": "dedc98525d128a078064340d8930bd7faf93ec70795cfbd29bc3dd0ed05b2828",
+          "bytes": 15396
+        }
+      }
+    },
+    "reexport": {
+      "commit": "6f49c94d812cc253d17487b8e3d2a8bc79bcadc7",
+      "files": {
+        "scripts/b_edit/export_coordinates.py": {
+          "git_blob": "0454c2392fe495c514d7a19b63ba734819e91155",
+          "sha256": "5b97fe958fb9ee587270ba561db433f58f64c5135a0a6aec1963647acbfa0843",
+          "bytes": 18522
+        },
+        "docs/b_edit_aws_runbook.md": {
+          "git_blob": "570ed0d5eb16d4f4f8fc8a100787b3750d676b63",
+          "sha256": "d7d3ce6a0e5695d01f55263cde76d487b4c0d8c3ff5373d7473b76f127654d91",
+          "bytes": 9459
+        },
+        "src/srepair/edit/b_data.py": {
+          "git_blob": "e45f74106a0870c9d31800e82b89570084d41025",
+          "sha256": "10bb6c11f64424a1e667b754695e5168d47097dffe5530db41d905e602dad97f",
+          "bytes": 8104
+        },
+        "src/srepair/edit/b_networks.py": {
+          "git_blob": "cab9bcf4f64ff4da002e70841d0e87caa8b86c61",
+          "sha256": "7ab0dce8499e46e6e9f8015af7bb99f73c3a3f882f54fc2d29b9222d94bb0c08",
+          "bytes": 2694
+        },
+        "src/srepair/edit/b_train.py": {
+          "git_blob": "7a60151007c0ffe423308335a816ab83385c65ee",
+          "sha256": "024281c0962a62c1c57520c33cd2ad2eddae2860f5fb35c20c3124321038f8e0",
+          "bytes": 14946
+        },
+        "src/srepair/edit/b_soft.py": {
+          "git_blob": "9875e0338395a15ef0ad8929716d9614b191fe55",
+          "sha256": "6d3ee6994b1bbf983125efc0a2c323361b5265abef85f9f4c2212ea047111ce2",
+          "bytes": 6209
+        },
+        "src/srepair/edit/c_metrics.py": {
+          "git_blob": "0c47ad423c80c688e09f2f979fd1bb2a26deea35",
+          "sha256": "6cfc52958ab229566b414085e88aca3bd622ae3699838f1b5565b7f08c03ba3d",
+          "bytes": 16441
+        },
+        "src/srepair/edit/c_comparators.py": {
+          "git_blob": "dab163c2d5edc2973dd2db26675c36c4da61df1f",
+          "sha256": "9042b74345a3b9d0aca91d72aee2f208299e45ea6dc110a16d9fa15b42cf1440",
+          "bytes": 12002
+        },
+        "src/srepair/model/pointnet2.py": {
+          "git_blob": "ba35be50252b04cdb7291517bb484297495ca6e8",
+          "sha256": "1894b7406d619f85df2dede1d69085e3eb6f6651f991451141412633e9992bce",
+          "bytes": 4163
+        },
+        "src/srepair/edit/_frozen_drag_solver.py": {
+          "git_blob": "320b50d2357b904a321659ede6403bb754299d52",
+          "sha256": "a6aff08819df3d729abbc6cc2cff64c61ee489d42d371469809b5745a75b701a",
+          "bytes": 6642
+        },
+        "src/srepair/preprocess/dino_pca.py": {
+          "git_blob": "bdd28ce1ed8d0a89bae7aa5c65692c96eb6f2bf8",
+          "sha256": "6c726b79a419bda6089dfe2e10d75071975ce72b57026455745938c9e842752a",
+          "bytes": 5565
+        },
+        "src/srepair/preprocess/e7_subsets.py": {
+          "git_blob": "0e1747f4fc3b4ec1bcd430cc1b82cb03b0d5aa45",
+          "sha256": "9e08f0a2c515724ce785c6c126e593034af2fe6cfcfe43803129f410025c5b3c",
+          "bytes": 2803
+        },
+        "src/srepair/model/data.py": {
+          "git_blob": "401277f23b27cf08fe4489bcbe3a849b553c3a00",
+          "sha256": "dedc98525d128a078064340d8930bd7faf93ec70795cfbd29bc3dd0ed05b2828",
+          "bytes": 15396
+        }
+      }
+    },
+    "c_replay": {
+      "commit": "d44c4965a13060ca03ab3a17398c044e08cbfbd0",
+      "files": {
+        "docs/b_edit_aws_runbook.md": {
+          "git_blob": "a2b3f154ef09d7bf118179c11da84b28f5e1d721",
+          "sha256": "db62fdea8ac907250ff26b21a6f2aac2a4b2d891da348149ef4674020da0ca2a",
+          "bytes": 5815
+        },
+        "src/srepair/edit/b_data.py": {
+          "git_blob": "e45f74106a0870c9d31800e82b89570084d41025",
+          "sha256": "10bb6c11f64424a1e667b754695e5168d47097dffe5530db41d905e602dad97f",
+          "bytes": 8104
+        },
+        "src/srepair/edit/b_networks.py": {
+          "git_blob": "cab9bcf4f64ff4da002e70841d0e87caa8b86c61",
+          "sha256": "7ab0dce8499e46e6e9f8015af7bb99f73c3a3f882f54fc2d29b9222d94bb0c08",
+          "bytes": 2694
+        },
+        "src/srepair/edit/b_train.py": {
+          "git_blob": "7a60151007c0ffe423308335a816ab83385c65ee",
+          "sha256": "024281c0962a62c1c57520c33cd2ad2eddae2860f5fb35c20c3124321038f8e0",
+          "bytes": 14946
+        },
+        "src/srepair/edit/b_soft.py": {
+          "git_blob": "9875e0338395a15ef0ad8929716d9614b191fe55",
+          "sha256": "6d3ee6994b1bbf983125efc0a2c323361b5265abef85f9f4c2212ea047111ce2",
+          "bytes": 6209
+        },
+        "src/srepair/edit/c_metrics.py": {
+          "git_blob": "0c47ad423c80c688e09f2f979fd1bb2a26deea35",
+          "sha256": "6cfc52958ab229566b414085e88aca3bd622ae3699838f1b5565b7f08c03ba3d",
+          "bytes": 16441
+        },
+        "src/srepair/edit/c_comparators.py": {
+          "git_blob": "dab163c2d5edc2973dd2db26675c36c4da61df1f",
+          "sha256": "9042b74345a3b9d0aca91d72aee2f208299e45ea6dc110a16d9fa15b42cf1440",
+          "bytes": 12002
+        },
+        "src/srepair/model/pointnet2.py": {
+          "git_blob": "ba35be50252b04cdb7291517bb484297495ca6e8",
+          "sha256": "1894b7406d619f85df2dede1d69085e3eb6f6651f991451141412633e9992bce",
+          "bytes": 4163
+        },
+        "src/srepair/edit/_frozen_drag_solver.py": {
+          "git_blob": "320b50d2357b904a321659ede6403bb754299d52",
+          "sha256": "a6aff08819df3d729abbc6cc2cff64c61ee489d42d371469809b5745a75b701a",
+          "bytes": 6642
+        },
+        "src/srepair/preprocess/dino_pca.py": {
+          "git_blob": "bdd28ce1ed8d0a89bae7aa5c65692c96eb6f2bf8",
+          "sha256": "6c726b79a419bda6089dfe2e10d75071975ce72b57026455745938c9e842752a",
+          "bytes": 5565
+        },
+        "src/srepair/preprocess/e7_subsets.py": {
+          "git_blob": "0e1747f4fc3b4ec1bcd430cc1b82cb03b0d5aa45",
+          "sha256": "9e08f0a2c515724ce785c6c126e593034af2fe6cfcfe43803129f410025c5b3c",
+          "bytes": 2803
+        },
+        "src/srepair/model/data.py": {
+          "git_blob": "401277f23b27cf08fe4489bcbe3a849b553c3a00",
+          "sha256": "dedc98525d128a078064340d8930bd7faf93ec70795cfbd29bc3dd0ed05b2828",
+          "bytes": 15396
+        },
+        "src/srepair/edit/c_editor_replay.py": {
+          "git_blob": "aff676bd07eb7c06eb9e50ee4dcefd964f93f631",
+          "sha256": "30742f09236de0b87cb94a9902a38cd2bc2a04d329bf02afc9a91a1f6ba7d190",
+          "bytes": 15832
+        }
+      }
+    }
+  },
+  "training_to_reexport_changed_paths": [
+    "docs/b_edit_aws_runbook.md",
+    "scripts/b_edit/export_coordinates.py"
+  ]
+}

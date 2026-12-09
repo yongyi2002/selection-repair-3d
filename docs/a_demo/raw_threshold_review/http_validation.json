@@ -1,0 +1,18 @@
+[
+  {
+    "protocol": "click",
+    "raw_threshold": 0.1,
+    "repair_threshold": 0.4
+  },
+  {
+    "protocol": "text",
+    "raw_threshold": 0.5,
+    "repair_threshold": 0.2
+  },
+  {
+    "invalid_target_http_status": 400,
+    "message": {
+      "error": "Target must be an integer in the available target range"
+    }
+  }
+]

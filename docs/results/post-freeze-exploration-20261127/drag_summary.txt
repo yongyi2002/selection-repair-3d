@@ -1,0 +1,19 @@
+Errors are RMS distance to the GT-mask result of the same editor, in units of the drag length (lower is better).
+
+== click (both drag directions pooled)
+editor part           raw  repair  repair-raw             95% CI
+lbs    target       0.752   0.356      -0.395 [-0.435, -0.356]
+lbs    background   0.180   0.231      +0.051 [+0.017, +0.084]
+arap   target       0.271   0.183      -0.088 [-0.130, -0.042]
+arap   background   0.326   0.222      -0.104 [-0.145, -0.064]
+asap   target       0.269   0.181      -0.088 [-0.131, -0.043]
+asap   background   0.328   0.223      -0.105 [-0.145, -0.064]
+
+== text (both drag directions pooled)
+editor part           raw  repair  repair-raw             95% CI
+lbs    target       0.592   0.458      -0.134 [-0.169, -0.099]
+lbs    background   0.426   0.449      +0.022 [-0.009, +0.054]
+arap   target       0.227   0.197      -0.030 [-0.062, +0.002]
+arap   background   0.516   0.490      -0.026 [-0.055, +0.002]
+asap   target       0.226   0.196      -0.030 [-0.062, +0.001]
+asap   background   0.519   0.493      -0.025 [-0.053, +0.004]

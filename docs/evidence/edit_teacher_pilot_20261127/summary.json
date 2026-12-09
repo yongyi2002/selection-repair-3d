@@ -1,0 +1,32 @@
+{
+  "scope": "Train-only teacher diagnostics, not training labels; no model trained",
+  "protocol_commit": "5cec4e7ef45fb5e75cf3ef870d86b9b3fb88a6e6",
+  "objects": 18,
+  "targets": 123,
+  "excluded_empty_anchor": 0,
+  "targets_with_unconstrained_components": 0,
+  "targets_with_outside_controls": 9,
+  "targets_with_duplicate_controls": 4,
+  "solves": 1968,
+  "successful_solves": 1968,
+  "failed_solves": 0,
+  "median_solve_seconds": 0.11328431247966364,
+  "p95_solve_seconds": 0.15741427498869592,
+  "max_control_error_over_drag": 3.1924125921277847e-15,
+  "max_anchor_displacement_over_drag": 0.0,
+  "max_displacement_over_drag": 1.2079900366203646,
+  "estimated_39744_serial_seconds_mean": 4758.499406622973,
+  "elapsed_seconds": 239.16934008395765,
+  "environment": {
+    "python": "3.13.9",
+    "numpy": "2.3.5",
+    "scipy": "1.16.3",
+    "threads_env": {
+      "OPENBLAS_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "VECLIB_MAXIMUM_THREADS": "1"
+    }
+  },
+  "max_xyz_snap_distance_over_height": 0.13498312929027617,
+  "interpretation": "Numerical pilot succeeded under revision 1. This is not validation of naturalness. Nine targets have outside-GT sampled controls; four targets have two clicks mapped to one sampled control. Preserve them and explicitly confirm handling before training-label production. Timing estimates are serial extrapolations, not measured parallel throughput."
+}

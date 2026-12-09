@@ -1,0 +1,130 @@
+{
+  "schema": "srepair_test_report_extraction_review_v1",
+  "complete": true,
+  "mode": "test",
+  "execution_tag": "freeze-2026-11-28",
+  "execution_commit": "07b031e83a675adf337401a0747d82f27971b0bd",
+  "execution_config_sha256": "9b5ead3ae520c5217acfc1216a8bf920cc267dd0e621f494271d37d90e65703c",
+  "csv_json_tables_checked": 17,
+  "csv_json_numeric_cells_checked": 23164,
+  "all_expected_shapes_present": true,
+  "no_absent_test_groups": true,
+  "point_sam_e4_mean_differences_only": true,
+  "all_five_e5_taus_and_four_cells_retained": true,
+  "original_object_arrays_read": false,
+  "probability_values_loaded": false,
+  "bootstrap_recomputed": false,
+  "inference_performed": false,
+  "frozen_source_or_tag_changed": false,
+  "tables": {
+    "e4": {
+      "csv_rows": 48,
+      "json_rows": 48,
+      "match": true,
+      "sha256": "5035dcfa64f5edb9b56f21ccc1aa9a5b7ef456ae6539ffd7af912be06f283661"
+    },
+    "e4_category_means": {
+      "csv_rows": 192,
+      "json_rows": 192,
+      "match": true,
+      "sha256": "1ca7d61d7ed6000ac79449a77a1b4592c75f1e9da0bad0cd630696953691f347"
+    },
+    "e4_paired_raw_smooth": {
+      "csv_rows": 24,
+      "json_rows": 24,
+      "match": true,
+      "sha256": "f4f305c5e5dd372ae0fd2555016500827fb5b30f80142586958c95824158da31"
+    },
+    "pointsam_mean_differences": {
+      "csv_rows": 12,
+      "json_rows": 12,
+      "match": true,
+      "sha256": "b6364674ef1f9963fd4059e507148f631ed5b60dab67dfff09f68ca448851478"
+    },
+    "q2_dino": {
+      "csv_rows": 12,
+      "json_rows": 12,
+      "match": true,
+      "sha256": "41c8e92e6baa565ef9883bf861cf9caef4b9bada5bbcf4659cf5fa043ea628c5"
+    },
+    "q2_text_controls": {
+      "csv_rows": 12,
+      "json_rows": 12,
+      "match": true,
+      "sha256": "e58b014022a1285b0137fac5d4fa7d6bab5fece969c1bbfbb2571c058d9dfa0e"
+    },
+    "q2_category_mean_differences": {
+      "csv_rows": 48,
+      "json_rows": 48,
+      "match": true,
+      "sha256": "d0ce1637784d2d259f756c79cd5c543c4ac7d9729f784b782e57ed094cef1e70"
+    },
+    "q3_real_minus_sim": {
+      "csv_rows": 12,
+      "json_rows": 12,
+      "match": true,
+      "sha256": "6246b1e1808f3619099889fce93bf8849d846fc73c768382e041b94c2c339223"
+    },
+    "e7": {
+      "csv_rows": 36,
+      "json_rows": 36,
+      "match": true,
+      "sha256": "bbae3bd644fc658962b5618b0adafd70793d0ebea867a1bbe0c0f2fa7913a659"
+    },
+    "e7_subset_minus_p100": {
+      "csv_rows": 24,
+      "json_rows": 24,
+      "match": true,
+      "sha256": "748178bcacb8cbb069b9353ab7c37cd4bc926c4a972ec2060675e61284407162"
+    },
+    "q1_all_conditions": {
+      "csv_rows": 432,
+      "json_rows": 432,
+      "match": true,
+      "sha256": "5dbb135c07173c60b44379007bac6cf8a5ef926329d5f6eb10de4807ef5adaf3"
+    },
+    "q1_same_condition_differences": {
+      "csv_rows": 324,
+      "json_rows": 324,
+      "match": true,
+      "sha256": "10edfde8007f8444f240120740988c1470611c08cee701c1f236156251798e8b"
+    },
+    "e5_continuous": {
+      "csv_rows": 192,
+      "json_rows": 192,
+      "match": true,
+      "sha256": "bfd61382d0e36f582debd1e4f6b31914dfdeed6ea390432643b5a723df7324dd"
+    },
+    "e5_strict": {
+      "csv_rows": 320,
+      "json_rows": 320,
+      "match": true,
+      "sha256": "08f074b28353f391e7a7b20f321c23d2b2638822180f46f4e4c13c6aeb07fb9f"
+    },
+    "e5_sensitivity_all_taus": {
+      "csv_rows": 640,
+      "json_rows": 640,
+      "match": true,
+      "sha256": "f9e7b53afdfd35cf4380b2e14e8d4d77ab36538aacf0172fcbc7959d80d7d61d"
+    },
+    "e5_paired_descriptive": {
+      "csv_rows": 624,
+      "json_rows": 624,
+      "match": true,
+      "sha256": "d80f92f0c1ad0daa660a2d0f6abbd20c0430ff419783be882686c532efd1ae8d"
+    },
+    "e5_invalid_and_gt_counts": {
+      "csv_rows": 64,
+      "json_rows": 64,
+      "match": true,
+      "sha256": "54d2a64a671c7969d2a18970941788dfc3a730046862cd505b0b59f229bc1446"
+    }
+  },
+  "source_sha256": {
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-final-20261126/outputs/final_freeze_20261126/test/native/SUMMARY.json": "9227c79f4f861502fe75885c1b1dd9758f90cb6d1992f0fda43dc53e702854ff",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-final-20261126/outputs/final_freeze_20261126/test/downstream/SUMMARY.json": "256dcfaa67fe2289820eccaab9cecb572492dae2f7ddd0b2fc1dac24a0787e8b",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-final-20261126/outputs/final_freeze_20261126/test/downstream/aggregate/summary.json": "f004902d0522a3f631ff91cce6eb3dc4ccb1d74c139628395bf21feb01bcca66",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-final-20261126/outputs/final_freeze_20261126/test/downstream/sensitivity/summary.json": "8154f844cce7a44823a4035610a483ff48341af26da3e59772a21094d2612f4a"
+  },
+  "extracted_tables_sha256": "f931862401b84a6b8f78e614546bdc028715e042aac23dfd60fa9280ce7f41b6"
+}

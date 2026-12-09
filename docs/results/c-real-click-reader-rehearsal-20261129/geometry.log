@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-coordinate-compare-20261128/scripts/c_edit/rehearse_read_adapter.py", line 100, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-coordinate-compare-20261128/scripts/c_edit/rehearse_read_adapter.py", line 99, in main
+    geo.run(a.config,PLAN,a.out,workers=6)
+  File "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-coordinate-compare-20261128/src/srepair/edit/c_editor_geometric_val.py", line 228, in run
+    require(all(v == '1' for v in registration['environment']['threads'].values()), 'All numerical library thread counts must be one')
+  File "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-coordinate-compare-20261128/src/srepair/edit/c_editor_geometric_val.py", line 48, in require
+    raise ValueError(message)
+ValueError: All numerical library thread counts must be one

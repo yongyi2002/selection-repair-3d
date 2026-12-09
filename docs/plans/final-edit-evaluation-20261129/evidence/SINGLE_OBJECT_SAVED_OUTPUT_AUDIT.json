@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "rehearsal": true,
+  "objects": 1,
+  "valid_targets": 1,
+  "conditions": 448,
+  "coordinate_groups": 28,
+  "raw_network_coordinate_groups": 18,
+  "clamped_control_maximum_error": 0.0,
+  "all_output_file_hashes_verified": 19,
+  "network_or_solver_calls": 0,
+  "plan_sha256": "e174fb0a5d815db9accfd42732170c4e25ff11d27f034ab68ab21810d7172e5e"
+}

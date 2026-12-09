@@ -1,0 +1,302 @@
+{
+  "objects": [
+    {
+      "object_id": "bed1a8dcee254e7d86774d3d5858a119",
+      "category": "Bookcase",
+      "mesh": "work/scale_cpu/meshes/bed1a8dcee254e7d86774d3d5858a119.glb",
+      "annotation": "work/scale_cpu/annotations/bed1a8dcee254e7d86774d3d5858a119.json",
+      "development_only": true,
+      "split": "train",
+      "seen": true
+    },
+    {
+      "object_id": "5d59c748ed7f4809ba97f82f2005961e",
+      "category": "Chair",
+      "mesh": "work/scale_cpu/meshes/5d59c748ed7f4809ba97f82f2005961e.glb",
+      "annotation": "work/scale_cpu/annotations/5d59c748ed7f4809ba97f82f2005961e.json",
+      "development_only": true,
+      "split": "train",
+      "seen": true
+    },
+    {
+      "object_id": "902ba8dad363458b8df115082f4b1446",
+      "category": "Lamp",
+      "mesh": "work/scale_cpu/meshes/902ba8dad363458b8df115082f4b1446.glb",
+      "annotation": "work/scale_cpu/annotations/902ba8dad363458b8df115082f4b1446.json",
+      "development_only": true,
+      "split": "train",
+      "seen": true
+    },
+    {
+      "object_id": "0c0d1ef46bc54af68585343ec35b0f94",
+      "category": "Mug",
+      "mesh": "work/scale_cpu/meshes/0c0d1ef46bc54af68585343ec35b0f94.glb",
+      "annotation": "work/scale_cpu/annotations/0c0d1ef46bc54af68585343ec35b0f94.json",
+      "development_only": true,
+      "split": "train",
+      "seen": true
+    },
+    {
+      "object_id": "fe8ad77ef3c946e19dea7e541981d557",
+      "category": "Sofa",
+      "mesh": "work/scale_cpu/meshes/fe8ad77ef3c946e19dea7e541981d557.glb",
+      "annotation": "work/scale_cpu/annotations/fe8ad77ef3c946e19dea7e541981d557.json",
+      "development_only": true,
+      "split": "train",
+      "seen": true
+    },
+    {
+      "object_id": "63ecc2ab01cc482d8c92fc51e1d3d871",
+      "category": "Table",
+      "annotation": "work/partnext/raw/000-000/63ecc2ab01cc482d8c92fc51e1d3d871/63ecc2ab01cc482d8c92fc51e1d3d871.json",
+      "mesh": "work/partnext/meshes/63ecc2ab01cc482d8c92fc51e1d3d871.glb"
+    },
+    {
+      "object_id": "3e76f7646a7b4c7babcdbff639d75018",
+      "category": "Bookcase",
+      "mesh": "work/scale_cpu/meshes/3e76f7646a7b4c7babcdbff639d75018.glb",
+      "annotation": "work/scale_cpu/annotations/3e76f7646a7b4c7babcdbff639d75018.json",
+      "development_only": true,
+      "split": "train",
+      "seen": true
+    },
+    {
+      "object_id": "7360a05ccf814288a9a7ba34624746bd",
+      "category": "Bookcase",
+      "mesh": "work/scale_cpu/meshes/7360a05ccf814288a9a7ba34624746bd.glb",
+      "annotation": "work/scale_cpu/annotations/7360a05ccf814288a9a7ba34624746bd.json",
+      "development_only": true,
+      "split": "train",
+      "seen": true
+    },
+    {
+      "object_id": "9e56cdd3d1584ffbafed094c7b26afae",
+      "category": "Bookcase",
+      "annotation": "work/partnext/raw/000-000/9e56cdd3d1584ffbafed094c7b26afae/9e56cdd3d1584ffbafed094c7b26afae.json",
+      "mesh": "work/partnext/meshes/9e56cdd3d1584ffbafed094c7b26afae.glb"
+    },
+    {
+      "object_id": "ae3079ea24a6489d9defbf4622daa943",
+      "category": "Bookcase",
+      "annotation": "work/partnext/raw/000-000/ae3079ea24a6489d9defbf4622daa943/ae3079ea24a6489d9defbf4622daa943.json",
+      "mesh": "work/partnext/meshes/ae3079ea24a6489d9defbf4622daa943.glb"
+    },
+    {
+      "object_id": "4a2a6bb347894816aaaa3e77244a8da5",
+      "category": "Chair",
+      "mesh": "work/scale_cpu/meshes/4a2a6bb347894816aaaa3e77244a8da5.glb",
+      "annotation": "work/scale_cpu/annotations/4a2a6bb347894816aaaa3e77244a8da5.json",
+      "development_only": true,
+      "split": "train",
+      "seen": true
+    },
+    {
+      "object_id": "84e8c22660304a8fb4d73784e949428c",
+      "category": "Chair",
+      "mesh": "work/scale_cpu/meshes/84e8c22660304a8fb4d73784e949428c.glb",
+      "annotation": "work/scale_cpu/annotations/84e8c22660304a8fb4d73784e949428c.json",
+      "development_only": true,
+      "split": "train",
+      "seen": true
+    },
+    {
+      "object_id": "974a7e2baeff4b74a673947b2fec4221",
+      "category": "Chair",
+      "mesh": "work/scale_cpu/meshes/974a7e2baeff4b74a673947b2fec4221.glb",
+      "annotation": "work/scale_cpu/annotations/974a7e2baeff4b74a673947b2fec4221.json",
+      "development_only": true,
+      "split": "train",
+      "seen": true
+    },
+    {
+      "object_id": "e94e66553d02432eb69233d1936d7f8e",
+      "category": "Chair",
+      "mesh": "work/scale_cpu/meshes/e94e66553d02432eb69233d1936d7f8e.glb",
+      "annotation": "work/scale_cpu/annotations/e94e66553d02432eb69233d1936d7f8e.json",
+      "development_only": true,
+      "split": "train",
+      "seen": true
+    },
+    {
+      "object_id": "06579eef87e949efacfc795eadab03ed",
+      "category": "Lamp",
+      "mesh": "work/scale_cpu/meshes/06579eef87e949efacfc795eadab03ed.glb",
+      "annotation": "work/scale_cpu/annotations/06579eef87e949efacfc795eadab03ed.json",
+      "development_only": true,
+      "split": "train",
+      "seen": true
+    },
+    {
+      "object_id": "7f6292b4511d44d1a30eff3050f7643f",
+      "category": "Lamp",
+      "mesh": "work/scale_cpu/meshes/7f6292b4511d44d1a30eff3050f7643f.glb",
+      "annotation": "work/scale_cpu/annotations/7f6292b4511d44d1a30eff3050f7643f.json",
+      "development_only": true,
+      "split": "train",
+      "seen": true
+    },
+    {
+      "object_id": "93adf1b335604f2caf05d2355fd1e536",
+      "category": "Lamp",
+      "mesh": "work/scale_cpu/meshes/93adf1b335604f2caf05d2355fd1e536.glb",
+      "annotation": "work/scale_cpu/annotations/93adf1b335604f2caf05d2355fd1e536.json",
+      "development_only": true,
+      "split": "train",
+      "seen": true
+    },
+    {
+      "object_id": "f6c6e00b954e48bd939567f705f11618",
+      "category": "Lamp",
+      "annotation": "work/partnext/raw/000-000/f6c6e00b954e48bd939567f705f11618/f6c6e00b954e48bd939567f705f11618.json",
+      "mesh": "work/partnext/meshes/f6c6e00b954e48bd939567f705f11618.glb"
+    },
+    {
+      "object_id": "65c6b2a568fa46879110348e0f16e383",
+      "category": "Mug",
+      "mesh": "work/scale_cpu/meshes/65c6b2a568fa46879110348e0f16e383.glb",
+      "annotation": "work/scale_cpu/annotations/65c6b2a568fa46879110348e0f16e383.json",
+      "development_only": true,
+      "split": "train",
+      "seen": true
+    },
+    {
+      "object_id": "703632b5b137449ab0fb736580e5d5f4",
+      "category": "Mug",
+      "mesh": "work/scale_cpu/meshes/703632b5b137449ab0fb736580e5d5f4.glb",
+      "annotation": "work/scale_cpu/annotations/703632b5b137449ab0fb736580e5d5f4.json",
+      "development_only": true,
+      "split": "train",
+      "seen": true
+    },
+    {
+      "object_id": "7aa0bc6b99b04a7490be96c0fd766f87",
+      "category": "Mug",
+      "annotation": "work/partnext/raw/000-000/7aa0bc6b99b04a7490be96c0fd766f87/7aa0bc6b99b04a7490be96c0fd766f87.json",
+      "mesh": "work/partnext/meshes/7aa0bc6b99b04a7490be96c0fd766f87.glb"
+    },
+    {
+      "object_id": "7bc2b14a48d1413e9375c32a53e3ee6f",
+      "category": "Mug",
+      "mesh": "work/scale_cpu/meshes/7bc2b14a48d1413e9375c32a53e3ee6f.glb",
+      "annotation": "work/scale_cpu/annotations/7bc2b14a48d1413e9375c32a53e3ee6f.json",
+      "development_only": true,
+      "split": "train",
+      "seen": true
+    },
+    {
+      "object_id": "2d97a5e775a342d6ba9f545d15ac7a0c",
+      "category": "Sofa",
+      "mesh": "work/scale_cpu/meshes/2d97a5e775a342d6ba9f545d15ac7a0c.glb",
+      "annotation": "work/scale_cpu/annotations/2d97a5e775a342d6ba9f545d15ac7a0c.json",
+      "development_only": true,
+      "split": "train",
+      "seen": true
+    },
+    {
+      "object_id": "408eb682fb584be8ae034ef613f8699d",
+      "category": "Sofa",
+      "mesh": "work/scale_cpu/meshes/408eb682fb584be8ae034ef613f8699d.glb",
+      "annotation": "work/scale_cpu/annotations/408eb682fb584be8ae034ef613f8699d.json",
+      "development_only": true,
+      "split": "train",
+      "seen": true
+    },
+    {
+      "object_id": "4f8b5dea8b5942f391563725cfc45d54",
+      "category": "Sofa",
+      "mesh": "work/scale_cpu/meshes/4f8b5dea8b5942f391563725cfc45d54.glb",
+      "annotation": "work/scale_cpu/annotations/4f8b5dea8b5942f391563725cfc45d54.json",
+      "development_only": true,
+      "split": "train",
+      "seen": true
+    },
+    {
+      "object_id": "02302fca239e4d7a9d26ce5cc46225e5",
+      "category": "Table",
+      "annotation": "work/partnext/raw/000-000/02302fca239e4d7a9d26ce5cc46225e5/02302fca239e4d7a9d26ce5cc46225e5.json",
+      "mesh": "work/partnext/meshes/02302fca239e4d7a9d26ce5cc46225e5.glb"
+    },
+    {
+      "object_id": "03e6f9553e6b4b59811cadbbc38b046a",
+      "category": "Table",
+      "annotation": "work/partnext/raw/000-000/03e6f9553e6b4b59811cadbbc38b046a/03e6f9553e6b4b59811cadbbc38b046a.json",
+      "mesh": "work/partnext/meshes/03e6f9553e6b4b59811cadbbc38b046a.glb"
+    },
+    {
+      "object_id": "0bd2788e6e4e4080a341c1cb9ccd9977",
+      "category": "Table",
+      "annotation": "work/partnext/raw/000-000/0bd2788e6e4e4080a341c1cb9ccd9977/0bd2788e6e4e4080a341c1cb9ccd9977.json",
+      "mesh": "work/partnext/meshes/0bd2788e6e4e4080a341c1cb9ccd9977.glb"
+    },
+    {
+      "object_id": "3eea6d450c124323adb827f46266c1cc",
+      "category": "Table",
+      "annotation": "work/partnext/raw/000-000/3eea6d450c124323adb827f46266c1cc/3eea6d450c124323adb827f46266c1cc.json",
+      "mesh": "work/partnext/meshes/3eea6d450c124323adb827f46266c1cc.glb"
+    },
+    {
+      "object_id": "b98c6e01d57646398a9f68b1fc8ac124",
+      "category": "Table",
+      "annotation": "work/partnext/raw/000-000/b98c6e01d57646398a9f68b1fc8ac124/b98c6e01d57646398a9f68b1fc8ac124.json",
+      "mesh": "work/partnext/meshes/b98c6e01d57646398a9f68b1fc8ac124.glb"
+    }
+  ],
+  "tuning_ids": [
+    "bed1a8dcee254e7d86774d3d5858a119",
+    "5d59c748ed7f4809ba97f82f2005961e",
+    "902ba8dad363458b8df115082f4b1446",
+    "0c0d1ef46bc54af68585343ec35b0f94",
+    "fe8ad77ef3c946e19dea7e541981d557",
+    "63ecc2ab01cc482d8c92fc51e1d3d871"
+  ],
+  "validation_ids": [
+    "3e76f7646a7b4c7babcdbff639d75018",
+    "7360a05ccf814288a9a7ba34624746bd",
+    "9e56cdd3d1584ffbafed094c7b26afae",
+    "ae3079ea24a6489d9defbf4622daa943",
+    "4a2a6bb347894816aaaa3e77244a8da5",
+    "84e8c22660304a8fb4d73784e949428c",
+    "974a7e2baeff4b74a673947b2fec4221",
+    "e94e66553d02432eb69233d1936d7f8e",
+    "06579eef87e949efacfc795eadab03ed",
+    "7f6292b4511d44d1a30eff3050f7643f",
+    "93adf1b335604f2caf05d2355fd1e536",
+    "f6c6e00b954e48bd939567f705f11618",
+    "65c6b2a568fa46879110348e0f16e383",
+    "703632b5b137449ab0fb736580e5d5f4",
+    "7aa0bc6b99b04a7490be96c0fd766f87",
+    "7bc2b14a48d1413e9375c32a53e3ee6f",
+    "2d97a5e775a342d6ba9f545d15ac7a0c",
+    "408eb682fb584be8ae034ef613f8699d",
+    "4f8b5dea8b5942f391563725cfc45d54",
+    "02302fca239e4d7a9d26ce5cc46225e5",
+    "03e6f9553e6b4b59811cadbbc38b046a",
+    "0bd2788e6e4e4080a341c1cb9ccd9977",
+    "3eea6d450c124323adb827f46266c1cc",
+    "b98c6e01d57646398a9f68b1fc8ac124"
+  ],
+  "variants": [
+    "original__all__quality",
+    "original__all__consistent",
+    "original__all__clipped",
+    "original__non_enclosing__quality",
+    "original__non_enclosing__consistent",
+    "original__non_enclosing__clipped",
+    "context__all__quality",
+    "context__all__consistent",
+    "context__all__clipped",
+    "context__non_enclosing__quality",
+    "context__non_enclosing__consistent",
+    "context__non_enclosing__clipped"
+  ],
+  "baseline": "original__all__quality",
+  "context_query": "original part phrase without trailing period + of the + lowercase object category + period; no leaf targets merged",
+  "box_filter": {
+    "containment": 0.9,
+    "small_large_area_max": 0.5
+  },
+  "sam_consistency_score": "predicted quality - 0.5 * foreground fraction outside detection box",
+  "clipped": "original selected SAM mask zeroed outside detection box",
+  "selection_rule": "Choose on 6 fixed objects only: object-macro IoU gain >=.01 and collision target fraction reduction >=.05; maximize mean object IoU minus .2 collision fraction. Require remaining 24 objects IoU no worse by >.01 and collision reduction >=.05 AND all original 30-object gates. No individual GT-based candidate selection.",
+  "scope": "All 30 were development data already. The 24-object confirmation is not an untouched final test. Keep all failures. No original output overwritten."
+}

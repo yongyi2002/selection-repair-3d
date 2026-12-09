@@ -1,0 +1,22 @@
+{
+  "schema": "srepair_c_edit_implementation_readiness_v1",
+  "protocol_commit": "e8d0b5ad0a122e045c5662857e255edbc63544a2",
+  "based_on_immutable_tag": "freeze-2026-11-28",
+  "source_files_sha256": {
+    "src/srepair/edit/__init__.py": "1cc9b3b400902f5e4b27c60fc8ec912448c6454f6d7f6abbd206ca59f709edb3",
+    "src/srepair/edit/_frozen_drag_solver.py": "a6aff08819df3d729abbc6cc2cff64c61ee489d42d371469809b5745a75b701a",
+    "src/srepair/edit/c_comparators.py": "9042b74345a3b9d0aca91d72aee2f208299e45ea6dc110a16d9fa15b42cf1440",
+    "src/srepair/edit/c_metrics.py": "6cfc52958ab229566b414085e88aca3bd622ae3699838f1b5565b7f08c03ba3d",
+    "src/srepair/edit/c_select_lambda.py": "32f137603d2892dfebbd7ef8b8c483c3a250faaaca75976e5ad50375a50da993",
+    "tests/test_c_edit_comparators.py": "26425d46c796c82520629c18c3632e11ab3c48748b4c437e91c4ed836da3efa7",
+    "tests/test_c_edit_metrics.py": "978ade3af0558a34a764081eda69882a4994da4861cc75ce7bc11867f9dc0956",
+    "tests/test_c_edit_selection.py": "7b617d580de097a733b84bdca91a7fbe9d1b8c5efe2e73d66ab23bcfdb19288a"
+  },
+  "synthetic_tests_passed": 36,
+  "synthetic_worker_observations": 432,
+  "real_lambda_selection_executed": false,
+  "real_lambda_frozen": false,
+  "trained_editing_network": false,
+  "original_test_or_new_heldout_accessed": false,
+  "readiness": "Implementation ready; requires separately admitted A55seenval references and completed registeredgrid before any realweightfreeze."
+}

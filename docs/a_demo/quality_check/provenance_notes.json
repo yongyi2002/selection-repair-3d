@@ -1,0 +1,5 @@
+{
+  "click_provenance": "All six requests replay stored GT-assisted benchmark coordinates. The legacy server details.exploratory string says user-created; that generic label is inaccurate for these calls. The registration and this correction take precedence. The inference code does not access GT masks.",
+  "source_hash_note": "During the Sofa request a logging-only source edit was briefly saved then reverted without restarting the running server. That interaction recorded the temporary on-disk source hash, not the already-loaded executable source. No inference computation was changed. Original logs are preserved.",
+  "loaded_source_sha256": "ff86298c9c9ae7d5d5962aba3828c5e7aac9076bde685cea990800955cc5c3f9"
+}

@@ -1,0 +1,118 @@
+{
+  "reviewed_commit": "6e4a675ae9b4f97ea03d1c1c43348d5e96e1739d",
+  "review_scope": "Read source, tests and committed seen-val JSON; ran synthetic baseline tests. No real test arrays, inference or new statistical resampling were used.",
+  "verdict": "Numerical core and saved development artifacts support preparing a proposed test registration. A new controlled test adapter and frozen single-batch runner are still required before execution.",
+  "source_bindings": {
+    "src/srepair/baselines/segment_vote.py": "1742c9e56ad1bbdcee6a6408d9ac6d1786b4f344ddc6b4a71fc1cd6563fee4bb",
+    "scripts/run_segment_vote.py": "a199d0f4559f72262d8d1327922083218dc542ef639a8865e243e9e54cbb6997",
+    "scripts/compare_segment_vote_val.py": "4ddcb1408729bb479d147ac61ce7aca46bf936ab16f1eecf8536bbd780343995",
+    "tests/test_segment_vote.py": "08a0918ba3e6794cad68f8f46bb2b8b689ac1e10cf8f07128f4b58076b02b202",
+    "src/srepair/eval/evaluate.py": "4845dfb93349200a0917081f44b4da54a376a84897c7f91214d67858c57cf380",
+    "src/srepair/eval/calibrate.py": "221a26f420fe8d2dfea8d3b2ee99530fe91dd6e9696dc9470db85b5ccaa00db9",
+    "src/srepair/eval/predictions.py": "b1a8c0d1eab436da39dbc9aed792641a564242800de8c8a7037ded94f98f3dce",
+    "src/srepair/eval/stats.py": "02fad5ec37a7efd91aaf4247ea6055c9e67744a081f04127ae5994b15fd343f2",
+    "docs/results/segment-vote-val-20261208/angle_selection_train.json": "60dd1ec0b784e34ea2e306c3f8cc0449d875873d566de79a9ca7852480f814b1",
+    "docs/results/segment-vote-val-20261208/comparison_val.json": "c630dbc4ca25e8f0983a0ad0bdc9099aaf8913a8dfe8059db5666b56cc51003f",
+    "docs/results/segment-vote-val-20261208/segvote_run.json": "383a4b3e0f49ce77cf6cb7968e2be9b809e49a1733451da2a0e71e34db212505",
+    "docs/results/segment-vote-val-20261208/segvote_oracle_run.json": "6510e8cc0a03483e461574d5ae5d141fc4e2d0577e6645bddbfcb6d75fdd797d"
+  },
+  "synthetic_tests": {
+    "passed": 6,
+    "exit_code": 0,
+    "environment": {
+      "python": "3.12.14 (main, Aug 25 2026, 13:50:33) [Clang 22.1.3 ]",
+      "numpy": "1.26.4",
+      "scipy": "1.15.3"
+    },
+    "initial_attempt": "Poster plotting venv lacked SciPy; switched to existing replay venv. No baseline numerical failure."
+  },
+  "core_review": {
+    "geometry_inputs": "points.npy only for segmentation; no GT or DINO feature array in geometric core",
+    "voting_inputs": "real raw float probabilities and protocol visibility; visible-only segment mean; no-visible segment score0; everypointinheritssegmentmean",
+    "text_target": "set_targets; raw_prompt_text_logit.npy; feat_vis.npy broadcast to targets",
+    "click_target": "instance_targets; raw_prompt_click_logit.npy; prompt_vis_click.npy target-wise",
+    "geometry": "float64 covariance normals; abs normal dot; angle<=10deg; bothendpointcurvature<=0.1; symmetric16NNconnectivity; smallcomponents<8 greedilymerged",
+    "merge_tie_rule": "existing NumPy ordering and argmax; label and nearest-neighbor ties rely on fixed library/runtime behavior",
+    "oracle": "GTinstance masks; overlaps assigned to firstlistedinstance; all uncoveredpointsoneadditionalpiece; votes and thresholds still imperfect, so not strictupperbound",
+    "train_selection": {
+      "objects": 290,
+      "chosen": {
+        "max_angle_deg": 10.0,
+        "max_curvature": 0.1
+      },
+      "split": "train",
+      "GT_use": "GT is used to select global geometry hyperparameters on train; not consumed by geometric prediction"
+    },
+    "thresholds": {
+      "segvote": {
+        "text": 0.5,
+        "click": 0.3
+      },
+      "segvote_oracle": {
+        "text": 0.6,
+        "click": 0.4
+      }
+    },
+    "threshold_ties": "Max categorymacroIoU; exactties closest0.5 thenlower; >= decision",
+    "statistics": "Targets→objects→equal categories; model seeds averaged perobject before paired categorystratified object bootstrap,5000draws",
+    "saved_repair_reproduction": {
+      "text": {
+        "seed0": 0.0,
+        "seed1": 0.0,
+        "seed2": 0.0
+      },
+      "click": {
+        "seed0": 0.0,
+        "seed1": 0.0,
+        "seed2": 0.0
+      }
+    },
+    "means": {
+      "text": {
+        "raw": 0.35044912638427045,
+        "smooth16": 0.38532998959707493,
+        "segvote": 0.3840075767750592,
+        "segvote_oracle": 0.493302818623271,
+        "repair": 0.42506015546661025
+      },
+      "click": {
+        "raw": 0.31153875735143255,
+        "smooth16": 0.4624800860219888,
+        "segvote": 0.42844932749427406,
+        "segvote_oracle": 0.6596628916218285,
+        "repair": 0.552918864379566
+      }
+    }
+  },
+  "execution_requirements": [
+    "Existing run_segment_vote.predict hardcodes split=val; original compare_segment_vote_val also hardcodes val and selects thresholds. Neither is an approved test runner.",
+    "Build controlled test wrapper around unchanged normal_segments/oracle_segments/vote and frozen >= thresholds. Do not rerunselect-angle or calibrate ontest.",
+    "Do not call generic evaluate.main unchanged: it recomputes raw and smoothing. Comparisons must reuse frozen existing pertarget/perobject records and unchanged main-model thresholds.",
+    "Bind four cells (geometry/oracle × text/click), exact original155 testIDs,55seen/100unseen, meta/points/raw/visibility/GT hashes, targetorder, code/environment, uniqueoutput andappendonlybatchlog.",
+    "Use oracle GT only for oracle partitioning/scoring, keep geometric prediction array-access separate. Freeze overlap/uncovered semantics.",
+    "Preflight and startedlog precede any testarrayread; failures preserveevidence and do not auto-retry. Fullval andsyntheticseen/unseen rehearsals needed beforeproductionadmission."
+  ],
+  "wording_corrections": [
+    "Puregeometry is notuseless: it improvesraw3.36/11.69pp but texttiesSmooth16 andclickislower. Fragmentcount45vs8suggestsmechanism,doesnotestablishcause.",
+    "Repair gains4.11/12.45pp are overthisfixedsegmentation baseline, notall3Dsegmentation methods.",
+    "Sharedoriginalgeometry/rawprompt/visibility is accurate; samefeaturesasDINOrepair isnot. Oracle getsGT.",
+    "GTsegmentvote is aGT-informeddiagnosticreference,notstrictperformanceupperbound. Boundaries/granularity arenotproven toexplainmostresidualerror.",
+    "README says old50.26camefrom1500updates; project main records identifythatarmas4000updates. Correctthisdocumentationtypo.",
+    "Both selectedgeometryparameters touchgridboundaries: angle10degistheloweranglebound; curvature0.1istheuppercurvaturebound. Do notexpandaftertest.",
+    "discover_objects reads every */meta.json before splitfiltering. Ifrootcontains500objects,claim no testobjectwasread istoobroad; no testarray/inference/scoring is thesupportedcodeclaim."
+  ],
+  "independent_fixed_setting_val_replay": {
+    "path": "/Users/twentee/Documents/Codex/2026-11-20/genj/outputs/segment_vote_registration_20261208/code_review/val_replay/REPLAY_RESULT.json",
+    "sha256": "7a738912eee752a1b3e433607b96c5f931e7d7963f02aee795970dda060f18aa",
+    "all_passed": true,
+    "objects": 55,
+    "text_targets": 239,
+    "click_targets": 460,
+    "seconds": 1.9754939172416925,
+    "max_abs_mean_difference": 0.0,
+    "max_abs_category_difference": 0.0,
+    "segmentation_counts_match_saved_for_all_objects": true,
+    "predictions": "val_replay/predictions/{segvote|segvote_oracle}/{text|click}",
+    "no_saved_B_prediction_probability_hashes_available": "Only committed summary and segmentcounts could be compared to B; no bytewise probability equality to original B files is claimed."
+  }
+}

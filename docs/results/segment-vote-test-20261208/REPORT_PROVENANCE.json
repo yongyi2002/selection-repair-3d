@@ -1,0 +1,13 @@
+{
+  "source": "/Users/twentee/Documents/Codex/2026-11-20/genj/outputs/segment_vote_registration_20261208/aws_user_direct_v1/downloaded/outputs/test-user-direct-v1",
+  "receipt_sha256": "82caf6c8fcd1ddf3bbfded9415cc704e5d5e64c222559c355d23af5343f5cf4d",
+  "summary_sha256": "bf19bf43508cdb7bb0578e81648028abc5097484bc6edeb36d6c97b13377dd37",
+  "render_code_sha256": "21d0d17a591afffa13b14d01fea2f16d7e84f31b4bf91aaabef12fd3f725948b",
+  "saved_outputs_only": true,
+  "generated": [
+    "README.md",
+    "method_metrics.csv",
+    "paired_contrasts.csv",
+    "category_metrics.csv"
+  ]
+}

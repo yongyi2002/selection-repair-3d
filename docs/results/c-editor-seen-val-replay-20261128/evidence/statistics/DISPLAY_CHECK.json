@@ -1,0 +1,11 @@
+{
+  "schema": "srepair_c_editor_statistics_display_check_v1",
+  "complete": true,
+  "result_sha256": "dc1444b3606c2f73d413dee15155027dabf3fd3edde4355de91dd6d01c2332d0",
+  "report_sha256": "a575ee5ec51cf2727a9fc1b2c5e5cb9b841f70d57cd831258afca30c7f68c3ef",
+  "source_csv_sha256": "11a310c8c103f42da232d11ae55a85ab742d810daedd1bc32c782450b10020c9",
+  "independent_fmean_checks": 21,
+  "maximum_category_macro_mean_difference": 1.1102230246251565e-16,
+  "observed_tradeoff_narrative_appended_from_completed_result": true,
+  "new_bootstrap_or_solver_or_model_execution": false
+}

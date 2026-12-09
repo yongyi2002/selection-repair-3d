@@ -1,0 +1,1 @@
+PASS: metric fixture, initial residual identity, test/unseen exclusion

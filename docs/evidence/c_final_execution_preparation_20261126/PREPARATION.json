@@ -1,0 +1,28 @@
+{
+  "schema": "srepair_final_execution_preparation_v1",
+  "client_date": "2026-11-26",
+  "confirmation_commit": "a26fa6243d6c7b1b7a68058af06c9a1f37e67554",
+  "approved_tag_name": "freeze-2026-11-28",
+  "execution_config_sha256": "9b5ead3ae520c5217acfc1216a8bf920cc267dd0e621f494271d37d90e65703c",
+  "source_fingerprints": 81,
+  "source_fingerprints_match": true,
+  "unit_tests_passed": 367,
+  "registered_only_pointsam_adapters": [
+    "text_mask",
+    "exact_click"
+  ],
+  "existing_model_and_baseline_sources_modified": false,
+  "formal_tag_created_by_preparation": false,
+  "formal_rehearsal_complete": false,
+  "production_test_arrays_read": false,
+  "new_scientific_training": false,
+  "development_smoke_is_not_official_rehearsal": true,
+  "source_sha256": {
+    "docs/evidence/c_final_execution_preparation_20261126/preflight.json": "5078e15858802499fab025df7259ab1144151a2cbef60615cfe2f1e788d9b346",
+    "docs/evidence/c_final_execution_preparation_20261126/PREFLIGHT.md": "66bad576f6a4b9eedcb7459c6828c3c6db671862487dd153da1e0c56f7c291fa",
+    "docs/evidence/c_final_execution_preparation_20261126/native_preflight.json": "c84258bd783f246d486e646f30cc05290957d8c676061504f1a93e7ccdff8600",
+    "docs/evidence/c_final_execution_preparation_20261126/native_development_smoke.json": "95058f385fe088a4b9f7c6461bd47a48fe7a9178d64cb42e5c3ece8db875790a",
+    "docs/evidence/c_final_execution_preparation_20261126/downstream_development_smoke.json": "6a294c72a5aec236edf309a1d5aeda62b0345125165d0c2bd277995a97888122",
+    "docs/evidence/c_final_execution_preparation_20261126/tests_pre_tag.log": "693cc3a49e6b171bfc7115d3cdd654a68fde825ae9e0570e8e3052bf5b1459dc"
+  }
+}

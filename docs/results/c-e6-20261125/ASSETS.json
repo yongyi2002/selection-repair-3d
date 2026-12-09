@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "repository": "https://github.com/yongyi2002/selection-repair",
+  "release_tag": "c-yunxiang-e6-20261125",
+  "release_page_url": "https://github.com/yongyi2002/selection-repair/releases/tag/c-yunxiang-e6-20261125",
+  "repository_result_directory": "docs/results/c-e6-20261125",
+  "assets": [
+    {
+      "filename": "c_e6_pointnet2_delivery_20261125.zip",
+      "role": "18 PointNet++ checkpoints, 990 validation probability arrays, six PCA copies and manifests",
+      "download_url": "https://github.com/yongyi2002/selection-repair/releases/download/c-yunxiang-e6-20261125/c_e6_pointnet2_delivery_20261125.zip",
+      "bytes": 63180352,
+      "sha256": "f34d739829f75effec438512df1e3bac85e8ca6487c6c25a8e987fae0a96224a"
+    },
+    {
+      "filename": "c_e6_pointnet2_delivery_20261125.zip.sha256",
+      "role": "SHA256 sidecar for c_e6_pointnet2_delivery_20261125.zip",
+      "download_url": "https://github.com/yongyi2002/selection-repair/releases/download/c-yunxiang-e6-20261125/c_e6_pointnet2_delivery_20261125.zip.sha256",
+      "bytes": 103,
+      "sha256": "2ca48c0c8b05548eb9af5714d1ed633eed51d28272c97fdc1e9017a278a6c43b"
+    },
+    {
+      "filename": "c_yunxiang_results_20261125.zip",
+      "role": "Portable English report, complete statistical evidence and frozen implementation/delivery source snapshot",
+      "download_url": "https://github.com/yongyi2002/selection-repair/releases/download/c-yunxiang-e6-20261125/c_yunxiang_results_20261125.zip",
+      "bytes": 6325127,
+      "sha256": "d2cf627a78c9117e062a8ffc25f7cc2ef76ff0f602ccfa93e7f372edd2896834"
+    },
+    {
+      "filename": "c_yunxiang_results_20261125.zip.sha256",
+      "role": "SHA256 sidecar for c_yunxiang_results_20261125.zip",
+      "download_url": "https://github.com/yongyi2002/selection-repair/releases/download/c-yunxiang-e6-20261125/c_yunxiang_results_20261125.zip.sha256",
+      "bytes": 98,
+      "sha256": "ffe4612e2bedbf0e2ffe665fc7d542a24155f1e03a37d8091dd8e4b08b8245d2"
+    },
+    {
+      "filename": "c_yunxiang_followup_20261125.zip",
+      "role": "Additive source audit, 36 actual checkpoint replays, PointNet++ E5 and complete supporting evidence",
+      "download_url": "https://github.com/yongyi2002/selection-repair/releases/download/c-yunxiang-e6-20261125/c_yunxiang_followup_20261125.zip",
+      "bytes": 118569616,
+      "sha256": "c2eb0535f87e7d681f90e5d17564a4eac1af07b0a6c9d8923a84d0e4f20e72cc"
+    },
+    {
+      "filename": "c_yunxiang_followup_20261125.zip.sha256",
+      "role": "SHA256 sidecar for the additive follow-up supplement",
+      "download_url": "https://github.com/yongyi2002/selection-repair/releases/download/c-yunxiang-e6-20261125/c_yunxiang_followup_20261125.zip.sha256",
+      "bytes": 99,
+      "sha256": "2bf462749785468cac0ac276dc0dc454d42ac5d109f0849fa8656796e40ccab4"
+    },
+    {
+      "filename": "c_e5_sensitivity_20261125.zip",
+      "role": "Post-hoc E5 continuous outcomes, paired intervals, all background tolerances, PNG/PDF and reproducibility evidence",
+      "download_url": "https://github.com/yongyi2002/selection-repair/releases/download/c-yunxiang-e6-20261125/c_e5_sensitivity_20261125.zip",
+      "bytes": 1258111,
+      "sha256": "f72385a6a0baa4b82da23e31602a7040691f4b71a67c9c046f8163c9b6b1fa9f"
+    },
+    {
+      "filename": "c_e5_sensitivity_20261125.zip.sha256",
+      "role": "SHA256 sidecar for the E5 continuous/sensitivity supplement",
+      "download_url": "https://github.com/yongyi2002/selection-repair/releases/download/c-yunxiang-e6-20261125/c_e5_sensitivity_20261125.zip.sha256",
+      "bytes": 96,
+      "sha256": "bf4b92244f6b86dc6060af15ae44a76026b5f03e597ce6496096f5a132033260"
+    }
+  ],
+  "figures": [
+    {
+      "repository_path": "docs/figures/c_e6_20261125_backbone.png",
+      "markdown_path": "../../figures/c_e6_20261125_backbone.png",
+      "sha256": "066f743da625dffe9f2e0b060da8669bd56fff7e3fac78aec4836948fa0fece8",
+      "bytes": 61871
+    },
+    {
+      "repository_path": "docs/figures/c_e6_20261125_inputs.png",
+      "markdown_path": "../../figures/c_e6_20261125_inputs.png",
+      "sha256": "785daf7050ebb3eba3a0e2c5d20a2819279a4005084c94ec35ab8f60f032edea",
+      "bytes": 80793
+    }
+  ],
+  "embedded_source_snapshot": {
+    "container_asset": "c_yunxiang_results_20261125.zip",
+    "member_path": "source/c_e6_source_1dd6aba.tar.gz",
+    "commit": "1dd6aba3f54706c608a24605620b1c34a9d8373f",
+    "sha256": "7b00f7336baf22f45249384af6b7cc0e20ffbdddafbff2023482a5805b8343ca",
+    "bytes": 481361,
+    "role": "Frozen implementation/delivery snapshot associated with this study; includes post-training reporting/audit changes. Scientific model source is bound by per-run audit.model_code_sha256. Not the training-start commit or current remote HEAD."
+  },
+  "index_role": "Expected artifact names, download locations, byte sizes and SHA-256 checksums; verify downloaded bytes before use."
+}

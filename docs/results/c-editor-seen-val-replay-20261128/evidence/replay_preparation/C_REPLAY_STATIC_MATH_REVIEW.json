@@ -1,0 +1,24 @@
+{
+  "scope": "Static metric/features review plus synthetic oracle tests authored; no real model forward or new held-out access.",
+  "reviewed_file_sha256": "30742f09236de0b87cb94a9902a38cd2bc2a04d329bf02afc9a91a1f6ba7d190",
+  "test_file_sha256": "50abd28294b8825c41874a84013e9671eb47f531b5f47c090e81cdf570806431",
+  "math_verdict": "No blocking formula mismatch for the accepted finite, positive-height/reference, unique-control population.",
+  "verified_definitions": [
+    "Euclidean vector RMS divided by drag length, equal target/background regional weighting",
+    "Signed reference-projected completion and absolute deviation from 1",
+    "Far background outside GT and strictly greater than 0.15 original Y height",
+    "Unique undirected background-background edges and max(original edge length,1e-8*h) denominator; empty sets zero",
+    "Raw and hard-clamped control diagnostics",
+    "75/78 feature order, float32 final conversion, residual (absolute soft positions minus original points) / drag length"
+  ],
+  "input_validation_boundary": [
+    "Batched scorer does not replicate all scalar scorer argument validation/floors. Independent reference/input acceptance and direct frozen-score checks are required.",
+    "Control IDs must be unique as in the accepted reference contract; batched scorer itself does not deduplicate."
+  ],
+  "external_integrity_required": [
+    "Package/registration must bind original accepted 55 IDs and 459 target lists, input hashes and checkpoint SHA identities; matching counts alone is insufficient.",
+    "Original AWS before/after-clamp arrays are unavailable. New replay coordinate exports and metric agreement do not establish numeric equality to those absent originals. strict_original_coordinate_replay_admission=false is correct."
+  ],
+  "tests_prepared": 6,
+  "tests_execution": "Parent runs with pinned environment; this author did not execute torch/model tests."
+}

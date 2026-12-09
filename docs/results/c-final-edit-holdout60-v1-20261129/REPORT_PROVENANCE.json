@@ -1,0 +1,89 @@
+{
+  "renderer": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-coordinate-compare-20261128/outputs/c_final_holdout60_v1_reporting/render_final_report.py",
+  "renderer_sha256": "da9fe004321602a033b36e93d4bd30652bb71df74d5b8cd865ab59753daba8fc",
+  "input_files": {
+    "result": {
+      "path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-coordinate-compare-20261128/outputs/c_final_holdout60_v1_analysis/statistics/RESULT.json",
+      "sha256": "3347591779b5afa9bbee8884ad57cf522d80fc192c475390e9efbf833205b877"
+    },
+    "integrity": {
+      "path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-coordinate-compare-20261128/outputs/c_final_holdout60_v1_analysis/STAGE7_INTEGRITY.json",
+      "sha256": "cba5d6e4a0b0945ef8d69fd7aab80982142af4549f6ef808144d825d86cc0694"
+    },
+    "receipt": {
+      "path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-coordinate-compare-20261128/outputs/c_final_holdout60_v1/receipt.json",
+      "sha256": "40c10f5c83161bd7bd840baf5c64010664fbb074b7d5c2536cd02257d4993019"
+    },
+    "plan": {
+      "path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-coordinate-compare-20261128/docs/plans/final-edit-evaluation-20261129/FINAL_EVALUATION_RELEASED.json",
+      "sha256": "555e4b946b2f0556ee6492f87be447bfc51cf9752a199f44690db1a717a73ea8"
+    },
+    "preflight": {
+      "path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-coordinate-compare-20261128/outputs/c_final_holdout60_v1_preflight.json",
+      "sha256": "758388742a4d759d7d2095d61c90b4b05ad303788639b56d536751ebf7da0f3e"
+    }
+  },
+  "batch_log": {
+    "path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-coordinate-compare-20261128/outputs/c_final_holdout60_v1_batch.jsonl",
+    "sha256": "a9f8e483ed8c277d3cde71b7643c277cfc1ab97f13a02a7d2c61327a894840fd"
+  },
+  "execution_commit": "b53f64680eb9c844545d6a853d216c5099d59274",
+  "release_provenance": {
+    "original_registration_commit": "0dd7def7cf2d795bd30b2be46238d288732fb70c",
+    "original_registration_sha256": "1c35640ea531d778996788f3cf4af5c3c17864e8852cbca13020729723c291c1",
+    "B_review_commit": "b13cb2f2d5d69ec6364c2c5ca99ab79f6fce5a82",
+    "release_received_from": "user",
+    "user_message": "a\u5df2\u653e\u884c\uff01\uff01\uff01\uff01\uff01\uff01\uff01\uff01\uff01\uff01\uff01\uff01\uff01\uff01\uff01\uff01",
+    "recorded_utc": "2026-11-29T07:50:40.640569+00:00",
+    "numeric_or_selection_setting_changes": false
+  },
+  "A_confirmation": "A confirmation conveyed by the user in the current 2026-11-29 task: A has released. Scope is the unchanged final registration at 0dd7def and execution b53f646.",
+  "B_review": "B has no objection; b13cb2f2d5d69ec6364c2c5ca99ab79f6fce5a82, reviewed registration 0dd7def and execution b53f646.",
+  "C_confirmation": "C confirms the proposed C1-C4 plus six rev4 checkpoint scope, fixed inputs, implementation, environment, statistical rules and one-time failure policy after the complete 55-object rehearsal and saved-output audit. B review, A confirmation and A separate operational release remain required.",
+  "A_separate_release": "User explicitly conveyed A operational release in the separate message: a\u5df2\u653e\u884c\uff01\uff01\uff01\uff01\uff01\uff01\uff01\uff01\uff01\uff01\uff01\uff01\uff01\uff01\uff01\uff01. This is recorded as user-conveyed A release, not as a newly invented direct A message.",
+  "accepted_C4_delivery": {
+    "release": "https://github.com/yongyi2002/selection-repair/releases/tag/c4-cache-holdout-v1-20261129",
+    "C_evidence_commit": "8cbd391",
+    "B_acceptance_commit": "6841c6f",
+    "cache_manifest_sha256": "0ee3083bc988a6cf607ba7968f2dc4d1ae165ecbd8865ca861dc387a2739c368",
+    "receipt_sha256": "e5e55469d555d6f0c63c33b27857c951670a46ee805278d8208502c1fd2b2acf",
+    "files": 1488,
+    "conditions": 23808,
+    "lambda": [
+      100,
+      1
+    ],
+    "iterations": 20,
+    "graph_neighbors": 8
+  },
+  "registered_success_verbatim": {
+    "B-C4": {
+      "primary_interval_below_zero": true,
+      "guard_worsening_detected": [
+        "target_error",
+        "completion_deviation",
+        "local_distortion"
+      ],
+      "registered_success": false,
+      "role": "primary"
+    },
+    "A-C4": {
+      "primary_interval_below_zero": true,
+      "guard_worsening_detected": [
+        "target_error",
+        "completion_deviation",
+        "local_distortion"
+      ],
+      "registered_success": false,
+      "role": "secondary"
+    },
+    "A-B": {
+      "primary_interval_below_zero": false,
+      "guard_worsening_detected": [],
+      "registered_success": false,
+      "role": "descriptive"
+    }
+  },
+  "new_contrasts_or_selection": false,
+  "models_solvers_rows_or_arrays_read": false
+}

@@ -1,0 +1,916 @@
+{
+  "created_utc": "2026-12-08T22:31:30.907892+00:00",
+  "split": "train",
+  "test_evaluated": false,
+  "objects": 290,
+  "k": 16,
+  "min_size": 8,
+  "angles": [
+    10.0,
+    20.0,
+    30.0,
+    45.0
+  ],
+  "curvatures": [
+    0.02,
+    0.05,
+    0.1
+  ],
+  "objective": "mean over text/click of best-grid-threshold category-macro IoU on seen-train",
+  "tie_rule": "smaller angle, then smaller curvature",
+  "chosen": {
+    "max_angle_deg": 10.0,
+    "max_curvature": 0.1
+  },
+  "table": [
+    {
+      "max_angle_deg": 10.0,
+      "max_curvature": 0.02,
+      "mean_segments_per_object": 49.08620689655172,
+      "text": {
+        "best_threshold": 0.5,
+        "iou": 0.3770634869837048,
+        "scan": [
+          {
+            "threshold": 0.1,
+            "seen_val_category_macro_iou": 0.33049558082624614
+          },
+          {
+            "threshold": 0.2,
+            "seen_val_category_macro_iou": 0.34709770966283343
+          },
+          {
+            "threshold": 0.3,
+            "seen_val_category_macro_iou": 0.3632830369531883
+          },
+          {
+            "threshold": 0.4,
+            "seen_val_category_macro_iou": 0.3725633093360456
+          },
+          {
+            "threshold": 0.5,
+            "seen_val_category_macro_iou": 0.3770634869837048
+          },
+          {
+            "threshold": 0.6,
+            "seen_val_category_macro_iou": 0.3671883798134001
+          },
+          {
+            "threshold": 0.7,
+            "seen_val_category_macro_iou": 0.3501845538059533
+          }
+        ]
+      },
+      "click": {
+        "best_threshold": 0.2,
+        "iou": 0.416336151046496,
+        "scan": [
+          {
+            "threshold": 0.1,
+            "seen_val_category_macro_iou": 0.4046076348842096
+          },
+          {
+            "threshold": 0.2,
+            "seen_val_category_macro_iou": 0.416336151046496
+          },
+          {
+            "threshold": 0.3,
+            "seen_val_category_macro_iou": 0.41560860010850353
+          },
+          {
+            "threshold": 0.4,
+            "seen_val_category_macro_iou": 0.4086773379834923
+          },
+          {
+            "threshold": 0.5,
+            "seen_val_category_macro_iou": 0.3970537622333094
+          },
+          {
+            "threshold": 0.6,
+            "seen_val_category_macro_iou": 0.3836830013294577
+          },
+          {
+            "threshold": 0.7,
+            "seen_val_category_macro_iou": 0.36783914398283274
+          }
+        ]
+      },
+      "objective": 0.39669981901510043
+    },
+    {
+      "max_angle_deg": 10.0,
+      "max_curvature": 0.05,
+      "mean_segments_per_object": 44.686206896551724,
+      "text": {
+        "best_threshold": 0.5,
+        "iou": 0.37977188834057357,
+        "scan": [
+          {
+            "threshold": 0.1,
+            "seen_val_category_macro_iou": 0.33150100448794395
+          },
+          {
+            "threshold": 0.2,
+            "seen_val_category_macro_iou": 0.346635630301596
+          },
+          {
+            "threshold": 0.3,
+            "seen_val_category_macro_iou": 0.3643995090111916
+          },
+          {
+            "threshold": 0.4,
+            "seen_val_category_macro_iou": 0.3747891321326111
+          },
+          {
+            "threshold": 0.5,
+            "seen_val_category_macro_iou": 0.37977188834057357
+          },
+          {
+            "threshold": 0.6,
+            "seen_val_category_macro_iou": 0.3707290904614009
+          },
+          {
+            "threshold": 0.7,
+            "seen_val_category_macro_iou": 0.3583481806623892
+          }
+        ]
+      },
+      "click": {
+        "best_threshold": 0.2,
+        "iou": 0.4151389657576115,
+        "scan": [
+          {
+            "threshold": 0.1,
+            "seen_val_category_macro_iou": 0.4047169069309308
+          },
+          {
+            "threshold": 0.2,
+            "seen_val_category_macro_iou": 0.4151389657576115
+          },
+          {
+            "threshold": 0.3,
+            "seen_val_category_macro_iou": 0.41381147433924687
+          },
+          {
+            "threshold": 0.4,
+            "seen_val_category_macro_iou": 0.407929714680078
+          },
+          {
+            "threshold": 0.5,
+            "seen_val_category_macro_iou": 0.4016046457210067
+          },
+          {
+            "threshold": 0.6,
+            "seen_val_category_macro_iou": 0.38609034446178964
+          },
+          {
+            "threshold": 0.7,
+            "seen_val_category_macro_iou": 0.36986275646487493
+          }
+        ]
+      },
+      "objective": 0.39745542704909254
+    },
+    {
+      "max_angle_deg": 10.0,
+      "max_curvature": 0.1,
+      "mean_segments_per_object": 45.44137931034483,
+      "text": {
+        "best_threshold": 0.5,
+        "iou": 0.3870855719091495,
+        "scan": [
+          {
+            "threshold": 0.1,
+            "seen_val_category_macro_iou": 0.33267788157951683
+          },
+          {
+            "threshold": 0.2,
+            "seen_val_category_macro_iou": 0.34713467672716014
+          },
+          {
+            "threshold": 0.3,
+            "seen_val_category_macro_iou": 0.3652714395706895
+          },
+          {
+            "threshold": 0.4,
+            "seen_val_category_macro_iou": 0.3760549379658658
+          },
+          {
+            "threshold": 0.5,
+            "seen_val_category_macro_iou": 0.3870855719091495
+          },
+          {
+            "threshold": 0.6,
+            "seen_val_category_macro_iou": 0.3767143910555902
+          },
+          {
+            "threshold": 0.7,
+            "seen_val_category_macro_iou": 0.36301402357380236
+          }
+        ]
+      },
+      "click": {
+        "best_threshold": 0.3,
+        "iou": 0.4201610086841861,
+        "scan": [
+          {
+            "threshold": 0.1,
+            "seen_val_category_macro_iou": 0.40784539863165764
+          },
+          {
+            "threshold": 0.2,
+            "seen_val_category_macro_iou": 0.41980098226299684
+          },
+          {
+            "threshold": 0.3,
+            "seen_val_category_macro_iou": 0.4201610086841861
+          },
+          {
+            "threshold": 0.4,
+            "seen_val_category_macro_iou": 0.41452004136130927
+          },
+          {
+            "threshold": 0.5,
+            "seen_val_category_macro_iou": 0.4055454336283863
+          },
+          {
+            "threshold": 0.6,
+            "seen_val_category_macro_iou": 0.392200743702523
+          },
+          {
+            "threshold": 0.7,
+            "seen_val_category_macro_iou": 0.3754333385573198
+          }
+        ]
+      },
+      "objective": 0.40362329029666777
+    },
+    {
+      "max_angle_deg": 20.0,
+      "max_curvature": 0.02,
+      "mean_segments_per_object": 47.12758620689655,
+      "text": {
+        "best_threshold": 0.5,
+        "iou": 0.3807251101507176,
+        "scan": [
+          {
+            "threshold": 0.1,
+            "seen_val_category_macro_iou": 0.33053837305770223
+          },
+          {
+            "threshold": 0.2,
+            "seen_val_category_macro_iou": 0.347455291507246
+          },
+          {
+            "threshold": 0.3,
+            "seen_val_category_macro_iou": 0.36363155540264475
+          },
+          {
+            "threshold": 0.4,
+            "seen_val_category_macro_iou": 0.3728509700826135
+          },
+          {
+            "threshold": 0.5,
+            "seen_val_category_macro_iou": 0.3807251101507176
+          },
+          {
+            "threshold": 0.6,
+            "seen_val_category_macro_iou": 0.3698306881497122
+          },
+          {
+            "threshold": 0.7,
+            "seen_val_category_macro_iou": 0.3510478755087763
+          }
+        ]
+      },
+      "click": {
+        "best_threshold": 0.2,
+        "iou": 0.4180686284165603,
+        "scan": [
+          {
+            "threshold": 0.1,
+            "seen_val_category_macro_iou": 0.4068216667903744
+          },
+          {
+            "threshold": 0.2,
+            "seen_val_category_macro_iou": 0.4180686284165603
+          },
+          {
+            "threshold": 0.3,
+            "seen_val_category_macro_iou": 0.4166842825520585
+          },
+          {
+            "threshold": 0.4,
+            "seen_val_category_macro_iou": 0.4102129684257978
+          },
+          {
+            "threshold": 0.5,
+            "seen_val_category_macro_iou": 0.3978543415377192
+          },
+          {
+            "threshold": 0.6,
+            "seen_val_category_macro_iou": 0.3839885423128085
+          },
+          {
+            "threshold": 0.7,
+            "seen_val_category_macro_iou": 0.3681241898101013
+          }
+        ]
+      },
+      "objective": 0.39939686928363893
+    },
+    {
+      "max_angle_deg": 20.0,
+      "max_curvature": 0.05,
+      "mean_segments_per_object": 38.258620689655174,
+      "text": {
+        "best_threshold": 0.5,
+        "iou": 0.3811763575171158,
+        "scan": [
+          {
+            "threshold": 0.1,
+            "seen_val_category_macro_iou": 0.33032617117902535
+          },
+          {
+            "threshold": 0.2,
+            "seen_val_category_macro_iou": 0.34658863335733225
+          },
+          {
+            "threshold": 0.3,
+            "seen_val_category_macro_iou": 0.36225059217239014
+          },
+          {
+            "threshold": 0.4,
+            "seen_val_category_macro_iou": 0.37285375505293544
+          },
+          {
+            "threshold": 0.5,
+            "seen_val_category_macro_iou": 0.3811763575171158
+          },
+          {
+            "threshold": 0.6,
+            "seen_val_category_macro_iou": 0.3708135785319635
+          },
+          {
+            "threshold": 0.7,
+            "seen_val_category_macro_iou": 0.34872341468143847
+          }
+        ]
+      },
+      "click": {
+        "best_threshold": 0.2,
+        "iou": 0.4124623785307428,
+        "scan": [
+          {
+            "threshold": 0.1,
+            "seen_val_category_macro_iou": 0.40267853516591856
+          },
+          {
+            "threshold": 0.2,
+            "seen_val_category_macro_iou": 0.4124623785307428
+          },
+          {
+            "threshold": 0.3,
+            "seen_val_category_macro_iou": 0.4116721533276129
+          },
+          {
+            "threshold": 0.4,
+            "seen_val_category_macro_iou": 0.4065997296670485
+          },
+          {
+            "threshold": 0.5,
+            "seen_val_category_macro_iou": 0.39758377022981484
+          },
+          {
+            "threshold": 0.6,
+            "seen_val_category_macro_iou": 0.38297821289114053
+          },
+          {
+            "threshold": 0.7,
+            "seen_val_category_macro_iou": 0.3685090491944909
+          }
+        ]
+      },
+      "objective": 0.3968193680239293
+    },
+    {
+      "max_angle_deg": 20.0,
+      "max_curvature": 0.1,
+      "mean_segments_per_object": 28.689655172413794,
+      "text": {
+        "best_threshold": 0.5,
+        "iou": 0.3798342964166321,
+        "scan": [
+          {
+            "threshold": 0.1,
+            "seen_val_category_macro_iou": 0.32839308460682787
+          },
+          {
+            "threshold": 0.2,
+            "seen_val_category_macro_iou": 0.3449825097255828
+          },
+          {
+            "threshold": 0.3,
+            "seen_val_category_macro_iou": 0.36332704011708267
+          },
+          {
+            "threshold": 0.4,
+            "seen_val_category_macro_iou": 0.3732754428945045
+          },
+          {
+            "threshold": 0.5,
+            "seen_val_category_macro_iou": 0.3798342964166321
+          },
+          {
+            "threshold": 0.6,
+            "seen_val_category_macro_iou": 0.36524126067291124
+          },
+          {
+            "threshold": 0.7,
+            "seen_val_category_macro_iou": 0.34551512369035303
+          }
+        ]
+      },
+      "click": {
+        "best_threshold": 0.2,
+        "iou": 0.4009257021097565,
+        "scan": [
+          {
+            "threshold": 0.1,
+            "seen_val_category_macro_iou": 0.39118554725401067
+          },
+          {
+            "threshold": 0.2,
+            "seen_val_category_macro_iou": 0.4009257021097565
+          },
+          {
+            "threshold": 0.3,
+            "seen_val_category_macro_iou": 0.39652420914792313
+          },
+          {
+            "threshold": 0.4,
+            "seen_val_category_macro_iou": 0.38881954229132837
+          },
+          {
+            "threshold": 0.5,
+            "seen_val_category_macro_iou": 0.37853566154006585
+          },
+          {
+            "threshold": 0.6,
+            "seen_val_category_macro_iou": 0.3670810011441361
+          },
+          {
+            "threshold": 0.7,
+            "seen_val_category_macro_iou": 0.35066060863970566
+          }
+        ]
+      },
+      "objective": 0.3903799992631943
+    },
+    {
+      "max_angle_deg": 30.0,
+      "max_curvature": 0.02,
+      "mean_segments_per_object": 46.675862068965515,
+      "text": {
+        "best_threshold": 0.5,
+        "iou": 0.38081930466610797,
+        "scan": [
+          {
+            "threshold": 0.1,
+            "seen_val_category_macro_iou": 0.3307620856944939
+          },
+          {
+            "threshold": 0.2,
+            "seen_val_category_macro_iou": 0.347527730958918
+          },
+          {
+            "threshold": 0.3,
+            "seen_val_category_macro_iou": 0.36443575432644953
+          },
+          {
+            "threshold": 0.4,
+            "seen_val_category_macro_iou": 0.37431066575869143
+          },
+          {
+            "threshold": 0.5,
+            "seen_val_category_macro_iou": 0.38081930466610797
+          },
+          {
+            "threshold": 0.6,
+            "seen_val_category_macro_iou": 0.369450163268447
+          },
+          {
+            "threshold": 0.7,
+            "seen_val_category_macro_iou": 0.3503636728301902
+          }
+        ]
+      },
+      "click": {
+        "best_threshold": 0.2,
+        "iou": 0.4180415570044216,
+        "scan": [
+          {
+            "threshold": 0.1,
+            "seen_val_category_macro_iou": 0.40709528301294245
+          },
+          {
+            "threshold": 0.2,
+            "seen_val_category_macro_iou": 0.4180415570044216
+          },
+          {
+            "threshold": 0.3,
+            "seen_val_category_macro_iou": 0.4169088941905322
+          },
+          {
+            "threshold": 0.4,
+            "seen_val_category_macro_iou": 0.4104264837204914
+          },
+          {
+            "threshold": 0.5,
+            "seen_val_category_macro_iou": 0.39807936418702733
+          },
+          {
+            "threshold": 0.6,
+            "seen_val_category_macro_iou": 0.38408644455243063
+          },
+          {
+            "threshold": 0.7,
+            "seen_val_category_macro_iou": 0.36864484489491306
+          }
+        ]
+      },
+      "objective": 0.39943043083526475
+    },
+    {
+      "max_angle_deg": 30.0,
+      "max_curvature": 0.05,
+      "mean_segments_per_object": 36.40344827586207,
+      "text": {
+        "best_threshold": 0.5,
+        "iou": 0.37768046432409585,
+        "scan": [
+          {
+            "threshold": 0.1,
+            "seen_val_category_macro_iou": 0.3298343732814429
+          },
+          {
+            "threshold": 0.2,
+            "seen_val_category_macro_iou": 0.3460358301446524
+          },
+          {
+            "threshold": 0.3,
+            "seen_val_category_macro_iou": 0.36241584272938865
+          },
+          {
+            "threshold": 0.4,
+            "seen_val_category_macro_iou": 0.37167657882888694
+          },
+          {
+            "threshold": 0.5,
+            "seen_val_category_macro_iou": 0.37768046432409585
+          },
+          {
+            "threshold": 0.6,
+            "seen_val_category_macro_iou": 0.3691184441447666
+          },
+          {
+            "threshold": 0.7,
+            "seen_val_category_macro_iou": 0.34294123171309104
+          }
+        ]
+      },
+      "click": {
+        "best_threshold": 0.2,
+        "iou": 0.40841874275284823,
+        "scan": [
+          {
+            "threshold": 0.1,
+            "seen_val_category_macro_iou": 0.3986722193652566
+          },
+          {
+            "threshold": 0.2,
+            "seen_val_category_macro_iou": 0.40841874275284823
+          },
+          {
+            "threshold": 0.3,
+            "seen_val_category_macro_iou": 0.40712625578431605
+          },
+          {
+            "threshold": 0.4,
+            "seen_val_category_macro_iou": 0.401554620921337
+          },
+          {
+            "threshold": 0.5,
+            "seen_val_category_macro_iou": 0.3904958502387412
+          },
+          {
+            "threshold": 0.6,
+            "seen_val_category_macro_iou": 0.37814305547681687
+          },
+          {
+            "threshold": 0.7,
+            "seen_val_category_macro_iou": 0.36279549898191443
+          }
+        ]
+      },
+      "objective": 0.39304960353847207
+    },
+    {
+      "max_angle_deg": 30.0,
+      "max_curvature": 0.1,
+      "mean_segments_per_object": 21.282758620689656,
+      "text": {
+        "best_threshold": 0.4,
+        "iou": 0.3555543462357446,
+        "scan": [
+          {
+            "threshold": 0.1,
+            "seen_val_category_macro_iou": 0.32580103688046563
+          },
+          {
+            "threshold": 0.2,
+            "seen_val_category_macro_iou": 0.3385052521865584
+          },
+          {
+            "threshold": 0.3,
+            "seen_val_category_macro_iou": 0.3506625665414514
+          },
+          {
+            "threshold": 0.4,
+            "seen_val_category_macro_iou": 0.3555543462357446
+          },
+          {
+            "threshold": 0.5,
+            "seen_val_category_macro_iou": 0.35195299374723626
+          },
+          {
+            "threshold": 0.6,
+            "seen_val_category_macro_iou": 0.33927113066123304
+          },
+          {
+            "threshold": 0.7,
+            "seen_val_category_macro_iou": 0.3134493630813819
+          }
+        ]
+      },
+      "click": {
+        "best_threshold": 0.2,
+        "iou": 0.37567437504723133,
+        "scan": [
+          {
+            "threshold": 0.1,
+            "seen_val_category_macro_iou": 0.3693042342596254
+          },
+          {
+            "threshold": 0.2,
+            "seen_val_category_macro_iou": 0.37567437504723133
+          },
+          {
+            "threshold": 0.3,
+            "seen_val_category_macro_iou": 0.37026159578031037
+          },
+          {
+            "threshold": 0.4,
+            "seen_val_category_macro_iou": 0.3593080905699917
+          },
+          {
+            "threshold": 0.5,
+            "seen_val_category_macro_iou": 0.35005387348046346
+          },
+          {
+            "threshold": 0.6,
+            "seen_val_category_macro_iou": 0.3386050763633843
+          },
+          {
+            "threshold": 0.7,
+            "seen_val_category_macro_iou": 0.32458804709104266
+          }
+        ]
+      },
+      "objective": 0.365614360641488
+    },
+    {
+      "max_angle_deg": 45.0,
+      "max_curvature": 0.02,
+      "mean_segments_per_object": 46.272413793103446,
+      "text": {
+        "best_threshold": 0.5,
+        "iou": 0.38039878554100587,
+        "scan": [
+          {
+            "threshold": 0.1,
+            "seen_val_category_macro_iou": 0.33089947527413105
+          },
+          {
+            "threshold": 0.2,
+            "seen_val_category_macro_iou": 0.3479053468132343
+          },
+          {
+            "threshold": 0.3,
+            "seen_val_category_macro_iou": 0.3644841127098473
+          },
+          {
+            "threshold": 0.4,
+            "seen_val_category_macro_iou": 0.3746308250192765
+          },
+          {
+            "threshold": 0.5,
+            "seen_val_category_macro_iou": 0.38039878554100587
+          },
+          {
+            "threshold": 0.6,
+            "seen_val_category_macro_iou": 0.368376248808948
+          },
+          {
+            "threshold": 0.7,
+            "seen_val_category_macro_iou": 0.34943788748172344
+          }
+        ]
+      },
+      "click": {
+        "best_threshold": 0.2,
+        "iou": 0.41726203944847867,
+        "scan": [
+          {
+            "threshold": 0.1,
+            "seen_val_category_macro_iou": 0.4066064674418007
+          },
+          {
+            "threshold": 0.2,
+            "seen_val_category_macro_iou": 0.41726203944847867
+          },
+          {
+            "threshold": 0.3,
+            "seen_val_category_macro_iou": 0.41624371826975654
+          },
+          {
+            "threshold": 0.4,
+            "seen_val_category_macro_iou": 0.40979344854057304
+          },
+          {
+            "threshold": 0.5,
+            "seen_val_category_macro_iou": 0.3971203919284218
+          },
+          {
+            "threshold": 0.6,
+            "seen_val_category_macro_iou": 0.3823628231380077
+          },
+          {
+            "threshold": 0.7,
+            "seen_val_category_macro_iou": 0.3674627947277445
+          }
+        ]
+      },
+      "objective": 0.39883041249474227
+    },
+    {
+      "max_angle_deg": 45.0,
+      "max_curvature": 0.05,
+      "mean_segments_per_object": 34.744827586206895,
+      "text": {
+        "best_threshold": 0.5,
+        "iou": 0.37321230954118007,
+        "scan": [
+          {
+            "threshold": 0.1,
+            "seen_val_category_macro_iou": 0.3298034588085082
+          },
+          {
+            "threshold": 0.2,
+            "seen_val_category_macro_iou": 0.34486073200366213
+          },
+          {
+            "threshold": 0.3,
+            "seen_val_category_macro_iou": 0.3625616565802358
+          },
+          {
+            "threshold": 0.4,
+            "seen_val_category_macro_iou": 0.3689992098053114
+          },
+          {
+            "threshold": 0.5,
+            "seen_val_category_macro_iou": 0.37321230954118007
+          },
+          {
+            "threshold": 0.6,
+            "seen_val_category_macro_iou": 0.3634530459856435
+          },
+          {
+            "threshold": 0.7,
+            "seen_val_category_macro_iou": 0.3343387148827224
+          }
+        ]
+      },
+      "click": {
+        "best_threshold": 0.2,
+        "iou": 0.4020155718218443,
+        "scan": [
+          {
+            "threshold": 0.1,
+            "seen_val_category_macro_iou": 0.392443861347534
+          },
+          {
+            "threshold": 0.2,
+            "seen_val_category_macro_iou": 0.4020155718218443
+          },
+          {
+            "threshold": 0.3,
+            "seen_val_category_macro_iou": 0.39996646514003026
+          },
+          {
+            "threshold": 0.4,
+            "seen_val_category_macro_iou": 0.39357161821425435
+          },
+          {
+            "threshold": 0.5,
+            "seen_val_category_macro_iou": 0.3829210119307625
+          },
+          {
+            "threshold": 0.6,
+            "seen_val_category_macro_iou": 0.36997459799703125
+          },
+          {
+            "threshold": 0.7,
+            "seen_val_category_macro_iou": 0.35530603427500135
+          }
+        ]
+      },
+      "objective": 0.38761394068151217
+    },
+    {
+      "max_angle_deg": 45.0,
+      "max_curvature": 0.1,
+      "mean_segments_per_object": 15.63448275862069,
+      "text": {
+        "best_threshold": 0.4,
+        "iou": 0.3297556334655622,
+        "scan": [
+          {
+            "threshold": 0.1,
+            "seen_val_category_macro_iou": 0.3144064080850815
+          },
+          {
+            "threshold": 0.2,
+            "seen_val_category_macro_iou": 0.32476602394704707
+          },
+          {
+            "threshold": 0.3,
+            "seen_val_category_macro_iou": 0.3275986271311591
+          },
+          {
+            "threshold": 0.4,
+            "seen_val_category_macro_iou": 0.3297556334655622
+          },
+          {
+            "threshold": 0.5,
+            "seen_val_category_macro_iou": 0.31818333979039976
+          },
+          {
+            "threshold": 0.6,
+            "seen_val_category_macro_iou": 0.2997715486962385
+          },
+          {
+            "threshold": 0.7,
+            "seen_val_category_macro_iou": 0.2721335990650266
+          }
+        ]
+      },
+      "click": {
+        "best_threshold": 0.1,
+        "iou": 0.33972346738491416,
+        "scan": [
+          {
+            "threshold": 0.1,
+            "seen_val_category_macro_iou": 0.33972346738491416
+          },
+          {
+            "threshold": 0.2,
+            "seen_val_category_macro_iou": 0.33840938905237833
+          },
+          {
+            "threshold": 0.3,
+            "seen_val_category_macro_iou": 0.3306164441249004
+          },
+          {
+            "threshold": 0.4,
+            "seen_val_category_macro_iou": 0.32089171178318615
+          },
+          {
+            "threshold": 0.5,
+            "seen_val_category_macro_iou": 0.3106027052659978
+          },
+          {
+            "threshold": 0.6,
+            "seen_val_category_macro_iou": 0.2994834903309319
+          },
+          {
+            "threshold": 0.7,
+            "seen_val_category_macro_iou": 0.28457078365391864
+          }
+        ]
+      },
+      "objective": 0.3347395504252382
+    }
+  ],
+  "seconds": 39.814022584003396
+}

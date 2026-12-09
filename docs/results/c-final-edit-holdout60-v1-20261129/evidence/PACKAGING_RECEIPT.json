@@ -1,0 +1,33 @@
+{
+  "all_original_files_covered_exactly_once": true,
+  "all_original_sha256_verified_while_writing": true,
+  "archives": 14,
+  "array_payloads_decoded": false,
+  "complete": true,
+  "compressed_asset_limit_exclusive": 2000000000,
+  "compression": "gzip level 1, mtime 0, no filename; stable relative tar headers",
+  "coordinate_files": 540,
+  "counts": {
+    "A": 71424,
+    "B": 71424,
+    "C1": 23808,
+    "C2": 7936,
+    "C3": 23808,
+    "C4": 23808
+  },
+  "elapsed_seconds": 296.10561379091814,
+  "failure_policy": "Retain partial outputs, no automatic retry or overwrite",
+  "finished_utc": "2026-11-29T08:24:31.292130+00:00",
+  "metadata_files": 542,
+  "model_or_solver_calls": 0,
+  "objects": 60,
+  "original_files": 1082,
+  "plan_sha256": "555e4b946b2f0556ee6492f87be447bfc51cf9752a199f44690db1a717a73ea8",
+  "run_root": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-coordinate-compare-20261128/outputs/c_final_holdout60_v1",
+  "scope": "lossless_delivery_packaging_only",
+  "source_byte_budget_per_archive": 1342177280,
+  "source_manifest_sha256": "e188837d3f97b5dbeb04fc4d71d3f5f4506479603715d00c13d6d343af79829a",
+  "stage7_sha256": "cba5d6e4a0b0945ef8d69fd7aab80982142af4549f6ef808144d825d86cc0694",
+  "total_conditions": 222208,
+  "valid_targets": 496
+}

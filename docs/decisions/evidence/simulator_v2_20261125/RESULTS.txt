@@ -1,0 +1,56 @@
+SIMULATOR V2 — FIRST FIXED-CALIBRATION RESULTS
+
+No validation-driven changes were made after these measurements.
+All metrics below average targets within each object, then average objects.
+These are descriptive development diagnostics, not final test results.
+
+TRAIN / CLICK
+method: IoU | visible FN rate | visible FP rate | FN largest-component share | FP largest-component share | empty-target fraction
+legacy: 21.20% | 35.50% | 7.52% | 57.80% | 12.76% | 0.00%
+real: 29.53% | 9.67% | 28.79% | 44.87% | 48.48% | 0.30%
+sim_v2: 29.75% | 9.26% | 27.60% | 53.69% | 46.91% | 0.26%
+
+TRAIN / TEXT
+method: IoU | visible FN rate | visible FP rate | FN largest-component share | FP largest-component share | empty-target fraction
+legacy: 38.47% | 34.84% | 8.08% | 56.93% | 8.70% | 0.00%
+real: 37.23% | 29.16% | 30.81% | 54.07% | 67.03% | 0.00%
+sim_v2: 33.94% | 29.26% | 31.25% | 63.77% | 75.92% | 0.00%
+
+VAL / CLICK
+method: IoU | visible FN rate | visible FP rate | FN largest-component share | FP largest-component share | empty-target fraction
+legacy: 20.42% | 36.00% | 7.49% | 59.69% | 13.71% | 0.00%
+real: 30.45% | 8.27% | 28.89% | 45.26% | 46.23% | 0.00%
+sim_v2: 28.33% | 9.93% | 30.60% | 56.01% | 46.27% | 0.09%
+
+VAL / TEXT
+method: IoU | visible FN rate | visible FP rate | FN largest-component share | FP largest-component share | empty-target fraction
+legacy: 37.36% | 34.26% | 8.15% | 54.07% | 9.31% | 0.00%
+real: 36.23% | 29.05% | 29.32% | 55.51% | 64.29% | 0.00%
+sim_v2: 35.21% | 27.53% | 33.19% | 61.90% | 74.65% | 0.00%
+
+INTERPRETATION
+Click simulated IoU moves closer to real than the legacy simulator. Text legacy
+IoU is already close to real, despite substantially underestimating FP rates and
+producing dispersed errors; IoU alone therefore does not establish realism.
+The new simulator improves FP spatial concentration, particularly for clicks,
+but FN errors remain more concentrated than real ones. Text FP rates are higher
+than real on val. No claims of equivalent distributions or improved downstream
+repair accuracy are made. E3 still measures a residual simulation-to-real gap.
+
+Checks: 6 new unit tests passed. Of 5 legacy preprocessing tests, 4 passed;
+the renderer test could not run because this Python lacks trimesh. No rendering
+code changed. The full 500-object schema and unchanged-file comparison passed.
+Publication: candidate prerelease uploaded as simulator-v2-candidate-2026-11-25;
+not the final frozen data-v2 release. The original archive is retained unchanged.
+
+TEAM AUDIT ADDENDUM — 2026-11-25
+The teammate independently reproduced calibration hash 079891d7... and train/val
+statistics from commit 4454f2e. Their train-text size audit reported: fewer than
+100 visible target points, real FN 44.7% vs simulated FN 30.9%; larger targets,
+29.4% vs 28.9%. These size-conditioned numbers are attributed to their audit.
+Donor sampling does not condition on target size, so small-part difficulty is
+underrepresented. Keep this limitation alongside concentrated FN blocks and the
+absence of a semantic cross-part confusion model. No recalibration after val.
+
+Historical update: the v2 no-recalibration decision above was superseded by the
+explicitly authorized v2.1 revision. Original v2 artifacts remain unchanged.

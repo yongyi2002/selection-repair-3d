@@ -1,0 +1,169 @@
+{
+  "complete": true,
+  "release_url": "https://github.com/yongyi2002/selection-repair/releases/tag/c-final-edit-holdout-v1-20261129",
+  "tag": "c-final-edit-holdout-v1-20261129",
+  "tag_commit": "b53f64680eb9c844545d6a853d216c5099d59274",
+  "assets": [
+    {
+      "name": "ARCHIVES_SHA256.json",
+      "size": 2957,
+      "sha256": "700dec458c6885df8849686c94a836588ced673c0009a55c0c730f0b128b8c2e",
+      "GitHub_digest": "sha256:700dec458c6885df8849686c94a836588ced673c0009a55c0c730f0b128b8c2e",
+      "asset_id": 807679666
+    },
+    {
+      "name": "FILES_BY_ARCHIVE.json",
+      "size": 236889,
+      "sha256": "b86ca90168b170d9c0da33b344fa96602e6fa4cadeb5e31b1b2f34798e313aad",
+      "GitHub_digest": "sha256:b86ca90168b170d9c0da33b344fa96602e6fa4cadeb5e31b1b2f34798e313aad",
+      "asset_id": 807679625
+    },
+    {
+      "name": "MASTER_SHA256SUMS",
+      "size": 1809,
+      "sha256": "8a52bc9efc4bebf374f735872c6652e99c8b965c2bc39372661695e913fc8047",
+      "GitHub_digest": "sha256:8a52bc9efc4bebf374f735872c6652e99c8b965c2bc39372661695e913fc8047",
+      "asset_id": 807681513
+    },
+    {
+      "name": "PACKAGING_RECEIPT.json",
+      "size": 1293,
+      "sha256": "4bee98ece8fad53122d6c43529d0d620a95a3b259253a2981ef2229164c90c87",
+      "GitHub_digest": "sha256:4bee98ece8fad53122d6c43529d0d620a95a3b259253a2981ef2229164c90c87",
+      "asset_id": 807679698
+    },
+    {
+      "name": "SHA256SUMS",
+      "size": 1639,
+      "sha256": "4ed428797040857abba25a0ae5618be457744d49fb3a4554afe4222c5445349e",
+      "GitHub_digest": "sha256:4ed428797040857abba25a0ae5618be457744d49fb3a4554afe4222c5445349e",
+      "asset_id": 807681549
+    },
+    {
+      "name": "final_coordinates_part001.tar.gz",
+      "size": 1261205373,
+      "sha256": "f8b63a4a9ec0168e591c91477d8493d4183f3322d4cf15750a0ad8089724623a",
+      "GitHub_digest": "sha256:f8b63a4a9ec0168e591c91477d8493d4183f3322d4cf15750a0ad8089724623a",
+      "asset_id": 807657557
+    },
+    {
+      "name": "final_coordinates_part002.tar.gz",
+      "size": 1220988898,
+      "sha256": "05a7b1ee704a65f04addd25dc78a5d9e849568da93a8d83c6b20f11401c1d7f0",
+      "GitHub_digest": "sha256:05a7b1ee704a65f04addd25dc78a5d9e849568da93a8d83c6b20f11401c1d7f0",
+      "asset_id": 807657585
+    },
+    {
+      "name": "final_coordinates_part003.tar.gz",
+      "size": 1240650222,
+      "sha256": "e3d06ef1f10e6bf819a916b20ff3f2b209761161a28d1a00ec218f4eff8c024a",
+      "GitHub_digest": "sha256:e3d06ef1f10e6bf819a916b20ff3f2b209761161a28d1a00ec218f4eff8c024a",
+      "asset_id": 807657661
+    },
+    {
+      "name": "final_coordinates_part004.tar.gz",
+      "size": 1230926061,
+      "sha256": "7254fb3423b1dff70729aa57b7bd07d1341c53b53c4c732c9345f574df7cd06a",
+      "GitHub_digest": "sha256:7254fb3423b1dff70729aa57b7bd07d1341c53b53c4c732c9345f574df7cd06a",
+      "asset_id": 807661602
+    },
+    {
+      "name": "final_coordinates_part005.tar.gz",
+      "size": 1238293266,
+      "sha256": "e20b6cec8a2a2a17676321134b4591d1f66f6ad8de5076cd6983c2e536d3f9d9",
+      "GitHub_digest": "sha256:e20b6cec8a2a2a17676321134b4591d1f66f6ad8de5076cd6983c2e536d3f9d9",
+      "asset_id": 807662629
+    },
+    {
+      "name": "final_coordinates_part006.tar.gz",
+      "size": 1212599382,
+      "sha256": "e4ae025bebd31169ec54de7c39b3ed7ac1f1c1f139eb0db12bf6daa4dab29440",
+      "GitHub_digest": "sha256:e4ae025bebd31169ec54de7c39b3ed7ac1f1c1f139eb0db12bf6daa4dab29440",
+      "asset_id": 807665105
+    },
+    {
+      "name": "final_coordinates_part007.tar.gz",
+      "size": 1220542805,
+      "sha256": "72e0525912733e062b749e1df0ca68da2878d3bd6ad004c64b354a758e398e0f",
+      "GitHub_digest": "sha256:72e0525912733e062b749e1df0ca68da2878d3bd6ad004c64b354a758e398e0f",
+      "asset_id": 807668140
+    },
+    {
+      "name": "final_coordinates_part008.tar.gz",
+      "size": 1245005001,
+      "sha256": "318ab484f9c3625735084761e43066abd3193b3a7db5dc0033e0a9c5ba186c5b",
+      "GitHub_digest": "sha256:318ab484f9c3625735084761e43066abd3193b3a7db5dc0033e0a9c5ba186c5b",
+      "asset_id": 807669761
+    },
+    {
+      "name": "final_coordinates_part009.tar.gz",
+      "size": 1204376415,
+      "sha256": "8fc14a9eb34125769cfe8224645b5d883a6af406754fa4246030f22d0d6e86b4",
+      "GitHub_digest": "sha256:8fc14a9eb34125769cfe8224645b5d883a6af406754fa4246030f22d0d6e86b4",
+      "asset_id": 807670775
+    },
+    {
+      "name": "final_coordinates_part010.tar.gz",
+      "size": 1265806508,
+      "sha256": "0c9d026c0ae20089b819a8d7961b44fd5975bba04bdec0e8a6d5470759c51f30",
+      "GitHub_digest": "sha256:0c9d026c0ae20089b819a8d7961b44fd5975bba04bdec0e8a6d5470759c51f30",
+      "asset_id": 807673089
+    },
+    {
+      "name": "final_coordinates_part011.tar.gz",
+      "size": 1065049339,
+      "sha256": "cb33890d14352218100f235ddf8cfab80ddfc3ac3224b75be3e24bb12ffec036",
+      "GitHub_digest": "sha256:cb33890d14352218100f235ddf8cfab80ddfc3ac3224b75be3e24bb12ffec036",
+      "asset_id": 807674449
+    },
+    {
+      "name": "final_coordinates_part012.tar.gz",
+      "size": 802780128,
+      "sha256": "3c4079bf91bee69dc5f96b050ace2d355a581cce749fc8350c5c3edb3df2fc75",
+      "GitHub_digest": "sha256:3c4079bf91bee69dc5f96b050ace2d355a581cce749fc8350c5c3edb3df2fc75",
+      "asset_id": 807676745
+    },
+    {
+      "name": "final_coordinates_part013.tar.gz",
+      "size": 657641166,
+      "sha256": "d0e8fda7c54460b8030d3709d31f56dfe03a7d81bfc994df0d350d709b9c2119",
+      "GitHub_digest": "sha256:d0e8fda7c54460b8030d3709d31f56dfe03a7d81bfc994df0d350d709b9c2119",
+      "asset_id": 807679379
+    },
+    {
+      "name": "final_metadata.tar.gz",
+      "size": 25195951,
+      "sha256": "4c0bce0e2ea8b17de084838d1c1e5ca3306bcf60f2fda8063a82fbee189e034a",
+      "GitHub_digest": "sha256:4c0bce0e2ea8b17de084838d1c1e5ca3306bcf60f2fda8063a82fbee189e034a",
+      "asset_id": 807657542
+    },
+    {
+      "name": "results_evidence_v2.tar.gz",
+      "size": 354855,
+      "sha256": "d3f7fb29a24cb9d78da3fdd7020072a57eb49c3fd4ba776dab1b959743d3587a",
+      "GitHub_digest": "sha256:d3f7fb29a24cb9d78da3fdd7020072a57eb49c3fd4ba776dab1b959743d3587a",
+      "asset_id": 807657543
+    }
+  ],
+  "all_GitHub_digests_and_sizes_verified": true,
+  "published_after_verification": true,
+  "scientific_reexecution": false,
+  "source_registration_sha256": "555e4b946b2f0556ee6492f87be447bfc51cf9752a199f44690db1a717a73ea8",
+  "delivery_metadata_correction": {
+    "scope": "delivery_metadata_only",
+    "reason": "Initial uploader observed checksum-file path while packager was still writing it; master entry was computed before flush. Corrected after packaging completed.",
+    "changed_entries": [
+      {
+        "name": "SHA256SUMS",
+        "initial_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "correct_sha256": "4ed428797040857abba25a0ae5618be457744d49fb3a4554afe4222c5445349e"
+      }
+    ],
+    "initial_master_sha256": "8c77530812c37af2dbd2d3306e4970385e8ceb1a74ca2144ba4649a4071a95f4",
+    "corrected_master_sha256": "8a52bc9efc4bebf374f735872c6652e99c8b965c2bc39372661695e913fc8047",
+    "scientific_outputs_archives_and_statistics_unchanged": true,
+    "model_or_solver_runs": 0
+  },
+  "draft_api_compatibility": "Final verification used release ID; GitHub tag endpoint does not expose drafts.",
+  "large_archive_reuploads": 0
+}

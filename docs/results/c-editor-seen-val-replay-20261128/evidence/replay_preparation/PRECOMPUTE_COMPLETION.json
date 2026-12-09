@@ -1,0 +1,32 @@
+{
+  "schema": "c_comparator4_precompute_completion_v1",
+  "complete": true,
+  "created_utc": "2026-11-28T17:43:23.100017+00:00",
+  "successful_session": 90792,
+  "exit_code": 0,
+  "elapsed_seconds_rounded_from_log": 619,
+  "source_commit": "1a6454542c22208984288db32b73d6579edff4f5",
+  "cache_directory": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-editor-replay-20261128/outputs/c_editor_replay_20261128/soft_val_recomputed",
+  "config_sha256": "959d03782b66b5d9dcc988229faf7eda58cc412db77e37f77f97a95f25807c7d",
+  "registration_sha256": "4b3ec1841157643f589c691a103b85c02283429e99f36d9de27a7bb8602bc4fa",
+  "cache_meta_sha256": "6c39ce5b082d5f70e5193319c8dd893f4e944969baa08eda7db2787233f7ae4d",
+  "cache_validation_sha256": "d93f795737c58b564ba8e4beef7724bc0ad60940d191846977d3a32f0602ce8a",
+  "successful_log_sha256": "55389af3acf53f38bcea8ff231e79c26b64453bc1680fcec0d8a67a3915fe09e",
+  "initial_environment_failure_receipt_sha256": "e4b27edfa71f52e4fdf03eedd5afd1a367cdefb2a161c95840337e4def70dd7f",
+  "fixed_pair": [
+    100,
+    1
+  ],
+  "objects": 55,
+  "valid_targets": 459,
+  "output_files": 1377,
+  "drags": 22032,
+  "regenerated_only_comparator4": true,
+  "lambda_reselected": false,
+  "editing_training_or_inference": false,
+  "original_test_or_new_heldout_array_access": false,
+  "initial_attempt": "OpenMP sandbox SHM failure; zero outputs; logged before same-setting permission-only recovery.",
+  "original_AWS_npz_file_hashes_matching": 0,
+  "original_AWS_npz_file_hashes_different": 1377,
+  "original_AWS_coordinate_error": "Not computable from missing original files. File hash differences alone do not establish coordinate differences or their cause."
+}

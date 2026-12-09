@@ -1,0 +1,25 @@
+{
+  "all_checks_passed": true,
+  "p025_original_method_exact": true,
+  "test_or_val_features_used": false,
+  "subsets": {
+    "p025": {
+      "objects": 74,
+      "visible_points": 120242,
+      "explained_variance_ratio_64": 0.8524786858132372,
+      "train_ids_sha256": "367ea988bc0ea6564794829493966371f58ac7f67d037e2b7a35fdd6f7d827c0"
+    },
+    "p050": {
+      "objects": 145,
+      "visible_points": 233791,
+      "explained_variance_ratio_64": 0.8309653226844785,
+      "train_ids_sha256": "b2844f4d6198948efa0920e9d5d031e77d6a2627e6804ccc830c647474434962"
+    },
+    "p100": {
+      "objects": 290,
+      "visible_points": 472352,
+      "explained_variance_ratio_64": 0.8202342038127322,
+      "train_ids_sha256": "cb8552429042cb53e5af3bf7d2e40f568ba15129ccd5c9c9252364e7483399f6"
+    }
+  }
+}

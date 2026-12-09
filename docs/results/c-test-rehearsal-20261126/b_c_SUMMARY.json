@@ -1,0 +1,173 @@
+{
+  "status": "complete_synthetic_interface_rehearsal",
+  "created_utc": "2026-11-26T06:23:32.852561+00:00",
+  "synthetic_test": true,
+  "real_test_arrays_read": false,
+  "training_performed": false,
+  "final_test_evaluated": false,
+  "synthetic_objects": [
+    {
+      "object_id": "0f59fe0c3bf04ba98bc7d2224417bff6",
+      "category": "Bookcase",
+      "source_split": "val",
+      "source_seen": true,
+      "synthetic_split": "test",
+      "synthetic_seen": true,
+      "source_meta_sha256": "9ae0b7eb3d62dd9ac613f93b98d6de39c2de66cf8583c38ac42972a7db89b458",
+      "synthetic_meta_sha256": "6004682555cb793b9e71e2343aba85f719b4aa6a9463563cc4162c1b42c81a0c",
+      "array_bytes_unchanged": true
+    },
+    {
+      "object_id": "22be1a9e8b774af2b2ef1845ace1a81c",
+      "category": "Chair",
+      "source_split": "val",
+      "source_seen": true,
+      "synthetic_split": "test",
+      "synthetic_seen": false,
+      "source_meta_sha256": "84f2fc271e72c5c7d7a8e47be973f916ee85431955e8377b44cfbc9ec22e08a0",
+      "synthetic_meta_sha256": "e43a0c121b55894648c8ee18fd1f4bc304183b31c242e6bb65d9d20b30544f9e",
+      "array_bytes_unchanged": true
+    }
+  ],
+  "synthetic_manifest_sha256": "6fe7a96cadb450dda27b2d37a0cef27ee26fac6c4d586ecfdddd695b6bd68ff9",
+  "checkpoint_derivatives": {
+    "text": {
+      "synthetic_test": true,
+      "source_checkpoint_sha256": "37843d1b70930e63b9d9018b4479002470db3d285d7c5f00f41a2c5fcea8bd8c",
+      "derived_checkpoint_sha256": "264849a5fa56c0633921ebe8f35ade4f093c2d681dcbe547c7a1115b214c6cae",
+      "changed_fields": {
+        "manifest_sha256": {
+          "source": "70121e9222201eb76cdb7e464b6a202d841cb58b6e7f95564aa7cd420b0c788b",
+          "synthetic": "6fe7a96cadb450dda27b2d37a0cef27ee26fac6c4d586ecfdddd695b6bd68ff9"
+        }
+      },
+      "model_tensor_sha256": "eabcf51fdae340bdc9683090fe13ef5f5c063e62e4e45048bf9a6ddd5e282033",
+      "model_tensors_equal": true,
+      "all_other_checkpoint_fields_equal": true,
+      "original_checkpoint_unchanged": true,
+      "pca_files_copied_unchanged": {
+        "pca.npz": "4cb6a3d6a7aacaf9e517ca3962c02b0c6c1fc7d52cbd25e43296aabaf402a913",
+        "pca.json": "eda3ef37f24668f8cce97a7ed897cf393e76eccd497f874756301ee89ea61b5d"
+      },
+      "output_threshold": 0.2,
+      "scope": "Synthetic-only derivative. Not an original-checkpoint real-test replay; no retraining or threshold/PCA refit."
+    },
+    "click": {
+      "synthetic_test": true,
+      "source_checkpoint_sha256": "621020c46fcd0b5cd2a3969f5bda5b785cc1575368c5a279a6889f32da28d235",
+      "derived_checkpoint_sha256": "3eb0cf81a2394730913789f92b82f406db7db6e4cb27f99f8c9dd73a03973da9",
+      "changed_fields": {
+        "manifest_sha256": {
+          "source": "70121e9222201eb76cdb7e464b6a202d841cb58b6e7f95564aa7cd420b0c788b",
+          "synthetic": "6fe7a96cadb450dda27b2d37a0cef27ee26fac6c4d586ecfdddd695b6bd68ff9"
+        }
+      },
+      "model_tensor_sha256": "783e4c0db0d252fb57c2a34d7a6a2292351640f3729d25c502fcd3cd262b0d5f",
+      "model_tensors_equal": true,
+      "all_other_checkpoint_fields_equal": true,
+      "original_checkpoint_unchanged": true,
+      "pca_files_copied_unchanged": {
+        "pca.npz": "4cb6a3d6a7aacaf9e517ca3962c02b0c6c1fc7d52cbd25e43296aabaf402a913",
+        "pca.json": "b9652c823d126903fb145bee55853d8713d114d7a64f1900b867815d9faf5b0f"
+      },
+      "output_threshold": 0.5,
+      "scope": "Synthetic-only derivative. Not an original-checkpoint real-test replay; no retraining or threshold/PCA refit."
+    }
+  },
+  "protocols": {
+    "text": {
+      "backbone": "small",
+      "b_cli_entrypoint": "runpy -> unchanged srepair.model.predict.main argparse CLI",
+      "frozen_output_threshold": 0.2,
+      "b_seen_objects": 1,
+      "b_unseen_objects": 1,
+      "c_seen_objects": 1,
+      "c_unseen_objects": 1,
+      "c_methods": [
+        "raw",
+        "smooth16",
+        "model_rehearsal"
+      ],
+      "c_edit_cells_per_group": 12,
+      "model_probabilities_preserved_through_bridge": true,
+      "b_predict_audit_sha256": "8013936505084828a84a1f7571b95b0dcddce2e56bf8ef6de2fa2c2b213c4d87",
+      "c_status_sha256": "fc081a68abc857e0cdb5bd18199191840e851334dc3ef593cbefaae920ae15c8"
+    },
+    "click": {
+      "backbone": "pointnet2",
+      "b_cli_entrypoint": "runpy -> unchanged srepair.model.predict.main argparse CLI",
+      "frozen_output_threshold": 0.5,
+      "b_seen_objects": 1,
+      "b_unseen_objects": 1,
+      "c_seen_objects": 1,
+      "c_unseen_objects": 1,
+      "c_methods": [
+        "raw",
+        "smooth16",
+        "model_rehearsal"
+      ],
+      "c_edit_cells_per_group": 12,
+      "model_probabilities_preserved_through_bridge": true,
+      "b_predict_audit_sha256": "9ee5a68276a8f102ed8281a3625af56c52c96deb96251624becfb4cf1af4d4da",
+      "c_status_sha256": "fc081a68abc857e0cdb5bd18199191840e851334dc3ef593cbefaae920ae15c8"
+    }
+  },
+  "shared_log_entries": 4,
+  "shared_log_sha256": "cb5158b6debb3dd9fe462e00564a93774093d40484c12bbbd43051cc59b251bc",
+  "source_files_sha256": {
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-yunxiang-e6/data/b_e6_reference_20261125/E2/text/b_dino/seed0/checkpoint.pt": "37843d1b70930e63b9d9018b4479002470db3d285d7c5f00f41a2c5fcea8bd8c",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-yunxiang-e6/data/b_e6_reference_20261125/E2/text/b_dino/seed0/audit.json": "a5e78d116ab5d3ea4130403b2093d2acad5a2db73ea4e6be489b3fb94bc67e30",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-yunxiang-e6/data/b_e6_reference_20261125/E2/text/b_dino/seed0/pca.npz": "4cb6a3d6a7aacaf9e517ca3962c02b0c6c1fc7d52cbd25e43296aabaf402a913",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-yunxiang-e6/data/b_e6_reference_20261125/E2/text/b_dino/seed0/pca.json": "eda3ef37f24668f8cce97a7ed897cf393e76eccd497f874756301ee89ea61b5d",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-yunxiang-e6/outputs/c_own_aws_execution_20261125/job1/outputs/c_e6_aws/development/click__b_dino__pointnet2__seed0/checkpoint.pt": "621020c46fcd0b5cd2a3969f5bda5b785cc1575368c5a279a6889f32da28d235",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-yunxiang-e6/outputs/c_own_aws_execution_20261125/job1/outputs/c_e6_aws/development/click__b_dino__pointnet2__seed0/audit.json": "f805a6ac5fda5327749a119aea97fc5c530d5669436b68b830e80226d10f23ff",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-yunxiang-e6/outputs/c_own_aws_execution_20261125/job1/outputs/c_e6_aws/development/click__b_dino__pointnet2__seed0/pca.npz": "4cb6a3d6a7aacaf9e517ca3962c02b0c6c1fc7d52cbd25e43296aabaf402a913",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-yunxiang-e6/outputs/c_own_aws_execution_20261125/job1/outputs/c_e6_aws/development/click__b_dino__pointnet2__seed0/pca.json": "b9652c823d126903fb145bee55853d8713d114d7a64f1900b867815d9faf5b0f",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-yunxiang-e6/data/v21_release/simulator_v21/bulk500.json": "70121e9222201eb76cdb7e464b6a202d841cb58b6e7f95564aa7cd420b0c788b",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-yunxiang-e6/data/v21_release/simulator_v21/objects/0f59fe0c3bf04ba98bc7d2224417bff6/meta.json": "9ae0b7eb3d62dd9ac613f93b98d6de39c2de66cf8583c38ac42972a7db89b458",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-yunxiang-e6/data/v21_release/simulator_v21/objects/0f59fe0c3bf04ba98bc7d2224417bff6/points.npy": "02db6a6e2a32617e91556a92a1be5c21e5deedf312606bcc7e8b920303bf7730",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-yunxiang-e6/data/v21_release/simulator_v21/objects/0f59fe0c3bf04ba98bc7d2224417bff6/feat_vis.npy": "1f697ea18845a7dbf9f770fbdc80cecf4de67e4da3843e6e3047bfdd4d8ad783",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-yunxiang-e6/data/v21_release/simulator_v21/objects/0f59fe0c3bf04ba98bc7d2224417bff6/dino_feat.npy": "9c3edea228a65f0b6272c9dfeb5a5ab962d01f39b0ba39455bf50940c8c7f3c5",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-yunxiang-e6/data/v21_release/simulator_v21/objects/0f59fe0c3bf04ba98bc7d2224417bff6/gt_mask_set.npy": "0fb1fc8ab8d993b36b065c8fb9d6476fb442a7277094cfa0bd788919eb4bbe21",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-yunxiang-e6/data/v21_release/simulator_v21/objects/0f59fe0c3bf04ba98bc7d2224417bff6/gt_mask_instance.npy": "7c22ebc913133ebb4ed0f8a8f9d06a3a7f79e760e76db2bd020ce67ddf90e3b6",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-yunxiang-e6/data/v21_release/simulator_v21/objects/0f59fe0c3bf04ba98bc7d2224417bff6/raw_prompt_text_logit.npy": "3fd79b7b412a56bc93649d4b8207d9f039e846a729786e01bca2637383f3b6e0",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-yunxiang-e6/data/v21_release/simulator_v21/objects/0f59fe0c3bf04ba98bc7d2224417bff6/raw_prompt_click_logit.npy": "f07f6ab8c5e1c8ef22a2a62465cdb29f18169e834c8fe866e8adb0550b6d5fcd",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-yunxiang-e6/data/v21_release/simulator_v21/objects/0f59fe0c3bf04ba98bc7d2224417bff6/prompt_vis_click.npy": "bd72e032bc3c47198e5370c7db3e07eb070380798fcbf4fa96358ee23330af1b",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-yunxiang-e6/data/v21_release/simulator_v21/objects/22be1a9e8b774af2b2ef1845ace1a81c/meta.json": "84f2fc271e72c5c7d7a8e47be973f916ee85431955e8377b44cfbc9ec22e08a0",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-yunxiang-e6/data/v21_release/simulator_v21/objects/22be1a9e8b774af2b2ef1845ace1a81c/points.npy": "b6fbaa9380d8f772d96d89a1bba2b5dcfca6559ed8bbda98ec41927e8bcdd843",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-yunxiang-e6/data/v21_release/simulator_v21/objects/22be1a9e8b774af2b2ef1845ace1a81c/feat_vis.npy": "c18b74bfe33d95a1b767940fac023c2c96aa6775af9f2fbd6f193c56cedc10da",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-yunxiang-e6/data/v21_release/simulator_v21/objects/22be1a9e8b774af2b2ef1845ace1a81c/dino_feat.npy": "8f7aa2f5dcc7755735453a60e6cb4f78f5f039046136379fb09be34d962fe02f",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-yunxiang-e6/data/v21_release/simulator_v21/objects/22be1a9e8b774af2b2ef1845ace1a81c/gt_mask_set.npy": "093d6d0a4111e047ea78d5faf3e34e632e3798ff79b03c4e9f6baed019b164e4",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-yunxiang-e6/data/v21_release/simulator_v21/objects/22be1a9e8b774af2b2ef1845ace1a81c/gt_mask_instance.npy": "6fb17c3fcfcc4f5b2566f600ecbc2cc6fa1d5f72084e424260635c2ba056cf8a",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-yunxiang-e6/data/v21_release/simulator_v21/objects/22be1a9e8b774af2b2ef1845ace1a81c/raw_prompt_text_logit.npy": "8d03e601bac89109e97cd4094423b8ab726178c662fbd21fd4c860b2fdd2484c",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-yunxiang-e6/data/v21_release/simulator_v21/objects/22be1a9e8b774af2b2ef1845ace1a81c/raw_prompt_click_logit.npy": "938303d4f2b615f8f6b49578579c3b164f0298d7e1f9944998af13b10c060171",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-yunxiang-e6/data/v21_release/simulator_v21/objects/22be1a9e8b774af2b2ef1845ace1a81c/prompt_vis_click.npy": "20c63c30ba38c86384f3e94b48e919fc6f287265e67786492456f0322810b62a"
+  },
+  "frozen_model_source_sha256": {
+    "e1.py": "44a33aed1c96c47195db660eec2942e8dd11603456770760ce726ef6b595e90f",
+    "configuration.py": "2dd61e25e0dfd84626709b99802bc47225b6df14e5cb182998e6b1e824794bed",
+    "residual_exp.py": "42f1844b0d285fd43b758664f681c55133cc883d581ee246cb27cbd83a051ae6",
+    "exposure_train_exp.py": "dedff54c177245397d5ab59cc23c0ca53863f2a5918dd5838ff59a559a2c03d2",
+    "baseline_audit.py": "cec06c9e9e2271cae4756ff1828effa42bbd5c566527094cf12122888adcd984",
+    "predict.py": "139dac886ef568f1e51434a26babc50c23a7807842d3147d5ce06c8e3baa98d5",
+    "__init__.py": "8ebc78d523938eaecfc6263e2c4c93189f820f8818d916919a8897a8dad30d7d",
+    "loss_exp.py": "a46b72d83d3ad55557475cd71c4e9554d547cccf23ca43b0b6d4cdb3d55ffe7c",
+    "dino_smoke.py": "2078480dd9e52bb6ebd4314ceaee8448c3889843f1ca8c76bbffdd38269b7e02",
+    "suites.py": "0aaf88471ad269b3c20461bfa7e2bde0f376190b508aef6c78ca1a31405593c2",
+    "dice_arch_exp.py": "02db396e0f13a2dc1d85190a2c1d3f878c41900e8148250d4cc2534a3d6c57aa",
+    "diagnose.py": "a30a0f903318c2e52864033d5e9147821db781475d9a0851c53484d8842acf12",
+    "experiment.py": "441da655f129e83ae1be1ae3a2d5fe63c3307cb4d2df213589cdf87679ccb12d",
+    "networks.py": "eb7470a7ed3776650e8bc60c81ee56db5e0722e4c9b7adfdbbb86b1a99bfc29e",
+    "scale_train_exp.py": "e8c95301d41459782ec6f557e5d5d00e4c0af8ccb3f2f58a63a3c1682f9c96d5",
+    "pointnet2.py": "1894b7406d619f85df2dede1d69085e3eb6f6651f991451141412633e9992bce",
+    "train.py": "274e9d50af3efddac9e3d4308700f2a31c985eb283f8a7a04080b0fc6da4a516",
+    "representations.py": "ea8be955639bfad1297fcc7f5f150539f8e1654c1327878bc65f68efbfca4ede",
+    "data.py": "dedc98525d128a078064340d8930bd7faf93ec70795cfbd29bc3dd0ed05b2828"
+  },
+  "source_files_unchanged": true,
+  "production_test_log_unchanged": true,
+  "driver_sha256": "d7ec17b8ed2e67a9633796186e5dbe2daf50e129efacce57e7e7225fb469e217",
+  "c_evaluator_sha256": "4845dfb93349200a0917081f44b4da54a376a84897c7f91214d67858c57cf380",
+  "logger_sha256": "3e1d7590f4f4b758f3ba3826263c398c63a8446781b2294ec9d06dce2e552352",
+  "scope": "Infrastructure rehearsal only. Both objects originated from seen-validation; the synthetic unseen label is artificial. Derived checkpoint manifest bindings differ from original checkpoints. No real held-out generalization claim."
+}

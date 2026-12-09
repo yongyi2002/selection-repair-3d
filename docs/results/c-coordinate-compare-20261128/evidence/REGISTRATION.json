@@ -1,0 +1,52 @@
+{
+  "schema": "srepair_c_coordinate_comparison_registration_v1",
+  "complete": false,
+  "created_utc": "2026-11-28T20:26:49.683249+00:00",
+  "source_file_sha256": "d170554122f73a423751aa3d193c889f52e4dbc46bdcd5f1dab9c0a8a080aa0b",
+  "reference_label": "coordinates re-exported from fixed checkpoints",
+  "intake": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-coordinate-compare-20261128/outputs/c_coordinate_compare_20261128/INTAKE.json",
+  "expected_intake_sha256": "ec320d2b1e7db56dfe7e25433c74f3342d19f22a332adf6f424e5af4da0f05b7",
+  "plan": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-edit-v4-20261127/outputs/c_lambda_selection_20261127/SELECTION_PLAN.json",
+  "accepted_plan_id": "230ab9e9f7d15aa391b26a026533faeb830254a802c19785a59bef3ce02d7caf",
+  "expected_population": {
+    "objects": 55,
+    "valid_targets": 459,
+    "checkpoints": 6,
+    "points_per_case": 2048,
+    "cases_per_checkpoint": 22032,
+    "point_comparisons_per_checkpoint_per_stage": 45121536
+  },
+  "tolerance": {
+    "normalized_pointwise_l2_max": 1e-05,
+    "normalized_pooled_vector_rms": 1e-05,
+    "normalizer": "registered drag length",
+    "boundary_inclusive": true,
+    "chosen_before_coordinate_arrays_are_opened": true
+  },
+  "pairing": "checkpoint/object/target/repair_seed/drag_index; canonical point index unchanged",
+  "c_inferred_metadata": {
+    "editing_seed": "registered checkpoint directory",
+    "drag_indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ]
+  },
+  "alignment_point_reordering_or_filtering": false,
+  "model_solver_GT_scoring_or_bootstrap_run": false,
+  "historical_training_outputs_available": false,
+  "strict_original_coordinate_replay_admission": false
+}

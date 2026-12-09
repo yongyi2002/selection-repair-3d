@@ -1,0 +1,49 @@
+{
+  "schema": "srepair_c_independent_completed_editor_replay_audit_registration_v1",
+  "registered_utc": "2026-11-28T17:47:47.183745+00:00",
+  "status": "PREPARED_NOT_EXECUTED_WAITING_FOR_BOTH_REPLAYS_COMPLETE",
+  "audit_script_sha256": "63e096cd2b31c5fbda38462efd224d9ab21af0c44809b77ec9ffd4a52e67b5bb",
+  "training_source_commit": "1a6454542c22208984288db32b73d6579edff4f5",
+  "replay_source_commit": "dbc0829e3f28473da3f7a47a2dc1e6231d23173c",
+  "replay_config_sha256": "959d03782b66b5d9dcc988229faf7eda58cc412db77e37f77f97a95f25807c7d",
+  "replay_registration_sha256": {
+    "A": "68951cc4c28c34397cbd6d3d3fe296773efa0cc44f7f309ec93b712ad7c14599",
+    "B": "345700e177d011d39977a106a30f2a4fe04211334b8bb1fdc52917eb4c3d92ea"
+  },
+  "package_audit_sha256": "fa7e8832aba03d062b59e47fb0b576225b73c3754cdc33765c8ab2f21d2674e0",
+  "selected_checkpoint_manifest_sha256": "7f860f826829193c577905d2538aa8dbf97bc3d97165afe7b68467ab5dd05e99",
+  "bound_plan": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-edit-v4-20261127/outputs/c_lambda_selection_20261127/SELECTION_PLAN.json",
+  "bound_plan_file_sha256": "bb0a728cbb54000d381477187fff1558651ecf7d4c332172e14422781fc3171d",
+  "bound_plan_registered_sha256": "230ab9e9f7d15aa391b26a026533faeb830254a802c19785a59bef3ce02d7caf",
+  "metric_absolute_tolerance": 1e-05,
+  "cache_validation_receipt_sha256": "d93f795737c58b564ba8e4beef7724bc0ad60940d191846977d3a32f0602ce8a",
+  "cache_completion_receipt_sha256": "5d1d778a7920c8db1f192c5cf8eb646cab17fa129b05c1cf0089c3371fae12fd",
+  "cache_metadata_sha256": "6c39ce5b082d5f70e5193319c8dd893f4e944969baa08eda7db2787233f7ae4d",
+  "population": {
+    "networks": [
+      "A",
+      "B"
+    ],
+    "editing_seeds": [
+      0,
+      1,
+      2
+    ],
+    "repair_seeds": [
+      0,
+      1,
+      2
+    ],
+    "objects": 55,
+    "valid_targets": 459,
+    "drags": 16,
+    "rows_per_checkpoint": 22032,
+    "coordinate_npz_files": 330,
+    "input_byte_bindings": 1148,
+    "local_C4_cache_body_files": 1377
+  },
+  "scope": "Prepare only until root confirms both actual forwards completed. Audit completed JSON/byte hashes/NPZ headers; no model, solver, GT metric recomputation, bootstrap or held-out arrays.",
+  "original_coordinate_comparison_must_remain_unavailable": true,
+  "strict_original_coordinate_gate_must_remain_false": true,
+  "tolerance_provenance": "Copied unchanged from both actual replay registrations written before their model forward; this audit registration is after forwards started and before this independent audit reads results."
+}

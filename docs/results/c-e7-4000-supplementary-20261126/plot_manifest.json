@@ -1,0 +1,11 @@
+{
+  "summary_sha256": "e1bbe85679ec08ab7584abb111f80b5613e8300665f6c55b13f89c0d922bfd0d",
+  "script_sha256": "1967c491fefd972d149814064ff6cae3102fbd5efb54f91a5168d021d46c093d",
+  "matplotlib": "3.11.2",
+  "training_objects": [
+    74,
+    145,
+    290
+  ],
+  "all_three_data_sizes_reported": true
+}

@@ -1,0 +1,11 @@
+test_all_condition_axes_are_averaged_before_objects (test_c_editor_statistics.EditorStatisticsTest.test_all_condition_axes_are_averaged_before_objects) ... ok
+test_category_macro_does_not_weight_large_categories_more (test_c_editor_statistics.EditorStatisticsTest.test_category_macro_does_not_weight_large_categories_more) ... ok
+test_duplicate_and_unexpected_editing_replica_are_rejected (test_c_editor_statistics.EditorStatisticsTest.test_duplicate_and_unexpected_editing_replica_are_rejected) ... ok
+test_missing_entire_target_is_not_silently_reweighted (test_c_editor_statistics.EditorStatisticsTest.test_missing_entire_target_is_not_silently_reweighted) ... ok
+test_nonfinite_metrics_and_wrong_categories_are_rejected (test_c_editor_statistics.EditorStatisticsTest.test_nonfinite_metrics_and_wrong_categories_are_rejected) ... ok
+test_paired_draws_cancel_heterogeneous_object_offsets (test_c_editor_statistics.EditorStatisticsTest.test_paired_draws_cancel_heterogeneous_object_offsets) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.046s
+
+OK

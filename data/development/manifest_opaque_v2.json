@@ -1,0 +1,107 @@
+{
+  "purpose": "Day-1 development handoff only; all assets previously inspected; not independent test",
+  "seed": 20261124,
+  "granularity": "annotated mask-bearing leaf nodes; retain source hierarchy paths",
+  "params": {
+    "N": 2048,
+    "K": 8,
+    "image_size": 448,
+    "elevations": [
+      25,
+      -20
+    ],
+    "azimuths": [
+      0,
+      90,
+      180,
+      270
+    ],
+    "occupancy": 0.82,
+    "tau": 1e-06,
+    "V": 1,
+    "C": 2,
+    "d": 2
+  },
+  "simulator": {
+    "drop_rate": 0.35,
+    "false_positive_rate": 0.08,
+    "std": 0.025
+  },
+  "objects": [
+    {
+      "object_id": "02302fca239e4d7a9d26ce5cc46225e5",
+      "category": "Table",
+      "annotation": "work/partnext/raw/000-000/02302fca239e4d7a9d26ce5cc46225e5/02302fca239e4d7a9d26ce5cc46225e5.json",
+      "mesh": "work/partnext/meshes/02302fca239e4d7a9d26ce5cc46225e5.glb"
+    },
+    {
+      "object_id": "03e6f9553e6b4b59811cadbbc38b046a",
+      "category": "Table",
+      "annotation": "work/partnext/raw/000-000/03e6f9553e6b4b59811cadbbc38b046a/03e6f9553e6b4b59811cadbbc38b046a.json",
+      "mesh": "work/partnext/meshes/03e6f9553e6b4b59811cadbbc38b046a.glb"
+    },
+    {
+      "object_id": "0bd2788e6e4e4080a341c1cb9ccd9977",
+      "category": "Table",
+      "annotation": "work/partnext/raw/000-000/0bd2788e6e4e4080a341c1cb9ccd9977/0bd2788e6e4e4080a341c1cb9ccd9977.json",
+      "mesh": "work/partnext/meshes/0bd2788e6e4e4080a341c1cb9ccd9977.glb"
+    },
+    {
+      "object_id": "3eea6d450c124323adb827f46266c1cc",
+      "category": "Table",
+      "annotation": "work/partnext/raw/000-000/3eea6d450c124323adb827f46266c1cc/3eea6d450c124323adb827f46266c1cc.json",
+      "mesh": "work/partnext/meshes/3eea6d450c124323adb827f46266c1cc.glb"
+    },
+    {
+      "object_id": "63ecc2ab01cc482d8c92fc51e1d3d871",
+      "category": "Table",
+      "annotation": "work/partnext/raw/000-000/63ecc2ab01cc482d8c92fc51e1d3d871/63ecc2ab01cc482d8c92fc51e1d3d871.json",
+      "mesh": "work/partnext/meshes/63ecc2ab01cc482d8c92fc51e1d3d871.glb"
+    },
+    {
+      "object_id": "b98c6e01d57646398a9f68b1fc8ac124",
+      "category": "Table",
+      "annotation": "work/partnext/raw/000-000/b98c6e01d57646398a9f68b1fc8ac124/b98c6e01d57646398a9f68b1fc8ac124.json",
+      "mesh": "work/partnext/meshes/b98c6e01d57646398a9f68b1fc8ac124.glb"
+    },
+    {
+      "object_id": "f6c6e00b954e48bd939567f705f11618",
+      "category": "Lamp",
+      "annotation": "work/partnext/raw/000-000/f6c6e00b954e48bd939567f705f11618/f6c6e00b954e48bd939567f705f11618.json",
+      "mesh": "work/partnext/meshes/f6c6e00b954e48bd939567f705f11618.glb"
+    },
+    {
+      "object_id": "7f05713c5f6144d8b6ba9a3e2464197d",
+      "category": "Mug",
+      "annotation": "work/partnext/raw/000-000/7f05713c5f6144d8b6ba9a3e2464197d/7f05713c5f6144d8b6ba9a3e2464197d.json",
+      "mesh": "work/partnext/meshes/7f05713c5f6144d8b6ba9a3e2464197d.glb"
+    },
+    {
+      "object_id": "9e56cdd3d1584ffbafed094c7b26afae",
+      "category": "Bookcase",
+      "annotation": "work/partnext/raw/000-000/9e56cdd3d1584ffbafed094c7b26afae/9e56cdd3d1584ffbafed094c7b26afae.json",
+      "mesh": "work/partnext/meshes/9e56cdd3d1584ffbafed094c7b26afae.glb"
+    },
+    {
+      "object_id": "ae3079ea24a6489d9defbf4622daa943",
+      "category": "Bookcase",
+      "annotation": "work/partnext/raw/000-000/ae3079ea24a6489d9defbf4622daa943/ae3079ea24a6489d9defbf4622daa943.json",
+      "mesh": "work/partnext/meshes/ae3079ea24a6489d9defbf4622daa943.glb"
+    }
+  ],
+  "revision": 2,
+  "excluded_assets": [
+    {
+      "object_id": "01c53767c1f84f55ad9f46eb89949cf9",
+      "reason": "BLEND transparency unsupported by opaque CPU renderer; excluded before model inference"
+    },
+    {
+      "object_id": "03e706cd42504955b08379f45633c9ef",
+      "reason": "BLEND transparency unsupported by opaque CPU renderer; excluded before model inference"
+    },
+    {
+      "object_id": "31035435a88940f3bf2884a06732b66b",
+      "reason": "BLEND transparency unsupported by opaque CPU renderer; excluded before model inference"
+    }
+  ]
+}

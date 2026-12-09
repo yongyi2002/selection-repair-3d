@@ -1,0 +1,55 @@
+Three-seed exploratory budget comparison: click PointNet++ + DINO
+
+Seed | Steps | Category-macro IoU (%) | Fixed-0.5 IoU (%) | Selected threshold
+0 | 4000 | 54.559 | 54.559 | 0.5
+0 | 8000 | 56.068 | 56.068 | 0.5
+1 | 4000 | 52.994 | 50.957 | 0.2
+1 | 8000 | 55.085 | 55.085 | 0.5
+2 | 4000 | 54.304 | 54.191 | 0.4
+2 | 8000 | 56.153 | 54.942 | 0.2
+
+{
+  "iou": {
+    "mean_difference": 0.01816358949716627,
+    "seed_differences": [
+      0.015089944139114686,
+      0.020912991712600637,
+      0.018487832639783486
+    ],
+    "seed_difference_sd": 0.002925033499367293,
+    "paired_category_stratified_object_bootstrap_95_ci": [
+      0.008721051739967886,
+      0.02801974747311956
+    ]
+  },
+  "precision": {
+    "mean_difference": 0.01136222136407968,
+    "seed_differences": [
+      0.0033936061503443415,
+      0.011548076447849498,
+      0.0191449814940452
+    ],
+    "seed_difference_sd": 0.007877332219010389,
+    "paired_category_stratified_object_bootstrap_95_ci": [
+      0.00022323145653527633,
+      0.023093244337491447
+    ]
+  },
+  "recall": {
+    "mean_difference": 0.016545069020816466,
+    "seed_differences": [
+      0.02627098725716781,
+      0.005344616409339142,
+      0.01801960339594244
+    ],
+    "seed_difference_sd": 0.010540822450491446,
+    "paired_category_stratified_object_bootstrap_95_ci": [
+      0.003875579056321706,
+      0.029041099558232128
+    ]
+  }
+}
+
+Exploratory validation analysis after seed-0 results were observed.
+Bootstrap averages seeds within objects first and does not quantify full training-seed uncertainty.
+No automatic change to formal configuration or E7 budget.

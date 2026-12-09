@@ -1,0 +1,16 @@
+{
+  "complete": true,
+  "assets": {
+    "controller.log": "b38054b84bcefbf32f489e56f2f6db82b5b040753767de94c9853e0acf0e2489",
+    "delivery_status.json": "9266b4602d736614904929d1830c0f8832a7f48095c35c741eb708fef662b2d6",
+    "edit_runs_v1.sha256": "7999b75c3bf8bf287d5bf0e0402d182f5339e009c1077defb981b7f5523c5a55",
+    "edit_runs_v1.tar.gz": "56144385588dfb979b93d6c47f517ced4f621b83641359fc7acc4e1debcabb38",
+    "environment_freeze.txt": "bee202fa8b607dedfaad4dfb54434b4574caafe822e614fd9d180daea6236047",
+    "FILES_SHA256.json": "3edffc50f0ae7f6d6aa9576874e88d5fe9084aa75ec9d82eb6208867a019716d",
+    "README.txt": "8b7e9c45afa8318b1886f2ab1b2a45cb503514f5e56173c5a4a1b5e9ef06b910",
+    "selection.json": "28e1abc8eba8a4b36325547ec0e48517d731c9dfc9dd2804ce75bc3829bd680e",
+    "SHA256SUMS": "5b354d41d26fc7860bcbc307f302498099b93ab1a5b9d5f3680e74764fb28384"
+  },
+  "archive_sha256": "56144385588dfb979b93d6c47f517ced4f621b83641359fc7acc4e1debcabb38",
+  "safe_extraction": true
+}

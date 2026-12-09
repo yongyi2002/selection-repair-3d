@@ -1,0 +1,36 @@
+{
+  "schema": "c_geometric_val_completion_v1",
+  "complete": true,
+  "created_utc": "2026-11-28T18:11:56.332560+00:00",
+  "successful_session": 47168,
+  "exit_code": 0,
+  "elapsed_seconds": 895.2934261662886,
+  "wrapper_source_sha256": "f4319f3e9abd6ae3576becd5c2c4fdb0e29dfc2a2a3623f0c0c98e054c58589d",
+  "result_sha256": "726759ecd626082a461690128bd144326a7ccb5a32e77a1974360b05149a9cba",
+  "registration_sha256": "dd2063c2b44d003225709fcdd749409b1921c0d7264cbdd86c9bc26abdc26473",
+  "synthetic_smoke_sha256": "e6c777e0481a1273f8ff64a1c03efe86270820f6743a7b41951134bbcf617f13",
+  "independent_arithmetic_audit_sha256": "71b7812e3386ae1d19eca8ef8e6ee6661fa70ad4434819845a5578f5ef3b8bac",
+  "complete_log_sha256": "c857235a275a0fe12a7474c3ef985ed6206863adb5e8aea8f62decf5cf50c2c6",
+  "objects": 55,
+  "common_valid_targets": 459,
+  "rows": {
+    "lbs_repaired": 22032,
+    "hard_raw": 7344,
+    "hard_repaired": 22032
+  },
+  "balanced_error_means": {
+    "lbs_repaired": 0.30184266471411875,
+    "hard_raw": 0.29698351526967104,
+    "hard_repaired": 0.1958948772194924
+  },
+  "frozen_metric_parity_maximum_absolute_error": 1.9761969838327786e-14,
+  "independent_mean_maximum_absolute_discrepancy": 3.3306690738754696e-16,
+  "numeric_failures": 0,
+  "method_or_target_rows_deleted": false,
+  "numeric_retry": false,
+  "threshold_or_lambda_selection": false,
+  "C4_recomputed": false,
+  "new_bootstrap_or_pairwise_significance": false,
+  "editing_training_or_inference": false,
+  "original_test_or_newheldout_arrays_accessed": false
+}

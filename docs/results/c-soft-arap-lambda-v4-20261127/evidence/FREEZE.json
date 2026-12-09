@@ -1,0 +1,1277 @@
+{
+  "schema": "srepair_c_soft_arap_lambda_freeze_v1",
+  "complete": true,
+  "created_utc": "2026-11-28T05:53:10.683660+00:00",
+  "scope": "selection on original 55 seen-val objects only",
+  "plan_sha256": "230ab9e9f7d15aa391b26a026533faeb830254a802c19785a59bef3ce02d7caf",
+  "plan_file_sha256": "bb0a728cbb54000d381477187fff1558651ecf7d4c332172e14422781fc3171d",
+  "confirmed_commit": "e8d0b5ad0a122e045c5662857e255edbc63544a2",
+  "grid": [
+    {
+      "lambda_h": 1,
+      "lambda_a": 1,
+      "balanced_error": 0.29140690655154317,
+      "categories": {
+        "Bookcase": 0.36063106265239064,
+        "Chair": 0.3190733580072677,
+        "Lamp": 0.2057567943438628,
+        "Mug": 0.2317228133429567,
+        "Sofa": 0.3482921638039157,
+        "Table": 0.28296524715886545
+      },
+      "valid_objects_by_category": {
+        "Bookcase": 5,
+        "Chair": 14,
+        "Lamp": 10,
+        "Mug": 5,
+        "Sofa": 7,
+        "Table": 14
+      }
+    },
+    {
+      "lambda_h": 1,
+      "lambda_a": 10,
+      "balanced_error": 0.4100769783658372,
+      "categories": {
+        "Bookcase": 0.4650849628600312,
+        "Chair": 0.43796795862499527,
+        "Lamp": 0.33417772933977424,
+        "Mug": 0.3496769088447242,
+        "Sofa": 0.46313767148991164,
+        "Table": 0.4104166390355866
+      },
+      "valid_objects_by_category": {
+        "Bookcase": 5,
+        "Chair": 14,
+        "Lamp": 10,
+        "Mug": 5,
+        "Sofa": 7,
+        "Table": 14
+      }
+    },
+    {
+      "lambda_h": 1,
+      "lambda_a": 100,
+      "balanced_error": 0.5081474918843291,
+      "categories": {
+        "Bookcase": 0.545899809852491,
+        "Chair": 0.5282010268599634,
+        "Lamp": 0.47703993863419586,
+        "Mug": 0.4500807456066645,
+        "Sofa": 0.5377333081089126,
+        "Table": 0.5099301222437468
+      },
+      "valid_objects_by_category": {
+        "Bookcase": 5,
+        "Chair": 14,
+        "Lamp": 10,
+        "Mug": 5,
+        "Sofa": 7,
+        "Table": 14
+      }
+    },
+    {
+      "lambda_h": 10,
+      "lambda_a": 1,
+      "balanced_error": 0.20931997592575866,
+      "categories": {
+        "Bookcase": 0.28418937491491825,
+        "Chair": 0.218791508764278,
+        "Lamp": 0.14483946936131536,
+        "Mug": 0.16076768785974946,
+        "Sofa": 0.24524721771921307,
+        "Table": 0.20208459693507771
+      },
+      "valid_objects_by_category": {
+        "Bookcase": 5,
+        "Chair": 14,
+        "Lamp": 10,
+        "Mug": 5,
+        "Sofa": 7,
+        "Table": 14
+      }
+    },
+    {
+      "lambda_h": 10,
+      "lambda_a": 10,
+      "balanced_error": 0.2938329959128317,
+      "categories": {
+        "Bookcase": 0.3618940039122803,
+        "Chair": 0.32412756815404375,
+        "Lamp": 0.21005956137274992,
+        "Mug": 0.2370141604358246,
+        "Sofa": 0.3433646002780235,
+        "Table": 0.28653808132406805
+      },
+      "valid_objects_by_category": {
+        "Bookcase": 5,
+        "Chair": 14,
+        "Lamp": 10,
+        "Mug": 5,
+        "Sofa": 7,
+        "Table": 14
+      }
+    },
+    {
+      "lambda_h": 10,
+      "lambda_a": 100,
+      "balanced_error": 0.3975454964371066,
+      "categories": {
+        "Bookcase": 0.4504593977716733,
+        "Chair": 0.4282347044147657,
+        "Lamp": 0.32743811341725093,
+        "Mug": 0.33479697577914624,
+        "Sofa": 0.44358509159582515,
+        "Table": 0.4007586956439787
+      },
+      "valid_objects_by_category": {
+        "Bookcase": 5,
+        "Chair": 14,
+        "Lamp": 10,
+        "Mug": 5,
+        "Sofa": 7,
+        "Table": 14
+      }
+    },
+    {
+      "lambda_h": 100,
+      "lambda_a": 1,
+      "balanced_error": 0.2017023749151645,
+      "categories": {
+        "Bookcase": 0.2680461910675914,
+        "Chair": 0.18572322780324965,
+        "Lamp": 0.14859746170314164,
+        "Mug": 0.16631526793413887,
+        "Sofa": 0.22709630024857605,
+        "Table": 0.2144358007342892
+      },
+      "valid_objects_by_category": {
+        "Bookcase": 5,
+        "Chair": 14,
+        "Lamp": 10,
+        "Mug": 5,
+        "Sofa": 7,
+        "Table": 14
+      }
+    },
+    {
+      "lambda_h": 100,
+      "lambda_a": 10,
+      "balanced_error": 0.2223904325928745,
+      "categories": {
+        "Bookcase": 0.29961476761660827,
+        "Chair": 0.23430974195907764,
+        "Lamp": 0.15387581282278565,
+        "Mug": 0.1760021734635584,
+        "Sofa": 0.2567371097229259,
+        "Table": 0.21380298997229102
+      },
+      "valid_objects_by_category": {
+        "Bookcase": 5,
+        "Chair": 14,
+        "Lamp": 10,
+        "Mug": 5,
+        "Sofa": 7,
+        "Table": 14
+      }
+    },
+    {
+      "lambda_h": 100,
+      "lambda_a": 100,
+      "balanced_error": 0.2986324563952852,
+      "categories": {
+        "Bookcase": 0.3664498995323056,
+        "Chair": 0.32853256008216514,
+        "Lamp": 0.21452521206605774,
+        "Mug": 0.2426253765886348,
+        "Sofa": 0.3475267074044809,
+        "Table": 0.292134982698067
+      },
+      "valid_objects_by_category": {
+        "Bookcase": 5,
+        "Chair": 14,
+        "Lamp": 10,
+        "Mug": 5,
+        "Sofa": 7,
+        "Table": 14
+      }
+    }
+  ],
+  "selected": {
+    "lambda_h": 100,
+    "lambda_a": 1,
+    "score": 0.2017023749151645,
+    "minimum_grid_score": 0.2017023749151645,
+    "tied_pairs": [
+      [
+        100,
+        1
+      ]
+    ],
+    "tie_tolerance": 0.0001,
+    "rule": "within 1e-4 of minimum, ascending (lambda_h, lambda_a)"
+  },
+  "objects": [
+    {
+      "object_id": "055cacaf382b497699fb000688cbb250",
+      "path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-edit-v4-20261127/outputs/c_lambda_selection_20261127/run/objects/055cacaf382b497699fb000688cbb250.json",
+      "sha256": "201d37a53e708ef8957457a3c9914b919f3b2901c7640c483f6238afea3e9f07",
+      "object_primary": {
+        "1,1": 0.2530847507563822,
+        "1,10": 0.35447753303594776,
+        "1,100": 0.48553241107618,
+        "10,1": 0.19460855115773548,
+        "10,10": 0.2543662841644035,
+        "10,100": 0.3543188055597702,
+        "100,1": 0.19150877659558277,
+        "100,10": 0.20112528160953638,
+        "100,100": 0.2578179535278517
+      },
+      "category": "Lamp",
+      "rows": 2592,
+      "elapsed_seconds": 660.6019618329592
+    },
+    {
+      "object_id": "093797045da136b49eff3a68424e2d91",
+      "path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-edit-v4-20261127/outputs/c_lambda_selection_20261127/run/objects/093797045da136b49eff3a68424e2d91.json",
+      "sha256": "f5b506351493fe22fe3089cb55789ea7c1f9133040758d5f7f6a7ba05a9a1213",
+      "object_primary": {
+        "1,1": 0.25074688795058514,
+        "1,10": 0.36691579250806433,
+        "1,100": 0.4487951263947689,
+        "10,1": 0.17285572323768186,
+        "10,10": 0.22919153958846808,
+        "10,100": 0.3395869298631311,
+        "100,1": 0.1928366648084531,
+        "100,10": 0.16569817634101702,
+        "100,100": 0.22390959854819456
+      },
+      "category": "Table",
+      "rows": 3024,
+      "elapsed_seconds": 769.5501973326318
+    },
+    {
+      "object_id": "0e4747ecac2542a9862d4fc164ac95f1",
+      "path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-edit-v4-20261127/outputs/c_lambda_selection_20261127/run/objects/0e4747ecac2542a9862d4fc164ac95f1.json",
+      "sha256": "8a94b8c455a4ea1d069344963cd2536bd462ced421325acbf4174ad6cab74424",
+      "object_primary": {
+        "1,1": 0.3522582512701129,
+        "1,10": 0.4639604991521433,
+        "1,100": 0.5353491971719228,
+        "10,1": 0.3135982388109781,
+        "10,10": 0.36706264403815253,
+        "10,100": 0.465581548525962,
+        "100,1": 0.3510435827471216,
+        "100,10": 0.3237548686553358,
+        "100,100": 0.37435849755460965
+      },
+      "category": "Table",
+      "rows": 4320,
+      "elapsed_seconds": 1218.9482620419003
+    },
+    {
+      "object_id": "0f59fe0c3bf04ba98bc7d2224417bff6",
+      "path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-edit-v4-20261127/outputs/c_lambda_selection_20261127/run/objects/0f59fe0c3bf04ba98bc7d2224417bff6.json",
+      "sha256": "1cb8fb3956147e605a96153b5703fcd5455361523db55647c4b26c156a43aa94",
+      "object_primary": {
+        "1,1": 0.40329541191658685,
+        "1,10": 0.5226624864882695,
+        "1,100": 0.5909538328167768,
+        "10,1": 0.2979510765198244,
+        "10,10": 0.4092141601583051,
+        "10,100": 0.511593015027144,
+        "100,1": 0.27454031927907346,
+        "100,10": 0.3199043146589709,
+        "100,100": 0.4156827898042272
+      },
+      "category": "Bookcase",
+      "rows": 3888,
+      "elapsed_seconds": 1065.7107430840842
+    },
+    {
+      "object_id": "12ffb567de914caf9b2c2798ca6fd7a9",
+      "path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-edit-v4-20261127/outputs/c_lambda_selection_20261127/run/objects/12ffb567de914caf9b2c2798ca6fd7a9.json",
+      "sha256": "7db2394d372940cd395cf9f1c1952c59cd4d87dba8921a4d1ed895a1009fa604",
+      "object_primary": {
+        "1,1": 0.26783727568125587,
+        "1,10": 0.3723281506430894,
+        "1,100": 0.4749734560517065,
+        "10,1": 0.21145897033974312,
+        "10,10": 0.25799741461800035,
+        "10,100": 0.348075021736705,
+        "100,1": 0.22277676526342005,
+        "100,10": 0.21878908261184368,
+        "100,100": 0.26174546752111777
+      },
+      "category": "Bookcase",
+      "rows": 5184,
+      "elapsed_seconds": 1447.1124498751014
+    },
+    {
+      "object_id": "13c0f1b28b5341338b8a95f09639f65c",
+      "path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-edit-v4-20261127/outputs/c_lambda_selection_20261127/run/objects/13c0f1b28b5341338b8a95f09639f65c.json",
+      "sha256": "878047dbd568eeff6d3b7dab0d25f5dedb39b9508f24d12f67bda4274832bf43",
+      "object_primary": {
+        "1,1": 0.20034021799201915,
+        "1,10": 0.2933516118681276,
+        "1,100": 0.37036466549348007,
+        "10,1": 0.13528923391811734,
+        "10,10": 0.19834229892211255,
+        "10,100": 0.2763040043924798,
+        "100,1": 0.17273063151252369,
+        "100,10": 0.1395970615778741,
+        "100,100": 0.20123493087122832
+      },
+      "category": "Mug",
+      "rows": 864,
+      "elapsed_seconds": 188.2011009589769
+    },
+    {
+      "object_id": "15da01af95784043880f2ab9107ef76a",
+      "path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-edit-v4-20261127/outputs/c_lambda_selection_20261127/run/objects/15da01af95784043880f2ab9107ef76a.json",
+      "sha256": "02ec2bf8203e7649927fbe2af82103faef4bae069bc9f357600a020c8af454e4",
+      "object_primary": {
+        "1,1": 0.3927003257389501,
+        "1,10": 0.48288513108228753,
+        "1,100": 0.5507361643543776,
+        "10,1": 0.32579097551333397,
+        "10,10": 0.3929615628554107,
+        "10,100": 0.4707959532066588,
+        "100,1": 0.3099175930355516,
+        "100,10": 0.33719556848419036,
+        "100,100": 0.39735614379354045
+      },
+      "category": "Sofa",
+      "rows": 4752,
+      "elapsed_seconds": 1329.2930334168486
+    },
+    {
+      "object_id": "214242c1de024978a9db5a7c032b9845",
+      "path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-edit-v4-20261127/outputs/c_lambda_selection_20261127/run/objects/214242c1de024978a9db5a7c032b9845.json",
+      "sha256": "90cd308db5e280a7ad1a144106290ea103d97f8426d0f857764a22c6f1ce28c0",
+      "object_primary": {
+        "1,1": 0.29909734577678077,
+        "1,10": 0.4528388483367151,
+        "1,100": 0.5678879011749823,
+        "10,1": 0.20007473356962238,
+        "10,10": 0.30935319795769484,
+        "10,100": 0.45171302230624705,
+        "100,1": 0.1929228359244156,
+        "100,10": 0.21030416073773503,
+        "100,100": 0.3140840402980498
+      },
+      "category": "Lamp",
+      "rows": 2160,
+      "elapsed_seconds": 526.696684542112
+    },
+    {
+      "object_id": "22be1a9e8b774af2b2ef1845ace1a81c",
+      "path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-edit-v4-20261127/outputs/c_lambda_selection_20261127/run/objects/22be1a9e8b774af2b2ef1845ace1a81c.json",
+      "sha256": "8b830b3d54e95701943b43280e5ef05d92e71e046312f4457022c4da06337add",
+      "object_primary": {
+        "1,1": 0.3119686356605719,
+        "1,10": 0.42543341983047434,
+        "1,100": 0.546506975765269,
+        "10,1": 0.24857927253474607,
+        "10,10": 0.3195139565104203,
+        "10,100": 0.42035651961228454,
+        "100,1": 0.2141655477923201,
+        "100,10": 0.2615482340186874,
+        "100,100": 0.32510906889188834
+      },
+      "category": "Chair",
+      "rows": 3456,
+      "elapsed_seconds": 1002.2204356668517
+    },
+    {
+      "object_id": "23b9a85f8b124a5eb7646188b9052c66",
+      "path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-edit-v4-20261127/outputs/c_lambda_selection_20261127/run/objects/23b9a85f8b124a5eb7646188b9052c66.json",
+      "sha256": "80b1e0dfd23aff07ea3ee2cebafffae6cca3dedcbe0c8f2ff9193a5ccac73c34",
+      "object_primary": {
+        "1,1": 0.35596876353330514,
+        "1,10": 0.4682924493975356,
+        "1,100": 0.5262989108400465,
+        "10,1": 0.32981536865040395,
+        "10,10": 0.4161157495988544,
+        "10,100": 0.48757891604267817,
+        "100,1": 0.3824790673892193,
+        "100,10": 0.35933435479857057,
+        "100,100": 0.43403192224431925
+      },
+      "category": "Table",
+      "rows": 2592,
+      "elapsed_seconds": 772.7592758326791
+    },
+    {
+      "object_id": "2972c0ae70fd443e9a291cad1c1678b1",
+      "path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-edit-v4-20261127/outputs/c_lambda_selection_20261127/run/objects/2972c0ae70fd443e9a291cad1c1678b1.json",
+      "sha256": "766fe11ef4ccc0dc8dc202e8caee0c14833b2dc1e831e34431ddeb74c5beacb2",
+      "object_primary": {
+        "1,1": 0.36290824834849716,
+        "1,10": 0.4932674477791994,
+        "1,100": 0.566490886973705,
+        "10,1": 0.2577304834853752,
+        "10,10": 0.35529926030917086,
+        "10,100": 0.47146568328778726,
+        "100,1": 0.2570475066765024,
+        "100,10": 0.2625164530339184,
+        "100,100": 0.35986123567106837
+      },
+      "category": "Sofa",
+      "rows": 4320,
+      "elapsed_seconds": 1292.053642167244
+    },
+    {
+      "object_id": "2a89f1488de54100a6f4e0019bd6e57b",
+      "path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-edit-v4-20261127/outputs/c_lambda_selection_20261127/run/objects/2a89f1488de54100a6f4e0019bd6e57b.json",
+      "sha256": "dbcee3b6d24fb571d20618f72051eb82b586f069285a80425e3a1e931853064a",
+      "object_primary": {
+        "1,1": 0.2550738939325878,
+        "1,10": 0.34986644041318143,
+        "1,100": 0.45326885652299614,
+        "10,1": 0.1997692301835022,
+        "10,10": 0.264538390191333,
+        "10,100": 0.34713906923903504,
+        "100,1": 0.19666969683860627,
+        "100,10": 0.2157677951512679,
+        "100,100": 0.27116991286749514
+      },
+      "category": "Lamp",
+      "rows": 13392,
+      "elapsed_seconds": 4177.167623416055
+    },
+    {
+      "object_id": "2e8a975a64be4831955fd11039ea17ab",
+      "path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-edit-v4-20261127/outputs/c_lambda_selection_20261127/run/objects/2e8a975a64be4831955fd11039ea17ab.json",
+      "sha256": "faccca6003ef27011a613d19889ade25097a5882380dfea2a6ba70d890300405",
+      "object_primary": {
+        "1,1": 0.39713547911649644,
+        "1,10": 0.5566109264755359,
+        "1,100": 0.6415423814119308,
+        "10,1": 0.29899826484601183,
+        "10,10": 0.40121088877973193,
+        "10,100": 0.5482037136799387,
+        "100,1": 0.31092307487357984,
+        "100,10": 0.31213279572912944,
+        "100,100": 0.4103228965581185
+      },
+      "category": "Table",
+      "rows": 864,
+      "elapsed_seconds": 263.8781282915734
+    },
+    {
+      "object_id": "3cedf6c5c7b54bf3a28e74e64897f380",
+      "path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-edit-v4-20261127/outputs/c_lambda_selection_20261127/run/objects/3cedf6c5c7b54bf3a28e74e64897f380.json",
+      "sha256": "728b798d84403cb96c011c44ce8ebabc903724d07db5f8caddb9888fbd633632",
+      "object_primary": {
+        "1,1": 0.4771825407760077,
+        "1,10": 0.5635359725099235,
+        "1,100": 0.6087709827207397,
+        "10,1": 0.3933656860274301,
+        "10,10": 0.4947941090459742,
+        "10,100": 0.5591240575427291,
+        "100,1": 0.34315843253137457,
+        "100,10": 0.41991411644404736,
+        "100,100": 0.5018265730033474
+      },
+      "category": "Bookcase",
+      "rows": 3888,
+      "elapsed_seconds": 1099.401526375208
+    },
+    {
+      "object_id": "3e6934e9364f4dafb6874647a37b568a",
+      "path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-edit-v4-20261127/outputs/c_lambda_selection_20261127/run/objects/3e6934e9364f4dafb6874647a37b568a.json",
+      "sha256": "16038a123d3e1d0299181ce4747d0646d68cdc71e77fb2a8bedc58699defb8e1",
+      "object_primary": {
+        "1,1": 0.28205279042066705,
+        "1,10": 0.4161888556528623,
+        "1,100": 0.5146676624820282,
+        "10,1": 0.18204192372165803,
+        "10,10": 0.2696390359434887,
+        "10,100": 0.3897738196329345,
+        "100,1": 0.20674673185837167,
+        "100,10": 0.19676007762102585,
+        "100,100": 0.27227565964075906
+      },
+      "category": "Chair",
+      "rows": 2592,
+      "elapsed_seconds": 755.883084542118
+    },
+    {
+      "object_id": "45ff7d0f4fb249e488c6c43d1b3e2d4d",
+      "path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-edit-v4-20261127/outputs/c_lambda_selection_20261127/run/objects/45ff7d0f4fb249e488c6c43d1b3e2d4d.json",
+      "sha256": "798ef8a571bff1abc4326423b68a25f7681a9c6ddb21b57fbf6f5ad421c61f76",
+      "object_primary": {
+        "1,1": 0.37870300651194383,
+        "1,10": 0.5256676310812801,
+        "1,100": 0.5977884826110084,
+        "10,1": 0.21667534123932355,
+        "10,10": 0.3798691246645876,
+        "10,100": 0.5151265883157864,
+        "100,1": 0.19658968536281818,
+        "100,10": 0.2288456945745141,
+        "100,100": 0.38479727675790626
+      },
+      "category": "Chair",
+      "rows": 2592,
+      "elapsed_seconds": 736.8137502912432
+    },
+    {
+      "object_id": "4ce1fce3c493421aa5f81ece8a21afa7",
+      "path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-edit-v4-20261127/outputs/c_lambda_selection_20261127/run/objects/4ce1fce3c493421aa5f81ece8a21afa7.json",
+      "sha256": "d1ff93d72acf2e92d7efc7a14318d4a4715b7dfc3571e9da8be60f394a50eb4e",
+      "object_primary": {
+        "1,1": 0.26236596791017486,
+        "1,10": 0.3720389855495805,
+        "1,100": 0.4975374263954273,
+        "10,1": 0.2033492433860116,
+        "10,10": 0.2556971239916173,
+        "10,100": 0.3549278523761794,
+        "100,1": 0.19277649313413472,
+        "100,10": 0.211871584379568,
+        "100,100": 0.25962644582340977
+      },
+      "category": "Bookcase",
+      "rows": 3024,
+      "elapsed_seconds": 836.0660817502066
+    },
+    {
+      "object_id": "4e2580ccf4de4967b60c0dc766e8dadd",
+      "path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-edit-v4-20261127/outputs/c_lambda_selection_20261127/run/objects/4e2580ccf4de4967b60c0dc766e8dadd.json",
+      "sha256": "b6e9860fe6caeeb0c44099cd05daf3259701ae6c3c7a6e5f33065f72f3d69dfd",
+      "object_primary": {
+        "1,1": 0.31977353168996053,
+        "1,10": 0.45709840024891246,
+        "1,100": 0.5295324570336684,
+        "10,1": 0.19409299145420333,
+        "10,10": 0.31355714958534514,
+        "10,100": 0.43566869581982703,
+        "100,1": 0.18939700207291957,
+        "100,10": 0.20668561318009246,
+        "100,100": 0.319501378545403
+      },
+      "category": "Sofa",
+      "rows": 3456,
+      "elapsed_seconds": 998.3952437075786
+    },
+    {
+      "object_id": "50b737da9f19495aa590e48c658e6fd5",
+      "path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-edit-v4-20261127/outputs/c_lambda_selection_20261127/run/objects/50b737da9f19495aa590e48c658e6fd5.json",
+      "sha256": "3acfadf61d9e4b264288e07f8dbd885dda6d90ee08c95f6b3a00e67a170ab85b",
+      "object_primary": {
+        "1,1": 0.18874604579032384,
+        "1,10": 0.27992875911921605,
+        "1,100": 0.413483275086064,
+        "10,1": 0.16311739547914006,
+        "10,10": 0.1939495825962317,
+        "10,100": 0.276379098236597,
+        "100,1": 0.18577054081553998,
+        "100,10": 0.17071298864931103,
+        "100,100": 0.19906133584853639
+      },
+      "category": "Lamp",
+      "rows": 2160,
+      "elapsed_seconds": 605.2681842078455
+    },
+    {
+      "object_id": "52f2b488ac2a42739ee84b8c17537536",
+      "path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-edit-v4-20261127/outputs/c_lambda_selection_20261127/run/objects/52f2b488ac2a42739ee84b8c17537536.json",
+      "sha256": "30aa079505e520c1ce25b2c91897a7542a9ccdc769887b34011bce091bc91288",
+      "object_primary": {
+        "1,1": 0.22713148118315837,
+        "1,10": 0.37904064763175643,
+        "1,100": 0.5250809873772105,
+        "10,1": 0.12930890336673193,
+        "10,10": 0.2303297179807086,
+        "10,100": 0.3756008527606836,
+        "100,1": 0.12844663902778874,
+        "100,10": 0.13763525678591185,
+        "100,100": 0.23678017245918556
+      },
+      "category": "Table",
+      "rows": 2592,
+      "elapsed_seconds": 793.5840635001659
+    },
+    {
+      "object_id": "5bec38a8fc654dd2ba84da694dbfb2a1",
+      "path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-edit-v4-20261127/outputs/c_lambda_selection_20261127/run/objects/5bec38a8fc654dd2ba84da694dbfb2a1.json",
+      "sha256": "782818b24491de2f4ca3bafebdc397a5c5e0d20a36360bdcdc11a67cc3571275",
+      "object_primary": {
+        "1,1": 0.351309535387662,
+        "1,10": 0.48210047114755633,
+        "1,100": 0.5557054446627784,
+        "10,1": 0.21916719353538558,
+        "10,10": 0.3531836072226313,
+        "10,100": 0.4694686196639732,
+        "100,1": 0.20174415457831874,
+        "100,10": 0.23697823544013896,
+        "100,100": 0.35899864897171
+      },
+      "category": "Sofa",
+      "rows": 3456,
+      "elapsed_seconds": 1095.3991310419515
+    },
+    {
+      "object_id": "5df1b0fc91a44885b6b7fcc12a5b739f",
+      "path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-edit-v4-20261127/outputs/c_lambda_selection_20261127/run/objects/5df1b0fc91a44885b6b7fcc12a5b739f.json",
+      "sha256": "ffbe0dbeb05faf39450c2b2461b6d87ee1d63c954b4d3cf77ff6148edebada46",
+      "object_primary": {
+        "1,1": 0.3533681780963584,
+        "1,10": 0.4713128991565962,
+        "1,100": 0.5488467733258309,
+        "10,1": 0.2606609092285895,
+        "10,10": 0.37323670075963883,
+        "10,100": 0.4733753217404857,
+        "100,1": 0.2212668006954671,
+        "100,10": 0.2802075483188602,
+        "100,100": 0.38060221436782454
+      },
+      "category": "Chair",
+      "rows": 5616,
+      "elapsed_seconds": 1793.5292817912996
+    },
+    {
+      "object_id": "64556062aa99333aae2abd214a499099",
+      "path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-edit-v4-20261127/outputs/c_lambda_selection_20261127/run/objects/64556062aa99333aae2abd214a499099.json",
+      "sha256": "efe7902be4b4a8adc12c2427e0f6b6cf5beeeaa1eadf3fb3747ea15fc71b52b3",
+      "object_primary": {
+        "1,1": 0.2894649701816126,
+        "1,10": 0.4023291752621283,
+        "1,100": 0.49744407876067215,
+        "10,1": 0.20493962380633723,
+        "10,10": 0.30036872103948364,
+        "10,100": 0.39930661377705284,
+        "100,1": 0.17439133212490301,
+        "100,10": 0.22244258934430824,
+        "100,100": 0.3088522050922613
+      },
+      "category": "Chair",
+      "rows": 5184,
+      "elapsed_seconds": 1623.4118633749895
+    },
+    {
+      "object_id": "66cdb93bf6514d76877eb2d472899368",
+      "path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-edit-v4-20261127/outputs/c_lambda_selection_20261127/run/objects/66cdb93bf6514d76877eb2d472899368.json",
+      "sha256": "99d535f038bafe2a8810b7515db25b6d877d643c39cc122eb6768ed39ae66780",
+      "object_primary": {
+        "1,1": 0.2738982021370279,
+        "1,10": 0.4699913513447677,
+        "1,100": 0.6133818032855504,
+        "10,1": 0.1633351513832801,
+        "10,10": 0.28772380776819384,
+        "10,100": 0.4677694064200668,
+        "100,1": 0.12743556183800822,
+        "100,10": 0.17432336209250274,
+        "100,100": 0.2934591382051122
+      },
+      "category": "Lamp",
+      "rows": 2160,
+      "elapsed_seconds": 686.5551385409199
+    },
+    {
+      "object_id": "6900f81723554b89ad2a2c7b605ae459",
+      "path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-edit-v4-20261127/outputs/c_lambda_selection_20261127/run/objects/6900f81723554b89ad2a2c7b605ae459.json",
+      "sha256": "aef3f19ab1af3a0387400e9f76d69b5e47f6ae9b032e7e02b44a7b859c723c04",
+      "object_primary": {
+        "1,1": 0.2991325502465169,
+        "1,10": 0.3627748524445739,
+        "1,100": 0.4066878039895581,
+        "10,1": 0.2311378309530053,
+        "10,10": 0.2905861382513633,
+        "10,100": 0.34231520734197024,
+        "100,1": 0.18010783781151854,
+        "100,10": 0.24192630596719714,
+        "100,100": 0.2961814808959468
+      },
+      "category": "Mug",
+      "rows": 864,
+      "elapsed_seconds": 269.9833885412663
+    },
+    {
+      "object_id": "6bb810f4f5964f348e3c9dbe43d8f194",
+      "path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-edit-v4-20261127/outputs/c_lambda_selection_20261127/run/objects/6bb810f4f5964f348e3c9dbe43d8f194.json",
+      "sha256": "f950f4ccb170e7a980c04cf19c6fc164b2a5316df4f4a5d2feb5fc76ee1eab64",
+      "object_primary": {
+        "1,1": 0.32377129767503365,
+        "1,10": 0.4508488403607401,
+        "1,100": 0.5393445838509198,
+        "10,1": 0.24447643110665018,
+        "10,10": 0.3440512122388317,
+        "10,100": 0.4548940717317156,
+        "100,1": 0.2201282437656503,
+        "100,10": 0.2624273452554004,
+        "100,100": 0.35093486330434315
+      },
+      "category": "Chair",
+      "rows": 6480,
+      "elapsed_seconds": 2128.2675845418125
+    },
+    {
+      "object_id": "6d4d127633d94e859098846360223e6d",
+      "path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-edit-v4-20261127/outputs/c_lambda_selection_20261127/run/objects/6d4d127633d94e859098846360223e6d.json",
+      "sha256": "a99729f7aaed1c5f98d86757b9f0f62a2b64eba1e14c16b8d0252250dcd96101",
+      "object_primary": {
+        "1,1": 0.21457519906327924,
+        "1,10": 0.37294396683309033,
+        "1,100": 0.5260061890774027,
+        "10,1": 0.13447514773928412,
+        "10,10": 0.2256137894790459,
+        "10,100": 0.3657749953342038,
+        "100,1": 0.1304090028738363,
+        "100,10": 0.15458825447045832,
+        "100,100": 0.2321161345742799
+      },
+      "category": "Lamp",
+      "rows": 1728,
+      "elapsed_seconds": 561.6847029579803
+    },
+    {
+      "object_id": "785751798841432886e26f14c8a9ced6",
+      "path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-edit-v4-20261127/outputs/c_lambda_selection_20261127/run/objects/785751798841432886e26f14c8a9ced6.json",
+      "sha256": "744cdee43671da5adad0bd64c5e1371ba6e437879d6855cc4c17c2bba16c6bd0",
+      "object_primary": {
+        "1,1": 0.2972479017340071,
+        "1,10": 0.41838082435849483,
+        "1,100": 0.49290323733764896,
+        "10,1": 0.17154292514629352,
+        "10,10": 0.2917174823625867,
+        "10,100": 0.3948589588931874,
+        "100,1": 0.12080166266934445,
+        "100,10": 0.18824680036426134,
+        "100,100": 0.2955365386113819
+      },
+      "category": "Table",
+      "rows": 3888,
+      "elapsed_seconds": 1293.7578445826657
+    },
+    {
+      "object_id": "7ad0230242373ce681a726a7a871905c",
+      "path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-edit-v4-20261127/outputs/c_lambda_selection_20261127/run/objects/7ad0230242373ce681a726a7a871905c.json",
+      "sha256": "117a7fb44576fb312ce3217303e06591fdceb37c1c8ef28836e532c4edc839da",
+      "object_primary": {
+        "1,1": 0.2584143066829852,
+        "1,10": 0.36244131596251644,
+        "1,100": 0.46477613027295456,
+        "10,1": 0.15344972371111854,
+        "10,10": 0.25547144949383216,
+        "10,100": 0.3432363036697402,
+        "100,1": 0.09600868791884919,
+        "100,10": 0.16832312887131193,
+        "100,100": 0.2584580895255731
+      },
+      "category": "Chair",
+      "rows": 4752,
+      "elapsed_seconds": 1568.157022208441
+    },
+    {
+      "object_id": "7bff0ce0c1aa4604b7e2cdd4d1fdd80f",
+      "path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-edit-v4-20261127/outputs/c_lambda_selection_20261127/run/objects/7bff0ce0c1aa4604b7e2cdd4d1fdd80f.json",
+      "sha256": "322a66908714c77555731a6cbbc8d64eba4897c82c4e83b1851ea23fb34f21c1",
+      "object_primary": {
+        "1,1": 0.4699566273591023,
+        "1,10": 0.5946533460446677,
+        "1,100": 0.6532607384040504,
+        "10,1": 0.36029482821672193,
+        "10,10": 0.4902309487486774,
+        "10,100": 0.5984299436900925,
+        "100,1": 0.310318572151804,
+        "100,10": 0.3824142876830979,
+        "100,100": 0.49845927420233793
+      },
+      "category": "Chair",
+      "rows": 3024,
+      "elapsed_seconds": 997.74573216727
+    },
+    {
+      "object_id": "800b983bd8774011bb741d380897319c",
+      "path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-edit-v4-20261127/outputs/c_lambda_selection_20261127/run/objects/800b983bd8774011bb741d380897319c.json",
+      "sha256": "5e3ec14d940010f8a85214d74ad2f40a7242473c63182b2f28e3e2130d3b4ae9",
+      "object_primary": {
+        "1,1": 0.25812325612153736,
+        "1,10": 0.3529880045622534,
+        "1,100": 0.4309318404147342,
+        "10,1": 0.18179795615399305,
+        "10,10": 0.26273449905966956,
+        "10,100": 0.3375369469295582,
+        "100,1": 0.17515756535363214,
+        "100,10": 0.1986770159649229,
+        "100,100": 0.27315807824780086
+      },
+      "category": "Table",
+      "rows": 3456,
+      "elapsed_seconds": 1138.0051989587955
+    },
+    {
+      "object_id": "84262ca01f724be08c2368ba829f9f30",
+      "path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-edit-v4-20261127/outputs/c_lambda_selection_20261127/run/objects/84262ca01f724be08c2368ba829f9f30.json",
+      "sha256": "5b5818be9f56485619b15f0123f0ab57feff750463f52e0aef153a3b43485551",
+      "object_primary": {
+        "1,1": 0.24568839405795542,
+        "1,10": 0.32915973515052294,
+        "1,100": 0.4504297555004553,
+        "10,1": 0.22405249827958928,
+        "10,10": 0.2547599727509251,
+        "10,100": 0.3318546801820365,
+        "100,1": 0.24418919477311726,
+        "100,10": 0.22866796599557934,
+        "100,100": 0.25820291802061224
+      },
+      "category": "Lamp",
+      "rows": 2160,
+      "elapsed_seconds": 715.2595064998604
+    },
+    {
+      "object_id": "852cb1eb6ddc4f8ab25446204f9ea685",
+      "path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-edit-v4-20261127/outputs/c_lambda_selection_20261127/run/objects/852cb1eb6ddc4f8ab25446204f9ea685.json",
+      "sha256": "b9c92d48fc2188bb1881ab2ab9dd3283e352258fd0442b644e6092a6eebd57c5",
+      "object_primary": {
+        "1,1": 0.34278257751840674,
+        "1,10": 0.440194723726485,
+        "1,100": 0.5313787707029368,
+        "10,1": 0.2486869574627424,
+        "10,10": 0.3381074424382102,
+        "10,100": 0.423365594121881,
+        "100,1": 0.19107127847923988,
+        "100,10": 0.25824276259055085,
+        "100,100": 0.33671689546995404
+      },
+      "category": "Sofa",
+      "rows": 2160,
+      "elapsed_seconds": 694.1794740417972
+    },
+    {
+      "object_id": "86368620ff8d42b38a610af0c7e143f4",
+      "path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-edit-v4-20261127/outputs/c_lambda_selection_20261127/run/objects/86368620ff8d42b38a610af0c7e143f4.json",
+      "sha256": "16d780620bd8239be514d113776dd6cc4ed4cd709af463dd94ac7d282e59ba26",
+      "object_primary": {
+        "1,1": 0.4340836415732117,
+        "1,10": 0.5686560832346369,
+        "1,100": 0.6424403344315835,
+        "10,1": 0.2894626995553652,
+        "10,10": 0.43594812775722286,
+        "10,100": 0.5557166869451647,
+        "100,1": 0.21007259567020356,
+        "100,10": 0.314218132479667,
+        "100,100": 0.44217629306177925
+      },
+      "category": "Chair",
+      "rows": 3024,
+      "elapsed_seconds": 953.8636850421317
+    },
+    {
+      "object_id": "95fe6a8daebb4ea5846ace8c0806d108",
+      "path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-edit-v4-20261127/outputs/c_lambda_selection_20261127/run/objects/95fe6a8daebb4ea5846ace8c0806d108.json",
+      "sha256": "6858d3be1b20075a02f39b90c2ecb6b157bee2bebcd29ec6e9add93b38481c73",
+      "object_primary": {
+        "1,1": 0.16790975621826953,
+        "1,10": 0.25438380094913554,
+        "1,100": 0.3593901440728806,
+        "10,1": 0.10370820587745015,
+        "10,10": 0.1783142365010564,
+        "10,100": 0.24792447456685926,
+        "100,1": 0.1001824164568181,
+        "100,10": 0.12489427330535981,
+        "100,100": 0.18274526124679813
+      },
+      "category": "Mug",
+      "rows": 864,
+      "elapsed_seconds": 292.17807424999774
+    },
+    {
+      "object_id": "97c48abb8c494d31a3fa603a601227e9",
+      "path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-edit-v4-20261127/outputs/c_lambda_selection_20261127/run/objects/97c48abb8c494d31a3fa603a601227e9.json",
+      "sha256": "a82c0ad42990f87f6eeb55cf6a8ee1a1f0d80cbf9b11bb7c8bd1af4a34a823ed",
+      "object_primary": {
+        "1,1": 0.13675450348549079,
+        "1,10": 0.23964522358728027,
+        "1,100": 0.3989698088775422,
+        "10,1": 0.053457069248210476,
+        "10,10": 0.12811182024150647,
+        "10,100": 0.23013436073191626,
+        "100,1": 0.0654534666913483,
+        "100,10": 0.05753575594635884,
+        "100,100": 0.1265879166126623
+      },
+      "category": "Table",
+      "rows": 2160,
+      "elapsed_seconds": 623.7182099996135
+    },
+    {
+      "object_id": "9aa1b9199de448f7bcf4e781f0722865",
+      "path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-edit-v4-20261127/outputs/c_lambda_selection_20261127/run/objects/9aa1b9199de448f7bcf4e781f0722865.json",
+      "sha256": "b78aa98f86c64865e94f00254fb58a640b97a3e4c7c86f42dd0006b4d7351022",
+      "object_primary": {
+        "1,1": 0.21408631564205027,
+        "1,10": 0.3870666656216204,
+        "1,100": 0.538627127862031,
+        "10,1": 0.13904489081798851,
+        "10,10": 0.21685153203560145,
+        "10,100": 0.3691195339974931,
+        "100,1": 0.14340775542671727,
+        "100,10": 0.1546887012117349,
+        "100,100": 0.2246708476627933
+      },
+      "category": "Table",
+      "rows": 2160,
+      "elapsed_seconds": 654.3964330418967
+    },
+    {
+      "object_id": "a2670fb3a45542a99252517110d5ffb7",
+      "path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-edit-v4-20261127/outputs/c_lambda_selection_20261127/run/objects/a2670fb3a45542a99252517110d5ffb7.json",
+      "sha256": "936f4379eeb11b7989890e5021830438c929026d95023c1ebadae7dbe21d8fd7",
+      "object_primary": {
+        "1,1": 0.3214911526381555,
+        "1,10": 0.49056175085530024,
+        "1,100": 0.6132560059655044,
+        "10,1": 0.19076297595416938,
+        "10,10": 0.31700255898231994,
+        "10,100": 0.47554020987300133,
+        "100,1": 0.20685404424464218,
+        "100,10": 0.20844007714205012,
+        "100,100": 0.3224304657902581
+      },
+      "category": "Table",
+      "rows": 2592,
+      "elapsed_seconds": 812.8334009996615
+    },
+    {
+      "object_id": "aa9eea230614467cb0e73d10090a48b2",
+      "path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-edit-v4-20261127/outputs/c_lambda_selection_20261127/run/objects/aa9eea230614467cb0e73d10090a48b2.json",
+      "sha256": "b5c749748847cd265e418ff9ffdf9e0fad88b18bc19268c2586c6caaf514a88e",
+      "object_primary": {
+        "1,1": 0.2771139957240982,
+        "1,10": 0.5253434992924496,
+        "1,100": 0.6955019983005482,
+        "10,1": 0.1951501362771542,
+        "10,10": 0.2846194204718352,
+        "10,100": 0.4997362159208973,
+        "100,1": 0.24240664666540326,
+        "100,10": 0.20062504850129717,
+        "100,100": 0.2889720199515536
+      },
+      "category": "Mug",
+      "rows": 1296,
+      "elapsed_seconds": 386.62088233279064
+    },
+    {
+      "object_id": "b0537ad1162e4887b638c0c2302035ae",
+      "path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-edit-v4-20261127/outputs/c_lambda_selection_20261127/run/objects/b0537ad1162e4887b638c0c2302035ae.json",
+      "sha256": "a44f73f2743650aac87b6f3a4ccdc7ff26b275186a6a99bdd25be2ac4bee0a9f",
+      "object_primary": {
+        "1,1": 0.2570316855201001,
+        "1,10": 0.40826961535811696,
+        "1,100": 0.5279059005147037,
+        "10,1": 0.22411210016711233,
+        "10,10": 0.2841750124899605,
+        "10,100": 0.42349514880325195,
+        "100,1": 0.32754592980300967,
+        "100,10": 0.23572334367754802,
+        "100,100": 0.29470523682189453
+      },
+      "category": "Table",
+      "rows": 2592,
+      "elapsed_seconds": 799.2352366247214
+    },
+    {
+      "object_id": "b638427a661a46c183929f821e720270",
+      "path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-edit-v4-20261127/outputs/c_lambda_selection_20261127/run/objects/b638427a661a46c183929f821e720270.json",
+      "sha256": "1261946154d2e73783f3fabb5a638c935debe32aee040919fc2353b5e6a0dc6d",
+      "object_primary": {
+        "1,1": 0.23784482091246473,
+        "1,10": 0.326406739348949,
+        "1,100": 0.4047951897677411,
+        "10,1": 0.1266866150542123,
+        "10,10": 0.2244480900203224,
+        "10,100": 0.30589444018604256,
+        "100,1": 0.08444491543577869,
+        "100,10": 0.13328633070916615,
+        "100,100": 0.21896766931154651
+      },
+      "category": "Chair",
+      "rows": 2592,
+      "elapsed_seconds": 787.0833027083427
+    },
+    {
+      "object_id": "bc87c19215c04967a2ceb496ff29c404",
+      "path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-edit-v4-20261127/outputs/c_lambda_selection_20261127/run/objects/bc87c19215c04967a2ceb496ff29c404.json",
+      "sha256": "1bb88c609e340921657a20203dee315f7a5f87686c3d38dbc7b75cf31ed82158",
+      "object_primary": {
+        "1,1": 0.08855493737599145,
+        "1,10": 0.1833599391573031,
+        "1,100": 0.32865765318124757,
+        "10,1": 0.06400834761348133,
+        "10,10": 0.09120835522533687,
+        "10,100": 0.17799859119414252,
+        "100,1": 0.09238916433121884,
+        "100,10": 0.0681256358176177,
+        "100,100": 0.09294950206069348
+      },
+      "category": "Lamp",
+      "rows": 4320,
+      "elapsed_seconds": 1374.6044025840238
+    },
+    {
+      "object_id": "c24559223285443f886c73a06874423d",
+      "path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-edit-v4-20261127/outputs/c_lambda_selection_20261127/run/objects/c24559223285443f886c73a06874423d.json",
+      "sha256": "537d3c032c42794a100eaf93fe07a945b0a38acf8477f9c7b76e6f01868a82be",
+      "object_primary": {
+        "1,1": 0.13802684610046603,
+        "1,10": 0.29753783395232264,
+        "1,100": 0.4958445003454659,
+        "10,1": 0.06948209119937128,
+        "10,10": 0.12534267241334773,
+        "10,100": 0.27328113095007733,
+        "100,1": 0.08144897802046137,
+        "100,10": 0.07109438841074461,
+        "100,100": 0.12535222271916657
+      },
+      "category": "Lamp",
+      "rows": 864,
+      "elapsed_seconds": 278.17904070811346
+    },
+    {
+      "object_id": "c85003f990cf4c27a63199be2af22622",
+      "path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-edit-v4-20261127/outputs/c_lambda_selection_20261127/run/objects/c85003f990cf4c27a63199be2af22622.json",
+      "sha256": "ed4b9621fa8d45481b7bceec36d081bd0eb3e773e82f41a8c0b60770c0fb6d5d",
+      "object_primary": {
+        "1,1": 0.3410295133322621,
+        "1,10": 0.45967578136592585,
+        "1,100": 0.5290706829847728,
+        "10,1": 0.21297573691212737,
+        "10,10": 0.32541968411650335,
+        "10,100": 0.4389660398405564,
+        "100,1": 0.18173043693799376,
+        "100,10": 0.22244043115012524,
+        "100,100": 0.3254895893572314
+      },
+      "category": "Table",
+      "rows": 5184,
+      "elapsed_seconds": 1683.619207708165
+    },
+    {
+      "object_id": "cba81032ee3f4a05aa4a75549719ee14",
+      "path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-edit-v4-20261127/outputs/c_lambda_selection_20261127/run/objects/cba81032ee3f4a05aa4a75549719ee14.json",
+      "sha256": "eea1cccaa3f4d42bb43cde2328ab09c9761d06d6e5f4102542c94f08cc2fdb0e",
+      "object_primary": {
+        "1,1": 0.2636192047848689,
+        "1,10": 0.37240118611993783,
+        "1,100": 0.48876741603960333,
+        "10,1": 0.1742928164887675,
+        "10,10": 0.2567025666174226,
+        "10,100": 0.3492392297589342,
+        "100,1": 0.14213638882556642,
+        "100,10": 0.18747195845350265,
+        "100,100": 0.2572757184925281
+      },
+      "category": "Chair",
+      "rows": 6048,
+      "elapsed_seconds": 1925.763584499713
+    },
+    {
+      "object_id": "d0898c2a5a8e4858a365a4d1bbcbe4ab",
+      "path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-edit-v4-20261127/outputs/c_lambda_selection_20261127/run/objects/d0898c2a5a8e4858a365a4d1bbcbe4ab.json",
+      "sha256": "20cda2d4b9b1659e80b04d7bc512606b2cc860d74bb20e750cb79c4583a9993d",
+      "object_primary": {
+        "1,1": 0.10082232844783318,
+        "1,10": 0.25167288605467536,
+        "1,100": 0.43590704109161416,
+        "10,1": 0.03547154700814723,
+        "10,10": 0.09373956118098659,
+        "10,100": 0.2281523347503327,
+        "100,1": 0.04323086502063001,
+        "100,10": 0.044048295293103314,
+        "100,100": 0.1010389625387796
+      },
+      "category": "Lamp",
+      "rows": 432,
+      "elapsed_seconds": 145.448943041265
+    },
+    {
+      "object_id": "d82775c6d7d941d6b84483c2a481ea4b",
+      "path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-edit-v4-20261127/outputs/c_lambda_selection_20261127/run/objects/d82775c6d7d941d6b84483c2a481ea4b.json",
+      "sha256": "7145cdb30c4f2e58112ba11db6e7529c7eabe3bf4959f18f4a5a3b242ceb94d2",
+      "object_primary": {
+        "1,1": 0.40029747431789664,
+        "1,10": 0.5073877754552004,
+        "1,100": 0.5784175397282991,
+        "10,1": 0.3002812847457957,
+        "10,10": 0.4014108636165834,
+        "10,100": 0.4895883938061581,
+        "100,1": 0.2585645598942107,
+        "100,10": 0.31649836679418736,
+        "100,100": 0.4065143096460187
+      },
+      "category": "Sofa",
+      "rows": 3888,
+      "elapsed_seconds": 1251.6002315003425
+    },
+    {
+      "object_id": "da78a50bd6d24973ba76c316a7b1b873",
+      "path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-edit-v4-20261127/outputs/c_lambda_selection_20261127/run/objects/da78a50bd6d24973ba76c316a7b1b873.json",
+      "sha256": "11ade54642e662bfb5ff2f57fdec53748541c43813dfbc31fbf46c4217fed6c7",
+      "object_primary": {
+        "1,1": 0.24318622726012654,
+        "1,10": 0.3516156181281431,
+        "1,100": 0.4525028783475378,
+        "10,1": 0.15332803949719032,
+        "10,10": 0.23617932315868498,
+        "10,100": 0.33565175721081303,
+        "100,1": 0.12763549429068835,
+        "100,10": 0.16013429457351827,
+        "100,100": 0.2364063312144091
+      },
+      "category": "Chair",
+      "rows": 7344,
+      "elapsed_seconds": 2187.699854500126
+    },
+    {
+      "object_id": "dd3bbfa5c90f418da87aa0ecdd2f14e6",
+      "path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-edit-v4-20261127/outputs/c_lambda_selection_20261127/run/objects/dd3bbfa5c90f418da87aa0ecdd2f14e6.json",
+      "sha256": "aacda3e1a24be6175e64f3ea79106f91320f684e8d8bdb3aaa1bc97bd7af1a64",
+      "object_primary": {
+        "1,1": 0.3580088525625203,
+        "1,10": 0.49615847943867625,
+        "1,100": 0.572330434665926,
+        "10,1": 0.27635836134483327,
+        "10,10": 0.3912243382360168,
+        "10,100": 0.5039011195352858,
+        "100,1": 0.26698645264857396,
+        "100,10": 0.2974302594046437,
+        "100,100": 0.40079239503107705
+      },
+      "category": "Chair",
+      "rows": 4320,
+      "elapsed_seconds": 1379.3547028331086
+    },
+    {
+      "object_id": "e22c75e3e1784cf282d0a521cc4a4679",
+      "path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-edit-v4-20261127/outputs/c_lambda_selection_20261127/run/objects/e22c75e3e1784cf282d0a521cc4a4679.json",
+      "sha256": "b56efa721b9b12b4fff9e61c1f47c8a21137eb4750587962b1e7ec4d3ccb3f1b",
+      "object_primary": {
+        "1,1": 0.2625844524202808,
+        "1,10": 0.3674378311283249,
+        "1,100": 0.471342697314362,
+        "10,1": 0.17183453719437844,
+        "10,10": 0.260902358967983,
+        "10,100": 0.35038344600038673,
+        "100,1": 0.1292337407045005,
+        "100,10": 0.1848265061193833,
+        "100,100": 0.2643487822560781
+      },
+      "category": "Chair",
+      "rows": 7344,
+      "elapsed_seconds": 2228.4398535420187
+    },
+    {
+      "object_id": "e2b0bc9174b3467da5ffaeddc44fca8f",
+      "path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-edit-v4-20261127/outputs/c_lambda_selection_20261127/run/objects/e2b0bc9174b3467da5ffaeddc44fca8f.json",
+      "sha256": "c2134a96a229c6fbee7c2a0e1455073313594a4ae048e2bbf77fcc226ef2d1b8",
+      "object_primary": {
+        "1,1": 0.21411754653387974,
+        "1,10": 0.31253077966933424,
+        "1,100": 0.41845911617685533,
+        "10,1": 0.13855303227302038,
+        "10,10": 0.2332087080327555,
+        "10,100": 0.30770497667352464,
+        "100,1": 0.13614880722443076,
+        "100,10": 0.17296817796606379,
+        "100,100": 0.2439931899776472
+      },
+      "category": "Mug",
+      "rows": 864,
+      "elapsed_seconds": 286.92701583262533
+    },
+    {
+      "object_id": "e3d4c24f546140e090b94ecae4b98e81",
+      "path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-edit-v4-20261127/outputs/c_lambda_selection_20261127/run/objects/e3d4c24f546140e090b94ecae4b98e81.json",
+      "sha256": "1346de8f54a65fda1036f7e951275e4b6798dc64f12c9da64d5d22dd6c260186",
+      "object_primary": {
+        "1,1": 0.392474116977928,
+        "1,10": 0.49485921910929315,
+        "1,100": 0.5572633512778045,
+        "10,1": 0.3148218983015819,
+        "10,10": 0.39176721174750445,
+        "10,100": 0.478577042175609,
+        "100,1": 0.3069789451299541,
+        "100,10": 0.3275947399886114,
+        "100,100": 0.39336822150942585
+      },
+      "category": "Bookcase",
+      "rows": 9072,
+      "elapsed_seconds": 2348.9217705409974
+    },
+    {
+      "object_id": "e4362ba0c0b44dbe8a30664df4aa9008",
+      "path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-edit-v4-20261127/outputs/c_lambda_selection_20261127/run/objects/e4362ba0c0b44dbe8a30664df4aa9008.json",
+      "sha256": "825e9e11f263ad59907949881302f933da083f0b44d4824a11b20e87bf3baddc",
+      "object_primary": {
+        "1,1": 0.2682734536260369,
+        "1,10": 0.37902975098974023,
+        "1,100": 0.4518718933066232,
+        "10,1": 0.17098063783765538,
+        "10,10": 0.24903231591881303,
+        "10,100": 0.34474270126449075,
+        "100,1": 0.18193200700328968,
+        "100,10": 0.17904276853740284,
+        "100,100": 0.2537383397336717
+      },
+      "category": "Sofa",
+      "rows": 6912,
+      "elapsed_seconds": 1725.0865009999834
+    },
+    {
+      "object_id": "e4e8e9a7ab654957844fc66a2a29bb51",
+      "path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-edit-v4-20261127/outputs/c_lambda_selection_20261127/run/objects/e4e8e9a7ab654957844fc66a2a29bb51.json",
+      "sha256": "eaf417fbb89dd5a61b10b654b88b453829ec24dc8b1a01f74b1008e7279f3b30",
+      "object_primary": {
+        "1,1": 0.2933368714243625,
+        "1,10": 0.3974254744017212,
+        "1,100": 0.47980494398795565,
+        "10,1": 0.20715234843266903,
+        "10,10": 0.29223878524120955,
+        "10,100": 0.38519114506243807,
+        "100,1": 0.1949985005545173,
+        "100,10": 0.21774979362823146,
+        "100,100": 0.2974329150137822
+      },
+      "category": "Table",
+      "rows": 3888,
+      "elapsed_seconds": 1127.0171739170328
+    },
+    {
+      "object_id": "f190ec93ac804951bd51f5d4fb4f5101",
+      "path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-edit-v4-20261127/outputs/c_lambda_selection_20261127/run/objects/f190ec93ac804951bd51f5d4fb4f5101.json",
+      "sha256": "f2317cfd71a7402ff2b22352a823b97fb49ec284351efce7f30c30438e35c8df",
+      "object_primary": {
+        "1,1": 0.25917139727249294,
+        "1,10": 0.3569992912224635,
+        "1,100": 0.4504855602716833,
+        "10,1": 0.20376185534671656,
+        "10,10": 0.24937122402167947,
+        "10,100": 0.33922743401190586,
+        "100,1": 0.22042281975268105,
+        "100,10": 0.21118448821687677,
+        "100,100": 0.25047508229070564
+      },
+      "category": "Table",
+      "rows": 3888,
+      "elapsed_seconds": 1045.7919818749651
+    }
+  ],
+  "valid_targets": 459,
+  "excluded_targets": 1,
+  "observations": 198288,
+  "elapsed_seconds": 7949.269473750144,
+  "runtime": {
+    "workers": 8,
+    "threads_per_worker": 1,
+    "device": "cpu",
+    "python": "3.12.14",
+    "platform": "macOS-26.5.1-arm64-arm-64bit"
+  },
+  "bootstrap_performed": false,
+  "new_model_inference": false,
+  "model_training": false,
+  "old_test_or_new_holdout_access": false,
+  "next_use": "Use this one pair unchanged for primary comparator and Network B residual inputs."
+}

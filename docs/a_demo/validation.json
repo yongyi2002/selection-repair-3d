@@ -1,0 +1,114 @@
+{
+  "base_snapshot": "1f04db4c0494623d7c883d818e44d0c8d4e8cc7a",
+  "upstream_requested": "ca5b32b",
+  "upstream_commit_available_locally": true,
+  "patch_scope": "Exact upstream wrapper from final integration branch; A-local patch replaced.",
+  "synthetic_split_checks": [
+    {
+      "split": "train",
+      "protocol": "text",
+      "rejected_before_array_read": true
+    },
+    {
+      "split": "train",
+      "protocol": "click",
+      "rejected_before_array_read": true
+    },
+    {
+      "split": "test",
+      "protocol": "text",
+      "rejected_before_array_read": true
+    },
+    {
+      "split": "test",
+      "protocol": "click",
+      "rejected_before_array_read": true
+    },
+    {
+      "split": "missing",
+      "protocol": "text",
+      "rejected_before_array_read": true
+    },
+    {
+      "split": "missing",
+      "protocol": "click",
+      "rejected_before_array_read": true
+    },
+    {
+      "split": "null",
+      "protocol": "text",
+      "rejected_before_array_read": true
+    },
+    {
+      "split": "null",
+      "protocol": "click",
+      "rejected_before_array_read": true
+    }
+  ],
+  "val_regressions": [
+    {
+      "object_id": "0f59fe0c3bf04ba98bc7d2224417bff6",
+      "protocol": "text",
+      "all_targets_bitwise_equal_to_archived": true
+    },
+    {
+      "object_id": "22be1a9e8b774af2b2ef1845ace1a81c",
+      "protocol": "text",
+      "all_targets_bitwise_equal_to_archived": true
+    },
+    {
+      "object_id": "055cacaf382b497699fb000688cbb250",
+      "protocol": "text",
+      "all_targets_bitwise_equal_to_archived": true
+    },
+    {
+      "object_id": "13c0f1b28b5341338b8a95f09639f65c",
+      "protocol": "text",
+      "all_targets_bitwise_equal_to_archived": true
+    },
+    {
+      "object_id": "15da01af95784043880f2ab9107ef76a",
+      "protocol": "text",
+      "all_targets_bitwise_equal_to_archived": true
+    },
+    {
+      "object_id": "093797045da136b49eff3a68424e2d91",
+      "protocol": "text",
+      "all_targets_bitwise_equal_to_archived": true
+    },
+    {
+      "object_id": "0f59fe0c3bf04ba98bc7d2224417bff6",
+      "protocol": "click",
+      "all_targets_bitwise_equal_to_archived": true
+    },
+    {
+      "object_id": "22be1a9e8b774af2b2ef1845ace1a81c",
+      "protocol": "click",
+      "all_targets_bitwise_equal_to_archived": true
+    },
+    {
+      "object_id": "055cacaf382b497699fb000688cbb250",
+      "protocol": "click",
+      "all_targets_bitwise_equal_to_archived": true
+    },
+    {
+      "object_id": "13c0f1b28b5341338b8a95f09639f65c",
+      "protocol": "click",
+      "all_targets_bitwise_equal_to_archived": true
+    },
+    {
+      "object_id": "15da01af95784043880f2ab9107ef76a",
+      "protocol": "click",
+      "all_targets_bitwise_equal_to_archived": true
+    },
+    {
+      "object_id": "093797045da136b49eff3a68424e2d91",
+      "protocol": "click",
+      "all_targets_bitwise_equal_to_archived": true
+    }
+  ],
+  "test_arrays_read": false,
+  "frozen_model_source_matches_base": true,
+  "local_wrapper_sha256": "3a1332c6483f9ad5b9f8c2594161fe6a9de8c5a8154ffe3009e991b38dee5674",
+  "passed": true
+}

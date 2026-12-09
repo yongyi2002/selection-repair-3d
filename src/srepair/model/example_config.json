@@ -1,0 +1,49 @@
+{
+  "manifest": "../handoff_data/sim_v21_repro/bulk500.json",
+  "objects": "../handoff_data/sim_v21_repro/objects",
+  "output": "outputs/b_runs/baseline_v2",
+  "prompt_version": "v2",
+  "protocol": "text",
+  "source": "real",
+  "representation": "raw",
+  "dino": "none",
+  "backbone": "small",
+  "head": "direct",
+  "parameter_matched": false,
+  "seed": 0,
+  "steps": 1500,
+  "batch_size": 4,
+  "lr": 0.001,
+  "optimizer": "adam",
+  "weight_decay": 0.0,
+  "bce_weight": 1.0,
+  "dice_weight": 1.0,
+  "points": 2048,
+  "neighbors": 16,
+  "binary_threshold": 0.5,
+  "output_thresholds": [
+    0.3,
+    0.4,
+    0.5,
+    0.6,
+    0.7
+  ],
+  "coverage_threshold": 0.1,
+  "transforms": [
+    "identity"
+  ],
+  "train_ids": null,
+  "pca": null,
+  "device": "cpu",
+  "threads": 4,
+  "log_every": 100,
+  "pn_centroids": [
+    256,
+    64
+  ],
+  "pn_radii": [
+    0.2,
+    0.4
+  ],
+  "pn_neighbors": 32
+}

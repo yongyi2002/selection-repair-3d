@@ -1,0 +1,10 @@
+{
+  "revision": 4,
+  "confirmed_commit": "e8d0b5ad0a122e045c5662857e255edbc63544a2",
+  "confirmed_decisions_sha256": "8f8844c45b8fbcca3c96f9ffcaf64dc2bae3322b302ca23f23fb6e659da8b02d",
+  "scope": "55 original seen-val references for lambda selection, screening and checkpoint replay; no original test",
+  "basis": "All-team confirmation recorded in repository; user directed stage 1 execution.",
+  "split": "val",
+  "manifest_sha256": "70121e9222201eb76cdb7e464b6a202d841cb58b6e7f95564aa7cd420b0c788b",
+  "scope_authorization": "Team requested seen-val export under the unchanged revision-4 solver; user instructed execution."
+}

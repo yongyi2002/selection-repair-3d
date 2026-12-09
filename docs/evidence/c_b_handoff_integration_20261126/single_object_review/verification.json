@@ -1,0 +1,197 @@
+{
+  "schema": "c_single_object_wrapper_review_v1",
+  "complete": true,
+  "validation_only": true,
+  "production_test_arrays_read": false,
+  "ground_truth_arrays_read": false,
+  "full_split_inference_performed": false,
+  "scientific_training_performed": false,
+  "protocols_verified": [
+    "text",
+    "click"
+  ],
+  "models_verified": 2,
+  "objects_per_protocol": 1,
+  "fixed_training_seed": 0,
+  "source_sha256": {
+    "src/srepair/demo/single_object.py": "4969e31be5aa5351b3a9719979a65b48facfa2f93118c6d4c1e4e6343b93dab7",
+    "src/srepair/demo/README.md": "6db9845a2455144870cbb51c12431f7574d173f3709dfe97c5c0773de6a1c0c0",
+    "tests/test_single_object.py": "1ce16acf2cb171721d139a763ac2150811a9abbec6d8347647f02bccc2b68239",
+    "src/srepair/model/data.py": "dedc98525d128a078064340d8930bd7faf93ec70795cfbd29bc3dd0ed05b2828",
+    "src/srepair/model/experiment.py": "7e9559aeb920cd7b37cf854504e29883aedb77a660912fb4eeea35d07700d320",
+    "src/srepair/model/predict.py": "139dac886ef568f1e51434a26babc50c23a7807842d3147d5ce06c8e3baa98d5",
+    "src/srepair/model/configuration.py": "2dd61e25e0dfd84626709b99802bc47225b6df14e5cb182998e6b1e824794bed"
+  },
+  "comparisons": [
+    {
+      "protocol": "text",
+      "object_id": "22be1a9e8b774af2b2ef1845ace1a81c",
+      "category": "Chair",
+      "split": "val",
+      "seen": true,
+      "seed": 0,
+      "n_targets": 5,
+      "point_count": 2048,
+      "model": {
+        "checkpoint_sha256": "37843d1b70930e63b9d9018b4479002470db3d285d7c5f00f41a2c5fcea8bd8c",
+        "protocol": "text",
+        "backbone": "small",
+        "representation": "raw",
+        "dino": "pca64",
+        "seed": 0,
+        "steps": 4000,
+        "output_threshold": 0.2
+      },
+      "checkpoint_path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-yunxiang-e6/data/b_e6_reference_20261125/E2/text/b_dino/seed0/checkpoint.pt",
+      "checkpoint_sha256": "37843d1b70930e63b9d9018b4479002470db3d285d7c5f00f41a2c5fcea8bd8c",
+      "pca_sha256": "4cb6a3d6a7aacaf9e517ca3962c02b0c6c1fc7d52cbd25e43296aabaf402a913",
+      "pca_audit_sha256": "eda3ef37f24668f8cce97a7ed897cf393e76eccd497f874756301ee89ea61b5d",
+      "feature_scale": 10.693102285014964,
+      "input_sha256": {
+        "meta.json": "84f2fc271e72c5c7d7a8e47be973f916ee85431955e8377b44cfbc9ec22e08a0",
+        "points.npy": "b6fbaa9380d8f772d96d89a1bba2b5dcfca6559ed8bbda98ec41927e8bcdd843",
+        "feat_vis.npy": "c18b74bfe33d95a1b767940fac023c2c96aa6775af9f2fbd6f193c56cedc10da",
+        "raw_prompt_text_logit.npy": "8d03e601bac89109e97cd4094423b8ab726178c662fbd21fd4c860b2fdd2484c",
+        "dino_feat.npy": "8f7aa2f5dcc7755735453a60e6cb4f78f5f039046136379fb09be34d962fe02f"
+      },
+      "original_batch_prediction": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-yunxiang-e6/data/b_e6_reference_20261125/E2/text/b_dino/seed0/val/identity/22be1a9e8b774af2b2ef1845ace1a81c.npy",
+      "original_prediction_sha256": "e12e501cd0265c749d63ba91cf5117908d30c4644e5883e41a6db8062a033353",
+      "wrapper_prediction_sha256": "e12e501cd0265c749d63ba91cf5117908d30c4644e5883e41a6db8062a033353",
+      "bitwise_equal": true,
+      "serialized_npy_byte_equal": true,
+      "max_abs_probability_error": 0.0,
+      "hard_masks_equal": true,
+      "load_seconds": 0.01300849998369813,
+      "attempts": [
+        {
+          "warmup": true,
+          "seconds": {
+            "prepare": 0.006365791894495487,
+            "model": 0.013415125198662281
+          }
+        },
+        {
+          "warmup": false,
+          "seconds": {
+            "prepare": 0.003912125248461962,
+            "model": 0.0028905831277370453
+          }
+        },
+        {
+          "warmup": false,
+          "seconds": {
+            "prepare": 0.0032103750854730606,
+            "model": 0.002649750094860792
+          }
+        },
+        {
+          "warmup": false,
+          "seconds": {
+            "prepare": 0.003482209052890539,
+            "model": 0.003012916073203087
+          }
+        }
+      ],
+      "steady_cached_input_median_seconds": {
+        "prepare": 0.003482209052890539,
+        "model": 0.0028905831277370453
+      }
+    },
+    {
+      "protocol": "click",
+      "object_id": "22be1a9e8b774af2b2ef1845ace1a81c",
+      "category": "Chair",
+      "split": "val",
+      "seen": true,
+      "seed": 0,
+      "n_targets": 8,
+      "point_count": 2048,
+      "model": {
+        "checkpoint_sha256": "96531e6b7230dbae0eed40758ac98863f5fc0458e879e2a6ce995072cc50f287",
+        "protocol": "click",
+        "backbone": "pointnet2",
+        "representation": "raw",
+        "dino": "pca64",
+        "seed": 0,
+        "steps": 8000,
+        "output_threshold": 0.4
+      },
+      "checkpoint_path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-click8000-20261126/data/b_click8000_handoff_20261126/click8000/runs/main_dino/seed0/checkpoint.pt",
+      "checkpoint_sha256": "96531e6b7230dbae0eed40758ac98863f5fc0458e879e2a6ce995072cc50f287",
+      "pca_sha256": "4cb6a3d6a7aacaf9e517ca3962c02b0c6c1fc7d52cbd25e43296aabaf402a913",
+      "pca_audit_sha256": "b9652c823d126903fb145bee55853d8713d114d7a64f1900b867815d9faf5b0f",
+      "feature_scale": 10.693102285014964,
+      "input_sha256": {
+        "meta.json": "84f2fc271e72c5c7d7a8e47be973f916ee85431955e8377b44cfbc9ec22e08a0",
+        "points.npy": "b6fbaa9380d8f772d96d89a1bba2b5dcfca6559ed8bbda98ec41927e8bcdd843",
+        "feat_vis.npy": "c18b74bfe33d95a1b767940fac023c2c96aa6775af9f2fbd6f193c56cedc10da",
+        "raw_prompt_click_logit.npy": "938303d4f2b615f8f6b49578579c3b164f0298d7e1f9944998af13b10c060171",
+        "dino_feat.npy": "8f7aa2f5dcc7755735453a60e6cb4f78f5f039046136379fb09be34d962fe02f",
+        "prompt_vis_click.npy": "20c63c30ba38c86384f3e94b48e919fc6f287265e67786492456f0322810b62a"
+      },
+      "original_batch_prediction": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-click8000-20261126/data/b_click8000_handoff_20261126/click8000/runs/main_dino/seed0/val/identity/22be1a9e8b774af2b2ef1845ace1a81c.npy",
+      "original_prediction_sha256": "34ca998e9d310418a54018b52f9c0084c362a4adcf1baf087f822095e3f55d67",
+      "wrapper_prediction_sha256": "34ca998e9d310418a54018b52f9c0084c362a4adcf1baf087f822095e3f55d67",
+      "bitwise_equal": true,
+      "serialized_npy_byte_equal": true,
+      "max_abs_probability_error": 0.0,
+      "hard_masks_equal": true,
+      "load_seconds": 0.004549792036414146,
+      "attempts": [
+        {
+          "warmup": true,
+          "seconds": {
+            "prepare": 0.0038422499783337116,
+            "model": 0.06998908426612616
+          }
+        },
+        {
+          "warmup": false,
+          "seconds": {
+            "prepare": 0.003920999821275473,
+            "model": 0.05619962513446808
+          }
+        },
+        {
+          "warmup": false,
+          "seconds": {
+            "prepare": 0.003846250008791685,
+            "model": 0.05616691708564758
+          }
+        },
+        {
+          "warmup": false,
+          "seconds": {
+            "prepare": 0.003974542021751404,
+            "model": 0.05716495821252465
+          }
+        }
+      ],
+      "steady_cached_input_median_seconds": {
+        "prepare": 0.003920999821275473,
+        "model": 0.05619962513446808
+      }
+    }
+  ],
+  "limits": [
+    "One actual held-out validation chair per protocol, all its original target rows together; not a full55-object wrapper replay.",
+    "Times are cached-input CPU checks on this host, include feature assembly and forward transfer, exclude model load unless load_seconds field, and exclude rendering/2Dseg/DINOextraction/projection-to3D.",
+    "Three steady repeats follow one warmup; no end-to-end realtime claim.",
+    "Direct-array API requires caller-provided dataset-normalized coordinates and complete features; does not build prompts or features from new rendered objects.",
+    "Single target passed alone can change batch shape and rounding; wrapper documents all-target batching for bitwise equivalence."
+  ],
+  "unit_tests": {
+    "tests": 4,
+    "failures": 0,
+    "dummy_fixture_training_only": true,
+    "scientific_training_performed": false,
+    "log_sha256": "5dddf2dfb6c8849044004e95871b683765a5aef658b629d9fedb84809f022333"
+  },
+  "read_only_findings": [
+    {
+      "severity": "informational",
+      "topic": "cached helper split wording",
+      "detail": "load_cached_object doc says val, but code rejects only split=test and therefore also permits train or missing split metadata. This audit explicitly admitted only seen-val before arrays were opened. Existing sealed-test guard passes. Tighten to val or change wording in a separate demo follow-up; no model/evaluation change is needed."
+    }
+  ]
+}

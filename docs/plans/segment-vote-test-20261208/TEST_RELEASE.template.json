@@ -1,0 +1,10 @@
+{
+  "status": "not_released",
+  "plan_sha256": null,
+  "execution_commit": null,
+  "a_confirmation": null,
+  "c_confirmation": null,
+  "b_frozen_method_confirmation": null,
+  "aws_rehearsal_receipt_sha256": null,
+  "release_statement": "A must separately name the exact confirmed registration and execution commit; do not infer release from coordination."
+}

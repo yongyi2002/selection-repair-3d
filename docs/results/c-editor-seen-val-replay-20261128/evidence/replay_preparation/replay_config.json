@@ -1,0 +1,30 @@
+{
+  "network": "B",
+  "manifest": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-yunxiang-e6/data/v21_release/simulator_v21/bulk500.json",
+  "objects": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-yunxiang-e6/data/v21_release/simulator_v21/objects",
+  "train_references": "NOT_USED_C_SEEN_VAL_PRECOMPUTE",
+  "val_references": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-final-20261126/outputs/c_val_teacher_audit_20261127/extracted/edit_teacher_val_v4",
+  "crossfit_index": "NOT_USED_C_SEEN_VAL_PRECOMPUTE",
+  "base_run": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-click8000-20261126/data/b_click8000_handoff_20261126/click8000/runs/main_dino/seed0",
+  "repair_runs": {
+    "0": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-click8000-20261126/data/b_click8000_handoff_20261126/click8000/runs/main_dino/seed0",
+    "1": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-click8000-20261126/data/b_click8000_handoff_20261126/click8000/runs/main_dino/seed1",
+    "2": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-click8000-20261126/data/b_click8000_handoff_20261126/click8000/runs/main_dino/seed2"
+  },
+  "output": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-editor-replay-20261128/outputs/c_editor_replay_20261128/NOT_A_TRAINING_RUN",
+  "seed": 0,
+  "data_seed": 0,
+  "lr": 0.0003,
+  "steps": 20000,
+  "batch_size": 4,
+  "threads": 1,
+  "log_every": 500,
+  "lambda_freeze": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-edit-v4-20261127/docs/results/c-soft-arap-lambda-v4-20261127/evidence/FREEZE.json",
+  "soft_train": null,
+  "soft_val": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-editor-replay-20261128/outputs/c_editor_replay_20261128/soft_val_recomputed",
+  "heldout_freeze": null,
+  "train_limit": 0,
+  "val_limit": 0,
+  "evaluate": true,
+  "snapshots": []
+}

@@ -1,0 +1,102 @@
+{
+  "scope": "Pre-confirmation teacher diagnostics only. No training labels or models. No val/test arrays.",
+  "protocol_commit": "5cec4e7ef45fb5e75cf3ef870d86b9b3fb88a6e6",
+  "selection": "First three object IDs sorted lexicographically within each train category, before inspecting teacher outputs. All click targets and all 16 registered drags included.",
+  "objects": [
+    {
+      "category": "Bookcase",
+      "object_id": "04309bc2e3674b80a81b85de516a00cb"
+    },
+    {
+      "category": "Bookcase",
+      "object_id": "04424177a85045d7907a0ca26d1b05fa"
+    },
+    {
+      "category": "Bookcase",
+      "object_id": "08fa0400ebad48b8913bf9c0902d9df7"
+    },
+    {
+      "category": "Chair",
+      "object_id": "02585eec86ad4c1c9a6e33a41bda89f5"
+    },
+    {
+      "category": "Chair",
+      "object_id": "07f9f0e5c32541bf9a1e22ed4b46b535"
+    },
+    {
+      "category": "Chair",
+      "object_id": "0a10028c97e14f769978603ba84e7a52"
+    },
+    {
+      "category": "Lamp",
+      "object_id": "06579eef87e949efacfc795eadab03ed"
+    },
+    {
+      "category": "Lamp",
+      "object_id": "0ad968e0816444f8b03383f117c59c1e"
+    },
+    {
+      "category": "Lamp",
+      "object_id": "0ae39f4bee8c481b9f3b87b16431b772"
+    },
+    {
+      "category": "Mug",
+      "object_id": "0c0d1ef46bc54af68585343ec35b0f94"
+    },
+    {
+      "category": "Mug",
+      "object_id": "10918bcb33234e84addda63db1a29ea9"
+    },
+    {
+      "category": "Mug",
+      "object_id": "10df3910c4744e48afa7d536615c5777"
+    },
+    {
+      "category": "Sofa",
+      "object_id": "1a06af059dec4e14b09e3e9def0f4ad3"
+    },
+    {
+      "category": "Sofa",
+      "object_id": "1b626ff2bc4d3f08834bcd739bba2251"
+    },
+    {
+      "category": "Sofa",
+      "object_id": "1d1b823c3f534cab81b83a4b4f67b820"
+    },
+    {
+      "category": "Table",
+      "object_id": "01ba3527d9b44f18bd6aa68111f56832"
+    },
+    {
+      "category": "Table",
+      "object_id": "020cd6ada05249d988368376959878e7"
+    },
+    {
+      "category": "Table",
+      "object_id": "02302fca239e4d7a9d26ce5cc46225e5"
+    }
+  ],
+  "solver_sha256": "a6aff08819df3d729abbc6cc2cff64c61ee489d42d371469809b5745a75b701a",
+  "decisions_sha256": "fceb0b690fc3d29d8d0aaec90982090463cfb6fc380f1c61b1b8613a2c3d0d49",
+  "k": 8,
+  "iterations": 20,
+  "radius_height_ratio": 0.15,
+  "length_height_ratios": [
+    0.05,
+    0.15
+  ],
+  "directions": [
+    "+x",
+    "-x",
+    "+y",
+    "-y",
+    "+z",
+    "-z",
+    "+xz",
+    "-xz"
+  ],
+  "controls": "Use stored point_index exactly, as revision 1 explicitly prescribes; xyz snapping error reported.",
+  "reference": "GT union control indices translated; non-GT/non-control points >0.15h from GT anchored. Empty anchor targets excluded and counted.",
+  "singular_handling": "Report unanchored graph components and solve failures; do not add anchors or alter solver.",
+  "visual_selection": "First target per object, +x 0.15h. If excluded, show original with exclusion label. Additional failures flagged in metrics; no outcome-based replacement."
+}

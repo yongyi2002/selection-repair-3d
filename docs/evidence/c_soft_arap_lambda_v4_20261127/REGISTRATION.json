@@ -1,0 +1,94 @@
+{
+  "schema": "c_independent_lambda_arithmetic_audit_registration_v1",
+  "created_utc": "2026-11-28T03:43:51.259179+00:00",
+  "input_scope": "CompletedselectionPLAN/FREEZE/perobjectJSONrows only, sourcePythontext and originalmanifestmetadata. No model/reference/probabilityNPYorNPZ arrays, solver, GT rescoring ornewbootstrap.",
+  "expected": {
+    "objects": 55,
+    "valid_targets": 459,
+    "total_targets": 460,
+    "excluded_targets": 1,
+    "categories": 6,
+    "repair_seeds": [
+      0,
+      1,
+      2
+    ],
+    "drag_indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "grid": [
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        10
+      ],
+      [
+        1,
+        100
+      ],
+      [
+        10,
+        1
+      ],
+      [
+        10,
+        10
+      ],
+      [
+        10,
+        100
+      ],
+      [
+        100,
+        1
+      ],
+      [
+        100,
+        10
+      ],
+      [
+        100,
+        100
+      ]
+    ],
+    "rows": 198288,
+    "factor_preparations": 12393
+  },
+  "checks": [
+    "allobjectfileSHA/completecommonconditioncoverage",
+    "finiteallmetrics,nonnegativeerrors,balanced=.5(target+background),completiondev=abs(completion-1),postcontrolerror0",
+    "independenthierarchybydrags\u2192targets\u2192repairinputseeds\u2192objects\u2192categoryequal",
+    "allninefrozenglobal/category/objectmeans andcounts",
+    "inclusive1e-4globaltie +ascendinglexpair",
+    "noCI/bootstrap/modeltraining/inference inselectionreceipt"
+  ],
+  "arithmetic_comparison_absolute_tolerance": 1e-12,
+  "tie_tolerance": 0.0001,
+  "launch_requires_parent_FREEZE_ready": true,
+  "expected_plan_sha256": "230ab9e9f7d15aa391b26a026533faeb830254a802c19785a59bef3ce02d7caf",
+  "expected_execution_code_commit": "e7f2bbe6ef2991765a9066c547e6e921e60968a2",
+  "expected_source_bindings": {
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-edit-v4-20261127/src/srepair/edit/c_select_lambda.py": "32f137603d2892dfebbd7ef8b8c483c3a250faaaca75976e5ad50375a50da993",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-edit-v4-20261127/src/srepair/edit/c_comparators.py": "9042b74345a3b9d0aca91d72aee2f208299e45ea6dc110a16d9fa15b42cf1440",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-edit-v4-20261127/src/srepair/edit/c_metrics.py": "6cfc52958ab229566b414085e88aca3bd622ae3699838f1b5565b7f08c03ba3d",
+    "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-edit-v4-20261127/src/srepair/edit/_frozen_drag_solver.py": "a6aff08819df3d729abbc6cc2cff64c61ee489d42d371469809b5745a75b701a"
+  }
+}

@@ -1,0 +1,109 @@
+{
+ "purpose": "Evidence for the 8 names that needed preview checks",
+ "split_used": "seen train only; no val or test objects were opened",
+ "method": "for each object, the view with the most visible target points; exact target points drawn on the faded render",
+ "names": {
+  "Bookcase/door frame": {
+   "train_objects_with_name": 8,
+   "objects_checked": [
+    "ecfb8914490c48fcaa658065371780b6",
+    "1f8a4058acb642188647620f62c1a9cf",
+    "c15c7fdb794b41b88e9841f85ea69e29",
+    "e6b1cb24707245f583c1092569da2564"
+   ],
+   "decision": "rename",
+   "query": "doors",
+   "reason": "annotated part is the whole door panel, not only its frame; 'doors' instead of 'cabinet doors' because some doors are full height"
+  },
+  "Chair/armrest vertical rod": {
+   "train_objects_with_name": 11,
+   "objects_checked": [
+    "5de0119a99d34e2a8caa1a406e1f7ee5",
+    "e94e66553d02432eb69233d1936d7f8e",
+    "18d02c7bf56143bb933ad788af8d90eb",
+    "2dc0a7d4fcd64bf3b2c40fd4203d3fbd"
+   ],
+   "decision": "rename",
+   "query": "armrest supports",
+   "reason": "vertical members or side panels under the armrest"
+  },
+  "Chair/back frame vertical rod": {
+   "train_objects_with_name": 19,
+   "objects_checked": [
+    "108d445c64b740b5813262ff600a106c",
+    "f5085b40ff2d478da7afb9d3fc103d5d",
+    "d982d4b553374311919cf07864d28ea8",
+    "974a7e2baeff4b74a673947b2fec4221"
+   ],
+   "decision": "rename",
+   "query": "backrest posts",
+   "reason": "side uprights of the backrest frame"
+  },
+  "Chair/back horizontal rod": {
+   "train_objects_with_name": 5,
+   "objects_checked": [
+    "62045e66c21544b6b94d02ca44b3ec3e",
+    "6c237a2a32504b78bb781ac9f160fdba",
+    "d982d4b553374311919cf07864d28ea8",
+    "ecb89c94216a45b2ae76af5cc20eb0d1"
+   ],
+   "decision": "keep",
+   "query": "back horizontal rod",
+   "reason": "includes curved top rails and rails under the back shell, not only slats"
+  },
+  "Chair/back vertical rod": {
+   "train_objects_with_name": 7,
+   "objects_checked": [
+    "5de0119a99d34e2a8caa1a406e1f7ee5",
+    "6d99878d803d4374af72283d084b49bb",
+    "974a7e2baeff4b74a673947b2fec4221",
+    "9bbedf4a9b2b4b77902f789589ac1a59"
+   ],
+   "decision": "keep",
+   "query": "back vertical rod",
+   "reason": "spindles in some objects, a wide central splat in others"
+  },
+  "Chair/support rod": {
+   "train_objects_with_name": 44,
+   "objects_checked": [
+    "cef94f77587540c1a7d82f2e85d6998e",
+    "108d445c64b740b5813262ff600a106c",
+    "5de0119a99d34e2a8caa1a406e1f7ee5",
+    "62045e66c21544b6b94d02ca44b3ec3e"
+   ],
+   "decision": "keep",
+   "query": "support rod",
+   "reason": "leg stretchers in some objects, seat-support and base rods in others"
+  },
+  "Table/support rod": {
+   "train_objects_with_name": 21,
+   "objects_checked": [
+    "503a9a3b19c84af28fb0eb964156fada",
+    "a60025fb9e714613b9ee216bdb7328a8",
+    "eaf6efd86a7145929b2bde26402abb75",
+    "4b1eed106f9f4daea652503598038402"
+   ],
+   "decision": "keep",
+   "query": "support rod",
+   "reason": "in some objects the target also includes ground-contact base loops, not only bars between legs (e.g. eaf6efd86a7145929b2bde26402abb75); kept after independent second review"
+  },
+  "Table/table frame": {
+   "train_objects_with_name": 24,
+   "objects_checked": [
+    "5c6edb70b2124579abbb04540151a0bc",
+    "fee9f346c95b4012b102a64368c970b6",
+    "64752e70fb3d44b38083189bdc487189",
+    "1ea0b04a5c1d4fbcb4f8b60e327bec6f"
+   ],
+   "decision": "keep",
+   "query": "table frame",
+   "reason": "in some objects the target is a broad rear panel under the desktop, not clearly an apron (e.g. 64752e70fb3d44b38083189bdc487189); kept after independent second review"
+  }
+ },
+ "second_review": {
+  "by": "teammate, independently",
+  "split_used": "seen train only",
+  "cases": "32 target-object cases on 26 unique seen-train objects; best view plus a second azimuth, all eight views for the two ambiguous cases",
+  "outcome": "supports 6 decisions; the two Table renames were reverted to the original names"
+ }
+}

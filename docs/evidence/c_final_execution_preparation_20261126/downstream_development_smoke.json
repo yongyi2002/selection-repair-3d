@@ -1,0 +1,40 @@
+{
+  "complete": true,
+  "development_before_tag": true,
+  "official_rehearsal": false,
+  "real_test_arrays_read": false,
+  "production_log_unchanged": true,
+  "training_performed": false,
+  "scope": "Two original main seed0 models on two copied val objects; strict import and C evaluator with raw/smooth/main only. Full57, Point-SAM and twelve-task registered rehearsal still required after tag.",
+  "results": [
+    {
+      "protocol": "text",
+      "strict_state_dict_load": true,
+      "objects": 2,
+      "threshold": 0.2,
+      "gt_controls": 20,
+      "all_valid_gt_controls_pass": true,
+      "groups": [
+        "seen",
+        "unseen"
+      ],
+      "import_metadata_sha256": "c2ab3349660ddfb19c8dcb77c6a24135bb7a0e3aacbf4f6f06ebb15e9d35c549",
+      "evaluation_summary_sha256": "9781740b9dcb743ca2e541263c3028c1b8de9523141f202bcb75cdea27aa1a84"
+    },
+    {
+      "protocol": "click",
+      "strict_state_dict_load": true,
+      "objects": 2,
+      "threshold": 0.4,
+      "gt_controls": 34,
+      "all_valid_gt_controls_pass": true,
+      "groups": [
+        "seen",
+        "unseen"
+      ],
+      "import_metadata_sha256": "eb0dffa078372b5316221da308aaf8deffa8dca10d1186ca09c323d23faaee47",
+      "evaluation_summary_sha256": "2d0bea2e7a3585d9da5a0ed27190c9d08b84b41405c87f115604bee54206e2ad"
+    }
+  ],
+  "source_receipt_sha256": "c113881d53d4551ada89f75e9339e9dfd43bc6502183774382385fe7f71f3250"
+}

@@ -1,0 +1,13 @@
+{
+  "instance_id": "i-001786deea3d84ea5",
+  "console_stop_confirmed": true,
+  "console_state": "stopped",
+  "confirmed_utc": "2026-11-25T05:14:30.955646+00:00",
+  "verification_method": "AWS EC2 console refresh",
+  "ebs_disposition": "retained",
+  "ebs_deleted": false,
+  "ebs_storage_charges_continue": true,
+  "original_run_approval_sha256": "718e7768252ee42b43e4890f6da8f6656d1b2c57cec8b9fabf6434eeafa82921",
+  "approval_clarification": "The archived approved_by=user records Xinyi authorizing execution and the USD 5 spending cap in this chat. It is not a record of a separate team vote; the immutable execution approval is preserved.",
+  "simulator_v2_owner": "Teammate, as confirmed in the handoff review"
+}

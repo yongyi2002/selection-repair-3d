@@ -1,0 +1,654 @@
+{
+  "created_utc": "2026-12-08T22:32:00.365352+00:00",
+  "split": "val",
+  "test_evaluated": false,
+  "objects": 55,
+  "threshold_grid": [
+    0.1,
+    0.2,
+    0.3,
+    0.4,
+    0.5,
+    0.6,
+    0.7
+  ],
+  "deterministic_threshold_rule": "seen-val grid maximum of category-macro IoU; ties closest to 0.5, then lower",
+  "repair_threshold_rule": "each seed's saved output_threshold from its results.json",
+  "in_sample_caveat": "Deterministic thresholds are chosen and scored on the same seen-val objects.",
+  "protocols": {
+    "text": {
+      "targets": 239,
+      "methods": {
+        "raw": {
+          "threshold": 0.5,
+          "iou": 0.35044912638427045,
+          "categories": {
+            "Bookcase": 0.22455801298822423,
+            "Chair": 0.3204944279432783,
+            "Lamp": 0.4042496569540785,
+            "Mug": 0.4481009517106683,
+            "Sofa": 0.25162794050270854,
+            "Table": 0.4536637682066648
+          },
+          "scan": [
+            {
+              "threshold": 0.1,
+              "seen_val_category_macro_iou": 0.3235898133528398
+            },
+            {
+              "threshold": 0.2,
+              "seen_val_category_macro_iou": 0.32583621563218057
+            },
+            {
+              "threshold": 0.3,
+              "seen_val_category_macro_iou": 0.3333447122895899
+            },
+            {
+              "threshold": 0.4,
+              "seen_val_category_macro_iou": 0.3362092850436232
+            },
+            {
+              "threshold": 0.5,
+              "seen_val_category_macro_iou": 0.35044912638427045
+            },
+            {
+              "threshold": 0.6,
+              "seen_val_category_macro_iou": 0.34496008364330066
+            },
+            {
+              "threshold": 0.7,
+              "seen_val_category_macro_iou": 0.33593937648337174
+            }
+          ]
+        },
+        "smooth16": {
+          "threshold": 0.5,
+          "iou": 0.38532998959707493,
+          "categories": {
+            "Bookcase": 0.23499898099641198,
+            "Chair": 0.3338834260300015,
+            "Lamp": 0.4476689347127132,
+            "Mug": 0.5564912095181317,
+            "Sofa": 0.2524838763907911,
+            "Table": 0.48645350993440023
+          },
+          "scan": [
+            {
+              "threshold": 0.1,
+              "seen_val_category_macro_iou": 0.3437791958655278
+            },
+            {
+              "threshold": 0.2,
+              "seen_val_category_macro_iou": 0.35941182172796854
+            },
+            {
+              "threshold": 0.3,
+              "seen_val_category_macro_iou": 0.36927645931020425
+            },
+            {
+              "threshold": 0.4,
+              "seen_val_category_macro_iou": 0.373106734705978
+            },
+            {
+              "threshold": 0.5,
+              "seen_val_category_macro_iou": 0.38532998959707493
+            },
+            {
+              "threshold": 0.6,
+              "seen_val_category_macro_iou": 0.37947716824390926
+            },
+            {
+              "threshold": 0.7,
+              "seen_val_category_macro_iou": 0.36379230630419684
+            }
+          ]
+        },
+        "segvote": {
+          "threshold": 0.5,
+          "iou": 0.3840075767750592,
+          "categories": {
+            "Bookcase": 0.2850756014818961,
+            "Chair": 0.32523603087244546,
+            "Lamp": 0.43697001504868077,
+            "Mug": 0.567505336042754,
+            "Sofa": 0.22317011860325958,
+            "Table": 0.46608835860131925
+          },
+          "scan": [
+            {
+              "threshold": 0.1,
+              "seen_val_category_macro_iou": 0.343559533836615
+            },
+            {
+              "threshold": 0.2,
+              "seen_val_category_macro_iou": 0.3583982099476961
+            },
+            {
+              "threshold": 0.3,
+              "seen_val_category_macro_iou": 0.36693171104543426
+            },
+            {
+              "threshold": 0.4,
+              "seen_val_category_macro_iou": 0.37449784914472994
+            },
+            {
+              "threshold": 0.5,
+              "seen_val_category_macro_iou": 0.3840075767750592
+            },
+            {
+              "threshold": 0.6,
+              "seen_val_category_macro_iou": 0.37138494930979915
+            },
+            {
+              "threshold": 0.7,
+              "seen_val_category_macro_iou": 0.36217366458810846
+            }
+          ]
+        },
+        "segvote_oracle": {
+          "threshold": 0.6,
+          "iou": 0.493302818623271,
+          "categories": {
+            "Bookcase": 0.3774259143674718,
+            "Chair": 0.41525735215786697,
+            "Lamp": 0.4066570555186241,
+            "Mug": 0.8096670078028904,
+            "Sofa": 0.41184256359537125,
+            "Table": 0.5389670182974016
+          },
+          "scan": [
+            {
+              "threshold": 0.1,
+              "seen_val_category_macro_iou": 0.39620112140725067
+            },
+            {
+              "threshold": 0.2,
+              "seen_val_category_macro_iou": 0.40803727939332496
+            },
+            {
+              "threshold": 0.3,
+              "seen_val_category_macro_iou": 0.42055808176105886
+            },
+            {
+              "threshold": 0.4,
+              "seen_val_category_macro_iou": 0.4410592842670577
+            },
+            {
+              "threshold": 0.5,
+              "seen_val_category_macro_iou": 0.4923923295010815
+            },
+            {
+              "threshold": 0.6,
+              "seen_val_category_macro_iou": 0.493302818623271
+            },
+            {
+              "threshold": 0.7,
+              "seen_val_category_macro_iou": 0.49131017678652616
+            }
+          ]
+        },
+        "repair": {
+          "seeds": {
+            "seed0": {
+              "threshold": 0.2,
+              "iou": 0.4165408323683923,
+              "saved_iou": 0.4165408323683923,
+              "categories": {
+                "Bookcase": 0.22829729295531848,
+                "Chair": 0.34108258490805576,
+                "Lamp": 0.41563466713571007,
+                "Mug": 0.7866649729186619,
+                "Sofa": 0.2496558004139345,
+                "Table": 0.477909675878673
+              }
+            },
+            "seed1": {
+              "threshold": 0.3,
+              "iou": 0.4218288272787374,
+              "saved_iou": 0.4218288272787374,
+              "categories": {
+                "Bookcase": 0.25807061666333314,
+                "Chair": 0.35880852904824845,
+                "Lamp": 0.40621042569900967,
+                "Mug": 0.7460938089378762,
+                "Sofa": 0.2625001665880496,
+                "Table": 0.4992894167359066
+              }
+            },
+            "seed2": {
+              "threshold": 0.3,
+              "iou": 0.436810806752701,
+              "saved_iou": 0.436810806752701,
+              "categories": {
+                "Bookcase": 0.26696540078752407,
+                "Chair": 0.35260947584466173,
+                "Lamp": 0.4642782981976657,
+                "Mug": 0.7637540807998866,
+                "Sofa": 0.25910034035475854,
+                "Table": 0.5141572445317096
+              }
+            }
+          },
+          "iou": 0.42506015546661025,
+          "categories": {
+            "Bookcase": 0.2511111034687252,
+            "Chair": 0.35083352993365535,
+            "Lamp": 0.42870779701079514,
+            "Mug": 0.7655042875521415,
+            "Sofa": 0.2570854357855809,
+            "Table": 0.49711877904876306
+          }
+        }
+      },
+      "paired": {
+        "segvote-raw": {
+          "iou": 0.03355845039078874,
+          "ci": [
+            0.01535217554534591,
+            0.05330384407984803
+          ],
+          "categories": {
+            "Bookcase": 0.06051758849367182,
+            "Chair": 0.004741602929167149,
+            "Lamp": 0.03272035809460229,
+            "Mug": 0.1194043843320857,
+            "Sofa": -0.028457821899448964,
+            "Table": 0.012424590394654425
+          }
+        },
+        "segvote-smooth16": {
+          "iou": -0.001322412822015715,
+          "ci": [
+            -0.015734571316432813,
+            0.013334352390657651
+          ],
+          "categories": {
+            "Bookcase": 0.05007662048548409,
+            "Chair": -0.008647395157555925,
+            "Lamp": -0.010698919664032419,
+            "Mug": 0.011014126524622381,
+            "Sofa": -0.029313757787531515,
+            "Table": -0.020365151333080905
+          }
+        },
+        "repair-segvote": {
+          "iou": 0.04105257869155101,
+          "ci": [
+            0.008605049147548208,
+            0.0734111671496403
+          ],
+          "categories": {
+            "Bookcase": -0.03396449801317082,
+            "Chair": 0.025597499061209786,
+            "Lamp": -0.00826221803788553,
+            "Mug": 0.19799895150938765,
+            "Sofa": 0.033915317182321277,
+            "Table": 0.031030420447443727
+          }
+        },
+        "repair-smooth16": {
+          "iou": 0.0397301658695353,
+          "ci": [
+            0.015136036809516624,
+            0.06324773973159006
+          ],
+          "categories": {
+            "Bookcase": 0.016112122472313268,
+            "Chair": 0.01695010390365386,
+            "Lamp": -0.01896113770191795,
+            "Mug": 0.20901307803401004,
+            "Sofa": 0.004601559394789757,
+            "Table": 0.010665269114362821
+          }
+        },
+        "segvote_oracle-segvote": {
+          "iou": 0.10929524184821181,
+          "ci": [
+            0.05428779131575055,
+            0.1581162610867901
+          ],
+          "categories": {
+            "Bookcase": 0.09235031288557577,
+            "Chair": 0.09002132128542138,
+            "Lamp": -0.03031295953005659,
+            "Mug": 0.24216167176013653,
+            "Sofa": 0.18867244499211164,
+            "Table": 0.07287865969608213
+          }
+        },
+        "segvote_oracle-repair": {
+          "iou": 0.06824266315666079,
+          "ci": [
+            0.036960485023717425,
+            0.09708347420427224
+          ],
+          "categories": {
+            "Bookcase": 0.12631481089874658,
+            "Chair": 0.0644238222242116,
+            "Lamp": -0.02205074149217106,
+            "Mug": 0.044162720250748896,
+            "Sofa": 0.15475712780979034,
+            "Table": 0.04184823924863841
+          }
+        }
+      }
+    },
+    "click": {
+      "targets": 460,
+      "methods": {
+        "raw": {
+          "threshold": 0.1,
+          "iou": 0.31153875735143255,
+          "categories": {
+            "Bookcase": 0.2584171250032876,
+            "Chair": 0.31417284470443313,
+            "Lamp": 0.31149831097712155,
+            "Mug": 0.31139404827488687,
+            "Sofa": 0.37382901303323723,
+            "Table": 0.29992120211562906
+          },
+          "scan": [
+            {
+              "threshold": 0.1,
+              "seen_val_category_macro_iou": 0.31153875735143255
+            },
+            {
+              "threshold": 0.2,
+              "seen_val_category_macro_iou": 0.3113995454647454
+            },
+            {
+              "threshold": 0.3,
+              "seen_val_category_macro_iou": 0.31008424740791346
+            },
+            {
+              "threshold": 0.4,
+              "seen_val_category_macro_iou": 0.30702100219534806
+            },
+            {
+              "threshold": 0.5,
+              "seen_val_category_macro_iou": 0.3037225518263894
+            },
+            {
+              "threshold": 0.6,
+              "seen_val_category_macro_iou": 0.2989242981253582
+            },
+            {
+              "threshold": 0.7,
+              "seen_val_category_macro_iou": 0.294795385671839
+            }
+          ]
+        },
+        "smooth16": {
+          "threshold": 0.3,
+          "iou": 0.4624800860219888,
+          "categories": {
+            "Bookcase": 0.30816043336037574,
+            "Chair": 0.4375671708497138,
+            "Lamp": 0.5232021278766179,
+            "Mug": 0.5831688304854762,
+            "Sofa": 0.40323706322570907,
+            "Table": 0.5195448903340402
+          },
+          "scan": [
+            {
+              "threshold": 0.1,
+              "seen_val_category_macro_iou": 0.4432083032220677
+            },
+            {
+              "threshold": 0.2,
+              "seen_val_category_macro_iou": 0.4576462285314473
+            },
+            {
+              "threshold": 0.3,
+              "seen_val_category_macro_iou": 0.4624800860219888
+            },
+            {
+              "threshold": 0.4,
+              "seen_val_category_macro_iou": 0.45858350779586937
+            },
+            {
+              "threshold": 0.5,
+              "seen_val_category_macro_iou": 0.4486574437113797
+            },
+            {
+              "threshold": 0.6,
+              "seen_val_category_macro_iou": 0.4350909450977068
+            },
+            {
+              "threshold": 0.7,
+              "seen_val_category_macro_iou": 0.4111015500631316
+            }
+          ]
+        },
+        "segvote": {
+          "threshold": 0.3,
+          "iou": 0.42844932749427406,
+          "categories": {
+            "Bookcase": 0.2445389020423599,
+            "Chair": 0.37609554041352744,
+            "Lamp": 0.5154162478069316,
+            "Mug": 0.693724703659735,
+            "Sofa": 0.2808445389760421,
+            "Table": 0.4600760320670484
+          },
+          "scan": [
+            {
+              "threshold": 0.1,
+              "seen_val_category_macro_iou": 0.40966356991060143
+            },
+            {
+              "threshold": 0.2,
+              "seen_val_category_macro_iou": 0.4252777985302541
+            },
+            {
+              "threshold": 0.3,
+              "seen_val_category_macro_iou": 0.42844932749427406
+            },
+            {
+              "threshold": 0.4,
+              "seen_val_category_macro_iou": 0.41755647908490795
+            },
+            {
+              "threshold": 0.5,
+              "seen_val_category_macro_iou": 0.41176582527266486
+            },
+            {
+              "threshold": 0.6,
+              "seen_val_category_macro_iou": 0.40200365706466884
+            },
+            {
+              "threshold": 0.7,
+              "seen_val_category_macro_iou": 0.3816076147067857
+            }
+          ]
+        },
+        "segvote_oracle": {
+          "threshold": 0.4,
+          "iou": 0.6596628916218285,
+          "categories": {
+            "Bookcase": 0.46329215456910144,
+            "Chair": 0.6134686432818126,
+            "Lamp": 0.7412909513533976,
+            "Mug": 0.9169596354166668,
+            "Sofa": 0.5947514296280748,
+            "Table": 0.6282145354819173
+          },
+          "scan": [
+            {
+              "threshold": 0.1,
+              "seen_val_category_macro_iou": 0.6502878795810797
+            },
+            {
+              "threshold": 0.2,
+              "seen_val_category_macro_iou": 0.6586335168074577
+            },
+            {
+              "threshold": 0.3,
+              "seen_val_category_macro_iou": 0.658923776066536
+            },
+            {
+              "threshold": 0.4,
+              "seen_val_category_macro_iou": 0.6596628916218285
+            },
+            {
+              "threshold": 0.5,
+              "seen_val_category_macro_iou": 0.6561926182775465
+            },
+            {
+              "threshold": 0.6,
+              "seen_val_category_macro_iou": 0.6528854674555636
+            },
+            {
+              "threshold": 0.7,
+              "seen_val_category_macro_iou": 0.651390430177285
+            }
+          ]
+        },
+        "repair": {
+          "seeds": {
+            "seed0": {
+              "threshold": 0.4,
+              "iou": 0.5560341955983105,
+              "saved_iou": 0.5560341955983105,
+              "categories": {
+                "Bookcase": 0.3494297604125301,
+                "Chair": 0.524260122975731,
+                "Lamp": 0.6370863540224992,
+                "Mug": 0.7744359335024317,
+                "Sofa": 0.49294785576819594,
+                "Table": 0.5580451469084753
+              }
+            },
+            "seed1": {
+              "threshold": 0.3,
+              "iou": 0.5413966088894108,
+              "saved_iou": 0.5413966088894108,
+              "categories": {
+                "Bookcase": 0.33101413255176076,
+                "Chair": 0.503988402747383,
+                "Lamp": 0.6326810446856035,
+                "Mug": 0.7655433724096177,
+                "Sofa": 0.4768219394145345,
+                "Table": 0.5383307615275654
+              }
+            },
+            "seed2": {
+              "threshold": 0.2,
+              "iou": 0.5613257886509769,
+              "saved_iou": 0.5613257886509769,
+              "categories": {
+                "Bookcase": 0.34387310919691716,
+                "Chair": 0.5172873963123666,
+                "Lamp": 0.6641081512426891,
+                "Mug": 0.8118227986581743,
+                "Sofa": 0.4779341311722671,
+                "Table": 0.5529291453234476
+              }
+            }
+          },
+          "iou": 0.552918864379566,
+          "categories": {
+            "Bookcase": 0.3414390007204027,
+            "Chair": 0.5151786406784935,
+            "Lamp": 0.6446251833169306,
+            "Mug": 0.7839340348567413,
+            "Sofa": 0.48256797545166585,
+            "Table": 0.5497683512531628
+          }
+        }
+      },
+      "paired": {
+        "segvote-raw": {
+          "iou": 0.11691057014284151,
+          "ci": [
+            0.09246602462580679,
+            0.1417199599486651
+          ],
+          "categories": {
+            "Bookcase": -0.01387822296092775,
+            "Chair": 0.061922695709094255,
+            "Lamp": 0.20391793682981016,
+            "Mug": 0.3823306553848481,
+            "Sofa": -0.09298447405719508,
+            "Table": 0.16015482995141936
+          }
+        },
+        "segvote-smooth16": {
+          "iou": -0.03403075852771475,
+          "ci": [
+            -0.055810624699738035,
+            -0.012828430672014573
+          ],
+          "categories": {
+            "Bookcase": -0.06362153131801593,
+            "Chair": -0.061471630436186454,
+            "Lamp": -0.007785880069686185,
+            "Mug": 0.11055587317425881,
+            "Sofa": -0.12239252424966697,
+            "Table": -0.05946885826699178
+          }
+        },
+        "repair-segvote": {
+          "iou": 0.12446953688529204,
+          "ci": [
+            0.09676565213628167,
+            0.1512419888402446
+          ],
+          "categories": {
+            "Bookcase": 0.0969000986780428,
+            "Chair": 0.13908310026496618,
+            "Lamp": 0.1292089355099989,
+            "Mug": 0.09020933119700625,
+            "Sofa": 0.20172343647562374,
+            "Table": 0.08969231918611432
+          }
+        },
+        "repair-smooth16": {
+          "iou": 0.09043877835757728,
+          "ci": [
+            0.0646417427165527,
+            0.11381475325319697
+          ],
+          "categories": {
+            "Bookcase": 0.03327856736002687,
+            "Chair": 0.07761146982877974,
+            "Lamp": 0.12142305544031273,
+            "Mug": 0.20076520437126505,
+            "Sofa": 0.07933091222595677,
+            "Table": 0.030223460919122546
+          }
+        },
+        "segvote_oracle-segvote": {
+          "iou": 0.2312135641275543,
+          "ci": [
+            0.19883449809257786,
+            0.2638827491706016
+          ],
+          "categories": {
+            "Bookcase": 0.21875325252674158,
+            "Chair": 0.23737310286828514,
+            "Lamp": 0.22587470354646594,
+            "Mug": 0.22323493175693168,
+            "Sofa": 0.31390689065203276,
+            "Table": 0.16813850341486883
+          }
+        },
+        "segvote_oracle-repair": {
+          "iou": 0.10674402724226228,
+          "ci": [
+            0.06958338160127851,
+            0.14681827836090672
+          ],
+          "categories": {
+            "Bookcase": 0.1218531538486988,
+            "Chair": 0.09829000260331898,
+            "Lamp": 0.09666576803646705,
+            "Mug": 0.13302560055992543,
+            "Sofa": 0.11218345417640897,
+            "Table": 0.0784461842287545
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "FILES_SHA256.json": "a25b0abe55fa3b09063d244788ffc98cc0077b9bc444bd2220b479fdd7e49e02",
+  "README.txt": "92f2c8cd89147828b94c394172395a1a97acdda41b317994533d55473bed8c57",
+  "approval.json": "80ce199a8836622a91eedd2dacadfbd10188218408e905b02337f772fbfa944a",
+  "delivery_validation.json": "ba85aa6e75aa65a00bd506d74957e321110a10a1b0a6a49ea624c2347afe3450",
+  "registration.json": "94d9656b881f8da678a240cac247fd4e0171d417e92e2a9123aeecdff057bc16",
+  "summary.json": "ae66ca65801f58ed0b6ec0769472475f557fc9438eed0a7b3093a101492dfcd2",
+  "validate_delivery.py": "179acc4ae3dcb898acda49953a0ea47e60317e2acd8e1220bdd9a829124ed4a2"
+}

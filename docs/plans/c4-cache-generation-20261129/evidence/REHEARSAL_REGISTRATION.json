@@ -1,0 +1,19 @@
+{
+  "fixed_seen_val_ids": [
+    "055cacaf382b497699fb000688cbb250",
+    "093797045da136b49eff3a68424e2d91"
+  ],
+  "valid_targets": 13,
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "drags": 16,
+  "expected_files": 39,
+  "source_sha256": "25ba0e745700f027807df0c6a1f66cdc08b3739c4b1d4034f42cf66c8df63a10",
+  "coordinate_tolerance_drag_units": 1e-05,
+  "scope": "original seen-val only, no held-out compute; teacher positions not used",
+  "workers": 6,
+  "threads": 1
+}

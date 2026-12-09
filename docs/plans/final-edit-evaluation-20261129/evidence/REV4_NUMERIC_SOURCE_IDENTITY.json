@@ -1,0 +1,27 @@
+[
+  {
+    "path": "src/srepair/edit/c_comparators.py",
+    "sha256": "9042b74345a3b9d0aca91d72aee2f208299e45ea6dc110a16d9fa15b42cf1440",
+    "byte_identical_to_rev4_1a64545": true
+  },
+  {
+    "path": "src/srepair/edit/_frozen_drag_solver.py",
+    "sha256": "a6aff08819df3d729abbc6cc2cff64c61ee489d42d371469809b5745a75b701a",
+    "byte_identical_to_rev4_1a64545": true
+  },
+  {
+    "path": "src/srepair/edit/c_metrics.py",
+    "sha256": "6cfc52958ab229566b414085e88aca3bd622ae3699838f1b5565b7f08c03ba3d",
+    "byte_identical_to_rev4_1a64545": true
+  },
+  {
+    "path": "src/srepair/edit/b_networks.py",
+    "sha256": "7ab0dce8499e46e6e9f8015af7bb99f73c3a3f882f54fc2d29b9222d94bb0c08",
+    "byte_identical_to_rev4_1a64545": true
+  },
+  {
+    "path": "src/srepair/edit/b_data.py",
+    "sha256": "10bb6c11f64424a1e667b754695e5168d47097dffe5530db41d905e602dad97f",
+    "byte_identical_to_rev4_1a64545": true
+  }
+]

@@ -1,0 +1,896 @@
+{
+  "scope": "Diagnostic replay using recovered original float64 coordinates, all six original tuning objects; frozen float32 rerun failure is retained separately",
+  "all_arrays_bitwise_equal": true,
+  "reports": {
+    "bed1a8dcee254e7d86774d3d5858a119": {
+      "object_id": "bed1a8dcee254e7d86774d3d5858a119",
+      "source_split": "train",
+      "diagnostic_only": true,
+      "factor_changed": "Only lifting coordinates: recovered original float64 vs serialized float32; identical cached model probability maps",
+      "original_dtype": "float64",
+      "stored_dtype": "float32",
+      "coordinate_max_abs_delta": 1.4887303334543134e-08,
+      "sample_order_verified": true,
+      "mesh_and_annotation_hashes_verified": true,
+      "arrays": {
+        "raw_prompt_text_logit.npy": {
+          "float32_vs_v1": {
+            "max_probability_delta": 3.2782554626464844e-06,
+            "mean_probability_delta": 1.9047146977268364e-08,
+            "p99_probability_delta": 4.76837158203125e-07,
+            "fraction_delta_gt_0_1": 0.0,
+            "point_target_entries": 10240,
+            "per_target_iou_delta": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "float64_vs_v1": {
+            "max_probability_delta": 0.0,
+            "mean_probability_delta": 0.0,
+            "p99_probability_delta": 0.0,
+            "fraction_delta_gt_0_1": 0.0,
+            "point_target_entries": 10240,
+            "per_target_iou_delta": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "float64_bitwise_v1": true
+        },
+        "raw_prompt_text_vote.npy": {
+          "float32_vs_v1": {
+            "max_probability_delta": 0.0,
+            "mean_probability_delta": 0.0,
+            "p99_probability_delta": 0.0,
+            "fraction_delta_gt_0_1": 0.0,
+            "point_target_entries": 10240,
+            "per_target_iou_delta": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "float64_vs_v1": {
+            "max_probability_delta": 0.0,
+            "mean_probability_delta": 0.0,
+            "p99_probability_delta": 0.0,
+            "fraction_delta_gt_0_1": 0.0,
+            "point_target_entries": 10240,
+            "per_target_iou_delta": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "float64_bitwise_v1": true
+        },
+        "raw_prompt_click_logit.npy": {
+          "float32_vs_v1": {
+            "max_probability_delta": 2.5406479835510254e-06,
+            "mean_probability_delta": 4.9669627002948274e-09,
+            "p99_probability_delta": 1.1920928955078125e-07,
+            "fraction_delta_gt_0_1": 0.0,
+            "point_target_entries": 16384,
+            "per_target_iou_delta": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "float64_vs_v1": {
+            "max_probability_delta": 0.0,
+            "mean_probability_delta": 0.0,
+            "p99_probability_delta": 0.0,
+            "fraction_delta_gt_0_1": 0.0,
+            "point_target_entries": 16384,
+            "per_target_iou_delta": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "float64_bitwise_v1": true
+        },
+        "raw_prompt_click_vote.npy": {
+          "float32_vs_v1": {
+            "max_probability_delta": 0.0,
+            "mean_probability_delta": 0.0,
+            "p99_probability_delta": 0.0,
+            "fraction_delta_gt_0_1": 0.0,
+            "point_target_entries": 16384,
+            "per_target_iou_delta": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "float64_vs_v1": {
+            "max_probability_delta": 0.0,
+            "mean_probability_delta": 0.0,
+            "p99_probability_delta": 0.0,
+            "fraction_delta_gt_0_1": 0.0,
+            "point_target_entries": 16384,
+            "per_target_iou_delta": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "float64_bitwise_v1": true
+        }
+      }
+    },
+    "5d59c748ed7f4809ba97f82f2005961e": {
+      "object_id": "5d59c748ed7f4809ba97f82f2005961e",
+      "source_split": "train",
+      "diagnostic_only": true,
+      "factor_changed": "Only lifting coordinates: recovered original float64 vs serialized float32; identical cached model probability maps",
+      "original_dtype": "float64",
+      "stored_dtype": "float32",
+      "coordinate_max_abs_delta": 1.4895419730986958e-08,
+      "sample_order_verified": true,
+      "mesh_and_annotation_hashes_verified": true,
+      "arrays": {
+        "raw_prompt_text_logit.npy": {
+          "float32_vs_v1": {
+            "max_probability_delta": 2.5033950805664062e-06,
+            "mean_probability_delta": 2.5410811218408836e-08,
+            "p99_probability_delta": 5.960464477539062e-07,
+            "fraction_delta_gt_0_1": 0.0,
+            "point_target_entries": 18432,
+            "per_target_iou_delta": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "float64_vs_v1": {
+            "max_probability_delta": 0.0,
+            "mean_probability_delta": 0.0,
+            "p99_probability_delta": 0.0,
+            "fraction_delta_gt_0_1": 0.0,
+            "point_target_entries": 18432,
+            "per_target_iou_delta": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "float64_bitwise_v1": true
+        },
+        "raw_prompt_text_vote.npy": {
+          "float32_vs_v1": {
+            "max_probability_delta": 0.0,
+            "mean_probability_delta": 0.0,
+            "p99_probability_delta": 0.0,
+            "fraction_delta_gt_0_1": 0.0,
+            "point_target_entries": 18432,
+            "per_target_iou_delta": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "float64_vs_v1": {
+            "max_probability_delta": 0.0,
+            "mean_probability_delta": 0.0,
+            "p99_probability_delta": 0.0,
+            "fraction_delta_gt_0_1": 0.0,
+            "point_target_entries": 18432,
+            "per_target_iou_delta": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "float64_bitwise_v1": true
+        },
+        "raw_prompt_click_logit.npy": {
+          "float32_vs_v1": {
+            "max_probability_delta": 4.798173904418945e-06,
+            "mean_probability_delta": 6.8512201988502184e-09,
+            "p99_probability_delta": 1.1920928955078125e-07,
+            "fraction_delta_gt_0_1": 0.0,
+            "point_target_entries": 36864,
+            "per_target_iou_delta": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "float64_vs_v1": {
+            "max_probability_delta": 0.0,
+            "mean_probability_delta": 0.0,
+            "p99_probability_delta": 0.0,
+            "fraction_delta_gt_0_1": 0.0,
+            "point_target_entries": 36864,
+            "per_target_iou_delta": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "float64_bitwise_v1": true
+        },
+        "raw_prompt_click_vote.npy": {
+          "float32_vs_v1": {
+            "max_probability_delta": 0.0,
+            "mean_probability_delta": 0.0,
+            "p99_probability_delta": 0.0,
+            "fraction_delta_gt_0_1": 0.0,
+            "point_target_entries": 36864,
+            "per_target_iou_delta": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "float64_vs_v1": {
+            "max_probability_delta": 0.0,
+            "mean_probability_delta": 0.0,
+            "p99_probability_delta": 0.0,
+            "fraction_delta_gt_0_1": 0.0,
+            "point_target_entries": 36864,
+            "per_target_iou_delta": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "float64_bitwise_v1": true
+        }
+      }
+    },
+    "902ba8dad363458b8df115082f4b1446": {
+      "object_id": "902ba8dad363458b8df115082f4b1446",
+      "source_split": "train",
+      "diagnostic_only": true,
+      "factor_changed": "Only lifting coordinates: recovered original float64 vs serialized float32; identical cached model probability maps",
+      "original_dtype": "float64",
+      "stored_dtype": "float32",
+      "coordinate_max_abs_delta": 1.489892692552175e-08,
+      "sample_order_verified": true,
+      "mesh_and_annotation_hashes_verified": true,
+      "arrays": {
+        "raw_prompt_text_logit.npy": {
+          "float32_vs_v1": {
+            "max_probability_delta": 4.112720489501953e-06,
+            "mean_probability_delta": 4.1528529667185075e-08,
+            "p99_probability_delta": 8.344650268554688e-07,
+            "fraction_delta_gt_0_1": 0.0,
+            "point_target_entries": 8192,
+            "per_target_iou_delta": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "float64_vs_v1": {
+            "max_probability_delta": 0.0,
+            "mean_probability_delta": 0.0,
+            "p99_probability_delta": 0.0,
+            "fraction_delta_gt_0_1": 0.0,
+            "point_target_entries": 8192,
+            "per_target_iou_delta": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "float64_bitwise_v1": true
+        },
+        "raw_prompt_text_vote.npy": {
+          "float32_vs_v1": {
+            "max_probability_delta": 0.0,
+            "mean_probability_delta": 0.0,
+            "p99_probability_delta": 0.0,
+            "fraction_delta_gt_0_1": 0.0,
+            "point_target_entries": 8192,
+            "per_target_iou_delta": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "float64_vs_v1": {
+            "max_probability_delta": 0.0,
+            "mean_probability_delta": 0.0,
+            "p99_probability_delta": 0.0,
+            "fraction_delta_gt_0_1": 0.0,
+            "point_target_entries": 8192,
+            "per_target_iou_delta": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "float64_bitwise_v1": true
+        },
+        "raw_prompt_click_logit.npy": {
+          "float32_vs_v1": {
+            "max_probability_delta": 5.066394805908203e-06,
+            "mean_probability_delta": 1.0048113128702919e-08,
+            "p99_probability_delta": 2.384185791015625e-07,
+            "fraction_delta_gt_0_1": 0.0,
+            "point_target_entries": 22528,
+            "per_target_iou_delta": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "float64_vs_v1": {
+            "max_probability_delta": 0.0,
+            "mean_probability_delta": 0.0,
+            "p99_probability_delta": 0.0,
+            "fraction_delta_gt_0_1": 0.0,
+            "point_target_entries": 22528,
+            "per_target_iou_delta": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "float64_bitwise_v1": true
+        },
+        "raw_prompt_click_vote.npy": {
+          "float32_vs_v1": {
+            "max_probability_delta": 0.0,
+            "mean_probability_delta": 0.0,
+            "p99_probability_delta": 0.0,
+            "fraction_delta_gt_0_1": 0.0,
+            "point_target_entries": 22528,
+            "per_target_iou_delta": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "float64_vs_v1": {
+            "max_probability_delta": 0.0,
+            "mean_probability_delta": 0.0,
+            "p99_probability_delta": 0.0,
+            "fraction_delta_gt_0_1": 0.0,
+            "point_target_entries": 22528,
+            "per_target_iou_delta": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "float64_bitwise_v1": true
+        }
+      }
+    },
+    "0c0d1ef46bc54af68585343ec35b0f94": {
+      "object_id": "0c0d1ef46bc54af68585343ec35b0f94",
+      "source_split": "train",
+      "diagnostic_only": true,
+      "factor_changed": "Only lifting coordinates: recovered original float64 vs serialized float32; identical cached model probability maps",
+      "original_dtype": "float64",
+      "stored_dtype": "float32",
+      "coordinate_max_abs_delta": 1.4890954802559975e-08,
+      "sample_order_verified": true,
+      "mesh_and_annotation_hashes_verified": true,
+      "arrays": {
+        "raw_prompt_text_logit.npy": {
+          "float32_vs_v1": {
+            "max_probability_delta": 4.291534423828125e-06,
+            "mean_probability_delta": 5.787678480917435e-08,
+            "p99_probability_delta": 1.430511474609375e-06,
+            "fraction_delta_gt_0_1": 0.0,
+            "point_target_entries": 6144,
+            "per_target_iou_delta": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "float64_vs_v1": {
+            "max_probability_delta": 0.0,
+            "mean_probability_delta": 0.0,
+            "p99_probability_delta": 0.0,
+            "fraction_delta_gt_0_1": 0.0,
+            "point_target_entries": 6144,
+            "per_target_iou_delta": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "float64_bitwise_v1": true
+        },
+        "raw_prompt_text_vote.npy": {
+          "float32_vs_v1": {
+            "max_probability_delta": 0.0,
+            "mean_probability_delta": 0.0,
+            "p99_probability_delta": 0.0,
+            "fraction_delta_gt_0_1": 0.0,
+            "point_target_entries": 6144,
+            "per_target_iou_delta": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "float64_vs_v1": {
+            "max_probability_delta": 0.0,
+            "mean_probability_delta": 0.0,
+            "p99_probability_delta": 0.0,
+            "fraction_delta_gt_0_1": 0.0,
+            "point_target_entries": 6144,
+            "per_target_iou_delta": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "float64_bitwise_v1": true
+        },
+        "raw_prompt_click_logit.npy": {
+          "float32_vs_v1": {
+            "max_probability_delta": 4.157423973083496e-06,
+            "mean_probability_delta": 1.8512821498006815e-08,
+            "p99_probability_delta": 4.76837158203125e-07,
+            "fraction_delta_gt_0_1": 0.0,
+            "point_target_entries": 6144,
+            "per_target_iou_delta": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "float64_vs_v1": {
+            "max_probability_delta": 0.0,
+            "mean_probability_delta": 0.0,
+            "p99_probability_delta": 0.0,
+            "fraction_delta_gt_0_1": 0.0,
+            "point_target_entries": 6144,
+            "per_target_iou_delta": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "float64_bitwise_v1": true
+        },
+        "raw_prompt_click_vote.npy": {
+          "float32_vs_v1": {
+            "max_probability_delta": 0.0,
+            "mean_probability_delta": 0.0,
+            "p99_probability_delta": 0.0,
+            "fraction_delta_gt_0_1": 0.0,
+            "point_target_entries": 6144,
+            "per_target_iou_delta": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "float64_vs_v1": {
+            "max_probability_delta": 0.0,
+            "mean_probability_delta": 0.0,
+            "p99_probability_delta": 0.0,
+            "fraction_delta_gt_0_1": 0.0,
+            "point_target_entries": 6144,
+            "per_target_iou_delta": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "float64_bitwise_v1": true
+        }
+      }
+    },
+    "fe8ad77ef3c946e19dea7e541981d557": {
+      "object_id": "fe8ad77ef3c946e19dea7e541981d557",
+      "source_split": "train",
+      "diagnostic_only": true,
+      "factor_changed": "Only lifting coordinates: recovered original float64 vs serialized float32; identical cached model probability maps",
+      "original_dtype": "float64",
+      "stored_dtype": "float32",
+      "coordinate_max_abs_delta": 1.4894951050337113e-08,
+      "sample_order_verified": true,
+      "mesh_and_annotation_hashes_verified": true,
+      "arrays": {
+        "raw_prompt_text_logit.npy": {
+          "float32_vs_v1": {
+            "max_probability_delta": 2.7418136596679688e-06,
+            "mean_probability_delta": 4.160951339964954e-08,
+            "p99_probability_delta": 7.152557373046875e-07,
+            "fraction_delta_gt_0_1": 0.0,
+            "point_target_entries": 8192,
+            "per_target_iou_delta": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "float64_vs_v1": {
+            "max_probability_delta": 0.0,
+            "mean_probability_delta": 0.0,
+            "p99_probability_delta": 0.0,
+            "fraction_delta_gt_0_1": 0.0,
+            "point_target_entries": 8192,
+            "per_target_iou_delta": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "float64_bitwise_v1": true
+        },
+        "raw_prompt_text_vote.npy": {
+          "float32_vs_v1": {
+            "max_probability_delta": 0.0,
+            "mean_probability_delta": 0.0,
+            "p99_probability_delta": 0.0,
+            "fraction_delta_gt_0_1": 0.0,
+            "point_target_entries": 8192,
+            "per_target_iou_delta": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "float64_vs_v1": {
+            "max_probability_delta": 0.0,
+            "mean_probability_delta": 0.0,
+            "p99_probability_delta": 0.0,
+            "fraction_delta_gt_0_1": 0.0,
+            "point_target_entries": 8192,
+            "per_target_iou_delta": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "float64_bitwise_v1": true
+        },
+        "raw_prompt_click_logit.npy": {
+          "float32_vs_v1": {
+            "max_probability_delta": 4.351139068603516e-06,
+            "mean_probability_delta": 2.5924512513221427e-08,
+            "p99_probability_delta": 6.738305091858084e-07,
+            "fraction_delta_gt_0_1": 0.0,
+            "point_target_entries": 10240,
+            "per_target_iou_delta": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "float64_vs_v1": {
+            "max_probability_delta": 0.0,
+            "mean_probability_delta": 0.0,
+            "p99_probability_delta": 0.0,
+            "fraction_delta_gt_0_1": 0.0,
+            "point_target_entries": 10240,
+            "per_target_iou_delta": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "float64_bitwise_v1": true
+        },
+        "raw_prompt_click_vote.npy": {
+          "float32_vs_v1": {
+            "max_probability_delta": 0.0,
+            "mean_probability_delta": 0.0,
+            "p99_probability_delta": 0.0,
+            "fraction_delta_gt_0_1": 0.0,
+            "point_target_entries": 10240,
+            "per_target_iou_delta": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "float64_vs_v1": {
+            "max_probability_delta": 0.0,
+            "mean_probability_delta": 0.0,
+            "p99_probability_delta": 0.0,
+            "fraction_delta_gt_0_1": 0.0,
+            "point_target_entries": 10240,
+            "per_target_iou_delta": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "float64_bitwise_v1": true
+        }
+      }
+    },
+    "63ecc2ab01cc482d8c92fc51e1d3d871": {
+      "object_id": "63ecc2ab01cc482d8c92fc51e1d3d871",
+      "source_split": "train",
+      "diagnostic_only": true,
+      "factor_changed": "Only lifting coordinates: recovered original float64 vs serialized float32; identical cached model probability maps",
+      "original_dtype": "float64",
+      "stored_dtype": "float32",
+      "coordinate_max_abs_delta": 1.4894913857865788e-08,
+      "sample_order_verified": true,
+      "mesh_and_annotation_hashes_verified": true,
+      "arrays": {
+        "raw_prompt_text_logit.npy": {
+          "float32_vs_v1": {
+            "max_probability_delta": 2.7418136596679688e-06,
+            "mean_probability_delta": 3.82354895245296e-08,
+            "p99_probability_delta": 7.748603820800781e-07,
+            "fraction_delta_gt_0_1": 0.0,
+            "point_target_entries": 4096,
+            "per_target_iou_delta": [
+              0.0,
+              0.0
+            ]
+          },
+          "float64_vs_v1": {
+            "max_probability_delta": 0.0,
+            "mean_probability_delta": 0.0,
+            "p99_probability_delta": 0.0,
+            "fraction_delta_gt_0_1": 0.0,
+            "point_target_entries": 4096,
+            "per_target_iou_delta": [
+              0.0,
+              0.0
+            ]
+          },
+          "float64_bitwise_v1": true
+        },
+        "raw_prompt_text_vote.npy": {
+          "float32_vs_v1": {
+            "max_probability_delta": 0.0,
+            "mean_probability_delta": 0.0,
+            "p99_probability_delta": 0.0,
+            "fraction_delta_gt_0_1": 0.0,
+            "point_target_entries": 4096,
+            "per_target_iou_delta": [
+              0.0,
+              0.0
+            ]
+          },
+          "float64_vs_v1": {
+            "max_probability_delta": 0.0,
+            "mean_probability_delta": 0.0,
+            "p99_probability_delta": 0.0,
+            "fraction_delta_gt_0_1": 0.0,
+            "point_target_entries": 4096,
+            "per_target_iou_delta": [
+              0.0,
+              0.0
+            ]
+          },
+          "float64_bitwise_v1": true
+        },
+        "raw_prompt_click_logit.npy": {
+          "float32_vs_v1": {
+            "max_probability_delta": 3.9637088775634766e-06,
+            "mean_probability_delta": 9.845923506363042e-09,
+            "p99_probability_delta": 1.1920928955078125e-07,
+            "fraction_delta_gt_0_1": 0.0,
+            "point_target_entries": 10240,
+            "per_target_iou_delta": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "float64_vs_v1": {
+            "max_probability_delta": 0.0,
+            "mean_probability_delta": 0.0,
+            "p99_probability_delta": 0.0,
+            "fraction_delta_gt_0_1": 0.0,
+            "point_target_entries": 10240,
+            "per_target_iou_delta": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "float64_bitwise_v1": true
+        },
+        "raw_prompt_click_vote.npy": {
+          "float32_vs_v1": {
+            "max_probability_delta": 0.0,
+            "mean_probability_delta": 0.0,
+            "p99_probability_delta": 0.0,
+            "fraction_delta_gt_0_1": 0.0,
+            "point_target_entries": 10240,
+            "per_target_iou_delta": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "float64_vs_v1": {
+            "max_probability_delta": 0.0,
+            "mean_probability_delta": 0.0,
+            "p99_probability_delta": 0.0,
+            "fraction_delta_gt_0_1": 0.0,
+            "point_target_entries": 10240,
+            "per_target_iou_delta": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "float64_bitwise_v1": true
+        }
+      }
+    }
+  }
+}

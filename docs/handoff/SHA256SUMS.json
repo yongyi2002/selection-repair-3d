@@ -1,0 +1,14 @@
+{
+  "experiments-20261124.tar.gz": {
+    "sha256": "ed4ffe47786f5be6c5ac352cdec21a193a065bc95f5278299021521c3022719f",
+    "bytes": 6499564
+  },
+  "gpu_bulk500.tar.gz": {
+    "sha256": "3aaeea010191141c4dd1df75bf9ba46b770eb305199926d7164ef9d50650d513",
+    "bytes": 1625445778
+  },
+  "source-assets-500.tar.gz": {
+    "sha256": "8997c31077fa5b5fe68deb9ef86f2a6718df2784a79cce3c05cfb5874522b535",
+    "bytes": 1235154807
+  }
+}

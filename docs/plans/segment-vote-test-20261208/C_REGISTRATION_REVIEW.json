@@ -1,0 +1,44 @@
+{
+  "verdict": "PASS for proposed registration; does not authorize test execution",
+  "all_checks_passed": true,
+  "checks": {
+    "core_original_hash_unchanged": true,
+    "all_registered_code_hashes_match": true,
+    "original_manifest_hash_matches": true,
+    "original_verified_hash_index_matches": true,
+    "explicit_ids_match_original_split_category_seen": true,
+    "all_eight_input_hashes_match_original_index": true,
+    "val_prediction_reference_hashes_match_C": true,
+    "reference_bundle_hash_matches": true,
+    "target_order_bundle_hash_matches": true,
+    "proposed_plan_and_unreleased_template": true,
+    "registered_new_output_counts_consistent": true,
+    "eighteen_synthetic_tests_pass": true
+  },
+  "registration_sha256": "dceb8e93bd29b42b581d26875cd910f550e526cadffd98e328567462b36819e1",
+  "runner_sha256": "c7cf5348373457b1d4991a60a359e5930d3e6f1f9d620bcaa1336dc29bc36ea3",
+  "reviewed_base_commit": "6e4a675ae9b4f97ea03d1c1c43348d5e96e1739d",
+  "original_freeze_tag": "freeze-2026-11-28",
+  "plan_status": "proposed",
+  "expected_new_computation": {
+    "objects": 155,
+    "seen": 55,
+    "unseen": 100,
+    "geometry_partitions": 155,
+    "oracle_partitions": 155,
+    "probability_arrays": 620,
+    "new_target_metric_rows": 3644
+  },
+  "scope": "Read code, proposed registration, frozen metadata/hash indexes, saved scored reference bundle and synthetic tests. No original test arrays read or new test methods executed.",
+  "scientific_contract": "Both new methods are genuinely computed; only existing comparison arms reuse saved rows. Fixed thresholds and numerical functions unchanged. Oracle separately labelled GT diagnostic, never strict bound.",
+  "runtime_note": "Test admission requires confirmed plan, separate released JSON bound to clean execution HEAD and passing fullval AWS receipt. Current proposed/notreleased state cannot start.",
+  "nonblocking_notes": [
+    "Runbook requires preflight environment/account/paths before stage. Test input root path is commanded explicitly and input identities are hash-bound; preflight does not independently compare objects-root to paths.test_objects.",
+    "Expected620 probability files and3644 records are consequences of registered coverage/target-set checks and are listed for saved-output audit; optional explicit total assertions before finished would make count enforcement easier to inspect.",
+    "README statement that GT is read after geometric predictions means GTarray decoding; file-hash verification necessarily reads GTbytes first. Consider saying decoded for precision."
+  ],
+  "reviewed_integration_commit": "c6bca96801995aca67d9aaa5a8f35edce7159624",
+  "reviewed_checkout_clean": true,
+  "adapter_registration_commit": "b29efd3",
+  "clean_val_evidence_commit": "c6bca96"
+}

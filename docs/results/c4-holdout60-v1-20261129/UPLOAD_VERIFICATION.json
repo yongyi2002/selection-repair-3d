@@ -1,0 +1,77 @@
+{
+  "status": "ALL_13_GITHUB_ASSET_DIGESTS_MATCH",
+  "release": "https://github.com/yongyi2002/selection-repair/releases/tag/c4-cache-holdout-v1-20261129",
+  "target_commit": "87b90dfea2ec9f880e9b5f65cd713da72e32da76",
+  "asset_count": 13,
+  "assets": {
+    "batches.jsonl": {
+      "sha256": "3a537f78a695f10f62292b01dcd135ec304551aef6d711022cef4d69f6b01d0c",
+      "bytes": 525,
+      "state": "uploaded"
+    },
+    "C4_GENERATION_RELEASED.json": {
+      "sha256": "344a693882ec9226b8a7ebc0ab07209f0e41c248a929601af829ab001fe49df9",
+      "bytes": 8676,
+      "state": "uploaded"
+    },
+    "c4_holdout60_v1.tar.gz": {
+      "sha256": "32f0577c0ddd63c99317092eeea96518e27cb461a41498c86f421211d6e5a896",
+      "bytes": 1122119805,
+      "state": "uploaded"
+    },
+    "cache_audit.py": {
+      "sha256": "b5addc2324776dde592e57c2746be3ac8276bcccad5e2838d5f91511a85ffaca",
+      "bytes": 5810,
+      "state": "uploaded"
+    },
+    "console.log": {
+      "sha256": "a6a40a3e26e68e2aa097ccd9a3a0f46ce45e27324c61e98a62141f369fb12b2b",
+      "bytes": 4607,
+      "state": "uploaded"
+    },
+    "C_INTAKE_PER_CACHE.json": {
+      "sha256": "19208d239cd6bbafdfa693ac1e3ad0daba15072ec0ead653b1f67d50c346cab0",
+      "bytes": 467508,
+      "state": "uploaded"
+    },
+    "C_INTAKE_RESULT.json": {
+      "sha256": "999b390177c70c90aa7d3d0eda5ab08cf10f0e7f386abebb4fff6e5d66179bfb",
+      "bytes": 1334,
+      "state": "uploaded"
+    },
+    "FILES_SHA256.json": {
+      "sha256": "0ee3083bc988a6cf607ba7968f2dc4d1ae165ecbd8865ca861dc387a2739c368",
+      "bytes": 198109,
+      "state": "uploaded"
+    },
+    "preflight.json": {
+      "sha256": "4f8bc8a065329612c9f2fc0c29f7e49010578fe663ded88d7380efa55ea1a99a",
+      "bytes": 1161,
+      "state": "uploaded"
+    },
+    "README.txt": {
+      "sha256": "c64b17be1c954508f20106dcef5979236bb34d2a4f90d89194402d4777bdcdcc",
+      "bytes": 1744,
+      "state": "uploaded"
+    },
+    "receipt.json": {
+      "sha256": "e5e55469d555d6f0c63c33b27857c951670a46ee805278d8208502c1fd2b2acf",
+      "bytes": 194838,
+      "state": "uploaded"
+    },
+    "SHA256SUMS": {
+      "sha256": "b56c7bd02bf3972051a6e15969a2ad6d3950664f35335c23cd0c965024f6ddf3",
+      "bytes": 1001,
+      "state": "uploaded"
+    },
+    "soft_meta.json": {
+      "sha256": "6d978e164c802d65a1a302f87854c68967d128cc140187a6419089affae75e77",
+      "bytes": 153471,
+      "state": "uploaded"
+    }
+  },
+  "cache_archive_sha256": "32f0577c0ddd63c99317092eeea96518e27cb461a41498c86f421211d6e5a896",
+  "cache_manifest_sha256": "0ee3083bc988a6cf607ba7968f2dc4d1ae165ecbd8865ca861dc387a2739c368",
+  "no_final_editing_evaluation": true,
+  "release_tag_resolved_commit": "87b90dfea2ec9f880e9b5f65cd713da72e32da76"
+}

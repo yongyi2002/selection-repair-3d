@@ -1,0 +1,47 @@
+{
+  "schema": "srepair_final_rehearsal_gates_v1",
+  "execution_tag": "freeze-2026-11-28",
+  "execution_commit": "07b031e83a675adf337401a0747d82f27971b0bd",
+  "tag_object_sha": "a77de1b23613db10b3157efadc2af1c6d0128739",
+  "execution_config_sha256": "9b5ead3ae520c5217acfc1216a8bf920cc267dd0e621f494271d37d90e65703c",
+  "synthetic": {
+    "complete": true,
+    "native_summary": {
+      "path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-final-20261126/outputs/final_freeze_20261126/synthetic/native/SUMMARY.json",
+      "sha256": "0fe4d242847da70216cc78a4a793271c657556b037d679f996cec718e7752324"
+    },
+    "downstream_summary": {
+      "path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-final-20261126/outputs/final_freeze_20261126/synthetic/downstream/SUMMARY.json",
+      "sha256": "919d154cdb781a3e277840b833ab552c52ebbf8d37f8789b72f1710548b334d9"
+    }
+  },
+  "val": {
+    "complete": true,
+    "native_summary": {
+      "path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-final-20261126/outputs/final_freeze_20261126/val/native/SUMMARY.json",
+      "sha256": "b8bab0f04a1e763ba8f6959ab8d143e7dcf92b75380d04eb5780fc6a88579eb9"
+    },
+    "downstream_summary": {
+      "path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-final-20261126/outputs/final_freeze_20261126/val/downstream/SUMMARY.json",
+      "sha256": "b867a00f31697c6042a00f2fae3ce607c0e7f7eb64774d77128c49a049c788ab"
+    }
+  },
+  "independent_reviews": {
+    "native_synthetic": {
+      "path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-final-20261126/outputs/c_final_execution_20261126/independent_native_synthetic_review.json",
+      "sha256": "1918cf5a5788402cffd949f2660229767b758881569ca7d93269f4527adb989b"
+    },
+    "native_val": {
+      "path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-final-20261126/outputs/c_final_execution_20261126/independent_native_val_review.json",
+      "sha256": "f90b71cef6ec821f6b586fc0465b541eeb62ac89d14ccf3beaa08a7de6ed31d7"
+    },
+    "downstream_synthetic": {
+      "path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-final-20261126/outputs/c_final_execution_20261126/independent_downstream_synthetic_review.json",
+      "sha256": "a8f0962db870f9f1ec5eefe8588fb545f356789510529a46936de50c04fb3142"
+    },
+    "downstream_val": {
+      "path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-final-20261126/outputs/c_final_execution_20261126/independent_downstream_val_review.json",
+      "sha256": "bc942602ecb43e81d4d7449d0ada67b52255c3c8f9c9c4c7abc7e8022c859df6"
+    }
+  }
+}

@@ -1,0 +1,1322 @@
+[
+  {
+    "object_id": "978f51947b6e4978a32dfa5f25be40e1",
+    "category": "Bookcase",
+    "exact_identity_duplicate": false,
+    "nearest_original_signature_id": "8c4f7f8bd22346cfb0f445e09924b574",
+    "nearest_original_signature_distance": 0.09712384985265171,
+    "geometric_shortlist_comparisons": [
+      {
+        "original_id": "8c4f7f8bd22346cfb0f445e09924b574",
+        "signature_distance": 0.09712384985265171,
+        "minimum_mean_alignment": 0.10872858591718254,
+        "q95_at_minimum_mean": 0.22563568008824963,
+        "duplicate": false
+      }
+    ],
+    "rejected": false
+  },
+  {
+    "object_id": "dd1ef414ea754ffba0c92aec0042348e",
+    "category": "Bookcase",
+    "exact_identity_duplicate": false,
+    "nearest_original_signature_id": "64f55788fdbe4baea7e153610bf99c4d",
+    "nearest_original_signature_distance": 0.22527617406439424,
+    "geometric_shortlist_comparisons": [],
+    "rejected": false
+  },
+  {
+    "object_id": "baac7702b52841899b6796ea57ee7d10",
+    "category": "Bookcase",
+    "exact_identity_duplicate": false,
+    "nearest_original_signature_id": "11de1fd672bc4ac28a685b1f9084bbb8",
+    "nearest_original_signature_distance": 0.11936124168265347,
+    "geometric_shortlist_comparisons": [
+      {
+        "original_id": "11de1fd672bc4ac28a685b1f9084bbb8",
+        "signature_distance": 0.11936124168265347,
+        "minimum_mean_alignment": 0.09556721111060426,
+        "q95_at_minimum_mean": 0.23787867588057895,
+        "duplicate": false
+      }
+    ],
+    "rejected": false
+  },
+  {
+    "object_id": "01a77402ee0446c7950aca236bfcc530",
+    "category": "Bookcase",
+    "exact_identity_duplicate": false,
+    "nearest_original_signature_id": "f7c45775ffe647f7ac8ed9c56c023cb5",
+    "nearest_original_signature_distance": 0.1271417725940496,
+    "geometric_shortlist_comparisons": [],
+    "rejected": false
+  },
+  {
+    "object_id": "3605575081e146fbb846eb604f33a604",
+    "category": "Bookcase",
+    "exact_identity_duplicate": false,
+    "nearest_original_signature_id": "83ba7b4f9d83453f8472a31d60f3fdc4",
+    "nearest_original_signature_distance": 0.10394355360600603,
+    "geometric_shortlist_comparisons": [
+      {
+        "original_id": "83ba7b4f9d83453f8472a31d60f3fdc4",
+        "signature_distance": 0.10394355360600603,
+        "minimum_mean_alignment": 0.13669472225486395,
+        "q95_at_minimum_mean": 0.32124398135264826,
+        "duplicate": false
+      }
+    ],
+    "rejected": false
+  },
+  {
+    "object_id": "77144eaf411e431a91f8be5ae45e5c00",
+    "category": "Bookcase",
+    "exact_identity_duplicate": false,
+    "nearest_original_signature_id": "e782d96a5d8b491893e3069cfe553bab",
+    "nearest_original_signature_distance": 0.1370750771617642,
+    "geometric_shortlist_comparisons": [],
+    "rejected": false
+  },
+  {
+    "object_id": "86c8933e82344b2eb7178e77a30fbb22",
+    "category": "Bookcase",
+    "exact_identity_duplicate": false,
+    "nearest_original_signature_id": "e6b1cb24707245f583c1092569da2564",
+    "nearest_original_signature_distance": 0.13215477340400097,
+    "geometric_shortlist_comparisons": [],
+    "rejected": false
+  },
+  {
+    "object_id": "f2388c747c4a4e8ab05932c7eb91cbab",
+    "category": "Bookcase",
+    "exact_identity_duplicate": false,
+    "nearest_original_signature_id": "e6b1cb24707245f583c1092569da2564",
+    "nearest_original_signature_distance": 0.13067558671493304,
+    "geometric_shortlist_comparisons": [],
+    "rejected": false
+  },
+  {
+    "object_id": "74966a27895c488ba9d3e8e31b07fe09",
+    "category": "Bookcase",
+    "exact_identity_duplicate": false,
+    "nearest_original_signature_id": "af2c539af9f14ce8bcc248126b19ffc5",
+    "nearest_original_signature_distance": 0.1886062159853568,
+    "geometric_shortlist_comparisons": [],
+    "rejected": false
+  },
+  {
+    "object_id": "b14a0ff9feed48da9f411d952312a174",
+    "category": "Bookcase",
+    "exact_identity_duplicate": false,
+    "nearest_original_signature_id": "b2bb1ea4bc8c4b68b38b6264841460bf",
+    "nearest_original_signature_distance": 0.18247737992705143,
+    "geometric_shortlist_comparisons": [],
+    "rejected": false
+  },
+  {
+    "object_id": "02d05bc162014eab8b2abc075948a645",
+    "category": "Bookcase",
+    "exact_identity_duplicate": false,
+    "nearest_original_signature_id": "c8ccfe4253894ce0ae228570afaa0fc5",
+    "nearest_original_signature_distance": 0.1293743834570868,
+    "geometric_shortlist_comparisons": [],
+    "rejected": false
+  },
+  {
+    "object_id": "4857e1358f8c49ecb8ebfa6c365ed2cf",
+    "category": "Bookcase",
+    "exact_identity_duplicate": false,
+    "nearest_original_signature_id": "4048fcf919374a23af7d6982626ec2f1",
+    "nearest_original_signature_distance": 0.11473077626834642,
+    "geometric_shortlist_comparisons": [
+      {
+        "original_id": "4048fcf919374a23af7d6982626ec2f1",
+        "signature_distance": 0.11473077626834642,
+        "minimum_mean_alignment": 0.1042581363742931,
+        "q95_at_minimum_mean": 0.3204086910672533,
+        "duplicate": false
+      },
+      {
+        "original_id": "5f7332013e4a41e6805b33d5ec1d7cb3",
+        "signature_distance": 0.11736942048231058,
+        "minimum_mean_alignment": 0.14433153704721674,
+        "q95_at_minimum_mean": 0.40571852412734094,
+        "duplicate": false
+      },
+      {
+        "original_id": "794c5d8388e9470cafc011fa7dded14a",
+        "signature_distance": 0.11962072245848498,
+        "minimum_mean_alignment": 0.10099332610751696,
+        "q95_at_minimum_mean": 0.2555148259124149,
+        "duplicate": false
+      }
+    ],
+    "rejected": false
+  },
+  {
+    "object_id": "bcd3f4e05ec44902af3b5668b2b831ca",
+    "category": "Chair",
+    "exact_identity_duplicate": false,
+    "nearest_original_signature_id": "9d9a4ef588974490a149827b19c43d92",
+    "nearest_original_signature_distance": 0.12361762203365971,
+    "geometric_shortlist_comparisons": [],
+    "rejected": false
+  },
+  {
+    "object_id": "a7747b0dc3434f34ad0c22835c9c1696",
+    "category": "Chair",
+    "exact_identity_duplicate": false,
+    "nearest_original_signature_id": "86368620ff8d42b38a610af0c7e143f4",
+    "nearest_original_signature_distance": 0.09452592252289166,
+    "geometric_shortlist_comparisons": [
+      {
+        "original_id": "86368620ff8d42b38a610af0c7e143f4",
+        "signature_distance": 0.09452592252289166,
+        "minimum_mean_alignment": 0.11970411188523725,
+        "q95_at_minimum_mean": 0.30856536479140523,
+        "duplicate": false
+      }
+    ],
+    "rejected": false
+  },
+  {
+    "object_id": "3282e56eb139418c8183fa7769d24899",
+    "category": "Chair",
+    "exact_identity_duplicate": false,
+    "nearest_original_signature_id": "108d445c64b740b5813262ff600a106c",
+    "nearest_original_signature_distance": 0.12060782203380542,
+    "geometric_shortlist_comparisons": [],
+    "rejected": false
+  },
+  {
+    "object_id": "c7c401ae933041c69a0801bf7efe933a",
+    "category": "Chair",
+    "exact_identity_duplicate": false,
+    "nearest_original_signature_id": "62045e66c21544b6b94d02ca44b3ec3e",
+    "nearest_original_signature_distance": 0.15705980684682797,
+    "geometric_shortlist_comparisons": [],
+    "rejected": false
+  },
+  {
+    "object_id": "1a3e67ef178f4144ac6f2abc344953f7",
+    "category": "Chair",
+    "exact_identity_duplicate": false,
+    "nearest_original_signature_id": "e22c75e3e1784cf282d0a521cc4a4679",
+    "nearest_original_signature_distance": 0.10960682993892992,
+    "geometric_shortlist_comparisons": [
+      {
+        "original_id": "e22c75e3e1784cf282d0a521cc4a4679",
+        "signature_distance": 0.10960682993892992,
+        "minimum_mean_alignment": 0.10237418289385954,
+        "q95_at_minimum_mean": 0.2765874585326472,
+        "duplicate": false
+      }
+    ],
+    "rejected": false
+  },
+  {
+    "object_id": "b9a21a13d7d24bf7b3a2a4c2a742bfec",
+    "category": "Chair",
+    "exact_identity_duplicate": false,
+    "nearest_original_signature_id": "9d9a4ef588974490a149827b19c43d92",
+    "nearest_original_signature_distance": 0.12109099358832993,
+    "geometric_shortlist_comparisons": [],
+    "rejected": false
+  },
+  {
+    "object_id": "79f8eeb49d8d47aa91ad9ffb3860d29f",
+    "category": "Chair",
+    "exact_identity_duplicate": false,
+    "nearest_original_signature_id": "da78a50bd6d24973ba76c316a7b1b873",
+    "nearest_original_signature_distance": 0.13918707020127194,
+    "geometric_shortlist_comparisons": [],
+    "rejected": false
+  },
+  {
+    "object_id": "bc74738be82f4e7b835cd8e9d536b819",
+    "category": "Chair",
+    "exact_identity_duplicate": false,
+    "nearest_original_signature_id": "74760247c9b747839d43cbdb72e3cb96",
+    "nearest_original_signature_distance": 0.13845552401356984,
+    "geometric_shortlist_comparisons": [],
+    "rejected": false
+  },
+  {
+    "object_id": "12682f54bdc836e6917415cb1c54dfa3",
+    "category": "Chair",
+    "exact_identity_duplicate": false,
+    "nearest_original_signature_id": "e72f4b1ccf784acb8805f01f3edc5a07",
+    "nearest_original_signature_distance": 0.11747779490651025,
+    "geometric_shortlist_comparisons": [
+      {
+        "original_id": "e72f4b1ccf784acb8805f01f3edc5a07",
+        "signature_distance": 0.11747779490651025,
+        "minimum_mean_alignment": 0.17019880230943368,
+        "q95_at_minimum_mean": 0.5131095985277124,
+        "duplicate": false
+      }
+    ],
+    "rejected": false
+  },
+  {
+    "object_id": "1bae26c6c9ac456d81719ea8efb5afd8",
+    "category": "Chair",
+    "exact_identity_duplicate": false,
+    "nearest_original_signature_id": "81d35cf0c17d4289846cd8470f31d5cb",
+    "nearest_original_signature_distance": 0.1313435848236825,
+    "geometric_shortlist_comparisons": [],
+    "rejected": false
+  },
+  {
+    "object_id": "ec8593e311b84b77b5fb2f32d5abf03b",
+    "category": "Chair",
+    "exact_identity_duplicate": false,
+    "nearest_original_signature_id": "69a2550cec0444d9a621e601330a9cb6",
+    "nearest_original_signature_distance": 0.11623450876739325,
+    "geometric_shortlist_comparisons": [
+      {
+        "original_id": "69a2550cec0444d9a621e601330a9cb6",
+        "signature_distance": 0.11623450876739325,
+        "minimum_mean_alignment": 0.11676177171275336,
+        "q95_at_minimum_mean": 0.33518386470393213,
+        "duplicate": false
+      },
+      {
+        "original_id": "436dca962efc467ab04e485a835adcfc",
+        "signature_distance": 0.11836870585683779,
+        "minimum_mean_alignment": 0.12939946041448303,
+        "q95_at_minimum_mean": 0.39237793201920973,
+        "duplicate": false
+      }
+    ],
+    "rejected": false
+  },
+  {
+    "object_id": "dba6dba403b246a2bc6d9f115473210a",
+    "category": "Chair",
+    "exact_identity_duplicate": false,
+    "nearest_original_signature_id": "7d4713d9c6324b6f8c3dcf1c7b16113d",
+    "nearest_original_signature_distance": 0.1753816380078281,
+    "geometric_shortlist_comparisons": [],
+    "rejected": false
+  },
+  {
+    "object_id": "b5f454c2d184462d848259aa16eda4e1",
+    "category": "Lamp",
+    "exact_identity_duplicate": false,
+    "nearest_original_signature_id": "0e4747ecac2542a9862d4fc164ac95f1",
+    "nearest_original_signature_distance": 0.2791176297404842,
+    "geometric_shortlist_comparisons": [],
+    "rejected": false
+  },
+  {
+    "object_id": "f4865079ed33416b9fa6fab44c46658a",
+    "category": "Lamp",
+    "exact_identity_duplicate": false,
+    "nearest_original_signature_id": "1b67de57497a4b49b9b71ab3ec1e5c3b",
+    "nearest_original_signature_distance": 0.2793477847647264,
+    "geometric_shortlist_comparisons": [],
+    "rejected": false
+  },
+  {
+    "object_id": "f65611997883426bb7c56336b8fd4c36",
+    "category": "Lamp",
+    "exact_identity_duplicate": false,
+    "nearest_original_signature_id": "9a09a3a47b03435f8d7d329d80e86516",
+    "nearest_original_signature_distance": 0.24512497125229493,
+    "geometric_shortlist_comparisons": [],
+    "rejected": false
+  },
+  {
+    "object_id": "cb13161f24be4ac1882a5cb8e614be68",
+    "category": "Lamp",
+    "exact_identity_duplicate": false,
+    "nearest_original_signature_id": "50b737da9f19495aa590e48c658e6fd5",
+    "nearest_original_signature_distance": 0.0058698338383057136,
+    "geometric_shortlist_comparisons": [
+      {
+        "original_id": "50b737da9f19495aa590e48c658e6fd5",
+        "signature_distance": 0.0058698338383057136,
+        "minimum_mean_alignment": 0.00930168025660066,
+        "q95_at_minimum_mean": 0.03170831161171614,
+        "duplicate": true
+      }
+    ],
+    "rejected": true
+  },
+  {
+    "object_id": "f54ecfc9f3bb4033b94f3c2e85f6b32d",
+    "category": "Lamp",
+    "exact_identity_duplicate": false,
+    "nearest_original_signature_id": "04424177a85045d7907a0ca26d1b05fa",
+    "nearest_original_signature_distance": 0.1356377096360193,
+    "geometric_shortlist_comparisons": [],
+    "rejected": false
+  },
+  {
+    "object_id": "3363c3f9443e4ecb97a0178429ef078f",
+    "category": "Lamp",
+    "exact_identity_duplicate": false,
+    "nearest_original_signature_id": "faccf9d47ac74aa79215e30c2a269676",
+    "nearest_original_signature_distance": 0.19712991382987405,
+    "geometric_shortlist_comparisons": [],
+    "rejected": false
+  },
+  {
+    "object_id": "00ec4eee6cb2415bab4223b92e077cb6",
+    "category": "Lamp",
+    "exact_identity_duplicate": false,
+    "nearest_original_signature_id": "1b626ff2bc4d3f08834bcd739bba2251",
+    "nearest_original_signature_distance": 0.23674741058122337,
+    "geometric_shortlist_comparisons": [],
+    "rejected": false
+  },
+  {
+    "object_id": "90d719416612470990acac3244be6497",
+    "category": "Lamp",
+    "exact_identity_duplicate": false,
+    "nearest_original_signature_id": "d5800a37b8934fba986fb1e7934e079d",
+    "nearest_original_signature_distance": 0.266251526889934,
+    "geometric_shortlist_comparisons": [],
+    "rejected": false
+  },
+  {
+    "object_id": "38fe92416c2347519224390028b99cb6",
+    "category": "Lamp",
+    "exact_identity_duplicate": false,
+    "nearest_original_signature_id": "e9387729082e4f4c951c3651eccb1d18",
+    "nearest_original_signature_distance": 0.15269196588446798,
+    "geometric_shortlist_comparisons": [],
+    "rejected": false
+  },
+  {
+    "object_id": "7a5d16e114d54ffebe1502619f9ed22e",
+    "category": "Lamp",
+    "exact_identity_duplicate": false,
+    "nearest_original_signature_id": "95fe6a8daebb4ea5846ace8c0806d108",
+    "nearest_original_signature_distance": 0.14486513676660656,
+    "geometric_shortlist_comparisons": [],
+    "rejected": false
+  },
+  {
+    "object_id": "a4872807d8124a08a1bfcd958e8c33bb",
+    "category": "Lamp",
+    "exact_identity_duplicate": false,
+    "nearest_original_signature_id": "cc738f7712ff4a1cb39704f634521444",
+    "nearest_original_signature_distance": 0.4032436951266431,
+    "geometric_shortlist_comparisons": [],
+    "rejected": false
+  },
+  {
+    "object_id": "eabb749d0de24829ad087d0583198767",
+    "category": "Lamp",
+    "exact_identity_duplicate": false,
+    "nearest_original_signature_id": "89b32264fe0f45ea8d828dd98a62d2ce",
+    "nearest_original_signature_distance": 0.38433752188559783,
+    "geometric_shortlist_comparisons": [],
+    "rejected": false
+  },
+  {
+    "object_id": "e43216da824a4633acdd292871d659d4",
+    "category": "Mug",
+    "exact_identity_duplicate": false,
+    "nearest_original_signature_id": "45ea75466acd45f481ac0fe22beb4aab",
+    "nearest_original_signature_distance": 0.08840148795042227,
+    "geometric_shortlist_comparisons": [
+      {
+        "original_id": "45ea75466acd45f481ac0fe22beb4aab",
+        "signature_distance": 0.08840148795042227,
+        "minimum_mean_alignment": 0.10282129217036592,
+        "q95_at_minimum_mean": 0.2527792870991373,
+        "duplicate": false
+      },
+      {
+        "original_id": "c48e59cfec394a6290bec89aea202c7c",
+        "signature_distance": 0.09260735578256483,
+        "minimum_mean_alignment": 0.11572620590687548,
+        "q95_at_minimum_mean": 0.2634637840298071,
+        "duplicate": false
+      },
+      {
+        "original_id": "4db8aa84730542859706b930acc58977",
+        "signature_distance": 0.09313031299517892,
+        "minimum_mean_alignment": 0.10743654123021304,
+        "q95_at_minimum_mean": 0.2307533790422559,
+        "duplicate": false
+      },
+      {
+        "original_id": "f119ce53b08a462b81aa7bda05758397",
+        "signature_distance": 0.09349024723039022,
+        "minimum_mean_alignment": 0.11582628051438626,
+        "q95_at_minimum_mean": 0.3222406756996111,
+        "duplicate": false
+      },
+      {
+        "original_id": "9b56a4e33f4142f5ac09857743ab58b6",
+        "signature_distance": 0.1044019218158008,
+        "minimum_mean_alignment": 0.11850013660403516,
+        "q95_at_minimum_mean": 0.310062058705527,
+        "duplicate": false
+      }
+    ],
+    "rejected": false
+  },
+  {
+    "object_id": "50216b5e7bd94e749515dabf0e678afc",
+    "category": "Mug",
+    "exact_identity_duplicate": false,
+    "nearest_original_signature_id": "f119ce53b08a462b81aa7bda05758397",
+    "nearest_original_signature_distance": 0.07331359573183659,
+    "geometric_shortlist_comparisons": [
+      {
+        "original_id": "f119ce53b08a462b81aa7bda05758397",
+        "signature_distance": 0.07331359573183659,
+        "minimum_mean_alignment": 0.08258560072742795,
+        "q95_at_minimum_mean": 0.18716591158115006,
+        "duplicate": false
+      },
+      {
+        "original_id": "45ea75466acd45f481ac0fe22beb4aab",
+        "signature_distance": 0.07945163542008352,
+        "minimum_mean_alignment": 0.09813172360347255,
+        "q95_at_minimum_mean": 0.22527806033516887,
+        "duplicate": false
+      },
+      {
+        "original_id": "10918bcb33234e84addda63db1a29ea9",
+        "signature_distance": 0.08859730796617765,
+        "minimum_mean_alignment": 0.1138484068765053,
+        "q95_at_minimum_mean": 0.2874236593610602,
+        "duplicate": false
+      },
+      {
+        "original_id": "c48e59cfec394a6290bec89aea202c7c",
+        "signature_distance": 0.11133856037119041,
+        "minimum_mean_alignment": 0.08890296989124045,
+        "q95_at_minimum_mean": 0.2028062633092327,
+        "duplicate": false
+      },
+      {
+        "original_id": "4db8aa84730542859706b930acc58977",
+        "signature_distance": 0.11853898569270287,
+        "minimum_mean_alignment": 0.07911978306052252,
+        "q95_at_minimum_mean": 0.15122617371279165,
+        "duplicate": false
+      }
+    ],
+    "rejected": false
+  },
+  {
+    "object_id": "3576b3e274ea486f8ffeeead0259ea8e",
+    "category": "Mug",
+    "exact_identity_duplicate": false,
+    "nearest_original_signature_id": "10918bcb33234e84addda63db1a29ea9",
+    "nearest_original_signature_distance": 0.05187895262352738,
+    "geometric_shortlist_comparisons": [
+      {
+        "original_id": "10918bcb33234e84addda63db1a29ea9",
+        "signature_distance": 0.05187895262352738,
+        "minimum_mean_alignment": 0.07094254419096988,
+        "q95_at_minimum_mean": 0.15070757081750272,
+        "duplicate": false
+      },
+      {
+        "original_id": "a29f281aaf994c338e538697bf7686f9",
+        "signature_distance": 0.07795381615612729,
+        "minimum_mean_alignment": 0.06827348197190712,
+        "q95_at_minimum_mean": 0.12260205415996496,
+        "duplicate": false
+      },
+      {
+        "original_id": "6537d1ef12704029917357fee462086d",
+        "signature_distance": 0.09773980384135178,
+        "minimum_mean_alignment": 0.14673058820964358,
+        "q95_at_minimum_mean": 0.4439169262716893,
+        "duplicate": false
+      },
+      {
+        "original_id": "45ea75466acd45f481ac0fe22beb4aab",
+        "signature_distance": 0.10832918856471559,
+        "minimum_mean_alignment": 0.09347525071528748,
+        "q95_at_minimum_mean": 0.2463581246939776,
+        "duplicate": false
+      }
+    ],
+    "rejected": false
+  },
+  {
+    "object_id": "27db913f2a7f483a9f6393a481e28dee",
+    "category": "Mug",
+    "exact_identity_duplicate": false,
+    "nearest_original_signature_id": "a1bab8a312534ea3a4401b8f70ec1034",
+    "nearest_original_signature_distance": 0.11926040392402516,
+    "geometric_shortlist_comparisons": [
+      {
+        "original_id": "a1bab8a312534ea3a4401b8f70ec1034",
+        "signature_distance": 0.11926040392402516,
+        "minimum_mean_alignment": 0.12050814038777544,
+        "q95_at_minimum_mean": 0.2977651320251928,
+        "duplicate": false
+      }
+    ],
+    "rejected": false
+  },
+  {
+    "object_id": "aa096911f0d54cd5b9f785bdca250593",
+    "category": "Mug",
+    "exact_identity_duplicate": false,
+    "nearest_original_signature_id": "7bc2b14a48d1413e9375c32a53e3ee6f",
+    "nearest_original_signature_distance": 0.10838526316960786,
+    "geometric_shortlist_comparisons": [
+      {
+        "original_id": "7bc2b14a48d1413e9375c32a53e3ee6f",
+        "signature_distance": 0.10838526316960786,
+        "minimum_mean_alignment": 0.1246233989208434,
+        "q95_at_minimum_mean": 0.46343369910617704,
+        "duplicate": false
+      }
+    ],
+    "rejected": false
+  },
+  {
+    "object_id": "a7951209d32544ffa943128e2ff91e58",
+    "category": "Mug",
+    "exact_identity_duplicate": false,
+    "nearest_original_signature_id": "7bc2b14a48d1413e9375c32a53e3ee6f",
+    "nearest_original_signature_distance": 0.0741359967026253,
+    "geometric_shortlist_comparisons": [
+      {
+        "original_id": "7bc2b14a48d1413e9375c32a53e3ee6f",
+        "signature_distance": 0.0741359967026253,
+        "minimum_mean_alignment": 0.08976090214640894,
+        "q95_at_minimum_mean": 0.2003833306375693,
+        "duplicate": false
+      }
+    ],
+    "rejected": false
+  },
+  {
+    "object_id": "4c730d2a84944118a4f3956dadacf705",
+    "category": "Mug",
+    "exact_identity_duplicate": false,
+    "nearest_original_signature_id": "9b56a4e33f4142f5ac09857743ab58b6",
+    "nearest_original_signature_distance": 0.07610580519901772,
+    "geometric_shortlist_comparisons": [
+      {
+        "original_id": "9b56a4e33f4142f5ac09857743ab58b6",
+        "signature_distance": 0.07610580519901772,
+        "minimum_mean_alignment": 0.07489251798136856,
+        "q95_at_minimum_mean": 0.22157435744910176,
+        "duplicate": false
+      },
+      {
+        "original_id": "45ea75466acd45f481ac0fe22beb4aab",
+        "signature_distance": 0.10815475972166869,
+        "minimum_mean_alignment": 0.11062068340914467,
+        "q95_at_minimum_mean": 0.3452828980898299,
+        "duplicate": false
+      },
+      {
+        "original_id": "23ef1444db69498298edc21a78ab5b9d",
+        "signature_distance": 0.11284350359686608,
+        "minimum_mean_alignment": 0.12303092489487329,
+        "q95_at_minimum_mean": 0.38424287634851984,
+        "duplicate": false
+      }
+    ],
+    "rejected": false
+  },
+  {
+    "object_id": "9646813e492b47fcae126b2491554991",
+    "category": "Mug",
+    "exact_identity_duplicate": false,
+    "nearest_original_signature_id": "a29f281aaf994c338e538697bf7686f9",
+    "nearest_original_signature_distance": 0.09668732347881141,
+    "geometric_shortlist_comparisons": [
+      {
+        "original_id": "a29f281aaf994c338e538697bf7686f9",
+        "signature_distance": 0.09668732347881141,
+        "minimum_mean_alignment": 0.07645580270573157,
+        "q95_at_minimum_mean": 0.15641798682990596,
+        "duplicate": false
+      }
+    ],
+    "rejected": false
+  },
+  {
+    "object_id": "6987ca4588fb419e8b50d7702a89c4da",
+    "category": "Mug",
+    "exact_identity_duplicate": false,
+    "nearest_original_signature_id": "45ea75466acd45f481ac0fe22beb4aab",
+    "nearest_original_signature_distance": 0.06337647583866918,
+    "geometric_shortlist_comparisons": [
+      {
+        "original_id": "45ea75466acd45f481ac0fe22beb4aab",
+        "signature_distance": 0.06337647583866918,
+        "minimum_mean_alignment": 0.11573777864415459,
+        "q95_at_minimum_mean": 0.26410869479055055,
+        "duplicate": false
+      },
+      {
+        "original_id": "4db8aa84730542859706b930acc58977",
+        "signature_distance": 0.10252426657194491,
+        "minimum_mean_alignment": 0.1481444104682005,
+        "q95_at_minimum_mean": 0.4285091299462947,
+        "duplicate": false
+      },
+      {
+        "original_id": "9b56a4e33f4142f5ac09857743ab58b6",
+        "signature_distance": 0.11424026124134,
+        "minimum_mean_alignment": 0.13623690608065153,
+        "q95_at_minimum_mean": 0.4161411458686754,
+        "duplicate": false
+      }
+    ],
+    "rejected": false
+  },
+  {
+    "object_id": "b749196fc6a84a879586f028a7ec9fbb",
+    "category": "Mug",
+    "exact_identity_duplicate": false,
+    "nearest_original_signature_id": "c48e59cfec394a6290bec89aea202c7c",
+    "nearest_original_signature_distance": 0.07926853319078071,
+    "geometric_shortlist_comparisons": [
+      {
+        "original_id": "c48e59cfec394a6290bec89aea202c7c",
+        "signature_distance": 0.07926853319078071,
+        "minimum_mean_alignment": 0.11991947462055394,
+        "q95_at_minimum_mean": 0.32360660457524204,
+        "duplicate": false
+      },
+      {
+        "original_id": "4db8aa84730542859706b930acc58977",
+        "signature_distance": 0.08031505363884055,
+        "minimum_mean_alignment": 0.1355357937709033,
+        "q95_at_minimum_mean": 0.36827173005177893,
+        "duplicate": false
+      },
+      {
+        "original_id": "f119ce53b08a462b81aa7bda05758397",
+        "signature_distance": 0.08853159617318217,
+        "minimum_mean_alignment": 0.11550204832752625,
+        "q95_at_minimum_mean": 0.33089634164963144,
+        "duplicate": false
+      },
+      {
+        "original_id": "45ea75466acd45f481ac0fe22beb4aab",
+        "signature_distance": 0.0992640703259553,
+        "minimum_mean_alignment": 0.11098326931032174,
+        "q95_at_minimum_mean": 0.27604451423094656,
+        "duplicate": false
+      },
+      {
+        "original_id": "82dd72f786844af4ae83d4be4b34405d",
+        "signature_distance": 0.1078581165741899,
+        "minimum_mean_alignment": 0.11656469764541488,
+        "q95_at_minimum_mean": 0.369432531174666,
+        "duplicate": false
+      }
+    ],
+    "rejected": false
+  },
+  {
+    "object_id": "06fc0bed6492464cbf8555c3369a2fca",
+    "category": "Mug",
+    "exact_identity_duplicate": false,
+    "nearest_original_signature_id": "65c6b2a568fa46879110348e0f16e383",
+    "nearest_original_signature_distance": 0.0435749324316631,
+    "geometric_shortlist_comparisons": [
+      {
+        "original_id": "65c6b2a568fa46879110348e0f16e383",
+        "signature_distance": 0.0435749324316631,
+        "minimum_mean_alignment": 0.10523744702466852,
+        "q95_at_minimum_mean": 0.27839132879841194,
+        "duplicate": false
+      },
+      {
+        "original_id": "703632b5b137449ab0fb736580e5d5f4",
+        "signature_distance": 0.11416356781185907,
+        "minimum_mean_alignment": 0.09851963105571745,
+        "q95_at_minimum_mean": 0.2551597454222372,
+        "duplicate": false
+      },
+      {
+        "original_id": "a29f281aaf994c338e538697bf7686f9",
+        "signature_distance": 0.11816478171866676,
+        "minimum_mean_alignment": 0.13579887484914765,
+        "q95_at_minimum_mean": 0.35704222887431836,
+        "duplicate": false
+      }
+    ],
+    "rejected": false
+  },
+  {
+    "object_id": "d038a86adaca433085868fe82f8a3580",
+    "category": "Mug",
+    "exact_identity_duplicate": false,
+    "nearest_original_signature_id": "c48e59cfec394a6290bec89aea202c7c",
+    "nearest_original_signature_distance": 0.12496112273610044,
+    "geometric_shortlist_comparisons": [],
+    "rejected": false
+  },
+  {
+    "object_id": "e9abb0c669084bf3b43b0c6d21259612",
+    "category": "Sofa",
+    "exact_identity_duplicate": false,
+    "nearest_original_signature_id": "5dd82a4161b039dfb8ac007f773086fe",
+    "nearest_original_signature_distance": 0.041091106045087845,
+    "geometric_shortlist_comparisons": [
+      {
+        "original_id": "5dd82a4161b039dfb8ac007f773086fe",
+        "signature_distance": 0.041091106045087845,
+        "minimum_mean_alignment": 0.07234158349317255,
+        "q95_at_minimum_mean": 0.1871557419479316,
+        "duplicate": false
+      },
+      {
+        "original_id": "bedc24b300e444dcb102d642b4677895",
+        "signature_distance": 0.06626413580722022,
+        "minimum_mean_alignment": 0.07775452757237239,
+        "q95_at_minimum_mean": 0.1740084267826442,
+        "duplicate": false
+      },
+      {
+        "original_id": "15da01af95784043880f2ab9107ef76a",
+        "signature_distance": 0.07131114807686331,
+        "minimum_mean_alignment": 0.0942750279766407,
+        "q95_at_minimum_mean": 0.21946716008072967,
+        "duplicate": false
+      },
+      {
+        "original_id": "5a3371b84e4140979398a14355ab3df7",
+        "signature_distance": 0.10796257913513221,
+        "minimum_mean_alignment": 0.07771262975984147,
+        "q95_at_minimum_mean": 0.19925727998894613,
+        "duplicate": false
+      },
+      {
+        "original_id": "2972c0ae70fd443e9a291cad1c1678b1",
+        "signature_distance": 0.11219936870510668,
+        "minimum_mean_alignment": 0.07591124302138212,
+        "q95_at_minimum_mean": 0.20582587414481246,
+        "duplicate": false
+      }
+    ],
+    "rejected": false
+  },
+  {
+    "object_id": "80d1eb0d3d7f44b684e29a3a4788d006",
+    "category": "Sofa",
+    "exact_identity_duplicate": false,
+    "nearest_original_signature_id": "d82775c6d7d941d6b84483c2a481ea4b",
+    "nearest_original_signature_distance": 0.09647151023402627,
+    "geometric_shortlist_comparisons": [
+      {
+        "original_id": "d82775c6d7d941d6b84483c2a481ea4b",
+        "signature_distance": 0.09647151023402627,
+        "minimum_mean_alignment": 0.10479347904002154,
+        "q95_at_minimum_mean": 0.2667432059599508,
+        "duplicate": false
+      },
+      {
+        "original_id": "15da01af95784043880f2ab9107ef76a",
+        "signature_distance": 0.11648064521499182,
+        "minimum_mean_alignment": 0.10715441662013975,
+        "q95_at_minimum_mean": 0.22697958308243182,
+        "duplicate": false
+      }
+    ],
+    "rejected": false
+  },
+  {
+    "object_id": "58d54c95c3064d51ab1d90edad0644a4",
+    "category": "Sofa",
+    "exact_identity_duplicate": false,
+    "nearest_original_signature_id": "621858dfa52147c5b7db0e7dd9e4d331",
+    "nearest_original_signature_distance": 0.08298978045182724,
+    "geometric_shortlist_comparisons": [
+      {
+        "original_id": "621858dfa52147c5b7db0e7dd9e4d331",
+        "signature_distance": 0.08298978045182724,
+        "minimum_mean_alignment": 0.11329963367689073,
+        "q95_at_minimum_mean": 0.27468053003317094,
+        "duplicate": false
+      },
+      {
+        "original_id": "65a49e311bb2470a9f5501e842a49cee",
+        "signature_distance": 0.09491371371925496,
+        "minimum_mean_alignment": 0.06394404970314724,
+        "q95_at_minimum_mean": 0.1122574932711052,
+        "duplicate": false
+      },
+      {
+        "original_id": "5a3371b84e4140979398a14355ab3df7",
+        "signature_distance": 0.09555795013420453,
+        "minimum_mean_alignment": 0.08655341537441402,
+        "q95_at_minimum_mean": 0.1976251798447084,
+        "duplicate": false
+      },
+      {
+        "original_id": "24256cddd0044edaaea63eb94dbb4326",
+        "signature_distance": 0.0955662109440057,
+        "minimum_mean_alignment": 0.07785304802391489,
+        "q95_at_minimum_mean": 0.16659064529114762,
+        "duplicate": false
+      },
+      {
+        "original_id": "49aa673e1afa41fc809beab4e587d594",
+        "signature_distance": 0.1001353630493532,
+        "minimum_mean_alignment": 0.06877625555177656,
+        "q95_at_minimum_mean": 0.14933516645198866,
+        "duplicate": false
+      }
+    ],
+    "rejected": false
+  },
+  {
+    "object_id": "373addd256f1452ca36b10c5e8a6da28",
+    "category": "Sofa",
+    "exact_identity_duplicate": false,
+    "nearest_original_signature_id": "2972c0ae70fd443e9a291cad1c1678b1",
+    "nearest_original_signature_distance": 0.06147481815338692,
+    "geometric_shortlist_comparisons": [
+      {
+        "original_id": "2972c0ae70fd443e9a291cad1c1678b1",
+        "signature_distance": 0.06147481815338692,
+        "minimum_mean_alignment": 0.08100950768378719,
+        "q95_at_minimum_mean": 0.16080991840637163,
+        "duplicate": false
+      },
+      {
+        "original_id": "5dd82a4161b039dfb8ac007f773086fe",
+        "signature_distance": 0.07113253711613525,
+        "minimum_mean_alignment": 0.07864137690229861,
+        "q95_at_minimum_mean": 0.16917207049006489,
+        "duplicate": false
+      },
+      {
+        "original_id": "4ef6afe4115c40e2821cdbaa37785467",
+        "signature_distance": 0.09448422145398643,
+        "minimum_mean_alignment": 0.08878682706534066,
+        "q95_at_minimum_mean": 0.2083507644867537,
+        "duplicate": false
+      },
+      {
+        "original_id": "2858fddc7b354fb79eb878e7194b34f2",
+        "signature_distance": 0.09864143190648197,
+        "minimum_mean_alignment": 0.0702902717559833,
+        "q95_at_minimum_mean": 0.12517214760497264,
+        "duplicate": false
+      },
+      {
+        "original_id": "247a57961e0745a599e7fb113094b60c",
+        "signature_distance": 0.10481755547972935,
+        "minimum_mean_alignment": 0.12472044321447638,
+        "q95_at_minimum_mean": 0.3617082791394993,
+        "duplicate": false
+      }
+    ],
+    "rejected": false
+  },
+  {
+    "object_id": "6936d12f6b224b809b88887d722564e9",
+    "category": "Sofa",
+    "exact_identity_duplicate": false,
+    "nearest_original_signature_id": "9432f82e51e34c5592e187c7c7420b3a",
+    "nearest_original_signature_distance": 0.10565275700783731,
+    "geometric_shortlist_comparisons": [
+      {
+        "original_id": "9432f82e51e34c5592e187c7c7420b3a",
+        "signature_distance": 0.10565275700783731,
+        "minimum_mean_alignment": 0.10688871242302873,
+        "q95_at_minimum_mean": 0.36587873816131944,
+        "duplicate": false
+      },
+      {
+        "original_id": "4b8dfa86bcb84eaa989b08c439e52452",
+        "signature_distance": 0.11075569986203575,
+        "minimum_mean_alignment": 0.12075932942569086,
+        "q95_at_minimum_mean": 0.3628267611913393,
+        "duplicate": false
+      },
+      {
+        "original_id": "436dca962efc467ab04e485a835adcfc",
+        "signature_distance": 0.11946703840647566,
+        "minimum_mean_alignment": 0.10670414429307372,
+        "q95_at_minimum_mean": 0.27339312270096006,
+        "duplicate": false
+      }
+    ],
+    "rejected": false
+  },
+  {
+    "object_id": "609953ece3354f4f813259baf2430518",
+    "category": "Sofa",
+    "exact_identity_duplicate": false,
+    "nearest_original_signature_id": "3e6934e9364f4dafb6874647a37b568a",
+    "nearest_original_signature_distance": 0.11483153644914658,
+    "geometric_shortlist_comparisons": [
+      {
+        "original_id": "3e6934e9364f4dafb6874647a37b568a",
+        "signature_distance": 0.11483153644914658,
+        "minimum_mean_alignment": 0.1428552658929672,
+        "q95_at_minimum_mean": 0.3663613561009294,
+        "duplicate": false
+      }
+    ],
+    "rejected": false
+  },
+  {
+    "object_id": "020e7a6dd655449fb0489054d00d0994",
+    "category": "Sofa",
+    "exact_identity_duplicate": false,
+    "nearest_original_signature_id": "621858dfa52147c5b7db0e7dd9e4d331",
+    "nearest_original_signature_distance": 0.08527833244727442,
+    "geometric_shortlist_comparisons": [
+      {
+        "original_id": "621858dfa52147c5b7db0e7dd9e4d331",
+        "signature_distance": 0.08527833244727442,
+        "minimum_mean_alignment": 0.11541182766713938,
+        "q95_at_minimum_mean": 0.3296411562424303,
+        "duplicate": false
+      },
+      {
+        "original_id": "3866379b9add4643b39ff09284254c85",
+        "signature_distance": 0.08805820785747163,
+        "minimum_mean_alignment": 0.08260548787767226,
+        "q95_at_minimum_mean": 0.17436655197537473,
+        "duplicate": false
+      },
+      {
+        "original_id": "24256cddd0044edaaea63eb94dbb4326",
+        "signature_distance": 0.10512243581497697,
+        "minimum_mean_alignment": 0.08151869006414822,
+        "q95_at_minimum_mean": 0.19057598740430887,
+        "duplicate": false
+      },
+      {
+        "original_id": "386f64a3b66b4f6db09eb57fbae35a32",
+        "signature_distance": 0.10595958438443101,
+        "minimum_mean_alignment": 0.09481157418244149,
+        "q95_at_minimum_mean": 0.19376790688809936,
+        "duplicate": false
+      },
+      {
+        "original_id": "11de1fd672bc4ac28a685b1f9084bbb8",
+        "signature_distance": 0.11807848315716597,
+        "minimum_mean_alignment": 0.0820246091536429,
+        "q95_at_minimum_mean": 0.18360694384962686,
+        "duplicate": false
+      }
+    ],
+    "rejected": false
+  },
+  {
+    "object_id": "08687b7cbec8449e8d51846bdd587478",
+    "category": "Sofa",
+    "exact_identity_duplicate": false,
+    "nearest_original_signature_id": "452ba4ee205e4c839631df61ebd2d3bb",
+    "nearest_original_signature_distance": 0.0958900219651415,
+    "geometric_shortlist_comparisons": [
+      {
+        "original_id": "452ba4ee205e4c839631df61ebd2d3bb",
+        "signature_distance": 0.0958900219651415,
+        "minimum_mean_alignment": 0.10415392646792035,
+        "q95_at_minimum_mean": 0.2332577111126829,
+        "duplicate": false
+      },
+      {
+        "original_id": "436dca962efc467ab04e485a835adcfc",
+        "signature_distance": 0.10496095447507846,
+        "minimum_mean_alignment": 0.10298945547881096,
+        "q95_at_minimum_mean": 0.23710867748472328,
+        "duplicate": false
+      },
+      {
+        "original_id": "a4a6486fefbb4addb59208a3b95e1b2d",
+        "signature_distance": 0.1080183186181675,
+        "minimum_mean_alignment": 0.13463629616384978,
+        "q95_at_minimum_mean": 0.36325176571430495,
+        "duplicate": false
+      },
+      {
+        "original_id": "2ae5cf2990c34e7db704f677de8de74c",
+        "signature_distance": 0.11514355615588026,
+        "minimum_mean_alignment": 0.11379319910335405,
+        "q95_at_minimum_mean": 0.247065090599643,
+        "duplicate": false
+      },
+      {
+        "original_id": "361d8d345dae4e60b153d6580ec7373a",
+        "signature_distance": 0.1182445062065944,
+        "minimum_mean_alignment": 0.15338537979637373,
+        "q95_at_minimum_mean": 0.37280520445162707,
+        "duplicate": false
+      }
+    ],
+    "rejected": false
+  },
+  {
+    "object_id": "601ba51215fa4e0e9230c4b99f0610a1",
+    "category": "Sofa",
+    "exact_identity_duplicate": false,
+    "nearest_original_signature_id": "86368620ff8d42b38a610af0c7e143f4",
+    "nearest_original_signature_distance": 0.11135583483362581,
+    "geometric_shortlist_comparisons": [
+      {
+        "original_id": "86368620ff8d42b38a610af0c7e143f4",
+        "signature_distance": 0.11135583483362581,
+        "minimum_mean_alignment": 0.11385804055707544,
+        "q95_at_minimum_mean": 0.2638797910180658,
+        "duplicate": false
+      }
+    ],
+    "rejected": false
+  },
+  {
+    "object_id": "6fbc8e89ab8c4a6d8a840846b46d2da0",
+    "category": "Sofa",
+    "exact_identity_duplicate": false,
+    "nearest_original_signature_id": "5dd82a4161b039dfb8ac007f773086fe",
+    "nearest_original_signature_distance": 0.07563130734410249,
+    "geometric_shortlist_comparisons": [
+      {
+        "original_id": "5dd82a4161b039dfb8ac007f773086fe",
+        "signature_distance": 0.07563130734410249,
+        "minimum_mean_alignment": 0.075413362223373,
+        "q95_at_minimum_mean": 0.16126203957403648,
+        "duplicate": false
+      },
+      {
+        "original_id": "bedc24b300e444dcb102d642b4677895",
+        "signature_distance": 0.09986680482558556,
+        "minimum_mean_alignment": 0.08501080932144249,
+        "q95_at_minimum_mean": 0.20491049135375572,
+        "duplicate": false
+      },
+      {
+        "original_id": "2972c0ae70fd443e9a291cad1c1678b1",
+        "signature_distance": 0.10351695906284095,
+        "minimum_mean_alignment": 0.08791658098926072,
+        "q95_at_minimum_mean": 0.2254552094769649,
+        "duplicate": false
+      },
+      {
+        "original_id": "2858fddc7b354fb79eb878e7194b34f2",
+        "signature_distance": 0.10905908166562737,
+        "minimum_mean_alignment": 0.08434249955164913,
+        "q95_at_minimum_mean": 0.18323026120690789,
+        "duplicate": false
+      },
+      {
+        "original_id": "5a3371b84e4140979398a14355ab3df7",
+        "signature_distance": 0.11235546230793406,
+        "minimum_mean_alignment": 0.06884076415620236,
+        "q95_at_minimum_mean": 0.13187515181899376,
+        "duplicate": false
+      }
+    ],
+    "rejected": false
+  },
+  {
+    "object_id": "70d94e7834cc407494adea0a12e642eb",
+    "category": "Sofa",
+    "exact_identity_duplicate": false,
+    "nearest_original_signature_id": "5a3371b84e4140979398a14355ab3df7",
+    "nearest_original_signature_distance": 0.12400993096505174,
+    "geometric_shortlist_comparisons": [],
+    "rejected": false
+  },
+  {
+    "object_id": "20e18a2d50d640a991294428c5fa4cd7",
+    "category": "Sofa",
+    "exact_identity_duplicate": false,
+    "nearest_original_signature_id": "65a49e311bb2470a9f5501e842a49cee",
+    "nearest_original_signature_distance": 0.11581750396840672,
+    "geometric_shortlist_comparisons": [
+      {
+        "original_id": "65a49e311bb2470a9f5501e842a49cee",
+        "signature_distance": 0.11581750396840672,
+        "minimum_mean_alignment": 0.06848901540442297,
+        "q95_at_minimum_mean": 0.13183502258530874,
+        "duplicate": false
+      },
+      {
+        "original_id": "7d4682ea07bf40a886c55dcff4479993",
+        "signature_distance": 0.11887729273796255,
+        "minimum_mean_alignment": 0.07430134531052734,
+        "q95_at_minimum_mean": 0.1590401716962325,
+        "duplicate": false
+      }
+    ],
+    "rejected": false
+  },
+  {
+    "object_id": "c4a85bcf155a463eb7a0ca430228103a",
+    "category": "Table",
+    "exact_identity_duplicate": false,
+    "nearest_original_signature_id": "9e56cdd3d1584ffbafed094c7b26afae",
+    "nearest_original_signature_distance": 0.09327228313051654,
+    "geometric_shortlist_comparisons": [
+      {
+        "original_id": "9e56cdd3d1584ffbafed094c7b26afae",
+        "signature_distance": 0.09327228313051654,
+        "minimum_mean_alignment": 0.12427020232758366,
+        "q95_at_minimum_mean": 0.4604293876645326,
+        "duplicate": false
+      },
+      {
+        "original_id": "69a2550cec0444d9a621e601330a9cb6",
+        "signature_distance": 0.10789257349108546,
+        "minimum_mean_alignment": 0.11414428214836012,
+        "q95_at_minimum_mean": 0.36778264108455877,
+        "duplicate": false
+      },
+      {
+        "original_id": "b5953b586c4241a8a696134b02534eb2",
+        "signature_distance": 0.11426312495922522,
+        "minimum_mean_alignment": 0.0708931072425107,
+        "q95_at_minimum_mean": 0.1900271357202784,
+        "duplicate": false
+      }
+    ],
+    "rejected": false
+  },
+  {
+    "object_id": "d166b0760fe94512ad118fa16e41d184",
+    "category": "Table",
+    "exact_identity_duplicate": false,
+    "nearest_original_signature_id": "e782d96a5d8b491893e3069cfe553bab",
+    "nearest_original_signature_distance": 0.19412066286564209,
+    "geometric_shortlist_comparisons": [],
+    "rejected": false
+  },
+  {
+    "object_id": "ed42a4ca48c644b4a9e00fde2501e66e",
+    "category": "Table",
+    "exact_identity_duplicate": false,
+    "nearest_original_signature_id": "9e56cdd3d1584ffbafed094c7b26afae",
+    "nearest_original_signature_distance": 0.08331443295556408,
+    "geometric_shortlist_comparisons": [
+      {
+        "original_id": "9e56cdd3d1584ffbafed094c7b26afae",
+        "signature_distance": 0.08331443295556408,
+        "minimum_mean_alignment": 0.10683917847796941,
+        "q95_at_minimum_mean": 0.2570369480645343,
+        "duplicate": false
+      },
+      {
+        "original_id": "b5953b586c4241a8a696134b02534eb2",
+        "signature_distance": 0.11852883156235108,
+        "minimum_mean_alignment": 0.06994875971606945,
+        "q95_at_minimum_mean": 0.1294102574452691,
+        "duplicate": false
+      }
+    ],
+    "rejected": false
+  },
+  {
+    "object_id": "97aede635d1e4368bbec308c9dc271ac",
+    "category": "Table",
+    "exact_identity_duplicate": false,
+    "nearest_original_signature_id": "47d4bcfda8ab4439a7041b85eb90c06d",
+    "nearest_original_signature_distance": 0.16144661383951014,
+    "geometric_shortlist_comparisons": [],
+    "rejected": false
+  },
+  {
+    "object_id": "4f5f2d58e412489a95d9cb17cd4a8b7b",
+    "category": "Table",
+    "exact_identity_duplicate": false,
+    "nearest_original_signature_id": "3ecdc3b3cdcc4d3ab6dde098321bbb99",
+    "nearest_original_signature_distance": 0.019779639337246326,
+    "geometric_shortlist_comparisons": [
+      {
+        "original_id": "3ecdc3b3cdcc4d3ab6dde098321bbb99",
+        "signature_distance": 0.019779639337246326,
+        "minimum_mean_alignment": 0.06365945375076809,
+        "q95_at_minimum_mean": 0.19800667745895142,
+        "duplicate": false
+      },
+      {
+        "original_id": "1c7f83807d784c9e9efaf325dfab5e95",
+        "signature_distance": 0.11576105947901756,
+        "minimum_mean_alignment": 0.14552053584693528,
+        "q95_at_minimum_mean": 0.3178700118562496,
+        "duplicate": false
+      }
+    ],
+    "rejected": false
+  },
+  {
+    "object_id": "bb7d33c1b375405d856df2c29beb2464",
+    "category": "Table",
+    "exact_identity_duplicate": false,
+    "nearest_original_signature_id": "03e6f9553e6b4b59811cadbbc38b046a",
+    "nearest_original_signature_distance": 0.13924273537718354,
+    "geometric_shortlist_comparisons": [],
+    "rejected": false
+  },
+  {
+    "object_id": "636a7147660d49dea0b5f20e9cbeec82",
+    "category": "Table",
+    "exact_identity_duplicate": false,
+    "nearest_original_signature_id": "c85003f990cf4c27a63199be2af22622",
+    "nearest_original_signature_distance": 0.10877094462536482,
+    "geometric_shortlist_comparisons": [
+      {
+        "original_id": "c85003f990cf4c27a63199be2af22622",
+        "signature_distance": 0.10877094462536482,
+        "minimum_mean_alignment": 0.061272273352651486,
+        "q95_at_minimum_mean": 0.13287389581518413,
+        "duplicate": false
+      }
+    ],
+    "rejected": false
+  },
+  {
+    "object_id": "6948a41b1dd449b891bc45179c713617",
+    "category": "Table",
+    "exact_identity_duplicate": false,
+    "nearest_original_signature_id": "d2205965380442b8ba333cbd73c1478f",
+    "nearest_original_signature_distance": 0.15636452451007632,
+    "geometric_shortlist_comparisons": [],
+    "rejected": false
+  },
+  {
+    "object_id": "07052175da964f489f183cda0ef4febc",
+    "category": "Table",
+    "exact_identity_duplicate": false,
+    "nearest_original_signature_id": "9aa1b9199de448f7bcf4e781f0722865",
+    "nearest_original_signature_distance": 0.15093073539584465,
+    "geometric_shortlist_comparisons": [],
+    "rejected": false
+  },
+  {
+    "object_id": "078dcedc8e904efc8edb8444c58db8af",
+    "category": "Table",
+    "exact_identity_duplicate": false,
+    "nearest_original_signature_id": "a23fabd3d8e748aa996fa3124dd5b36b",
+    "nearest_original_signature_distance": 0.29364850333355175,
+    "geometric_shortlist_comparisons": [],
+    "rejected": false
+  },
+  {
+    "object_id": "687ac0b81d424ee1a4c43fe5a39358ec",
+    "category": "Table",
+    "exact_identity_duplicate": false,
+    "nearest_original_signature_id": "64556062aa99333aae2abd214a499099",
+    "nearest_original_signature_distance": 0.17006826918075096,
+    "geometric_shortlist_comparisons": [],
+    "rejected": false
+  },
+  {
+    "object_id": "79a1abbfbae1491483b5c713394751dd",
+    "category": "Table",
+    "exact_identity_duplicate": false,
+    "nearest_original_signature_id": "e2b0bc9174b3467da5ffaeddc44fca8f",
+    "nearest_original_signature_distance": 0.2039597839448594,
+    "geometric_shortlist_comparisons": [],
+    "rejected": false
+  }
+]

@@ -1,0 +1,41 @@
+{
+  "categories": {
+    "Lamp": {
+      "objects": 10,
+      "valid_targets": 74,
+      "expected_cache_files": 222
+    },
+    "Table": {
+      "objects": 14,
+      "valid_targets": 100,
+      "expected_cache_files": 300
+    },
+    "Bookcase": {
+      "objects": 5,
+      "valid_targets": 58,
+      "expected_cache_files": 174
+    },
+    "Mug": {
+      "objects": 5,
+      "valid_targets": 11,
+      "expected_cache_files": 33
+    },
+    "Sofa": {
+      "objects": 7,
+      "valid_targets": 67,
+      "expected_cache_files": 201
+    },
+    "Chair": {
+      "objects": 14,
+      "valid_targets": 149,
+      "expected_cache_files": 447
+    }
+  },
+  "common_exclusions": [
+    {
+      "object_id": "6d4d127633d94e859098846360223e6d",
+      "target_index": 4
+    }
+  ],
+  "scope": "existing original seen-val metadata only; no semantic scores"
+}

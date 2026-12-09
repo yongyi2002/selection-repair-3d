@@ -1,0 +1,17 @@
+analysis,protocol,group,method,metric,object_macro_mean,primary_category_macro_mean,n_objects,n_targets,n_training_seeds,confidence_interval_available,unit,weighting
+supplementary_descriptive,text,seen,main,iou,0.500085501771029,0.5199925500295014,55,224,3,False,fraction,equal target mean within object; equal frozen-seed mean within object; objects equally weighted
+supplementary_descriptive,text,seen,raw,iou,0.42445837645011736,0.42018809512315763,55,224,1,False,fraction,equal target mean within object; equal frozen-seed mean within object; objects equally weighted
+supplementary_descriptive,text,seen,smooth16,iou,0.45730453781460834,0.4553646336456289,55,224,1,False,fraction,equal target mean within object; equal frozen-seed mean within object; objects equally weighted
+supplementary_descriptive,text,seen,pointsam_mask,iou,0.40164016104556394,0.38090216503769625,55,224,1,False,fraction,equal target mean within object; equal frozen-seed mean within object; objects equally weighted
+supplementary_descriptive,text,unseen,main,iou,0.26165218047100697,0.2616521804710068,100,450,3,False,fraction,equal target mean within object; equal frozen-seed mean within object; objects equally weighted
+supplementary_descriptive,text,unseen,raw,iou,0.2578001392068236,0.2578001392068235,100,450,1,False,fraction,equal target mean within object; equal frozen-seed mean within object; objects equally weighted
+supplementary_descriptive,text,unseen,smooth16,iou,0.286840059451051,0.28684005945105095,100,450,1,False,fraction,equal target mean within object; equal frozen-seed mean within object; objects equally weighted
+supplementary_descriptive,text,unseen,pointsam_mask,iou,0.258238937654417,0.258238937654417,100,450,1,False,fraction,equal target mean within object; equal frozen-seed mean within object; objects equally weighted
+supplementary_descriptive,click,seen,main,iou,0.5728288337557291,0.5968524514649151,55,470,3,False,fraction,equal target mean within object; equal frozen-seed mean within object; objects equally weighted
+supplementary_descriptive,click,seen,raw,iou,0.3102539521604849,0.31754307587333286,55,470,1,False,fraction,equal target mean within object; equal frozen-seed mean within object; objects equally weighted
+supplementary_descriptive,click,seen,smooth16,iou,0.5008090091046808,0.5162659443941736,55,470,1,False,fraction,equal target mean within object; equal frozen-seed mean within object; objects equally weighted
+supplementary_descriptive,click,seen,pointsam_mask,iou,0.575323990677924,0.570497728884487,55,470,1,False,fraction,equal target mean within object; equal frozen-seed mean within object; objects equally weighted
+supplementary_descriptive,click,unseen,main,iou,0.4162913795480019,0.4162913795480019,100,678,3,False,fraction,equal target mean within object; equal frozen-seed mean within object; objects equally weighted
+supplementary_descriptive,click,unseen,raw,iou,0.2959102427652176,0.2959102427652177,100,678,1,False,fraction,equal target mean within object; equal frozen-seed mean within object; objects equally weighted
+supplementary_descriptive,click,unseen,smooth16,iou,0.39210004047774755,0.3921000404777475,100,678,1,False,fraction,equal target mean within object; equal frozen-seed mean within object; objects equally weighted
+supplementary_descriptive,click,unseen,pointsam_mask,iou,0.40116932274755684,0.40116932274755707,100,678,1,False,fraction,equal target mean within object; equal frozen-seed mean within object; objects equally weighted

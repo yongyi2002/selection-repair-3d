@@ -1,0 +1,12 @@
+click target-seed rows: 1380; on repeated same-name parts: 996 (72%)
+  repeated mean IoU raw 0.291 -> repair 0.485
+  unique   mean IoU raw 0.346 -> repair 0.581
+  repeated: share of repaired selection on a sibling part: mean 7.0%, raw prompt 6.1%
+  repeated with >25% of repaired selection on siblings: 10%
+  Bookcase  repeated share  83%  spill 13.7%
+  Chair     repeated share  71%  spill  5.0%
+  Lamp      repeated share  69%  spill  9.8%
+  Mug       repeated share   0%  spill  0.0%
+  Sofa      repeated share  75%  spill  5.7%
+  Table     repeated share  76%  spill  4.6%
+error share (per-target, union-normalized): missed target 30%, extra on same-name siblings 9%, extra elsewhere 62%

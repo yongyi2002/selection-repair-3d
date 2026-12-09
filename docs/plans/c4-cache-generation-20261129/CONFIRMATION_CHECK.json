@@ -1,0 +1,16 @@
+{
+  "reviewed_proposal": "cb07676",
+  "B_review": "b228ed97d8519741a0e2ef7edcd648a6ed2c4a86",
+  "C_explicit_confirmation": true,
+  "A_registration_confirmation": true,
+  "changed_plan_fields": [
+    "A_confirmation",
+    "C_confirmation",
+    "confirmed_registration",
+    "status"
+  ],
+  "all_computational_bindings_unchanged": true,
+  "separate_A_release_recorded": false,
+  "new_heldout_C4_started": false,
+  "final_editing_evaluation_released": false
+}

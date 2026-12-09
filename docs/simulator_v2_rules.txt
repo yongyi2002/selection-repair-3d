@@ -1,0 +1,35 @@
+SIMULATOR V2 RULES — recorded before calibration, 2026-11-25
+
+Scope: A preprocessing only. Separate final dataset; immutable prompt intermediate retained.
+Calibration reads only the 290 frozen seen-train objects. No val/test fit or tuning.
+Text and click protocols fit separate empirical distributions of target-visible
+false-negative fraction, visible-background false-positive fraction, largest
+error-component mass fraction on a symmetric 16-nearest-neighbor graph, and
+confidence quantiles conditioned on TP/FN/FP/TN. Threshold is strictly > 0.5.
+Objects have equal sampling weight; targets are sampled within a donor object.
+Training generation excludes the recipient object from the donor pool.
+No donor category/name/embedding matching. No recipient real prompt is used.
+
+Generate spatially contiguous missing regions and background spill using radial
+patch scores. Patch counts approximate inverse largest-component mass fraction,
+clamped to 1..8; graph components are descriptive, not mesh topology claims.
+Background centers favor points near the visible target. Error quotas follow
+sampled rates, not independently sampled per-point Bernoulli errors. Confidence
+quantiles are assigned using a smooth random coordinate field within each error
+class. Keep original prompt visibility flags, with exact zero outside visibility.
+The generator is in 3D: it does not recover per-view model errors. Whole-view
+failure rates cannot be identified from the lifted arrays, so no fitted whole-view
+failure mechanism is claimed. Empty prompts may result from sampled error quotas.
+
+Use one fixed generation seed (20261125), stable hash-derived recipient seeds.
+Record source hashes, code hashes and fitted parameters. Before any val inspection,
+freeze calibration bytes and generation code. Generate all frozen objects without
+reading test real prompt arrays for calibration or semantic metrics. Copy source
+files for integrity only. Preserve legacy arrays and prior completion provenance.
+
+Validation: train/val descriptive checks, both protocols, equal object weighting;
+report IoU, FN/FP rates, empty prompts, error component concentration and confidence
+quantiles. No pass threshold is invented; mismatch must be reported, not tuned away
+on val. Synthetic data quality is a limitation distinct from schema validity.
+Final-schema, immutable-file and finite/range/visibility checks precede training_ready.
+No AWS use. No B/C module or shared schema/config change.

@@ -1,0 +1,10 @@
+{
+  "unit_tests": 326,
+  "result": "passed",
+  "test_log_sha256": "151925019358200825d2412e4f493b8469465bc7711b45a337af1a0e87e4b161",
+  "model_source_reference": "9cba6b6",
+  "model_files_changed": false,
+  "main_merged": false,
+  "real_test_arrays_read": false,
+  "validation_scope": "Final combined implementation, including the additional archive scanner; partial-study prints in unit fixtures are synthetic expected cases."
+}

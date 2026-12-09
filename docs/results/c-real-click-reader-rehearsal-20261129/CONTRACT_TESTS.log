@@ -1,0 +1,15 @@
+test_full_valid_no_simulator_file_and_feature_widths (__main__.Reader.test_full_valid_no_simulator_file_and_feature_widths) ... ok
+test_rejects_bad_control_index (__main__.Reader.test_rejects_bad_control_index) ... ok
+test_rejects_invented_prompt_version (__main__.Reader.test_rejects_invented_prompt_version) ... ok
+test_rejects_invisible_prompt (__main__.Reader.test_rejects_invisible_prompt) ... ok
+test_rejects_nonbinary_GT (__main__.Reader.test_rejects_nonbinary_GT) ... ok
+test_rejects_nonfinite_points (__main__.Reader.test_rejects_nonfinite_points) ... ok
+test_rejects_reordered_or_wrong_shape_probabilities (__main__.Reader.test_rejects_reordered_or_wrong_shape_probabilities) ... ok
+test_rejects_unreleased_heldout (__main__.Reader.test_rejects_unreleased_heldout) ... ok
+test_rejects_wrong_protocol (__main__.Reader.test_rejects_wrong_protocol) ... ok
+test_rejects_zero_drag (__main__.Reader.test_rejects_zero_drag) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.310s
+
+OK

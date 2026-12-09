@@ -1,0 +1,123 @@
+category,annotation_name,current_query,proposed_query,action,semantics_check,n_targets,annotation_parent_paths,note
+Bed,bed curtain,bed curtain,bed curtains,rename,plural_only,1,Standard Bed/Main Body/Bed Frame/Canopy Structure,
+Bed,bed platform,bed platform,bed platform,keep,same,1,Standard Bed/Main Body/Bed Frame,
+Bed,bed scarf,bed scarf,bed runner,rename,equivalent,16,Standard Bed/Main Body/Sleeping Area,bed scarf and bed runner are synonyms
+Bed,bed skirt,bed skirt,bed skirt,keep,same,12,Standard Bed/Main Body,
+Bed,blanket,blanket,blanket,keep,same,21,Standard Bed/Main Body/Sleeping Area,
+Bed,bottom panel,bottom panel,bottom panel,keep,kept_original,16,Standard Bed/Main Body/Bed Frame/Base of Frame/Flat Base,'bed base' could include legs
+Bed,box spring,box spring,box spring,keep,same,5,Standard Bed/Main Body/Sleeping Area,
+Bed,canopy rod,canopy rod,canopy rods,rename,plural_only,1,Standard Bed/Main Body/Bed Frame/Canopy Structure,
+Bed,canopy top,canopy top,canopy top,keep,kept_original,1,Standard Bed/Main Body/Bed Frame/Canopy Structure,'canopy' could include rods and curtains
+Bed,hard surface,hard surface,hard surface,keep,kept_original,25,Standard Bed/Main Body/Bed Frame/Headboard/Flat Headboard/Headboard Surface; Standard Bed/Main Body/Bed Frame/Footboard/Footboard Surface,covers headboard and/or footboard; 'headboard' would narrow it
+Bed,hard surface platform,hard surface platform,hard surface platform,keep,kept_original,11,Standard Bed/Main Body/Bed Frame/Bed Platform,'bed platform' could include support bars
+Bed,horizontal frame bar,horizontal frame bar,horizontal frame bar,keep,kept_original,4,Standard Bed/Main Body/Bed Frame/Footboard/Footboard Frame; Standard Bed/Main Body/Bed Frame/Headboard/Flat Headboard/Headboard Frame,headboard and footboard frame; 'headboard rails' would narrow it
+Bed,horizontal slat,horizontal slat,headboard slats,rename,equivalent,2,Standard Bed/Main Body/Bed Frame/Headboard/Flat Headboard/Headboard Surface,all annotated instances are in the headboard surface
+Bed,horizontal support bar,horizontal support bar,horizontal support bar,keep,kept_original,9,Standard Bed/Main Body/Bed Frame/Bed Platform; Standard Bed/Main Body/Bed Frame/Base of Frame/Standard Leg Base; Standard Bed/Main Body/Bed Frame/Base of Frame/Flat Base,under the platform or in the leg base
+Bed,leg,legs,legs,keep,same,1,Standard Bed/Main Body/Bed Frame/Base of Frame/Standard Leg Base,already mapped in v1
+Bed,mattress,mattress,mattress,keep,same,39,Standard Bed/Main Body/Sleeping Area,
+Bed,overall frame,overall frame,overall frame,keep,kept_original,5,Standard Bed/Main Body/Bed Frame/Headboard/Flat Headboard/Headboard Frame; Standard Bed/Main Body/Bed Frame/Footboard/Footboard Frame,headboard and footboard frame; 'headboard frame' would narrow it
+Bed,pillow,pillow,pillows,rename,plural_only,37,Standard Bed/Main Body/Sleeping Area,
+Bed,side horizontal bar,side horizontal bar,side rail,rename,equivalent,1,Standard Bed/Main Body/Bed Frame/Bed Side,horizontal bar on the bed side
+Bed,side panel,side panel,side panels,rename,plural_only,25,Standard Bed/Main Body/Bed Frame/Base of Frame/Flat Base; Standard Bed/Main Body/Bed Frame/Bed Side,
+Bed,soft surface,soft surface,soft surface,keep,kept_original,21,Standard Bed/Main Body/Bed Frame/Headboard/Flat Headboard/Headboard Surface; Standard Bed/Main Body/Bed Frame/Footboard/Footboard Surface,covers headboard and/or footboard; 'padded headboard' would narrow it
+Bed,vertical frame bar,vertical frame bar,vertical frame bar,keep,kept_original,8,Standard Bed/Main Body/Bed Frame/Headboard/Flat Headboard/Headboard Frame; Standard Bed/Main Body/Bed Frame/Footboard/Footboard Frame,headboard and footboard frame; 'headboard posts' would narrow it
+Bookcase,back panel,back panel,back panel,keep,same,22,Bookshelf/Bookshelf Frame; Base Cabinet/Base Cabinet Frame,
+Bookcase,base cabinet frame,base cabinet frame,base cabinet frame,keep,kept_original,1,Base Cabinet,'cabinet' could include doors and drawers
+Bookcase,bottom panel,bottom panel,bottom panel,keep,kept_original,22,Base,'base' could include legs
+Bookcase,crossbeam,crossbeam,crossbars,rename,equivalent,6,Bookshelf/Bookshelf Frame,
+Bookcase,door frame,door frame,doors,rename,equivalent,8,Base Cabinet/Cabinet Door; Bookshelf/Door,"annotated part is the whole door panel, not only its frame; 'doors' instead of 'cabinet doors' because some doors are full height; checked on 4 seen-train previews (docs/proposals/query_review_train_previews.json)"
+Bookcase,drawer back panel,drawer back panel,drawer back,rename,equivalent,3,Base Cabinet/Drawer; Bookshelf/Drawer/Drawer Body,hidden part; kept and reported separately
+Bookcase,drawer bottom panel,drawer bottom panel,drawer bottom,rename,equivalent,3,Base Cabinet/Drawer; Bookshelf/Drawer/Drawer Body,hidden part; kept and reported separately
+Bookcase,drawer front panel,drawer front panel,drawer fronts,rename,equivalent,3,Base Cabinet/Drawer; Bookshelf/Drawer/Drawer Body,
+Bookcase,drawer side panel,drawer side panel,drawer sides,rename,equivalent,2,Base Cabinet/Drawer; Bookshelf/Drawer/Drawer Body,hidden part; kept and reported separately
+Bookcase,partition,partition,dividers,rename,equivalent,5,Bookshelf,
+Bookcase,post,post,posts,rename,plural_only,12,Bookshelf/Bookshelf Frame,'corner posts' would narrow it
+Bookcase,shelf,shelf,shelves,rename,plural_only,4,Bookshelf,
+Bookcase,shelf body,shelf body,shelves,rename,equivalent,34,Bookshelf/Shelf,never in the same object as 'shelf'
+Bookcase,side panel,side panel,side panels,rename,plural_only,26,Bookshelf/Bookshelf Frame; Base Cabinet/Base Cabinet Frame,
+Bookcase,support legs,support legs,legs,rename,equivalent,3,Base,
+Bookcase,top panel,top panel,top panel,keep,same,33,Bookshelf/Bookshelf Frame; Base Cabinet/Base Cabinet Frame,
+Chair,armrest,armrest,armrests,rename,plural_only,3,(top level),
+Chair,armrest connecting rod,armrest connecting rod,armrest connecting rod,keep,kept_original,1,Armrest,
+Chair,armrest horizontal rod,armrest horizontal rod,armrest horizontal rod,keep,kept_original,36,Armrest,'armrests' would widen it to the whole arm
+Chair,armrest vertical rod,armrest vertical rod,armrest supports,rename,equivalent,20,Armrest,vertical members or side panels under the armrest; checked on 4 seen-train previews (docs/proposals/query_review_train_previews.json)
+Chair,armrest writing pad,armrest writing pad,writing tablet,rename,equivalent,1,Armrest,
+Chair,back cushion,back cushion,back cushion,keep,same,71,Backrest/Back Surface,
+Chair,back frame horizontal rod,back frame horizontal rod,back frame horizontal rod,keep,kept_original,19,Backrest/Frame,'top rail' would narrow it
+Chair,back frame vertical rod,back frame vertical rod,backrest posts,rename,equivalent,26,Backrest/Frame,side uprights of the backrest frame; checked on 4 seen-train previews (docs/proposals/query_review_train_previews.json)
+Chair,back horizontal rod,back horizontal rod,back horizontal rod,keep,kept_original,8,Backrest/Back Surface,"includes curved top rails and rails under the back shell, not only slats; checked on 4 seen-train previews (docs/proposals/query_review_train_previews.json)"
+Chair,back vertical rod,back vertical rod,back vertical rod,keep,kept_original,13,Backrest/Back Surface,"spindles in some objects, a wide central splat in others; checked on 4 seen-train previews (docs/proposals/query_review_train_previews.json)"
+Chair,backrest,backrest,backrest,keep,same,1,(top level),
+Chair,base,base,pedestal base,rename,equivalent,6,Base/Pedestal Base,annotation path is Pedestal Base
+Chair,central connector,central connector,central connector,keep,kept_original,2,Base/Star Leg Base/Star Base Plate,
+Chair,central support column,central support column,center column,rename,equivalent,5,Base/Pedestal Base; Base/Star Leg Base,
+Chair,connecting rod,connecting rod,connecting rod,keep,kept_original,12,Backrest,meaning unclear
+Chair,curved rod,curved rod,rockers,rename,equivalent,3,Base/Rocking Chair Base,annotation path is Rocking Chair Base
+Chair,cushion,cushion,cushion,keep,kept_original,96,Seat; Headrest; Lumbar Support,some sets include headrest or lumbar cushions; 'seat cushion' would narrow it
+Chair,foot pad,foot pad,foot pads,rename,plural_only,1,Base/Leg Base,
+Chair,footrest frame,footrest frame,footrest frame,keep,kept_original,1,Footrest/Fixed Footrest,'footrest' could include a cushion
+Chair,frame,frame,frame,keep,kept_original,61,Seat; Headrest; Backrest,some sets include headrest frames; 'seat frame' would narrow it
+Chair,ground contact rod,ground contact rod,ground contact rod,keep,kept_original,5,Base/Cantilever Chair Base,
+Chair,integrated frame,integrated frame,backrest frame,rename,equivalent,24,Backrest/Frame,annotation path is Backrest/Frame
+Chair,leg,legs,legs,keep,same,74,Base/Leg Base; Base/Star Leg Base/Star Base Plate,already mapped in v1
+Chair,support rod,support rod,support rod,keep,kept_original,57,Base/Leg Base; Base/Cantilever Chair Base; Base/Rocking Chair Base,"leg stretchers in some objects, seat-support and base rods in others; checked on 4 seen-train previews (docs/proposals/query_review_train_previews.json)"
+Chair,support structure,support structure,support structure,keep,kept_original,2,Base/Star Leg Base,
+Chair,vertical rod,vertical rod,vertical rod,keep,kept_original,6,Base/Cantilever Chair Base,
+Chair,wheel,wheel,wheels,rename,plural_only,1,Base/Star Leg Base/Star Base Plate/Caster,
+Guitar,body frame,body frame,body frame,keep,kept_original,50,Guitar Main Components/Body,'guitar body' could include pickguard and pickups
+Guitar,bridge,bridge,bridge,keep,same,1,Guitar Main Components/Body,
+Guitar,bridge plate,bridge plate,bridge plate,keep,kept_original,11,Guitar Main Components/Body/Bridge,'bridge' could include the saddle
+Guitar,fret,fret,frets,rename,plural_only,2,Guitar Main Components/Neck,
+Guitar,headstock body,headstock body,headstock body,keep,kept_original,37,Guitar Main Components/Headstock,'headstock' could include tuning pegs
+Guitar,knob base,knob base,knob base,keep,kept_original,3,String Components/String Unit/Tuning Knob,distinct from 'knob dial'; distinct text does not guarantee distinct detections
+Guitar,knob dial,knob dial,knob dial,keep,kept_original,3,String Components/String Unit/Tuning Knob,distinct from 'knob base'; distinct text does not guarantee distinct detections
+Guitar,neck body,neck body,neck body,keep,kept_original,49,Guitar Main Components/Neck,'neck' could include frets
+Guitar,pickguard,pickguard,pickguard,keep,same,13,Guitar Main Components/Body,
+Guitar,pickup,pickup,pickups,rename,plural_only,13,Guitar Main Components/Body,
+Guitar,saddle,saddle,saddle,keep,same,1,Guitar Main Components/Body/Bridge,
+Guitar,slider,slider,slider,keep,kept_original,2,Guitar Main Components/Body,"meaning unclear; unseen category, so no previews"
+Guitar,strings,strings,strings,keep,same,2,String Components/String Unit,
+Guitar,tremolo arm,tremolo arm,tremolo arm,keep,same,1,Guitar Main Components/Body,
+Lamp,base,base,base,keep,same,62,(top level),
+Lamp,bulb,light bulb,light bulb,keep,same,32,Lamp Head,already mapped in v1
+Lamp,connection part,connection part,connection part,keep,kept_original,24,Lamp Pole; Lamp Arm,meaning unclear
+Lamp,pole,pole,pole,keep,same,50,Lamp Pole,
+Lamp,shade connection rod,shade connection rod,shade connection rod,keep,kept_original,3,Lamp Head/Lampshade,'lampshade frame' could widen it
+Lamp,shade cover,lampshade,lampshade,keep,same,55,Lamp Head/Lampshade,already mapped in v1
+Lamp,socket,light socket,light socket,keep,same,28,Lamp Head,already mapped in v1
+Lamp,straight arm,straight arm,straight arm,keep,kept_original,20,Lamp Arm,already everyday wording; 'lamp arm' could include curved arms
+Lamp,wire,wire,power cord,rename,equivalent,3,Power Cord,annotation path is Power Cord
+Mug,contents,contents,contents,keep,kept_original,2,(top level),contents are not always coffee
+Mug,handle,handle,handle,keep,same,33,(top level),
+Mug,heat ring,heat ring,heat ring,keep,kept_original,6,Body,
+Mug,lid,lid,lid,keep,same,9,(top level),
+Mug,main body,main body,main body,keep,kept_original,36,Body,already everyday wording
+Mug,straw,straw,straw,keep,same,1,(top level),
+Sofa,armrest,armrest,armrests,rename,plural_only,2,(top level),
+Sofa,armrest cushion,armrest cushion,arm cushions,rename,equivalent,27,Armrest,
+Sofa,armrest support box,armrest support box,armrest support box,keep,kept_original,29,Armrest,'armrests' would include arm cushions
+Sofa,backrest cushion,backrest cushion,back cushions,rename,equivalent,45,Backrest,
+Sofa,backrest frame,backrest frame,backrest frame,keep,kept_original,33,Backrest,'sofa back' would include back cushions
+Sofa,leg,legs,legs,keep,same,2,Base,already mapped in v1
+Sofa,seat cushion,seat cushion,seat cushions,rename,plural_only,50,Base,
+Sofa,seat cushion support box,seat cushion support box,seat cushion support box,keep,kept_original,40,Base,'sofa base' could include legs
+Sofa,support rod,support rod,support rod,keep,kept_original,9,Base,
+Sofa,throw pillow,throw pillow,throw pillows,rename,plural_only,28,(top level),
+Table,back panel,back panel,back panel,keep,kept_original,15,Standard Table/Base/Storage Base/Storage Space/Drawer/Drawer Box; Standard Table/Base/Storage Base/Storage Space/Cabinet/Cabinet Frame,"drawer back in some objects, cabinet back in others"
+Table,base,base,pedestal base,rename,equivalent,5,Standard Table/Base/Pedestal Base,annotation path is Pedestal Base
+Table,bottom panel,bottom panel,bottom panel,keep,kept_original,13,Standard Table/Base/Storage Base/Storage Space/Drawer/Drawer Box; Standard Table/Base/Storage Base/Storage Space/Cabinet/Cabinet Frame,"drawer bottom in some objects, cabinet bottom in others"
+Table,central support column,central support column,center column,rename,equivalent,4,Standard Table/Base/Pedestal Base; Standard Table/Base/Star Leg Base,pedestal or star base column
+Table,door panel,door panel,cabinet doors,rename,equivalent,4,Standard Table/Base/Storage Base/Storage Space/Cabinet/Cabinet Door,annotation path is Cabinet Door
+Table,foot,feet,feet,keep,same,3,Standard Table/Base/Standard Leg Base,already mapped in v1
+Table,front panel,front panel,drawer fronts,rename,equivalent,16,Standard Table/Base/Storage Base/Storage Space/Drawer/Drawer Box,annotation path is Drawer Box
+Table,leg,legs,legs,keep,same,84,Standard Table/Base/Standard Leg Base; Standard Table/Base/Storage Base; Standard Table/Base/Star Leg Base/Star Base Plate,already mapped in v1
+Table,shelf board,shelf board,shelves,rename,equivalent,6,Standard Table/Base/Storage Base/Storage Space/Shelf; Standard Table/Base/Storage Base/Storage Space/Cabinet/Cabinet Shelf,
+Table,shelf frame,shelf frame,shelf frame,keep,same,2,Standard Table/Base/Storage Base/Storage Space/Shelf,
+Table,shelf support,shelf support,shelf supports,rename,plural_only,1,Standard Table/Base/Storage Base/Storage Space/Cabinet/Cabinet Shelf,
+Table,side panel,side panel,side panel,keep,kept_original,14,Standard Table/Base/Storage Base/Storage Space/Drawer/Drawer Box; Standard Table/Base/Storage Base/Storage Space/Cabinet/Cabinet Frame,"drawer side in some objects, cabinet side in others"
+Table,support plate,support plate,support plate,keep,kept_original,16,Standard Table/Base/Standard Leg Base; Standard Table/Base/Storage Base,meaning unclear
+Table,support rod,support rod,support rod,keep,kept_original,29,Standard Table/Base/Standard Leg Base; Standard Table/Base/Storage Base,"in some objects the target also includes ground-contact base loops, not only bars between legs (e.g. eaf6efd86a7145929b2bde26402abb75); kept after independent second review"
+Table,support structure,support structure,support structure,keep,kept_original,17,Standard Table/Base/Standard Leg Base; Standard Table/Base/Storage Base; Standard Table/Base/Star Leg Base,varies by object
+Table,surface panel,tabletop,tabletop,keep,same,100,Standard Table/Tabletop,already mapped in v1
+Table,table frame,table frame,table frame,keep,kept_original,39,Standard Table/Tabletop,"in some objects the target is a broad rear panel under the desktop, not clearly an apron (e.g. 64752e70fb3d44b38083189bdc487189); kept after independent second review"
+Table,top panel,top panel,cabinet top,rename,equivalent,1,Standard Table/Base/Storage Base/Storage Space/Cabinet/Cabinet Frame,annotation path is Cabinet Frame

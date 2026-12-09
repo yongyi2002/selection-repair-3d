@@ -1,0 +1,24 @@
+{
+  "scope": "Six fixed seen-val cases, first target, stored GT-assisted positive clicks; exploratory and descriptive only",
+  "successful_requests": 6,
+  "iou_improved": 5,
+  "mean_iou": {
+    "raw": 0.2632254136178129,
+    "repaired": 0.535641975154778
+  },
+  "hard_stretch": {
+    "raw": {
+      "completion": 0.45097676082219573,
+      "target_nrmse": 0.7314970093589892,
+      "non_target_rms_over_height": 0.010938181148769335,
+      "success": 0.0
+    },
+    "repaired": {
+      "completion": 0.8099120584646596,
+      "target_nrmse": 0.2821774990459523,
+      "non_target_rms_over_height": 0.019783375132593383,
+      "success": 0.0
+    }
+  },
+  "interpretation": "Completion and IoU improve on average, but mean background displacement increases. Bookcase repair misses the target entirely. Sofa repair spills into the neighboring backrest. No claim of reliable arbitrary edits."
+}

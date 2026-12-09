@@ -1,0 +1,16 @@
+{
+  "seed":20261124,
+  "pilot_quotas":{"Table":6,"Lamp":5,"Mug":5,"Bookcase":5,"Chair":5,"Sofa":4},
+  "full_quotas":{"Table":100,"Lamp":70,"Mug":40,"Bookcase":40,"Chair":100,"Sofa":50,"Bed":50,"Guitar":50},
+  "unseen_categories":["Bed","Guitar"],
+  "max_faces":80000,
+  "max_masks":64,
+  "max_mesh_bytes":41943040,
+  "min_free_bytes":53687091200,
+  "max_workspace_growth_bytes":53687091200,
+  "object_timeout_seconds":600,
+  "max_runtime_failures":7,
+  "annotation_revision":"2723a6430a612203f514e560bfd6e86d47399b12",
+  "mesh_revision":"62f25b9b9313713f5ff854701b0f0446a096c51f",
+  "note":"CPU-compatible opaque geometry subset, not representative of all PartNeXt. 30 development objects excluded from test. No AWS. No new network training. Stop automatically if pilot gate fails."
+}

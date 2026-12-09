@@ -1,0 +1,65 @@
+protocol,group,operator,weight_mode,method,invalid_by_seed,gt_control_checks,valid_gt_controls,valid_gt_controls_passed,note
+text,seen,stretch,soft,main,"{""0"": 0, ""1"": 0, ""2"": 0}",448,448,448,Preserve seed counts; do not sum duplicated deterministic runs as independent samples
+text,seen,stretch,soft,raw,"{""deterministic"": 0}",448,448,448,Preserve seed counts; do not sum duplicated deterministic runs as independent samples
+text,seen,stretch,soft,smooth16,"{""deterministic"": 0}",448,448,448,Preserve seed counts; do not sum duplicated deterministic runs as independent samples
+text,seen,stretch,soft,pointsam_mask,"{""deterministic"": 0}",448,448,448,Preserve seed counts; do not sum duplicated deterministic runs as independent samples
+text,seen,stretch,hard,main,"{""0"": 0, ""1"": 0, ""2"": 0}",448,448,448,Preserve seed counts; do not sum duplicated deterministic runs as independent samples
+text,seen,stretch,hard,raw,"{""deterministic"": 0}",448,448,448,Preserve seed counts; do not sum duplicated deterministic runs as independent samples
+text,seen,stretch,hard,smooth16,"{""deterministic"": 0}",448,448,448,Preserve seed counts; do not sum duplicated deterministic runs as independent samples
+text,seen,stretch,hard,pointsam_mask,"{""deterministic"": 0}",448,448,448,Preserve seed counts; do not sum duplicated deterministic runs as independent samples
+text,seen,bend,soft,main,"{""0"": 0, ""1"": 0, ""2"": 0}",448,448,448,Preserve seed counts; do not sum duplicated deterministic runs as independent samples
+text,seen,bend,soft,raw,"{""deterministic"": 0}",448,448,448,Preserve seed counts; do not sum duplicated deterministic runs as independent samples
+text,seen,bend,soft,smooth16,"{""deterministic"": 0}",448,448,448,Preserve seed counts; do not sum duplicated deterministic runs as independent samples
+text,seen,bend,soft,pointsam_mask,"{""deterministic"": 0}",448,448,448,Preserve seed counts; do not sum duplicated deterministic runs as independent samples
+text,seen,bend,hard,main,"{""0"": 0, ""1"": 0, ""2"": 0}",448,448,448,Preserve seed counts; do not sum duplicated deterministic runs as independent samples
+text,seen,bend,hard,raw,"{""deterministic"": 0}",448,448,448,Preserve seed counts; do not sum duplicated deterministic runs as independent samples
+text,seen,bend,hard,smooth16,"{""deterministic"": 0}",448,448,448,Preserve seed counts; do not sum duplicated deterministic runs as independent samples
+text,seen,bend,hard,pointsam_mask,"{""deterministic"": 0}",448,448,448,Preserve seed counts; do not sum duplicated deterministic runs as independent samples
+text,unseen,stretch,soft,main,"{""0"": 1, ""1"": 1, ""2"": 1}",900,898,898,Preserve seed counts; do not sum duplicated deterministic runs as independent samples
+text,unseen,stretch,soft,raw,"{""deterministic"": 1}",900,898,898,Preserve seed counts; do not sum duplicated deterministic runs as independent samples
+text,unseen,stretch,soft,smooth16,"{""deterministic"": 1}",900,898,898,Preserve seed counts; do not sum duplicated deterministic runs as independent samples
+text,unseen,stretch,soft,pointsam_mask,"{""deterministic"": 1}",900,898,898,Preserve seed counts; do not sum duplicated deterministic runs as independent samples
+text,unseen,stretch,hard,main,"{""0"": 1, ""1"": 1, ""2"": 1}",900,898,898,Preserve seed counts; do not sum duplicated deterministic runs as independent samples
+text,unseen,stretch,hard,raw,"{""deterministic"": 1}",900,898,898,Preserve seed counts; do not sum duplicated deterministic runs as independent samples
+text,unseen,stretch,hard,smooth16,"{""deterministic"": 1}",900,898,898,Preserve seed counts; do not sum duplicated deterministic runs as independent samples
+text,unseen,stretch,hard,pointsam_mask,"{""deterministic"": 1}",900,898,898,Preserve seed counts; do not sum duplicated deterministic runs as independent samples
+text,unseen,bend,soft,main,"{""0"": 1, ""1"": 1, ""2"": 1}",900,898,898,Preserve seed counts; do not sum duplicated deterministic runs as independent samples
+text,unseen,bend,soft,raw,"{""deterministic"": 1}",900,898,898,Preserve seed counts; do not sum duplicated deterministic runs as independent samples
+text,unseen,bend,soft,smooth16,"{""deterministic"": 1}",900,898,898,Preserve seed counts; do not sum duplicated deterministic runs as independent samples
+text,unseen,bend,soft,pointsam_mask,"{""deterministic"": 1}",900,898,898,Preserve seed counts; do not sum duplicated deterministic runs as independent samples
+text,unseen,bend,hard,main,"{""0"": 1, ""1"": 1, ""2"": 1}",900,898,898,Preserve seed counts; do not sum duplicated deterministic runs as independent samples
+text,unseen,bend,hard,raw,"{""deterministic"": 1}",900,898,898,Preserve seed counts; do not sum duplicated deterministic runs as independent samples
+text,unseen,bend,hard,smooth16,"{""deterministic"": 1}",900,898,898,Preserve seed counts; do not sum duplicated deterministic runs as independent samples
+text,unseen,bend,hard,pointsam_mask,"{""deterministic"": 1}",900,898,898,Preserve seed counts; do not sum duplicated deterministic runs as independent samples
+click,seen,stretch,soft,main,"{""0"": 0, ""1"": 0, ""2"": 0}",940,940,940,Preserve seed counts; do not sum duplicated deterministic runs as independent samples
+click,seen,stretch,soft,raw,"{""deterministic"": 0}",940,940,940,Preserve seed counts; do not sum duplicated deterministic runs as independent samples
+click,seen,stretch,soft,smooth16,"{""deterministic"": 0}",940,940,940,Preserve seed counts; do not sum duplicated deterministic runs as independent samples
+click,seen,stretch,soft,pointsam_mask,"{""deterministic"": 0}",940,940,940,Preserve seed counts; do not sum duplicated deterministic runs as independent samples
+click,seen,stretch,hard,main,"{""0"": 0, ""1"": 0, ""2"": 0}",940,940,940,Preserve seed counts; do not sum duplicated deterministic runs as independent samples
+click,seen,stretch,hard,raw,"{""deterministic"": 0}",940,940,940,Preserve seed counts; do not sum duplicated deterministic runs as independent samples
+click,seen,stretch,hard,smooth16,"{""deterministic"": 0}",940,940,940,Preserve seed counts; do not sum duplicated deterministic runs as independent samples
+click,seen,stretch,hard,pointsam_mask,"{""deterministic"": 0}",940,940,940,Preserve seed counts; do not sum duplicated deterministic runs as independent samples
+click,seen,bend,soft,main,"{""0"": 0, ""1"": 0, ""2"": 0}",940,940,940,Preserve seed counts; do not sum duplicated deterministic runs as independent samples
+click,seen,bend,soft,raw,"{""deterministic"": 0}",940,940,940,Preserve seed counts; do not sum duplicated deterministic runs as independent samples
+click,seen,bend,soft,smooth16,"{""deterministic"": 0}",940,940,940,Preserve seed counts; do not sum duplicated deterministic runs as independent samples
+click,seen,bend,soft,pointsam_mask,"{""deterministic"": 0}",940,940,940,Preserve seed counts; do not sum duplicated deterministic runs as independent samples
+click,seen,bend,hard,main,"{""0"": 0, ""1"": 0, ""2"": 0}",940,940,940,Preserve seed counts; do not sum duplicated deterministic runs as independent samples
+click,seen,bend,hard,raw,"{""deterministic"": 0}",940,940,940,Preserve seed counts; do not sum duplicated deterministic runs as independent samples
+click,seen,bend,hard,smooth16,"{""deterministic"": 0}",940,940,940,Preserve seed counts; do not sum duplicated deterministic runs as independent samples
+click,seen,bend,hard,pointsam_mask,"{""deterministic"": 0}",940,940,940,Preserve seed counts; do not sum duplicated deterministic runs as independent samples
+click,unseen,stretch,soft,main,"{""0"": 1, ""1"": 1, ""2"": 1}",1356,1354,1354,Preserve seed counts; do not sum duplicated deterministic runs as independent samples
+click,unseen,stretch,soft,raw,"{""deterministic"": 1}",1356,1354,1354,Preserve seed counts; do not sum duplicated deterministic runs as independent samples
+click,unseen,stretch,soft,smooth16,"{""deterministic"": 1}",1356,1354,1354,Preserve seed counts; do not sum duplicated deterministic runs as independent samples
+click,unseen,stretch,soft,pointsam_mask,"{""deterministic"": 1}",1356,1354,1354,Preserve seed counts; do not sum duplicated deterministic runs as independent samples
+click,unseen,stretch,hard,main,"{""0"": 1, ""1"": 1, ""2"": 1}",1356,1354,1354,Preserve seed counts; do not sum duplicated deterministic runs as independent samples
+click,unseen,stretch,hard,raw,"{""deterministic"": 1}",1356,1354,1354,Preserve seed counts; do not sum duplicated deterministic runs as independent samples
+click,unseen,stretch,hard,smooth16,"{""deterministic"": 1}",1356,1354,1354,Preserve seed counts; do not sum duplicated deterministic runs as independent samples
+click,unseen,stretch,hard,pointsam_mask,"{""deterministic"": 1}",1356,1354,1354,Preserve seed counts; do not sum duplicated deterministic runs as independent samples
+click,unseen,bend,soft,main,"{""0"": 1, ""1"": 1, ""2"": 1}",1356,1354,1354,Preserve seed counts; do not sum duplicated deterministic runs as independent samples
+click,unseen,bend,soft,raw,"{""deterministic"": 1}",1356,1354,1354,Preserve seed counts; do not sum duplicated deterministic runs as independent samples
+click,unseen,bend,soft,smooth16,"{""deterministic"": 1}",1356,1354,1354,Preserve seed counts; do not sum duplicated deterministic runs as independent samples
+click,unseen,bend,soft,pointsam_mask,"{""deterministic"": 1}",1356,1354,1354,Preserve seed counts; do not sum duplicated deterministic runs as independent samples
+click,unseen,bend,hard,main,"{""0"": 1, ""1"": 1, ""2"": 1}",1356,1354,1354,Preserve seed counts; do not sum duplicated deterministic runs as independent samples
+click,unseen,bend,hard,raw,"{""deterministic"": 1}",1356,1354,1354,Preserve seed counts; do not sum duplicated deterministic runs as independent samples
+click,unseen,bend,hard,smooth16,"{""deterministic"": 1}",1356,1354,1354,Preserve seed counts; do not sum duplicated deterministic runs as independent samples
+click,unseen,bend,hard,pointsam_mask,"{""deterministic"": 1}",1356,1354,1354,Preserve seed counts; do not sum duplicated deterministic runs as independent samples

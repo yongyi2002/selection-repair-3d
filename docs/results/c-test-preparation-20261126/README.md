@@ -1,0 +1,18 @@
+# C: full candidate-checkpoint test preparation
+
+**Development preparation, not final-test results or the 11/28 frozen registry. No production test arrays were opened.**
+
+## Completed coverage
+
+- [93 distinct original checkpoint paths](PATHS93.md), [machine-readable readiness](readiness.json), and [per-path SHA/configuration inventory](all_paths.csv): 285 original evaluation conditions and 570 actual synthetic probability arrays. This combines the original 81 runs, six text E7 runs, and six E1 raw runs without rerunning or overwriting previous batches.
+- [Independent final review](INDEPENDENT_PEER_REVIEW.md): original checkpoints, source files, PCA files, all batch artifacts and the production test-log state were rechecked. Duplicate path/SHA and synthetic/production mixing are rejected.
+- [E1 same-condition synthetic comparisons](E1_SYNTHETIC_PAIRING.md): all nine conditions use the actual raw-trained repair counterpart; identity is never substituted for a perturbed raw counterpart.
+- [30 controls checkpoint audit](CONTROLS_AUDIT.md), [six text E7 checkpoint audit](TEXT_E7_AUDIT.md), and [six original E1/raw checkpoint audit and validation pairing](E1_RAW_AUDIT.md). All delivered identity arrays were reproduced byte-for-byte; E1/raw additionally supplied and reproduced all nine conditions. Extra control conditions are explicitly fresh checkpoint predictions when absent from the handoff.
+
+Every synthetic model invocation uses two copied seen-validation objects, a temporary split=test manifest and an artificially unseen category flag. Only the temporary checkpoint's top-level manifest identity is adapted; original weights/configuration/PCA/thresholds are unchanged and bound to their original SHA. These checks test software routing and statistics, not unseen-category generalization. Synthetic aggregation uses 20 draws as a smoke check. Scientific validation tables separately use 5000 category-stratified object draws with seeds averaged within each object first.
+
+This inventory includes every delivered candidate, including historical controls; the team still chooses the exact formal test arms at freeze. The actual final-test manifest, thresholds and seed registry must be recorded before the one approved batch. Native all-model routing does not imply that every model runs downstream E5; the E5 protocol applies to the declared main/baseline study.
+
+[Current-main full C/E5 rehearsal](CURRENT_MAIN.md) and [independent review](CURRENT_MAIN_PEER_REVIEW.md) completed six distinct learned models: text small+DINO/4000 and click PointNet++/8000, each seeds 0/1/2. All six actual strict imports and C evaluations succeeded, including four edit cells and seen/unseen grouping. Eighteen baseline observations were proved identical before folding to six deterministic tasks; the six learned tasks remain three real seeds per protocol. Saved thresholds are text [0.2,0.3,0.3] and click [0.4,0.3,0.2]. Fourteen isolated synthetic log entries are recorded. [Download original model handoffs and the clean execution-evidence package](https://github.com/yongyi2002/selection-repair/releases/tag/c-yunxiang-test-preparation-20261126). The older seed-0/4000-main [interface snapshots](../c-test-rehearsal-20261126/README.md) remain preserved. The separate [click8000 audit and E4/E5](../c-click8000-20261126/README.md) is already published.
+
+[Source-version and reproduction boundaries](SOURCE_BASES.md). The final combined C/B implementation passed **326 unit tests**; [validation metadata](INTEGRATION_VALIDATION.json). The separate [historical AWS 4000 study](../c-e7-4000-supplementary-20261126/README.md) has now completed retrieval and its nine-checkpoint audit; it remains supplementary and outside the 93-candidate main inventory.

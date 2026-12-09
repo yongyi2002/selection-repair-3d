@@ -1,0 +1,11 @@
+{
+  "synthetic_schema": true,
+  "no_simulator_file_exists": true,
+  "features": [
+    75,
+    78
+  ],
+  "references_checked": true,
+  "wrong_protocol_rejected": true,
+  "real_heldout_read": false
+}

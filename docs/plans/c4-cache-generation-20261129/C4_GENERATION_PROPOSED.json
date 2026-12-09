@@ -1,0 +1,135 @@
+{
+  "schema": "c_fixed_c4_registration_v1",
+  "status": "PROPOSED_NOT_AUTHORIZATION",
+  "scope": "C4_CACHE_ONLY_NO_SCORING",
+  "confirmed_registration": false,
+  "C_confirmation": null,
+  "A_confirmation": null,
+  "A_separate_release": null,
+  "execution_commit": "87b90dfea2ec9f880e9b5f65cd713da72e32da76",
+  "lambda": [
+    100,
+    1
+  ],
+  "iterations": 20,
+  "graph_neighbors": 8,
+  "energy_convention": "0.5 * symmetric-oriented-edge ARAP squared residual sum; lambda_h*p and lambda_a*(1-p) squared position penalties; global matrix L+diag(lambda_h*p+lambda_a*(1-p))",
+  "workers": 6,
+  "threads_per_worker": 1,
+  "objects": 60,
+  "valid_targets": 496,
+  "repair_seeds": [
+    0,
+    1,
+    2
+  ],
+  "drags": 16,
+  "teacher_positions_loaded": false,
+  "scoring": false,
+  "training_or_tuning": false,
+  "archives": {
+    "probabilities": {
+      "path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-coordinate-compare-20261128/outputs/c_b02_holdout_v3_intake_20261128/download/b02_holdout_v3_probabilities.tar.gz",
+      "sha256": "48e44edf5d7e7bc63aae33d2ddf01f3457326d91a4aee03411cd558fdeb525ea"
+    },
+    "inputs": {
+      "path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-coordinate-compare-20261128/outputs/c_b02_holdout_v3_intake_20261128/download/holdout60_inputs.tar.gz",
+      "sha256": "aa6493ae68dd48370284e758d31977b0d8ec33f838bdad1f281d12778b40f7ee"
+    },
+    "references": {
+      "path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-coordinate-compare-20261128/outputs/c_b02_holdout_v3_intake_20261128/download/holdout60_references.tar.gz",
+      "sha256": "9713addb5a72a5a7e7cccfc1db28fec35646e2efb1c62d5ce340e18f360e408b"
+    }
+  },
+  "artifacts": {
+    "lambda_freeze": {
+      "path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-edit-v4-20261127/docs/results/c-soft-arap-lambda-v4-20261127/evidence/FREEZE.json",
+      "sha256": "e66e32f2795c139fc0c5c03b7d720034226ca0192b0071ea7a7c8bd6e53ae382"
+    },
+    "probability_manifest": {
+      "path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-coordinate-compare-20261128/outputs/c_b02_holdout_v3_intake_20261128/extracted/FILES_SHA256.json",
+      "sha256": "3c17ee7f69ee57a784a75911abfcabac58cdd2fe9fd8e9eda31b968a382e5b44"
+    },
+    "probability_receipt": {
+      "path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-coordinate-compare-20261128/outputs/c_b02_holdout_v3_intake_20261128/extracted/receipt.json",
+      "sha256": "b48fab2d60513a89a3c2db46ca4e287096b3a076633ccab6f80c50cb91c6dc41"
+    },
+    "frozen_list": {
+      "path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-coordinate-compare-20261128/docs/results/c-b02-v2-acceptance-20261128/A_mapping/frozen_holdout60.json",
+      "sha256": "fad4e6ce5232a58fda63024fb15e0bfbef593d6338bac9b9f3b558e0421e8b4c"
+    },
+    "point_mapping": {
+      "path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-coordinate-compare-20261128/docs/results/c-b02-v2-acceptance-20261128/A_mapping/mapping.json",
+      "sha256": "cbcfebc29ef26e93869c096266400c9211b1e73c7c54525803c736760d3d022e"
+    },
+    "input_index": {
+      "path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-coordinate-compare-20261128/outputs/c_b02_holdout_v3_intake_20261128/download/INPUT_FILES_SHA256.json",
+      "sha256": "f340ad8aa924c7fb37a481c592ad14737b991161ce3a206bb9fc7f20f9b547a7"
+    },
+    "reference_index": {
+      "path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-coordinate-compare-20261128/outputs/c_b02_holdout_v3_intake_20261128/download/REFERENCE_FILES_SHA256.json",
+      "sha256": "d2a1fa0af3a114dd7f6bd9ef844896a0e8ace58428dbbf08bc6ede6f6b21c7e4"
+    },
+    "valid_population": {
+      "path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-coordinate-compare-20261128/docs/plans/c4-cache-generation-20261129/common_valid_population.json",
+      "sha256": "c185d32b133bc4d2c46ada732f4bdca5c333e4c4bacdeb0e42e707eaa8ab2aad"
+    }
+  },
+  "objects_root": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-coordinate-compare-20261128/outputs/c4_registration_preparation_20261129/input_objects",
+  "reference_root": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-coordinate-compare-20261128/outputs/c4_registration_preparation_20261129/references",
+  "probability_root": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-coordinate-compare-20261128/outputs/c_b02_holdout_v3_intake_20261128/extracted",
+  "output": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-coordinate-compare-20261128/outputs/c4_holdout60_v1",
+  "batch_log": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-coordinate-compare-20261128/outputs/c4_holdout60_v1_batch.jsonl",
+  "preflight": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-coordinate-compare-20261128/outputs/c4_holdout60_v1_preflight.json",
+  "environment": {
+    "python": "3.12.14",
+    "platform": "macOS-26.5.1-arm64-arm-64bit",
+    "versions": {
+      "numpy": "1.26.4",
+      "scipy": "1.15.3",
+      "torch": "2.5.1"
+    },
+    "threads": {
+      "OMP_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1",
+      "VECLIB_MAXIMUM_THREADS": "1"
+    }
+  },
+  "host_description": "C local ARM64 macOS host, same pinned .venv-replay as successful six-worker seen-val geometry rehearsal; shared-memory access required",
+  "host_node_sha256_for_manual_preflight": "40dcc641293d4bdcc7ed6f7d781f91bbb8b015dafe5b46324d5087ab55763d07",
+  "python_executable": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-editor-replay-20261128/.venv-replay/bin/python",
+  "execution_checkout": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c4-cache-execution-20261129",
+  "source_sha256": {
+    "src/srepair/edit/c_fixed_cache.py": "25ba0e745700f027807df0c6a1f66cdc08b3739c4b1d4034f42cf66c8df63a10",
+    "src/srepair/edit/c_comparators.py": "9042b74345a3b9d0aca91d72aee2f208299e45ea6dc110a16d9fa15b42cf1440",
+    "src/srepair/edit/_frozen_drag_solver.py": "a6aff08819df3d729abbc6cc2cff64c61ee489d42d371469809b5745a75b701a",
+    "src/srepair/edit/__init__.py": "1cc9b3b400902f5e4b27c60fc8ec912448c6454f6d7f6abbd206ca59f709edb3",
+    "src/srepair/__init__.py": "33fee2ef6d4dd91f43e559b2d902f7655aaefd1b2db10b02feed5bff54ae44ff"
+  },
+  "provenance": {
+    "B_final_first_layer_record": "3c3c2022854d3366d623ec5e179edf989b2d5113",
+    "C_probability_acceptance": "37113e2",
+    "reader_freeze": "699dee360d573bf4d09be66a25e0bf0d84b9dd05",
+    "same_environment_failure_records": "docs/plans/c-read-adapter-20261129/REGISTRATION_NOTES.json",
+    "full_seen_val_cache_rehearsal": {
+      "record_path": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-coordinate-compare-20261128/docs/plans/c4-cache-generation-20261129/evidence/full_seen_val/RESULT.json",
+      "sha256": "e1630150b7711d44aa795daccee75e4af39db4f1e52b99bf8f6826c192dae4b4",
+      "objects": 55,
+      "valid_targets": 459,
+      "repair_seeds": [
+        0,
+        1,
+        2
+      ],
+      "files": 1377,
+      "drags": 22032,
+      "all_files_byte_identical": true,
+      "reference": "C accepted reconstructed cache; original AWS files unavailable",
+      "baseline_meta_sha256": "6c39ce5b082d5f70e5193319c8dd893f4e944969baa08eda7db2787233f7ae4d",
+      "environment_sha256": "a1a97af8ff9277f59e72bfdd1668b4b2accbb1c21b46757c9db9877540528260"
+    }
+  },
+  "failure_policy": "Keep failed batch, preflight, log and every partial output. Do not overwrite, resume, retry, discard a method or change settings. Pending jobs are cancelled after worker failure; already-running workers may finish their current object and their outputs remain incomplete evidence.",
+  "final_edit_evaluation_included": false
+}

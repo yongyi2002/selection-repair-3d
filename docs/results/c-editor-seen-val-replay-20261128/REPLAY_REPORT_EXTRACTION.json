@@ -1,0 +1,23 @@
+{
+  "schema": "srepair_c_completed_replay_report_extraction_v1",
+  "created_utc": "2026-11-28T17:59:21.231517+00:00",
+  "scope": "Display/copy only, no new inference, solver, GT scoring, bootstrap or array read.",
+  "input_sha256": {
+    "outputs/c_editor_replay_20261128/replay_A/RESULT.json": "ecf8f8c0d71e3929b45af06a856c9c2bdb45b3d32d0959c20ad320c62aae20df",
+    "outputs/c_editor_replay_20261128/replay_B/RESULT.json": "eaabdadc9c175e0b9dc353d4106ee672ddf1a8ad4fdce7c4010bcf4c3135450c"
+  },
+  "independent_audit_sha256": "4e56897da6e0f9c94d4892c23144fcca900fd84abb2b2e9f5b27ec1cd6a94d4c",
+  "checkpoint_rows": 6,
+  "metric_rows": 66,
+  "table_sha256": {
+    "replay_checkpoint_summary.csv": "663084f0940e8f5c307e44d5dd64c57c37bc12aa4cfad3043d3e312660d8ce62",
+    "replay_metric_differences.csv": "34f2588c1c533af9893ae2be844c27d434fed4f0b901f2a4ee9389de71c8384e"
+  },
+  "report_sha256": "6cb3da53935977c72dd9b61ac420ea54b930c36c9a130427ee9e5683fa2a3652",
+  "strict_original_coordinate_replay_admission": false,
+  "team_reference_availability_sha256": "1bb96ce12de6531acc972f3b8ef6ab53adf08ed49dc0838e0d850fd8d1cc2232",
+  "updated_utc": "2026-11-28T18:13:37.413623+00:00",
+  "geometric_result_sha256": "726759ecd626082a461690128bd144326a7ccb5a32e77a1974360b05149a9cba",
+  "geometric_independent_audit_sha256": "a55862d76de20363a15bc269d66444edba0c8058e03a528788807205f0b58e59",
+  "all_methods_table_sha256": "1ff5e9b6784548816c062d58863236e027a1ef9b74264edcaac95df0e24ac091"
+}

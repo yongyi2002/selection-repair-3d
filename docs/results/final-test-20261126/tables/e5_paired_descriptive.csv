@@ -1,0 +1,625 @@
+protocol,group,operator,weight_mode,analysis,method,baseline,metric,tau,mean,ci_low,ci_high,n_objects,n_targets,method_n_seeds,baseline_n_seeds,interpretation
+text,seen,stretch,soft,continuous,main,raw,completion,,-0.039799531209203404,-0.07414980582876499,-0.007253240244283141,55,224,3,1,Frozen paired object-bootstrap contrast
+text,seen,stretch,soft,continuous,main,raw,target_nrmse,,-0.030479258648990922,-0.059599746365157184,0.0010447058721299706,55,224,3,1,Frozen paired object-bootstrap contrast
+text,seen,stretch,soft,continuous,main,raw,non_target_rms_over_height,,-0.016257469627803226,-0.020738226449953327,-0.01190692563144724,55,224,3,1,Frozen paired object-bootstrap contrast
+text,seen,stretch,soft,continuous,main,smooth16,completion,,-0.11993962304835148,-0.15636071114720582,-0.0824009239936649,55,224,3,1,Frozen paired object-bootstrap contrast
+text,seen,stretch,soft,continuous,main,smooth16,target_nrmse,,0.126772535053329,0.09348448163362531,0.15950910949381794,55,224,3,1,Frozen paired object-bootstrap contrast
+text,seen,stretch,soft,continuous,main,smooth16,non_target_rms_over_height,,-0.020051557824901194,-0.02451153133487778,-0.015722906078370145,55,224,3,1,Frozen paired object-bootstrap contrast
+text,seen,stretch,soft,continuous,main,pointsam_mask,completion,,0.03642110861594699,-0.006251789759460323,0.08044661442814678,55,224,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+text,seen,stretch,soft,continuous,main,pointsam_mask,target_nrmse,,0.0037137857755486434,-0.037076391546963426,0.04242502546975778,55,224,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+text,seen,stretch,soft,continuous,main,pointsam_mask,non_target_rms_over_height,,-0.01671846447915659,-0.022844065126890266,-0.0109622920910652,55,224,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+text,seen,stretch,soft,sensitivity_all_targets,main,raw,success_0,0.002,0.03498677248677249,-0.005753968253968254,0.0998015873015873,55,224,3,1,Frozen paired object-bootstrap contrast
+text,seen,stretch,soft,sensitivity_all_targets,main,raw,success_1,0.005,0.061772486772486764,0.012696759259259264,0.11607308201058197,55,224,3,1,Frozen paired object-bootstrap contrast
+text,seen,stretch,soft,sensitivity_all_targets,main,raw,success_2,0.01,0.09584278155706728,0.03763227513227513,0.15535903250188962,55,224,3,1,Frozen paired object-bootstrap contrast
+text,seen,stretch,soft,sensitivity_all_targets,main,raw,success_3,0.02,0.10991591080876796,0.02598474111866969,0.1844287367724866,55,224,3,1,Frozen paired object-bootstrap contrast
+text,seen,stretch,soft,sensitivity_all_targets,main,raw,success_4,0.05,0.019613567649281932,-0.04606198034769463,0.08179433578987148,55,224,3,1,Frozen paired object-bootstrap contrast
+text,seen,stretch,soft,sensitivity_all_targets,main,smooth16,success_0,0.002,0.03796296296296297,-0.0027777777777777783,0.10277777777777776,55,224,3,1,Frozen paired object-bootstrap contrast
+text,seen,stretch,soft,sensitivity_all_targets,main,smooth16,success_1,0.005,0.07863756613756613,0.03333167989417989,0.13234292328042327,55,224,3,1,Frozen paired object-bootstrap contrast
+text,seen,stretch,soft,sensitivity_all_targets,main,smooth16,success_2,0.01,0.12024754346182918,0.06608819916855631,0.1793948412698412,55,224,3,1,Frozen paired object-bootstrap contrast
+text,seen,stretch,soft,sensitivity_all_targets,main,smooth16,success_3,0.02,0.1320247543461829,0.07708179799697658,0.19333711262282685,55,224,3,1,Frozen paired object-bootstrap contrast
+text,seen,stretch,soft,sensitivity_all_targets,main,smooth16,success_4,0.05,0.04520880574452003,-0.004737174036281175,0.09960943405139831,55,224,3,1,Frozen paired object-bootstrap contrast
+text,seen,stretch,soft,sensitivity_all_targets,main,pointsam_mask,success_0,0.002,0.05324074074074075,0.01064814814814815,0.11851851851851852,55,224,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+text,seen,stretch,soft,sensitivity_all_targets,main,pointsam_mask,success_1,0.005,0.09391534391534391,0.046954365079365075,0.14854497354497354,55,224,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+text,seen,stretch,soft,sensitivity_all_targets,main,pointsam_mask,success_2,0.01,0.12322373393801965,0.0418726379440665,0.1992068216175359,55,224,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+text,seen,stretch,soft,sensitivity_all_targets,main,pointsam_mask,success_3,0.02,0.16796579743008314,0.08149683484504913,0.24552343159486012,55,224,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+text,seen,stretch,soft,sensitivity_all_targets,main,pointsam_mask,success_4,0.05,0.14052343159486017,0.05615504535147393,0.21740906084656078,55,224,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+text,seen,stretch,soft,sensitivity_valid_only_diagnostic,main,raw,success_0,0.002,0.03498677248677249,-0.005753968253968254,0.0998015873015873,55,224,3,1,Frozen paired object-bootstrap contrast
+text,seen,stretch,soft,sensitivity_valid_only_diagnostic,main,raw,success_1,0.005,0.061772486772486764,0.012696759259259264,0.11607308201058197,55,224,3,1,Frozen paired object-bootstrap contrast
+text,seen,stretch,soft,sensitivity_valid_only_diagnostic,main,raw,success_2,0.01,0.09584278155706728,0.03763227513227513,0.15535903250188962,55,224,3,1,Frozen paired object-bootstrap contrast
+text,seen,stretch,soft,sensitivity_valid_only_diagnostic,main,raw,success_3,0.02,0.10991591080876796,0.02598474111866969,0.1844287367724866,55,224,3,1,Frozen paired object-bootstrap contrast
+text,seen,stretch,soft,sensitivity_valid_only_diagnostic,main,raw,success_4,0.05,0.019613567649281932,-0.04606198034769463,0.08179433578987148,55,224,3,1,Frozen paired object-bootstrap contrast
+text,seen,stretch,soft,sensitivity_valid_only_diagnostic,main,smooth16,success_0,0.002,0.03796296296296297,-0.0027777777777777783,0.10277777777777776,55,224,3,1,Frozen paired object-bootstrap contrast
+text,seen,stretch,soft,sensitivity_valid_only_diagnostic,main,smooth16,success_1,0.005,0.07863756613756613,0.03333167989417989,0.13234292328042327,55,224,3,1,Frozen paired object-bootstrap contrast
+text,seen,stretch,soft,sensitivity_valid_only_diagnostic,main,smooth16,success_2,0.01,0.12024754346182918,0.06608819916855631,0.1793948412698412,55,224,3,1,Frozen paired object-bootstrap contrast
+text,seen,stretch,soft,sensitivity_valid_only_diagnostic,main,smooth16,success_3,0.02,0.1320247543461829,0.07708179799697658,0.19333711262282685,55,224,3,1,Frozen paired object-bootstrap contrast
+text,seen,stretch,soft,sensitivity_valid_only_diagnostic,main,smooth16,success_4,0.05,0.04520880574452003,-0.004737174036281175,0.09960943405139831,55,224,3,1,Frozen paired object-bootstrap contrast
+text,seen,stretch,soft,sensitivity_valid_only_diagnostic,main,pointsam_mask,success_0,0.002,0.05324074074074075,0.01064814814814815,0.11851851851851852,55,224,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+text,seen,stretch,soft,sensitivity_valid_only_diagnostic,main,pointsam_mask,success_1,0.005,0.09391534391534391,0.046954365079365075,0.14854497354497354,55,224,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+text,seen,stretch,soft,sensitivity_valid_only_diagnostic,main,pointsam_mask,success_2,0.01,0.12322373393801965,0.0418726379440665,0.1992068216175359,55,224,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+text,seen,stretch,soft,sensitivity_valid_only_diagnostic,main,pointsam_mask,success_3,0.02,0.16796579743008314,0.08149683484504913,0.24552343159486012,55,224,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+text,seen,stretch,soft,sensitivity_valid_only_diagnostic,main,pointsam_mask,success_4,0.05,0.14052343159486017,0.05615504535147393,0.21740906084656078,55,224,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+text,seen,stretch,hard,continuous,main,raw,completion,,0.12573434965720523,0.08979783001229319,0.16290911764761162,55,224,3,1,Frozen paired object-bootstrap contrast
+text,seen,stretch,hard,continuous,main,raw,target_nrmse,,-0.1468057300992913,-0.1852453912444846,-0.1098915618762627,55,224,3,1,Frozen paired object-bootstrap contrast
+text,seen,stretch,hard,continuous,main,raw,non_target_rms_over_height,,0.004885797320047539,0.0008504501609086515,0.008960273516411007,55,224,3,1,Frozen paired object-bootstrap contrast
+text,seen,stretch,hard,continuous,main,smooth16,completion,,0.017928928703689485,-0.014402107196560172,0.05493525176517021,55,224,3,1,Frozen paired object-bootstrap contrast
+text,seen,stretch,hard,continuous,main,smooth16,target_nrmse,,0.009910190591581077,-0.03370153957923244,0.04896562102951438,55,224,3,1,Frozen paired object-bootstrap contrast
+text,seen,stretch,hard,continuous,main,smooth16,non_target_rms_over_height,,-0.003966477046397122,-0.007879800715585644,5.649312863953461e-05,55,224,3,1,Frozen paired object-bootstrap contrast
+text,seen,stretch,hard,continuous,main,pointsam_mask,completion,,0.15779987137173207,0.10163904522613701,0.21454906858695957,55,224,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+text,seen,stretch,hard,continuous,main,pointsam_mask,target_nrmse,,-0.12206499838754568,-0.1753634583305208,-0.06998604911361435,55,224,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+text,seen,stretch,hard,continuous,main,pointsam_mask,non_target_rms_over_height,,-0.005476870104768532,-0.014052621450181274,0.002732281897372679,55,224,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+text,seen,stretch,hard,sensitivity_all_targets,main,raw,success_0,0.002,0.037037037037037035,0.0005935846560846591,0.07777777777777777,55,224,3,1,Frozen paired object-bootstrap contrast
+text,seen,stretch,hard,sensitivity_all_targets,main,raw,success_1,0.005,0.048650793650793646,0.00576686507936508,0.08853339947089944,55,224,3,1,Frozen paired object-bootstrap contrast
+text,seen,stretch,hard,sensitivity_all_targets,main,raw,success_2,0.01,0.048915343915343905,-0.03753306878306878,0.12421329365079356,55,224,3,1,Frozen paired object-bootstrap contrast
+text,seen,stretch,hard,sensitivity_all_targets,main,raw,success_3,0.02,0.0527428193499622,-0.0391174650415722,0.1398784722222222,55,224,3,1,Frozen paired object-bootstrap contrast
+text,seen,stretch,hard,sensitivity_all_targets,main,raw,success_4,0.05,0.06804138321995466,0.002672311980347688,0.12925500755857894,55,224,3,1,Frozen paired object-bootstrap contrast
+text,seen,stretch,hard,sensitivity_all_targets,main,smooth16,success_0,0.002,0.038425925925925926,0.005092592592592593,0.07777777777777777,55,224,3,1,Frozen paired object-bootstrap contrast
+text,seen,stretch,hard,sensitivity_all_targets,main,smooth16,success_1,0.005,0.057182539682539675,0.016704695767195767,0.09349206349206347,55,224,3,1,Frozen paired object-bootstrap contrast
+text,seen,stretch,hard,sensitivity_all_targets,main,smooth16,success_2,0.01,0.08601851851851851,0.03164914021164022,0.14316402116402116,55,224,3,1,Frozen paired object-bootstrap contrast
+text,seen,stretch,hard,sensitivity_all_targets,main,smooth16,success_3,0.02,0.09532218442932729,0.036074570105820096,0.1602442365835222,55,224,3,1,Frozen paired object-bootstrap contrast
+text,seen,stretch,hard,sensitivity_all_targets,main,smooth16,success_4,0.05,0.03547335600907029,-0.019436767762660626,0.09251854213907783,55,224,3,1,Frozen paired object-bootstrap contrast
+text,seen,stretch,hard,sensitivity_all_targets,main,pointsam_mask,success_0,0.002,0.06481481481481481,0.02962962962962963,0.10555555555555556,55,224,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+text,seen,stretch,hard,sensitivity_all_targets,main,pointsam_mask,success_1,0.005,0.09250000000000001,0.05219378306878306,0.13039682539682537,55,224,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+text,seen,stretch,hard,sensitivity_all_targets,main,pointsam_mask,success_2,0.01,0.09226851851851853,0.011083994708994701,0.16445998677248674,55,224,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+text,seen,stretch,hard,sensitivity_all_targets,main,pointsam_mask,success_3,0.02,0.1133068783068783,0.027906746031746033,0.18551620370370372,55,224,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+text,seen,stretch,hard,sensitivity_all_targets,main,pointsam_mask,success_4,0.05,0.10057256235827662,0.010005243764172334,0.18435619803476946,55,224,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+text,seen,stretch,hard,sensitivity_valid_only_diagnostic,main,raw,success_0,0.002,0.037037037037037035,0.0005935846560846591,0.07777777777777777,55,224,3,1,Frozen paired object-bootstrap contrast
+text,seen,stretch,hard,sensitivity_valid_only_diagnostic,main,raw,success_1,0.005,0.048650793650793646,0.00576686507936508,0.08853339947089944,55,224,3,1,Frozen paired object-bootstrap contrast
+text,seen,stretch,hard,sensitivity_valid_only_diagnostic,main,raw,success_2,0.01,0.048915343915343905,-0.03753306878306878,0.12421329365079356,55,224,3,1,Frozen paired object-bootstrap contrast
+text,seen,stretch,hard,sensitivity_valid_only_diagnostic,main,raw,success_3,0.02,0.0527428193499622,-0.0391174650415722,0.1398784722222222,55,224,3,1,Frozen paired object-bootstrap contrast
+text,seen,stretch,hard,sensitivity_valid_only_diagnostic,main,raw,success_4,0.05,0.06804138321995466,0.002672311980347688,0.12925500755857894,55,224,3,1,Frozen paired object-bootstrap contrast
+text,seen,stretch,hard,sensitivity_valid_only_diagnostic,main,smooth16,success_0,0.002,0.038425925925925926,0.005092592592592593,0.07777777777777777,55,224,3,1,Frozen paired object-bootstrap contrast
+text,seen,stretch,hard,sensitivity_valid_only_diagnostic,main,smooth16,success_1,0.005,0.057182539682539675,0.016704695767195767,0.09349206349206347,55,224,3,1,Frozen paired object-bootstrap contrast
+text,seen,stretch,hard,sensitivity_valid_only_diagnostic,main,smooth16,success_2,0.01,0.08601851851851851,0.03164914021164022,0.14316402116402116,55,224,3,1,Frozen paired object-bootstrap contrast
+text,seen,stretch,hard,sensitivity_valid_only_diagnostic,main,smooth16,success_3,0.02,0.09532218442932729,0.036074570105820096,0.1602442365835222,55,224,3,1,Frozen paired object-bootstrap contrast
+text,seen,stretch,hard,sensitivity_valid_only_diagnostic,main,smooth16,success_4,0.05,0.03547335600907029,-0.019436767762660626,0.09251854213907783,55,224,3,1,Frozen paired object-bootstrap contrast
+text,seen,stretch,hard,sensitivity_valid_only_diagnostic,main,pointsam_mask,success_0,0.002,0.06481481481481481,0.02962962962962963,0.10555555555555556,55,224,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+text,seen,stretch,hard,sensitivity_valid_only_diagnostic,main,pointsam_mask,success_1,0.005,0.09250000000000001,0.05219378306878306,0.13039682539682537,55,224,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+text,seen,stretch,hard,sensitivity_valid_only_diagnostic,main,pointsam_mask,success_2,0.01,0.09226851851851853,0.011083994708994701,0.16445998677248674,55,224,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+text,seen,stretch,hard,sensitivity_valid_only_diagnostic,main,pointsam_mask,success_3,0.02,0.1133068783068783,0.027906746031746033,0.18551620370370372,55,224,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+text,seen,stretch,hard,sensitivity_valid_only_diagnostic,main,pointsam_mask,success_4,0.05,0.10057256235827662,0.010005243764172334,0.18435619803476946,55,224,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+text,seen,bend,soft,continuous,main,raw,completion,,-0.04580417674627114,-0.08203968318247408,-0.012752331185351672,55,224,3,1,Frozen paired object-bootstrap contrast
+text,seen,bend,soft,continuous,main,raw,target_nrmse,,-0.025313071013711455,-0.055702438789464535,0.00836866690846675,55,224,3,1,Frozen paired object-bootstrap contrast
+text,seen,bend,soft,continuous,main,raw,non_target_rms_over_height,,-0.02888369439337939,-0.03816390138650953,-0.020438252653589242,55,224,3,1,Frozen paired object-bootstrap contrast
+text,seen,bend,soft,continuous,main,smooth16,completion,,-0.1201488913708282,-0.15712443782502647,-0.08251313680526784,55,224,3,1,Frozen paired object-bootstrap contrast
+text,seen,bend,soft,continuous,main,smooth16,target_nrmse,,0.12873846467561506,0.09580109540805333,0.16203010544133684,55,224,3,1,Frozen paired object-bootstrap contrast
+text,seen,bend,soft,continuous,main,smooth16,non_target_rms_over_height,,-0.035151917427386374,-0.045020919071157704,-0.02629179649430347,55,224,3,1,Frozen paired object-bootstrap contrast
+text,seen,bend,soft,continuous,main,pointsam_mask,completion,,0.033705038474986244,-0.009630208741637796,0.07916251582574894,55,224,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+text,seen,bend,soft,continuous,main,pointsam_mask,target_nrmse,,0.0041618436981021405,-0.03884847189968422,0.04433389091198839,55,224,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+text,seen,bend,soft,continuous,main,pointsam_mask,non_target_rms_over_height,,-0.026027200939042507,-0.03593076959358133,-0.016638922306797164,55,224,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+text,seen,bend,soft,sensitivity_all_targets,main,raw,success_0,0.002,0.02175925925925926,-0.00925925925925926,0.06435185185185185,55,224,3,1,Frozen paired object-bootstrap contrast
+text,seen,bend,soft,sensitivity_all_targets,main,raw,success_1,0.005,0.06760204081632652,0.022022392290249434,0.121031746031746,55,224,3,1,Frozen paired object-bootstrap contrast
+text,seen,bend,soft,sensitivity_all_targets,main,raw,success_2,0.01,0.06792328042328043,0.017989417989417993,0.12248842592592589,55,224,3,1,Frozen paired object-bootstrap contrast
+text,seen,bend,soft,sensitivity_all_targets,main,raw,success_3,0.02,0.08884164777021919,0.03678571428571428,0.1424159108087679,55,224,3,1,Frozen paired object-bootstrap contrast
+text,seen,bend,soft,sensitivity_all_targets,main,raw,success_4,0.05,0.08497732426303854,0.005479969765684052,0.15876842403628116,55,224,3,1,Frozen paired object-bootstrap contrast
+text,seen,bend,soft,sensitivity_all_targets,main,smooth16,success_0,0.002,0.02175925925925926,-0.00925925925925926,0.06435185185185185,55,224,3,1,Frozen paired object-bootstrap contrast
+text,seen,bend,soft,sensitivity_all_targets,main,smooth16,success_1,0.005,0.07157029478458049,0.026327239229024944,0.1244947562358276,55,224,3,1,Frozen paired object-bootstrap contrast
+text,seen,bend,soft,sensitivity_all_targets,main,smooth16,success_2,0.01,0.0833994708994709,0.036904761904761905,0.13631613756613745,55,224,3,1,Frozen paired object-bootstrap contrast
+text,seen,bend,soft,sensitivity_all_targets,main,smooth16,success_3,0.02,0.09935752078609221,0.04725623582766439,0.15385770975056684,55,224,3,1,Frozen paired object-bootstrap contrast
+text,seen,bend,soft,sensitivity_all_targets,main,smooth16,success_4,0.05,0.11017573696145123,0.05305130385487527,0.17277281746031742,55,224,3,1,Frozen paired object-bootstrap contrast
+text,seen,bend,soft,sensitivity_all_targets,main,pointsam_mask,success_0,0.002,0.037037037037037035,0.007407407407407407,0.07962962962962962,55,224,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+text,seen,bend,soft,sensitivity_all_targets,main,pointsam_mask,success_1,0.005,0.08684807256235827,0.04027777777777777,0.14101828231292513,55,224,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+text,seen,bend,soft,sensitivity_all_targets,main,pointsam_mask,success_2,0.01,0.08371126228269084,0.004922524565381705,0.15330924036281177,55,224,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+text,seen,bend,soft,sensitivity_all_targets,main,pointsam_mask,success_3,0.02,0.11744142101284959,0.03569255479969765,0.1898171768707483,55,224,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+text,seen,bend,soft,sensitivity_all_targets,main,pointsam_mask,success_4,0.05,0.1637046485260771,0.07511727607709749,0.24189980158730157,55,224,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+text,seen,bend,soft,sensitivity_valid_only_diagnostic,main,raw,success_0,0.002,0.02175925925925926,-0.00925925925925926,0.06435185185185185,55,224,3,1,Frozen paired object-bootstrap contrast
+text,seen,bend,soft,sensitivity_valid_only_diagnostic,main,raw,success_1,0.005,0.06760204081632652,0.022022392290249434,0.121031746031746,55,224,3,1,Frozen paired object-bootstrap contrast
+text,seen,bend,soft,sensitivity_valid_only_diagnostic,main,raw,success_2,0.01,0.06792328042328043,0.017989417989417993,0.12248842592592589,55,224,3,1,Frozen paired object-bootstrap contrast
+text,seen,bend,soft,sensitivity_valid_only_diagnostic,main,raw,success_3,0.02,0.08884164777021919,0.03678571428571428,0.1424159108087679,55,224,3,1,Frozen paired object-bootstrap contrast
+text,seen,bend,soft,sensitivity_valid_only_diagnostic,main,raw,success_4,0.05,0.08497732426303854,0.005479969765684052,0.15876842403628116,55,224,3,1,Frozen paired object-bootstrap contrast
+text,seen,bend,soft,sensitivity_valid_only_diagnostic,main,smooth16,success_0,0.002,0.02175925925925926,-0.00925925925925926,0.06435185185185185,55,224,3,1,Frozen paired object-bootstrap contrast
+text,seen,bend,soft,sensitivity_valid_only_diagnostic,main,smooth16,success_1,0.005,0.07157029478458049,0.026327239229024944,0.1244947562358276,55,224,3,1,Frozen paired object-bootstrap contrast
+text,seen,bend,soft,sensitivity_valid_only_diagnostic,main,smooth16,success_2,0.01,0.0833994708994709,0.036904761904761905,0.13631613756613745,55,224,3,1,Frozen paired object-bootstrap contrast
+text,seen,bend,soft,sensitivity_valid_only_diagnostic,main,smooth16,success_3,0.02,0.09935752078609221,0.04725623582766439,0.15385770975056684,55,224,3,1,Frozen paired object-bootstrap contrast
+text,seen,bend,soft,sensitivity_valid_only_diagnostic,main,smooth16,success_4,0.05,0.11017573696145123,0.05305130385487527,0.17277281746031742,55,224,3,1,Frozen paired object-bootstrap contrast
+text,seen,bend,soft,sensitivity_valid_only_diagnostic,main,pointsam_mask,success_0,0.002,0.037037037037037035,0.007407407407407407,0.07962962962962962,55,224,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+text,seen,bend,soft,sensitivity_valid_only_diagnostic,main,pointsam_mask,success_1,0.005,0.08684807256235827,0.04027777777777777,0.14101828231292513,55,224,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+text,seen,bend,soft,sensitivity_valid_only_diagnostic,main,pointsam_mask,success_2,0.01,0.08371126228269084,0.004922524565381705,0.15330924036281177,55,224,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+text,seen,bend,soft,sensitivity_valid_only_diagnostic,main,pointsam_mask,success_3,0.02,0.11744142101284959,0.03569255479969765,0.1898171768707483,55,224,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+text,seen,bend,soft,sensitivity_valid_only_diagnostic,main,pointsam_mask,success_4,0.05,0.1637046485260771,0.07511727607709749,0.24189980158730157,55,224,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+text,seen,bend,hard,continuous,main,raw,completion,,0.12118186847734819,0.08390072830653922,0.15800723686396637,55,224,3,1,Frozen paired object-bootstrap contrast
+text,seen,bend,hard,continuous,main,raw,target_nrmse,,-0.14367727620313755,-0.18194660126068468,-0.10361612462741855,55,224,3,1,Frozen paired object-bootstrap contrast
+text,seen,bend,hard,continuous,main,raw,non_target_rms_over_height,,0.008383720574838965,0.0010982777073555343,0.015541801033889286,55,224,3,1,Frozen paired object-bootstrap contrast
+text,seen,bend,hard,continuous,main,smooth16,completion,,0.019043070851952275,-0.015126115418428248,0.057672060301281594,55,224,3,1,Frozen paired object-bootstrap contrast
+text,seen,bend,hard,continuous,main,smooth16,target_nrmse,,0.010902508910097038,-0.03349059966120123,0.05161889699214978,55,224,3,1,Frozen paired object-bootstrap contrast
+text,seen,bend,hard,continuous,main,smooth16,non_target_rms_over_height,,-0.006540478608185907,-0.013912020177009172,0.0007247884597044598,55,224,3,1,Frozen paired object-bootstrap contrast
+text,seen,bend,hard,continuous,main,pointsam_mask,completion,,0.1560589570896826,0.09737411997238463,0.21622561586182243,55,224,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+text,seen,bend,hard,continuous,main,pointsam_mask,target_nrmse,,-0.12433320267960507,-0.18161434053505898,-0.06886883784611754,55,224,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+text,seen,bend,hard,continuous,main,pointsam_mask,non_target_rms_over_height,,-0.0050055963668252665,-0.019153044114585575,0.008757914649287433,55,224,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+text,seen,bend,hard,sensitivity_all_targets,main,raw,success_0,0.002,0.037037037037037035,0.0005935846560846591,0.07777777777777777,55,224,3,1,Frozen paired object-bootstrap contrast
+text,seen,bend,hard,sensitivity_all_targets,main,raw,success_1,0.005,0.05019841269841271,0.008994708994709,0.089088955026455,55,224,3,1,Frozen paired object-bootstrap contrast
+text,seen,bend,hard,sensitivity_all_targets,main,raw,success_2,0.01,0.0440542328042328,-0.0400421626984127,0.1167893518518518,55,224,3,1,Frozen paired object-bootstrap contrast
+text,seen,bend,hard,sensitivity_all_targets,main,raw,success_3,0.02,0.050479024943310656,-0.034047713529856395,0.13112481103552523,55,224,3,1,Frozen paired object-bootstrap contrast
+text,seen,bend,hard,sensitivity_all_targets,main,raw,success_4,0.05,0.05194160997732425,-0.018818027210884353,0.11869437358276641,55,224,3,1,Frozen paired object-bootstrap contrast
+text,seen,bend,hard,sensitivity_all_targets,main,smooth16,success_0,0.002,0.035449735449735446,0.001719576719576718,0.07460813492063485,55,224,3,1,Frozen paired object-bootstrap contrast
+text,seen,bend,hard,sensitivity_all_targets,main,smooth16,success_1,0.005,0.05158730158730159,0.014484126984126981,0.0863111772486772,55,224,3,1,Frozen paired object-bootstrap contrast
+text,seen,bend,hard,sensitivity_all_targets,main,smooth16,success_2,0.01,0.07679232804232804,0.027160714285714285,0.12997420634920634,55,224,3,1,Frozen paired object-bootstrap contrast
+text,seen,bend,hard,sensitivity_all_targets,main,smooth16,success_3,0.02,0.09461167800453514,0.03975335411942555,0.15267802815570664,55,224,3,1,Frozen paired object-bootstrap contrast
+text,seen,bend,hard,sensitivity_all_targets,main,smooth16,success_4,0.05,0.10988378684807255,0.03548941798941799,0.186443216175359,55,224,3,1,Frozen paired object-bootstrap contrast
+text,seen,bend,hard,sensitivity_all_targets,main,pointsam_mask,success_0,0.002,0.06481481481481481,0.02962962962962963,0.10555555555555556,55,224,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+text,seen,bend,hard,sensitivity_all_targets,main,pointsam_mask,success_1,0.005,0.07857142857142857,0.040211640211640205,0.11666666666666665,55,224,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+text,seen,bend,hard,sensitivity_all_targets,main,pointsam_mask,success_2,0.01,0.1095445956160242,0.05792800453514738,0.16500231481481475,55,224,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+text,seen,bend,hard,sensitivity_all_targets,main,pointsam_mask,success_3,0.02,0.10018140589569162,0.01822699357520786,0.17381453136810274,55,224,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+text,seen,bend,hard,sensitivity_all_targets,main,pointsam_mask,success_4,0.05,0.11818877551020408,0.028258574263038544,0.2027816515495086,55,224,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+text,seen,bend,hard,sensitivity_valid_only_diagnostic,main,raw,success_0,0.002,0.037037037037037035,0.0005935846560846591,0.07777777777777777,55,224,3,1,Frozen paired object-bootstrap contrast
+text,seen,bend,hard,sensitivity_valid_only_diagnostic,main,raw,success_1,0.005,0.05019841269841271,0.008994708994709,0.089088955026455,55,224,3,1,Frozen paired object-bootstrap contrast
+text,seen,bend,hard,sensitivity_valid_only_diagnostic,main,raw,success_2,0.01,0.0440542328042328,-0.0400421626984127,0.1167893518518518,55,224,3,1,Frozen paired object-bootstrap contrast
+text,seen,bend,hard,sensitivity_valid_only_diagnostic,main,raw,success_3,0.02,0.050479024943310656,-0.034047713529856395,0.13112481103552523,55,224,3,1,Frozen paired object-bootstrap contrast
+text,seen,bend,hard,sensitivity_valid_only_diagnostic,main,raw,success_4,0.05,0.05194160997732425,-0.018818027210884353,0.11869437358276641,55,224,3,1,Frozen paired object-bootstrap contrast
+text,seen,bend,hard,sensitivity_valid_only_diagnostic,main,smooth16,success_0,0.002,0.035449735449735446,0.001719576719576718,0.07460813492063485,55,224,3,1,Frozen paired object-bootstrap contrast
+text,seen,bend,hard,sensitivity_valid_only_diagnostic,main,smooth16,success_1,0.005,0.05158730158730159,0.014484126984126981,0.0863111772486772,55,224,3,1,Frozen paired object-bootstrap contrast
+text,seen,bend,hard,sensitivity_valid_only_diagnostic,main,smooth16,success_2,0.01,0.07679232804232804,0.027160714285714285,0.12997420634920634,55,224,3,1,Frozen paired object-bootstrap contrast
+text,seen,bend,hard,sensitivity_valid_only_diagnostic,main,smooth16,success_3,0.02,0.09461167800453514,0.03975335411942555,0.15267802815570664,55,224,3,1,Frozen paired object-bootstrap contrast
+text,seen,bend,hard,sensitivity_valid_only_diagnostic,main,smooth16,success_4,0.05,0.10988378684807255,0.03548941798941799,0.186443216175359,55,224,3,1,Frozen paired object-bootstrap contrast
+text,seen,bend,hard,sensitivity_valid_only_diagnostic,main,pointsam_mask,success_0,0.002,0.06481481481481481,0.02962962962962963,0.10555555555555556,55,224,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+text,seen,bend,hard,sensitivity_valid_only_diagnostic,main,pointsam_mask,success_1,0.005,0.07857142857142857,0.040211640211640205,0.11666666666666665,55,224,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+text,seen,bend,hard,sensitivity_valid_only_diagnostic,main,pointsam_mask,success_2,0.01,0.1095445956160242,0.05792800453514738,0.16500231481481475,55,224,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+text,seen,bend,hard,sensitivity_valid_only_diagnostic,main,pointsam_mask,success_3,0.02,0.10018140589569162,0.01822699357520786,0.17381453136810274,55,224,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+text,seen,bend,hard,sensitivity_valid_only_diagnostic,main,pointsam_mask,success_4,0.05,0.11818877551020408,0.028258574263038544,0.2027816515495086,55,224,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+text,unseen,stretch,soft,continuous,main,raw,completion,,-0.1405633835064432,-0.16562857106918458,-0.11754351422516279,100,449,3,1,Frozen paired object-bootstrap contrast
+text,unseen,stretch,soft,continuous,main,raw,target_nrmse,,0.059215031541456055,0.03596569053010956,0.08446842990184154,100,449,3,1,Frozen paired object-bootstrap contrast
+text,unseen,stretch,soft,continuous,main,raw,non_target_rms_over_height,,-0.02068834948918028,-0.023218342888805275,-0.0182501438953594,100,449,3,1,Frozen paired object-bootstrap contrast
+text,unseen,stretch,soft,continuous,main,smooth16,completion,,-0.2572995482969428,-0.2778322489830038,-0.23660072101313734,100,449,3,1,Frozen paired object-bootstrap contrast
+text,unseen,stretch,soft,continuous,main,smooth16,target_nrmse,,0.23831477134286633,0.21924655365450194,0.2578355874673847,100,449,3,1,Frozen paired object-bootstrap contrast
+text,unseen,stretch,soft,continuous,main,smooth16,non_target_rms_over_height,,-0.023908451655965827,-0.026516632764692988,-0.021353588999529348,100,449,3,1,Frozen paired object-bootstrap contrast
+text,unseen,stretch,soft,continuous,main,pointsam_mask,completion,,-0.15910530536832163,-0.18054561280895584,-0.13711218117372995,100,449,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+text,unseen,stretch,soft,continuous,main,pointsam_mask,target_nrmse,,0.17961926332260436,0.158767067079671,0.20027453738441678,100,449,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+text,unseen,stretch,soft,continuous,main,pointsam_mask,non_target_rms_over_height,,-0.01880838151385119,-0.02099245040076637,-0.016684271085746986,100,449,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+text,unseen,stretch,soft,sensitivity_all_targets,main,raw,success_0,0.002,-0.01,-0.03,0.0,100,450,3,1,Frozen paired object-bootstrap contrast
+text,unseen,stretch,soft,sensitivity_all_targets,main,raw,success_1,0.005,-0.01,-0.03,0.0,100,450,3,1,Frozen paired object-bootstrap contrast
+text,unseen,stretch,soft,sensitivity_all_targets,main,raw,success_2,0.01,-0.009166666666666667,-0.03,0.0025,100,450,3,1,Frozen paired object-bootstrap contrast
+text,unseen,stretch,soft,sensitivity_all_targets,main,raw,success_3,0.02,-0.005063492063492063,-0.028834126984126983,0.009960714285714281,100,450,3,1,Frozen paired object-bootstrap contrast
+text,unseen,stretch,soft,sensitivity_all_targets,main,raw,success_4,0.05,-0.05167063492063493,-0.08427162698412699,-0.02362599206349208,100,450,3,1,Frozen paired object-bootstrap contrast
+text,unseen,stretch,soft,sensitivity_all_targets,main,smooth16,success_0,0.002,-0.01,-0.03,0.0,100,450,3,1,Frozen paired object-bootstrap contrast
+text,unseen,stretch,soft,sensitivity_all_targets,main,smooth16,success_1,0.005,-0.01,-0.03,0.0,100,450,3,1,Frozen paired object-bootstrap contrast
+text,unseen,stretch,soft,sensitivity_all_targets,main,smooth16,success_2,0.01,-0.009166666666666667,-0.03,0.0025,100,450,3,1,Frozen paired object-bootstrap contrast
+text,unseen,stretch,soft,sensitivity_all_targets,main,smooth16,success_3,0.02,-0.0033015873015873,-0.027269841269841263,0.011984722222222216,100,450,3,1,Frozen paired object-bootstrap contrast
+text,unseen,stretch,soft,sensitivity_all_targets,main,smooth16,success_4,0.05,-0.07646825396825399,-0.11361924603174603,-0.043760912698412716,100,450,3,1,Frozen paired object-bootstrap contrast
+text,unseen,stretch,soft,sensitivity_all_targets,main,pointsam_mask,success_0,0.002,0.0,0.0,0.0,100,450,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+text,unseen,stretch,soft,sensitivity_all_targets,main,pointsam_mask,success_1,0.005,0.0,0.0,0.0,100,450,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+text,unseen,stretch,soft,sensitivity_all_targets,main,pointsam_mask,success_2,0.01,0.0008333333333333333,0.0,0.0025,100,450,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+text,unseen,stretch,soft,sensitivity_all_targets,main,pointsam_mask,success_3,0.02,0.009793650793650792,0.004285714285714285,0.016404960317460315,100,450,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+text,unseen,stretch,soft,sensitivity_all_targets,main,pointsam_mask,success_4,0.05,7.936507936506278e-06,-0.025445039682539684,0.025565674603174573,100,450,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+text,unseen,stretch,soft,sensitivity_valid_only_diagnostic,main,raw,success_0,0.002,-0.01,-0.03,0.0,100,449,3,1,Frozen paired object-bootstrap contrast
+text,unseen,stretch,soft,sensitivity_valid_only_diagnostic,main,raw,success_1,0.005,-0.01,-0.03,0.0,100,449,3,1,Frozen paired object-bootstrap contrast
+text,unseen,stretch,soft,sensitivity_valid_only_diagnostic,main,raw,success_2,0.01,-0.009166666666666667,-0.03,0.0025,100,449,3,1,Frozen paired object-bootstrap contrast
+text,unseen,stretch,soft,sensitivity_valid_only_diagnostic,main,raw,success_3,0.02,-0.005063492063492063,-0.028834126984126983,0.009960714285714281,100,449,3,1,Frozen paired object-bootstrap contrast
+text,unseen,stretch,soft,sensitivity_valid_only_diagnostic,main,raw,success_4,0.05,-0.05167063492063493,-0.08427162698412699,-0.02362599206349208,100,449,3,1,Frozen paired object-bootstrap contrast
+text,unseen,stretch,soft,sensitivity_valid_only_diagnostic,main,smooth16,success_0,0.002,-0.01,-0.03,0.0,100,449,3,1,Frozen paired object-bootstrap contrast
+text,unseen,stretch,soft,sensitivity_valid_only_diagnostic,main,smooth16,success_1,0.005,-0.01,-0.03,0.0,100,449,3,1,Frozen paired object-bootstrap contrast
+text,unseen,stretch,soft,sensitivity_valid_only_diagnostic,main,smooth16,success_2,0.01,-0.009166666666666667,-0.03,0.0025,100,449,3,1,Frozen paired object-bootstrap contrast
+text,unseen,stretch,soft,sensitivity_valid_only_diagnostic,main,smooth16,success_3,0.02,-0.0033015873015873,-0.027269841269841263,0.011984722222222216,100,449,3,1,Frozen paired object-bootstrap contrast
+text,unseen,stretch,soft,sensitivity_valid_only_diagnostic,main,smooth16,success_4,0.05,-0.07646825396825399,-0.11361924603174603,-0.043760912698412716,100,449,3,1,Frozen paired object-bootstrap contrast
+text,unseen,stretch,soft,sensitivity_valid_only_diagnostic,main,pointsam_mask,success_0,0.002,0.0,0.0,0.0,100,449,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+text,unseen,stretch,soft,sensitivity_valid_only_diagnostic,main,pointsam_mask,success_1,0.005,0.0,0.0,0.0,100,449,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+text,unseen,stretch,soft,sensitivity_valid_only_diagnostic,main,pointsam_mask,success_2,0.01,0.0008333333333333333,0.0,0.0025,100,449,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+text,unseen,stretch,soft,sensitivity_valid_only_diagnostic,main,pointsam_mask,success_3,0.02,0.009793650793650792,0.004285714285714285,0.016404960317460315,100,449,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+text,unseen,stretch,soft,sensitivity_valid_only_diagnostic,main,pointsam_mask,success_4,0.05,7.936507936506278e-06,-0.025445039682539684,0.025565674603174573,100,449,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+text,unseen,stretch,hard,continuous,main,raw,completion,,0.058297942387213364,0.031052817199350095,0.08443818451540452,100,449,3,1,Frozen paired object-bootstrap contrast
+text,unseen,stretch,hard,continuous,main,raw,target_nrmse,,-0.0702085802127913,-0.09412887575032085,-0.04509001376917993,100,449,3,1,Frozen paired object-bootstrap contrast
+text,unseen,stretch,hard,continuous,main,raw,non_target_rms_over_height,,0.0006773800103248174,-0.0015940532683540436,0.0028242421034322487,100,449,3,1,Frozen paired object-bootstrap contrast
+text,unseen,stretch,hard,continuous,main,smooth16,completion,,-0.08736560893833407,-0.11263869515293623,-0.06201904440435123,100,449,3,1,Frozen paired object-bootstrap contrast
+text,unseen,stretch,hard,continuous,main,smooth16,target_nrmse,,0.10549945019353377,0.08019898306078607,0.13131673402438837,100,449,3,1,Frozen paired object-bootstrap contrast
+text,unseen,stretch,hard,continuous,main,smooth16,non_target_rms_over_height,,-0.00744043507690718,-0.009630871540279501,-0.005350469057729743,100,449,3,1,Frozen paired object-bootstrap contrast
+text,unseen,stretch,hard,continuous,main,pointsam_mask,completion,,-0.06923925979840133,-0.10810808992799864,-0.02764384175322129,100,449,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+text,unseen,stretch,hard,continuous,main,pointsam_mask,target_nrmse,,0.09074898872781406,0.049952617801800124,0.13120805989930215,100,449,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+text,unseen,stretch,hard,continuous,main,pointsam_mask,non_target_rms_over_height,,-0.009922930571418156,-0.013561951299428792,-0.006230890200114717,100,449,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+text,unseen,stretch,hard,sensitivity_all_targets,main,raw,success_0,0.002,0.001666666666666666,-0.008333333333333335,0.011666666666666665,100,450,3,1,Frozen paired object-bootstrap contrast
+text,unseen,stretch,hard,sensitivity_all_targets,main,raw,success_1,0.005,0.001666666666666666,-0.008333333333333335,0.011666666666666665,100,450,3,1,Frozen paired object-bootstrap contrast
+text,unseen,stretch,hard,sensitivity_all_targets,main,raw,success_2,0.01,0.0012222222222222215,-0.011277777777777779,0.012833333333333332,100,450,3,1,Frozen paired object-bootstrap contrast
+text,unseen,stretch,hard,sensitivity_all_targets,main,raw,success_3,0.02,0.001432539682539681,-0.012714781746031752,0.015516369047619041,100,450,3,1,Frozen paired object-bootstrap contrast
+text,unseen,stretch,hard,sensitivity_all_targets,main,raw,success_4,0.05,0.060884920634920625,0.030161011904761902,0.09305565476190474,100,450,3,1,Frozen paired object-bootstrap contrast
+text,unseen,stretch,hard,sensitivity_all_targets,main,smooth16,success_0,0.002,-0.0008333333333333344,-0.011666666666666669,0.009999999999999998,100,450,3,1,Frozen paired object-bootstrap contrast
+text,unseen,stretch,hard,sensitivity_all_targets,main,smooth16,success_1,0.005,-0.0008333333333333344,-0.011666666666666669,0.009999999999999998,100,450,3,1,Frozen paired object-bootstrap contrast
+text,unseen,stretch,hard,sensitivity_all_targets,main,smooth16,success_2,0.01,-0.00044444444444444566,-0.012281944444444446,0.010833333333333334,100,450,3,1,Frozen paired object-bootstrap contrast
+text,unseen,stretch,hard,sensitivity_all_targets,main,smooth16,success_3,0.02,0.001289682539682539,-0.012349404761904761,0.01494513888888888,100,450,3,1,Frozen paired object-bootstrap contrast
+text,unseen,stretch,hard,sensitivity_all_targets,main,smooth16,success_4,0.05,0.022218253968253963,-0.009334226190476193,0.053377182539682475,100,450,3,1,Frozen paired object-bootstrap contrast
+text,unseen,stretch,hard,sensitivity_all_targets,main,pointsam_mask,success_0,0.002,0.006666666666666666,-0.006666666666666667,0.023333333333333334,100,450,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+text,unseen,stretch,hard,sensitivity_all_targets,main,pointsam_mask,success_1,0.005,-0.0008333333333333344,-0.02333333333333333,0.02,100,450,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+text,unseen,stretch,hard,sensitivity_all_targets,main,pointsam_mask,success_2,0.01,-0.0029444444444444457,-0.025,0.018834722222222204,100,450,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+text,unseen,stretch,hard,sensitivity_all_targets,main,pointsam_mask,success_3,0.02,-0.0008531746031746061,-0.025556547619047618,0.024310813492063474,100,450,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+text,unseen,stretch,hard,sensitivity_all_targets,main,pointsam_mask,success_4,0.05,-0.016805555555555563,-0.0604372023809524,0.027111309523809465,100,450,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+text,unseen,stretch,hard,sensitivity_valid_only_diagnostic,main,raw,success_0,0.002,0.001666666666666666,-0.008333333333333335,0.011666666666666665,100,449,3,1,Frozen paired object-bootstrap contrast
+text,unseen,stretch,hard,sensitivity_valid_only_diagnostic,main,raw,success_1,0.005,0.001666666666666666,-0.008333333333333335,0.011666666666666665,100,449,3,1,Frozen paired object-bootstrap contrast
+text,unseen,stretch,hard,sensitivity_valid_only_diagnostic,main,raw,success_2,0.01,0.0012222222222222215,-0.011277777777777779,0.012833333333333332,100,449,3,1,Frozen paired object-bootstrap contrast
+text,unseen,stretch,hard,sensitivity_valid_only_diagnostic,main,raw,success_3,0.02,0.001432539682539681,-0.012714781746031752,0.015516369047619041,100,449,3,1,Frozen paired object-bootstrap contrast
+text,unseen,stretch,hard,sensitivity_valid_only_diagnostic,main,raw,success_4,0.05,0.061440476190476184,0.030479563492063495,0.09382708333333332,100,449,3,1,Frozen paired object-bootstrap contrast
+text,unseen,stretch,hard,sensitivity_valid_only_diagnostic,main,smooth16,success_0,0.002,-0.0008333333333333344,-0.011666666666666669,0.009999999999999998,100,449,3,1,Frozen paired object-bootstrap contrast
+text,unseen,stretch,hard,sensitivity_valid_only_diagnostic,main,smooth16,success_1,0.005,-0.0008333333333333344,-0.011666666666666669,0.009999999999999998,100,449,3,1,Frozen paired object-bootstrap contrast
+text,unseen,stretch,hard,sensitivity_valid_only_diagnostic,main,smooth16,success_2,0.01,-0.00044444444444444566,-0.012281944444444446,0.010833333333333334,100,449,3,1,Frozen paired object-bootstrap contrast
+text,unseen,stretch,hard,sensitivity_valid_only_diagnostic,main,smooth16,success_3,0.02,0.001289682539682539,-0.012349404761904761,0.01494513888888888,100,449,3,1,Frozen paired object-bootstrap contrast
+text,unseen,stretch,hard,sensitivity_valid_only_diagnostic,main,smooth16,success_4,0.05,0.02277380952380952,-0.009123115079365087,0.05435446428571427,100,449,3,1,Frozen paired object-bootstrap contrast
+text,unseen,stretch,hard,sensitivity_valid_only_diagnostic,main,pointsam_mask,success_0,0.002,0.006666666666666666,-0.006666666666666667,0.023333333333333334,100,449,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+text,unseen,stretch,hard,sensitivity_valid_only_diagnostic,main,pointsam_mask,success_1,0.005,-0.0008333333333333344,-0.02333333333333333,0.02,100,449,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+text,unseen,stretch,hard,sensitivity_valid_only_diagnostic,main,pointsam_mask,success_2,0.01,-0.0029444444444444457,-0.025,0.018834722222222204,100,449,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+text,unseen,stretch,hard,sensitivity_valid_only_diagnostic,main,pointsam_mask,success_3,0.02,-0.0008531746031746061,-0.025556547619047618,0.024310813492063474,100,449,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+text,unseen,stretch,hard,sensitivity_valid_only_diagnostic,main,pointsam_mask,success_4,0.05,-0.016583333333333342,-0.0603530753968254,0.027275099206349192,100,449,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+text,unseen,bend,soft,continuous,main,raw,completion,,-0.14493036384620583,-0.1700278350267356,-0.12230155221336678,100,449,3,1,Frozen paired object-bootstrap contrast
+text,unseen,bend,soft,continuous,main,raw,target_nrmse,,0.06536712475677646,0.042796911659854824,0.09050661200533361,100,449,3,1,Frozen paired object-bootstrap contrast
+text,unseen,bend,soft,continuous,main,raw,non_target_rms_over_height,,-0.0496773658593311,-0.061925363745128324,-0.03856565709251589,100,449,3,1,Frozen paired object-bootstrap contrast
+text,unseen,bend,soft,continuous,main,smooth16,completion,,-0.25625885745392213,-0.2770169886530503,-0.23522486624866856,100,449,3,1,Frozen paired object-bootstrap contrast
+text,unseen,bend,soft,continuous,main,smooth16,target_nrmse,,0.24034093574574936,0.22085030328021893,0.2601044427658883,100,449,3,1,Frozen paired object-bootstrap contrast
+text,unseen,bend,soft,continuous,main,smooth16,non_target_rms_over_height,,-0.05325881001926573,-0.0656453159843365,-0.04191929676222705,100,449,3,1,Frozen paired object-bootstrap contrast
+text,unseen,bend,soft,continuous,main,pointsam_mask,completion,,-0.15496972206773177,-0.17751296554593532,-0.13203896543804927,100,449,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+text,unseen,bend,soft,continuous,main,pointsam_mask,target_nrmse,,0.1749627588980419,0.15314280859265597,0.19644983477625733,100,449,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+text,unseen,bend,soft,continuous,main,pointsam_mask,non_target_rms_over_height,,-0.03770669477820755,-0.045602738594695116,-0.03059106659087344,100,449,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+text,unseen,bend,soft,sensitivity_all_targets,main,raw,success_0,0.002,-0.01,-0.03,0.0,100,450,3,1,Frozen paired object-bootstrap contrast
+text,unseen,bend,soft,sensitivity_all_targets,main,raw,success_1,0.005,-0.01,-0.03,0.0,100,450,3,1,Frozen paired object-bootstrap contrast
+text,unseen,bend,soft,sensitivity_all_targets,main,raw,success_2,0.01,-0.009166666666666667,-0.03,0.0025,100,450,3,1,Frozen paired object-bootstrap contrast
+text,unseen,bend,soft,sensitivity_all_targets,main,raw,success_3,0.02,-0.005253968253968255,-0.03003234126984127,0.012008333333333327,100,450,3,1,Frozen paired object-bootstrap contrast
+text,unseen,bend,soft,sensitivity_all_targets,main,raw,success_4,0.05,-0.03592460317460318,-0.06315198412698415,-0.014241567460317465,100,450,3,1,Frozen paired object-bootstrap contrast
+text,unseen,bend,soft,sensitivity_all_targets,main,smooth16,success_0,0.002,-0.01,-0.03,0.0,100,450,3,1,Frozen paired object-bootstrap contrast
+text,unseen,bend,soft,sensitivity_all_targets,main,smooth16,success_1,0.005,-0.01,-0.03,0.0,100,450,3,1,Frozen paired object-bootstrap contrast
+text,unseen,bend,soft,sensitivity_all_targets,main,smooth16,success_2,0.01,-0.009166666666666667,-0.03,0.0025,100,450,3,1,Frozen paired object-bootstrap contrast
+text,unseen,bend,soft,sensitivity_all_targets,main,smooth16,success_3,0.02,-0.008253968253968253,-0.03381150793650794,0.009603174603174601,100,450,3,1,Frozen paired object-bootstrap contrast
+text,unseen,bend,soft,sensitivity_all_targets,main,smooth16,success_4,0.05,-0.05619841269841269,-0.08830158730158728,-0.028999801587301588,100,450,3,1,Frozen paired object-bootstrap contrast
+text,unseen,bend,soft,sensitivity_all_targets,main,pointsam_mask,success_0,0.002,0.0,0.0,0.0,100,450,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+text,unseen,bend,soft,sensitivity_all_targets,main,pointsam_mask,success_1,0.005,0.0,0.0,0.0,100,450,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+text,unseen,bend,soft,sensitivity_all_targets,main,pointsam_mask,success_2,0.01,0.0008333333333333333,0.0,0.0025,100,450,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+text,unseen,bend,soft,sensitivity_all_targets,main,pointsam_mask,success_3,0.02,0.00984126984126984,0.0035714285714285713,0.0176984126984127,100,450,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+text,unseen,bend,soft,sensitivity_all_targets,main,pointsam_mask,success_4,0.05,0.010039682539682538,-0.011699404761904763,0.031452579365079364,100,450,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+text,unseen,bend,soft,sensitivity_valid_only_diagnostic,main,raw,success_0,0.002,-0.01,-0.03,0.0,100,449,3,1,Frozen paired object-bootstrap contrast
+text,unseen,bend,soft,sensitivity_valid_only_diagnostic,main,raw,success_1,0.005,-0.01,-0.03,0.0,100,449,3,1,Frozen paired object-bootstrap contrast
+text,unseen,bend,soft,sensitivity_valid_only_diagnostic,main,raw,success_2,0.01,-0.009166666666666667,-0.03,0.0025,100,449,3,1,Frozen paired object-bootstrap contrast
+text,unseen,bend,soft,sensitivity_valid_only_diagnostic,main,raw,success_3,0.02,-0.005253968253968255,-0.03003234126984127,0.012008333333333327,100,449,3,1,Frozen paired object-bootstrap contrast
+text,unseen,bend,soft,sensitivity_valid_only_diagnostic,main,raw,success_4,0.05,-0.03592460317460318,-0.06315198412698415,-0.014241567460317465,100,449,3,1,Frozen paired object-bootstrap contrast
+text,unseen,bend,soft,sensitivity_valid_only_diagnostic,main,smooth16,success_0,0.002,-0.01,-0.03,0.0,100,449,3,1,Frozen paired object-bootstrap contrast
+text,unseen,bend,soft,sensitivity_valid_only_diagnostic,main,smooth16,success_1,0.005,-0.01,-0.03,0.0,100,449,3,1,Frozen paired object-bootstrap contrast
+text,unseen,bend,soft,sensitivity_valid_only_diagnostic,main,smooth16,success_2,0.01,-0.009166666666666667,-0.03,0.0025,100,449,3,1,Frozen paired object-bootstrap contrast
+text,unseen,bend,soft,sensitivity_valid_only_diagnostic,main,smooth16,success_3,0.02,-0.008253968253968253,-0.03381150793650794,0.009603174603174601,100,449,3,1,Frozen paired object-bootstrap contrast
+text,unseen,bend,soft,sensitivity_valid_only_diagnostic,main,smooth16,success_4,0.05,-0.05619841269841269,-0.08830158730158728,-0.028999801587301588,100,449,3,1,Frozen paired object-bootstrap contrast
+text,unseen,bend,soft,sensitivity_valid_only_diagnostic,main,pointsam_mask,success_0,0.002,0.0,0.0,0.0,100,449,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+text,unseen,bend,soft,sensitivity_valid_only_diagnostic,main,pointsam_mask,success_1,0.005,0.0,0.0,0.0,100,449,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+text,unseen,bend,soft,sensitivity_valid_only_diagnostic,main,pointsam_mask,success_2,0.01,0.0008333333333333333,0.0,0.0025,100,449,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+text,unseen,bend,soft,sensitivity_valid_only_diagnostic,main,pointsam_mask,success_3,0.02,0.00984126984126984,0.0035714285714285713,0.0176984126984127,100,449,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+text,unseen,bend,soft,sensitivity_valid_only_diagnostic,main,pointsam_mask,success_4,0.05,0.010039682539682538,-0.011699404761904763,0.031452579365079364,100,449,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+text,unseen,bend,hard,continuous,main,raw,completion,,0.05234619406133918,0.025242856575431013,0.07828765020431967,100,449,3,1,Frozen paired object-bootstrap contrast
+text,unseen,bend,hard,continuous,main,raw,target_nrmse,,-0.06550428958374292,-0.08956459061903267,-0.04059136413069543,100,449,3,1,Frozen paired object-bootstrap contrast
+text,unseen,bend,hard,continuous,main,raw,non_target_rms_over_height,,-0.008053481788528856,-0.015436093006210497,-0.002194701584326054,100,449,3,1,Frozen paired object-bootstrap contrast
+text,unseen,bend,hard,continuous,main,smooth16,completion,,-0.08846153038541404,-0.1143733391474172,-0.062421102854459586,100,449,3,1,Frozen paired object-bootstrap contrast
+text,unseen,bend,hard,continuous,main,smooth16,target_nrmse,,0.10667258573039475,0.08092519396561039,0.13237061949208853,100,449,3,1,Frozen paired object-bootstrap contrast
+text,unseen,bend,hard,continuous,main,smooth16,non_target_rms_over_height,,-0.02204085959204022,-0.030380535460575932,-0.015010642646394118,100,449,3,1,Frozen paired object-bootstrap contrast
+text,unseen,bend,hard,continuous,main,pointsam_mask,completion,,-0.06278136835025698,-0.10239692066870629,-0.020263218547160386,100,449,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+text,unseen,bend,hard,continuous,main,pointsam_mask,target_nrmse,,0.08689212017717096,0.044829744172975465,0.12786620297581033,100,449,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+text,unseen,bend,hard,continuous,main,pointsam_mask,non_target_rms_over_height,,-0.020959819009800155,-0.03127274000747047,-0.01132628475202464,100,449,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+text,unseen,bend,hard,sensitivity_all_targets,main,raw,success_0,0.002,0.001666666666666666,-0.008333333333333335,0.011666666666666665,100,450,3,1,Frozen paired object-bootstrap contrast
+text,unseen,bend,hard,sensitivity_all_targets,main,raw,success_1,0.005,0.001666666666666666,-0.008333333333333335,0.011666666666666665,100,450,3,1,Frozen paired object-bootstrap contrast
+text,unseen,bend,hard,sensitivity_all_targets,main,raw,success_2,0.01,0.002222222222222221,-0.00888888888888889,0.013055555555555555,100,450,3,1,Frozen paired object-bootstrap contrast
+text,unseen,bend,hard,sensitivity_all_targets,main,raw,success_3,0.02,0.0066666666666666645,-0.007389087301587303,0.020033730158730126,100,450,3,1,Frozen paired object-bootstrap contrast
+text,unseen,bend,hard,sensitivity_all_targets,main,raw,success_4,0.05,0.05058730158730158,0.023682242063492058,0.07769841269841268,100,450,3,1,Frozen paired object-bootstrap contrast
+text,unseen,bend,hard,sensitivity_all_targets,main,smooth16,success_0,0.002,-0.0008333333333333344,-0.011666666666666669,0.009999999999999998,100,450,3,1,Frozen paired object-bootstrap contrast
+text,unseen,bend,hard,sensitivity_all_targets,main,smooth16,success_1,0.005,-0.0008333333333333344,-0.011666666666666669,0.009999999999999998,100,450,3,1,Frozen paired object-bootstrap contrast
+text,unseen,bend,hard,sensitivity_all_targets,main,smooth16,success_2,0.01,-0.0011111111111111105,-0.012506944444444446,0.010555555555555554,100,450,3,1,Frozen paired object-bootstrap contrast
+text,unseen,bend,hard,sensitivity_all_targets,main,smooth16,success_3,0.02,-0.010500000000000002,-0.027777976190476193,0.005659920634920615,100,450,3,1,Frozen paired object-bootstrap contrast
+text,unseen,bend,hard,sensitivity_all_targets,main,smooth16,success_4,0.05,-0.008198412698412705,-0.03633472222222223,0.018301984126984115,100,450,3,1,Frozen paired object-bootstrap contrast
+text,unseen,bend,hard,sensitivity_all_targets,main,pointsam_mask,success_0,0.002,-0.0008333333333333344,-0.02333333333333333,0.02,100,450,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+text,unseen,bend,hard,sensitivity_all_targets,main,pointsam_mask,success_1,0.005,-0.0008333333333333344,-0.02333333333333333,0.02,100,450,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+text,unseen,bend,hard,sensitivity_all_targets,main,pointsam_mask,success_2,0.01,0.0022222222222222227,-0.01916666666666667,0.023611111111111107,100,450,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+text,unseen,bend,hard,sensitivity_all_targets,main,pointsam_mask,success_3,0.02,-0.007166666666666668,-0.03123928571428571,0.01731805555555555,100,450,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+text,unseen,bend,hard,sensitivity_all_targets,main,pointsam_mask,success_4,0.05,-0.03231746031746033,-0.0720172619047619,0.007937896825396798,100,450,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+text,unseen,bend,hard,sensitivity_valid_only_diagnostic,main,raw,success_0,0.002,0.001666666666666666,-0.008333333333333335,0.011666666666666665,100,449,3,1,Frozen paired object-bootstrap contrast
+text,unseen,bend,hard,sensitivity_valid_only_diagnostic,main,raw,success_1,0.005,0.001666666666666666,-0.008333333333333335,0.011666666666666665,100,449,3,1,Frozen paired object-bootstrap contrast
+text,unseen,bend,hard,sensitivity_valid_only_diagnostic,main,raw,success_2,0.01,0.002222222222222221,-0.00888888888888889,0.013055555555555555,100,449,3,1,Frozen paired object-bootstrap contrast
+text,unseen,bend,hard,sensitivity_valid_only_diagnostic,main,raw,success_3,0.02,0.006777777777777776,-0.007293849206349208,0.02034206349206348,100,449,3,1,Frozen paired object-bootstrap contrast
+text,unseen,bend,hard,sensitivity_valid_only_diagnostic,main,raw,success_4,0.05,0.051142857142857136,0.024118650793650786,0.07842182539682535,100,449,3,1,Frozen paired object-bootstrap contrast
+text,unseen,bend,hard,sensitivity_valid_only_diagnostic,main,smooth16,success_0,0.002,-0.0008333333333333344,-0.011666666666666669,0.009999999999999998,100,449,3,1,Frozen paired object-bootstrap contrast
+text,unseen,bend,hard,sensitivity_valid_only_diagnostic,main,smooth16,success_1,0.005,-0.0008333333333333344,-0.011666666666666669,0.009999999999999998,100,449,3,1,Frozen paired object-bootstrap contrast
+text,unseen,bend,hard,sensitivity_valid_only_diagnostic,main,smooth16,success_2,0.01,-0.0011111111111111105,-0.012506944444444446,0.010555555555555554,100,449,3,1,Frozen paired object-bootstrap contrast
+text,unseen,bend,hard,sensitivity_valid_only_diagnostic,main,smooth16,success_3,0.02,-0.010388888888888892,-0.02767480158730159,0.005724206349206318,100,449,3,1,Frozen paired object-bootstrap contrast
+text,unseen,bend,hard,sensitivity_valid_only_diagnostic,main,smooth16,success_4,0.05,-0.007642857142857149,-0.036000000000000004,0.019190674603174585,100,449,3,1,Frozen paired object-bootstrap contrast
+text,unseen,bend,hard,sensitivity_valid_only_diagnostic,main,pointsam_mask,success_0,0.002,-0.0008333333333333344,-0.02333333333333333,0.02,100,449,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+text,unseen,bend,hard,sensitivity_valid_only_diagnostic,main,pointsam_mask,success_1,0.005,-0.0008333333333333344,-0.02333333333333333,0.02,100,449,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+text,unseen,bend,hard,sensitivity_valid_only_diagnostic,main,pointsam_mask,success_2,0.01,0.0022222222222222227,-0.01916666666666667,0.023611111111111107,100,449,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+text,unseen,bend,hard,sensitivity_valid_only_diagnostic,main,pointsam_mask,success_3,0.02,-0.00705555555555556,-0.03119900793650793,0.017373611111111104,100,449,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+text,unseen,bend,hard,sensitivity_valid_only_diagnostic,main,pointsam_mask,success_4,0.05,-0.03242857142857144,-0.07211944444444446,0.007718452380952314,100,449,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+click,seen,stretch,soft,continuous,main,raw,completion,,0.31767569293472925,0.26861062997110574,0.3630414057936798,55,470,3,1,Frozen paired object-bootstrap contrast
+click,seen,stretch,soft,continuous,main,raw,target_nrmse,,-0.37198355061768895,-0.41168577734039086,-0.3264941234764077,55,470,3,1,Frozen paired object-bootstrap contrast
+click,seen,stretch,soft,continuous,main,raw,non_target_rms_over_height,,0.0005693097296099115,-0.0030672767655481473,0.003974083771658819,55,470,3,1,Frozen paired object-bootstrap contrast
+click,seen,stretch,soft,continuous,main,smooth16,completion,,-0.014759178394695047,-0.06768847502632697,0.03432078864723766,55,470,3,1,Frozen paired object-bootstrap contrast
+click,seen,stretch,soft,continuous,main,smooth16,target_nrmse,,-0.001683322630496982,-0.046337753108255005,0.04671541405283619,55,470,3,1,Frozen paired object-bootstrap contrast
+click,seen,stretch,soft,continuous,main,smooth16,non_target_rms_over_height,,-0.014258379379803801,-0.01949232092890297,-0.009482241807352665,55,470,3,1,Frozen paired object-bootstrap contrast
+click,seen,stretch,soft,continuous,main,pointsam_mask,completion,,-0.11163209334509494,-0.15577207913325994,-0.06955397028117451,55,470,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+click,seen,stretch,soft,continuous,main,pointsam_mask,target_nrmse,,0.14931291266047694,0.10614586418516961,0.19543556509367335,55,470,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+click,seen,stretch,soft,continuous,main,pointsam_mask,non_target_rms_over_height,,-0.015365885606756823,-0.019753426664227667,-0.011348631117811694,55,470,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+click,seen,stretch,soft,sensitivity_all_targets,main,raw,success_0,0.002,0.06338190378456483,0.03412400617298201,0.09777522933869219,55,470,3,1,Frozen paired object-bootstrap contrast
+click,seen,stretch,soft,sensitivity_all_targets,main,raw,success_1,0.005,0.13122131350597735,0.08107546465717858,0.1862702037270489,55,470,3,1,Frozen paired object-bootstrap contrast
+click,seen,stretch,soft,sensitivity_all_targets,main,raw,success_2,0.01,0.27689279595949157,0.21487458211192423,0.346362153146811,55,470,3,1,Frozen paired object-bootstrap contrast
+click,seen,stretch,soft,sensitivity_all_targets,main,raw,success_3,0.02,0.3808636011853679,0.3052204295438156,0.45715449443013007,55,470,3,1,Frozen paired object-bootstrap contrast
+click,seen,stretch,soft,sensitivity_all_targets,main,raw,success_4,0.05,0.44910654719291104,0.3744005452635198,0.5192732886450604,55,470,3,1,Frozen paired object-bootstrap contrast
+click,seen,stretch,soft,sensitivity_all_targets,main,smooth16,success_0,0.002,0.039921019430823344,0.015495431434682135,0.06936664066364698,55,470,3,1,Frozen paired object-bootstrap contrast
+click,seen,stretch,soft,sensitivity_all_targets,main,smooth16,success_1,0.005,0.09207461034141706,0.05380530514459085,0.13408686284342797,55,470,3,1,Frozen paired object-bootstrap contrast
+click,seen,stretch,soft,sensitivity_all_targets,main,smooth16,success_2,0.01,0.16015875230317903,0.08886082259707508,0.2299976289820869,55,470,3,1,Frozen paired object-bootstrap contrast
+click,seen,stretch,soft,sensitivity_all_targets,main,smooth16,success_3,0.02,0.24293250016204715,0.161985222831128,0.32322548885599756,55,470,3,1,Frozen paired object-bootstrap contrast
+click,seen,stretch,soft,sensitivity_all_targets,main,smooth16,success_4,0.05,0.22183493723874534,0.14117578306792938,0.30532050078949224,55,470,3,1,Frozen paired object-bootstrap contrast
+click,seen,stretch,soft,sensitivity_all_targets,main,pointsam_mask,success_0,0.002,0.040054780716062464,0.011341124894750655,0.07157926575294578,55,470,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+click,seen,stretch,soft,sensitivity_all_targets,main,pointsam_mask,success_1,0.005,0.054078310999131046,0.007853530240868144,0.1004099439889156,55,470,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+click,seen,stretch,soft,sensitivity_all_targets,main,pointsam_mask,success_2,0.01,0.08926243873662497,0.042410317200052075,0.1350020388173399,55,470,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+click,seen,stretch,soft,sensitivity_all_targets,main,pointsam_mask,success_3,0.02,0.08092215904438206,0.02020202356819308,0.14341495181826935,55,470,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+click,seen,stretch,soft,sensitivity_all_targets,main,pointsam_mask,success_4,0.05,-0.06402292596789362,-0.14964357996500854,0.016212742641387813,55,470,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+click,seen,stretch,soft,sensitivity_valid_only_diagnostic,main,raw,success_0,0.002,0.06338190378456483,0.03412400617298201,0.09777522933869219,55,470,3,1,Frozen paired object-bootstrap contrast
+click,seen,stretch,soft,sensitivity_valid_only_diagnostic,main,raw,success_1,0.005,0.13122131350597735,0.08107546465717858,0.1862702037270489,55,470,3,1,Frozen paired object-bootstrap contrast
+click,seen,stretch,soft,sensitivity_valid_only_diagnostic,main,raw,success_2,0.01,0.27689279595949157,0.21487458211192423,0.346362153146811,55,470,3,1,Frozen paired object-bootstrap contrast
+click,seen,stretch,soft,sensitivity_valid_only_diagnostic,main,raw,success_3,0.02,0.3808636011853679,0.3052204295438156,0.45715449443013007,55,470,3,1,Frozen paired object-bootstrap contrast
+click,seen,stretch,soft,sensitivity_valid_only_diagnostic,main,raw,success_4,0.05,0.44910654719291104,0.3744005452635198,0.5192732886450604,55,470,3,1,Frozen paired object-bootstrap contrast
+click,seen,stretch,soft,sensitivity_valid_only_diagnostic,main,smooth16,success_0,0.002,0.039921019430823344,0.015495431434682135,0.06936664066364698,55,470,3,1,Frozen paired object-bootstrap contrast
+click,seen,stretch,soft,sensitivity_valid_only_diagnostic,main,smooth16,success_1,0.005,0.09207461034141706,0.05380530514459085,0.13408686284342797,55,470,3,1,Frozen paired object-bootstrap contrast
+click,seen,stretch,soft,sensitivity_valid_only_diagnostic,main,smooth16,success_2,0.01,0.16015875230317903,0.08886082259707508,0.2299976289820869,55,470,3,1,Frozen paired object-bootstrap contrast
+click,seen,stretch,soft,sensitivity_valid_only_diagnostic,main,smooth16,success_3,0.02,0.24293250016204715,0.161985222831128,0.32322548885599756,55,470,3,1,Frozen paired object-bootstrap contrast
+click,seen,stretch,soft,sensitivity_valid_only_diagnostic,main,smooth16,success_4,0.05,0.22183493723874534,0.14117578306792938,0.30532050078949224,55,470,3,1,Frozen paired object-bootstrap contrast
+click,seen,stretch,soft,sensitivity_valid_only_diagnostic,main,pointsam_mask,success_0,0.002,0.040054780716062464,0.011341124894750655,0.07157926575294578,55,470,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+click,seen,stretch,soft,sensitivity_valid_only_diagnostic,main,pointsam_mask,success_1,0.005,0.054078310999131046,0.007853530240868144,0.1004099439889156,55,470,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+click,seen,stretch,soft,sensitivity_valid_only_diagnostic,main,pointsam_mask,success_2,0.01,0.08926243873662497,0.042410317200052075,0.1350020388173399,55,470,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+click,seen,stretch,soft,sensitivity_valid_only_diagnostic,main,pointsam_mask,success_3,0.02,0.08092215904438206,0.02020202356819308,0.14341495181826935,55,470,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+click,seen,stretch,soft,sensitivity_valid_only_diagnostic,main,pointsam_mask,success_4,0.05,-0.06402292596789362,-0.14964357996500854,0.016212742641387813,55,470,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+click,seen,stretch,hard,continuous,main,raw,completion,,0.3553266197729492,0.3049398172598327,0.4009475007504936,55,470,3,1,Frozen paired object-bootstrap contrast
+click,seen,stretch,hard,continuous,main,raw,target_nrmse,,-0.3851251597634426,-0.4273158965818824,-0.3368322229058182,55,470,3,1,Frozen paired object-bootstrap contrast
+click,seen,stretch,hard,continuous,main,raw,non_target_rms_over_height,,0.004967854032011589,0.001264752896877023,0.00856044120885177,55,470,3,1,Frozen paired object-bootstrap contrast
+click,seen,stretch,hard,continuous,main,smooth16,completion,,-0.0386541122487914,-0.08863317515130804,0.007443097292316532,55,470,3,1,Frozen paired object-bootstrap contrast
+click,seen,stretch,hard,continuous,main,smooth16,target_nrmse,,0.021160081040451684,-0.024388652349730894,0.07044221068071488,55,470,3,1,Frozen paired object-bootstrap contrast
+click,seen,stretch,hard,continuous,main,smooth16,non_target_rms_over_height,,-0.011694362855369017,-0.01664910041448952,-0.007152441723337966,55,470,3,1,Frozen paired object-bootstrap contrast
+click,seen,stretch,hard,continuous,main,pointsam_mask,completion,,-0.016517033805047696,-0.0706196127108783,0.03504368844389683,55,470,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+click,seen,stretch,hard,continuous,main,pointsam_mask,target_nrmse,,0.0019458374583190333,-0.05700887469660301,0.06153136470601792,55,470,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+click,seen,stretch,hard,continuous,main,pointsam_mask,non_target_rms_over_height,,-0.0043651420699759936,-0.010852706370012455,0.0009205583847773009,55,470,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+click,seen,stretch,hard,sensitivity_all_targets,main,raw,success_0,0.002,0.06273582691299777,0.03400245958911926,0.0969009887268815,55,470,3,1,Frozen paired object-bootstrap contrast
+click,seen,stretch,hard,sensitivity_all_targets,main,raw,success_1,0.005,0.09973292917270508,0.06286190026386106,0.14144519823922835,55,470,3,1,Frozen paired object-bootstrap contrast
+click,seen,stretch,hard,sensitivity_all_targets,main,raw,success_2,0.01,0.2220214240636461,0.15846328401905288,0.2881159562876003,55,470,3,1,Frozen paired object-bootstrap contrast
+click,seen,stretch,hard,sensitivity_all_targets,main,raw,success_3,0.02,0.3914789373224126,0.31868127267647184,0.46341921004591086,55,470,3,1,Frozen paired object-bootstrap contrast
+click,seen,stretch,hard,sensitivity_all_targets,main,raw,success_4,0.05,0.5293290321581036,0.4454235838074233,0.6055381782981392,55,470,3,1,Frozen paired object-bootstrap contrast
+click,seen,stretch,hard,sensitivity_all_targets,main,smooth16,success_0,0.002,0.004204807667692823,-0.009934650725091901,0.0197664084783745,55,470,3,1,Frozen paired object-bootstrap contrast
+click,seen,stretch,hard,sensitivity_all_targets,main,smooth16,success_1,0.005,0.011823708374828823,-0.018346199043590503,0.037495489966253265,55,470,3,1,Frozen paired object-bootstrap contrast
+click,seen,stretch,hard,sensitivity_all_targets,main,smooth16,success_2,0.01,0.045261433354075564,-0.02647284350256013,0.10928122556276074,55,470,3,1,Frozen paired object-bootstrap contrast
+click,seen,stretch,hard,sensitivity_all_targets,main,smooth16,success_3,0.02,0.1269053514778184,0.06664913153802546,0.19039962023355728,55,470,3,1,Frozen paired object-bootstrap contrast
+click,seen,stretch,hard,sensitivity_all_targets,main,smooth16,success_4,0.05,0.14993564789203737,0.07907210710535231,0.2224510302655254,55,470,3,1,Frozen paired object-bootstrap contrast
+click,seen,stretch,hard,sensitivity_all_targets,main,pointsam_mask,success_0,0.002,-0.029236699893453972,-0.06183879294562944,0.0014424519157371207,55,470,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+click,seen,stretch,hard,sensitivity_all_targets,main,pointsam_mask,success_1,0.005,-0.031099648781178293,-0.07129634723735166,0.009024179159814653,55,470,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+click,seen,stretch,hard,sensitivity_all_targets,main,pointsam_mask,success_2,0.01,0.019362923399494924,-0.031970129312029014,0.06906121107982877,55,470,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+click,seen,stretch,hard,sensitivity_all_targets,main,pointsam_mask,success_3,0.02,0.10689041046805707,0.029222704341428995,0.17914031633276195,55,470,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+click,seen,stretch,hard,sensitivity_all_targets,main,pointsam_mask,success_4,0.05,0.08602800718256386,-0.0011448142467563038,0.16567344523653535,55,470,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+click,seen,stretch,hard,sensitivity_valid_only_diagnostic,main,raw,success_0,0.002,0.06273582691299777,0.03400245958911926,0.0969009887268815,55,470,3,1,Frozen paired object-bootstrap contrast
+click,seen,stretch,hard,sensitivity_valid_only_diagnostic,main,raw,success_1,0.005,0.09973292917270508,0.06286190026386106,0.14144519823922835,55,470,3,1,Frozen paired object-bootstrap contrast
+click,seen,stretch,hard,sensitivity_valid_only_diagnostic,main,raw,success_2,0.01,0.2220214240636461,0.15846328401905288,0.2881159562876003,55,470,3,1,Frozen paired object-bootstrap contrast
+click,seen,stretch,hard,sensitivity_valid_only_diagnostic,main,raw,success_3,0.02,0.3914789373224126,0.31868127267647184,0.46341921004591086,55,470,3,1,Frozen paired object-bootstrap contrast
+click,seen,stretch,hard,sensitivity_valid_only_diagnostic,main,raw,success_4,0.05,0.5293290321581036,0.4454235838074233,0.6055381782981392,55,470,3,1,Frozen paired object-bootstrap contrast
+click,seen,stretch,hard,sensitivity_valid_only_diagnostic,main,smooth16,success_0,0.002,0.004204807667692823,-0.009934650725091901,0.0197664084783745,55,470,3,1,Frozen paired object-bootstrap contrast
+click,seen,stretch,hard,sensitivity_valid_only_diagnostic,main,smooth16,success_1,0.005,0.011823708374828823,-0.018346199043590503,0.037495489966253265,55,470,3,1,Frozen paired object-bootstrap contrast
+click,seen,stretch,hard,sensitivity_valid_only_diagnostic,main,smooth16,success_2,0.01,0.045261433354075564,-0.02647284350256013,0.10928122556276074,55,470,3,1,Frozen paired object-bootstrap contrast
+click,seen,stretch,hard,sensitivity_valid_only_diagnostic,main,smooth16,success_3,0.02,0.1269053514778184,0.06664913153802546,0.19039962023355728,55,470,3,1,Frozen paired object-bootstrap contrast
+click,seen,stretch,hard,sensitivity_valid_only_diagnostic,main,smooth16,success_4,0.05,0.14993564789203737,0.07907210710535231,0.2224510302655254,55,470,3,1,Frozen paired object-bootstrap contrast
+click,seen,stretch,hard,sensitivity_valid_only_diagnostic,main,pointsam_mask,success_0,0.002,-0.029236699893453972,-0.06183879294562944,0.0014424519157371207,55,470,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+click,seen,stretch,hard,sensitivity_valid_only_diagnostic,main,pointsam_mask,success_1,0.005,-0.031099648781178293,-0.07129634723735166,0.009024179159814653,55,470,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+click,seen,stretch,hard,sensitivity_valid_only_diagnostic,main,pointsam_mask,success_2,0.01,0.019362923399494924,-0.031970129312029014,0.06906121107982877,55,470,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+click,seen,stretch,hard,sensitivity_valid_only_diagnostic,main,pointsam_mask,success_3,0.02,0.10689041046805707,0.029222704341428995,0.17914031633276195,55,470,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+click,seen,stretch,hard,sensitivity_valid_only_diagnostic,main,pointsam_mask,success_4,0.05,0.08602800718256386,-0.0011448142467563038,0.16567344523653535,55,470,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+click,seen,bend,soft,continuous,main,raw,completion,,0.3083314719934815,0.25851304718669954,0.3541558378080604,55,470,3,1,Frozen paired object-bootstrap contrast
+click,seen,bend,soft,continuous,main,raw,target_nrmse,,-0.3643184340143774,-0.4037691964200456,-0.3188772457765205,55,470,3,1,Frozen paired object-bootstrap contrast
+click,seen,bend,soft,continuous,main,raw,non_target_rms_over_height,,-0.0002605892340846559,-0.0066122861780480964,0.005712232499580843,55,470,3,1,Frozen paired object-bootstrap contrast
+click,seen,bend,soft,continuous,main,smooth16,completion,,-0.020339001027029107,-0.07475177028252088,0.031199306949480275,55,470,3,1,Frozen paired object-bootstrap contrast
+click,seen,bend,soft,continuous,main,smooth16,target_nrmse,,0.004830147025338852,-0.04133371493608172,0.053451850708369886,55,470,3,1,Frozen paired object-bootstrap contrast
+click,seen,bend,soft,continuous,main,smooth16,non_target_rms_over_height,,-0.026982673479762003,-0.03841316365407691,-0.017428064288848407,55,470,3,1,Frozen paired object-bootstrap contrast
+click,seen,bend,soft,continuous,main,pointsam_mask,completion,,-0.1141196383356126,-0.1568020025565731,-0.07381104236348021,55,470,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+click,seen,bend,soft,continuous,main,pointsam_mask,target_nrmse,,0.15141694189088742,0.11006965167402515,0.19598832278882886,55,470,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+click,seen,bend,soft,continuous,main,pointsam_mask,non_target_rms_over_height,,-0.024125859899685412,-0.03128419385257058,-0.017532716554628756,55,470,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+click,seen,bend,soft,sensitivity_all_targets,main,raw,success_0,0.002,0.05606970585436972,0.03379282546351874,0.08116060995105108,55,470,3,1,Frozen paired object-bootstrap contrast
+click,seen,bend,soft,sensitivity_all_targets,main,raw,success_1,0.005,0.09724283090420925,0.061670745149409255,0.1354650938063022,55,470,3,1,Frozen paired object-bootstrap contrast
+click,seen,bend,soft,sensitivity_all_targets,main,raw,success_2,0.01,0.1675797828218624,0.11414969857842394,0.22325945376263814,55,470,3,1,Frozen paired object-bootstrap contrast
+click,seen,bend,soft,sensitivity_all_targets,main,raw,success_3,0.02,0.29885803639794034,0.23347274256344241,0.3675861900039824,55,470,3,1,Frozen paired object-bootstrap contrast
+click,seen,bend,soft,sensitivity_all_targets,main,raw,success_4,0.05,0.41947252510440713,0.343217760904867,0.4925004690370284,55,470,3,1,Frozen paired object-bootstrap contrast
+click,seen,bend,soft,sensitivity_all_targets,main,smooth16,success_0,0.002,0.031395748858984156,0.013453894592024842,0.05131894326300838,55,470,3,1,Frozen paired object-bootstrap contrast
+click,seen,bend,soft,sensitivity_all_targets,main,smooth16,success_1,0.005,0.06373393841947642,0.03740080991687862,0.09180931634000489,55,470,3,1,Frozen paired object-bootstrap contrast
+click,seen,bend,soft,sensitivity_all_targets,main,smooth16,success_2,0.01,0.07723732357709223,-0.0013149739347082564,0.14486247262225538,55,470,3,1,Frozen paired object-bootstrap contrast
+click,seen,bend,soft,sensitivity_all_targets,main,smooth16,success_3,0.02,0.16393133157754525,0.10250567849483924,0.2268519806761892,55,470,3,1,Frozen paired object-bootstrap contrast
+click,seen,bend,soft,sensitivity_all_targets,main,smooth16,success_4,0.05,0.2116784662717001,0.13131275694418018,0.29381852245627227,55,470,3,1,Frozen paired object-bootstrap contrast
+click,seen,bend,soft,sensitivity_all_targets,main,pointsam_mask,success_0,0.002,0.03110418118296269,0.0072664600368119265,0.055793244866905574,55,470,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+click,seen,bend,soft,sensitivity_all_targets,main,pointsam_mask,success_1,0.005,0.016052763995147844,-0.019647483637552948,0.04943896103808992,55,470,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+click,seen,bend,soft,sensitivity_all_targets,main,pointsam_mask,success_2,0.01,0.020601234563612614,-0.029070136773584755,0.06849275379271062,55,470,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+click,seen,bend,soft,sensitivity_all_targets,main,pointsam_mask,success_3,0.02,0.07785289692152439,0.02607883592928236,0.13669002299670185,55,470,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+click,seen,bend,soft,sensitivity_all_targets,main,pointsam_mask,success_4,0.05,0.025856675481059726,-0.035570452781280876,0.08724924390617153,55,470,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+click,seen,bend,soft,sensitivity_valid_only_diagnostic,main,raw,success_0,0.002,0.05606970585436972,0.03379282546351874,0.08116060995105108,55,470,3,1,Frozen paired object-bootstrap contrast
+click,seen,bend,soft,sensitivity_valid_only_diagnostic,main,raw,success_1,0.005,0.09724283090420925,0.061670745149409255,0.1354650938063022,55,470,3,1,Frozen paired object-bootstrap contrast
+click,seen,bend,soft,sensitivity_valid_only_diagnostic,main,raw,success_2,0.01,0.1675797828218624,0.11414969857842394,0.22325945376263814,55,470,3,1,Frozen paired object-bootstrap contrast
+click,seen,bend,soft,sensitivity_valid_only_diagnostic,main,raw,success_3,0.02,0.29885803639794034,0.23347274256344241,0.3675861900039824,55,470,3,1,Frozen paired object-bootstrap contrast
+click,seen,bend,soft,sensitivity_valid_only_diagnostic,main,raw,success_4,0.05,0.41947252510440713,0.343217760904867,0.4925004690370284,55,470,3,1,Frozen paired object-bootstrap contrast
+click,seen,bend,soft,sensitivity_valid_only_diagnostic,main,smooth16,success_0,0.002,0.031395748858984156,0.013453894592024842,0.05131894326300838,55,470,3,1,Frozen paired object-bootstrap contrast
+click,seen,bend,soft,sensitivity_valid_only_diagnostic,main,smooth16,success_1,0.005,0.06373393841947642,0.03740080991687862,0.09180931634000489,55,470,3,1,Frozen paired object-bootstrap contrast
+click,seen,bend,soft,sensitivity_valid_only_diagnostic,main,smooth16,success_2,0.01,0.07723732357709223,-0.0013149739347082564,0.14486247262225538,55,470,3,1,Frozen paired object-bootstrap contrast
+click,seen,bend,soft,sensitivity_valid_only_diagnostic,main,smooth16,success_3,0.02,0.16393133157754525,0.10250567849483924,0.2268519806761892,55,470,3,1,Frozen paired object-bootstrap contrast
+click,seen,bend,soft,sensitivity_valid_only_diagnostic,main,smooth16,success_4,0.05,0.2116784662717001,0.13131275694418018,0.29381852245627227,55,470,3,1,Frozen paired object-bootstrap contrast
+click,seen,bend,soft,sensitivity_valid_only_diagnostic,main,pointsam_mask,success_0,0.002,0.03110418118296269,0.0072664600368119265,0.055793244866905574,55,470,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+click,seen,bend,soft,sensitivity_valid_only_diagnostic,main,pointsam_mask,success_1,0.005,0.016052763995147844,-0.019647483637552948,0.04943896103808992,55,470,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+click,seen,bend,soft,sensitivity_valid_only_diagnostic,main,pointsam_mask,success_2,0.01,0.020601234563612614,-0.029070136773584755,0.06849275379271062,55,470,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+click,seen,bend,soft,sensitivity_valid_only_diagnostic,main,pointsam_mask,success_3,0.02,0.07785289692152439,0.02607883592928236,0.13669002299670185,55,470,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+click,seen,bend,soft,sensitivity_valid_only_diagnostic,main,pointsam_mask,success_4,0.05,0.025856675481059726,-0.035570452781280876,0.08724924390617153,55,470,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+click,seen,bend,hard,continuous,main,raw,completion,,0.34425602855878995,0.29282609929141507,0.39063399263033755,55,470,3,1,Frozen paired object-bootstrap contrast
+click,seen,bend,hard,continuous,main,raw,target_nrmse,,-0.37673315022469195,-0.4191585222719417,-0.3283875163868686,55,470,3,1,Frozen paired object-bootstrap contrast
+click,seen,bend,hard,continuous,main,raw,non_target_rms_over_height,,0.006981269058208085,0.0004544393242556649,0.013368607410859615,55,470,3,1,Frozen paired object-bootstrap contrast
+click,seen,bend,hard,continuous,main,smooth16,completion,,-0.04807950204057143,-0.09955818396768179,3.92051315172553e-05,55,470,3,1,Frozen paired object-bootstrap contrast
+click,seen,bend,hard,continuous,main,smooth16,target_nrmse,,0.029192815003872424,-0.01759848825777354,0.0796671690924981,55,470,3,1,Frozen paired object-bootstrap contrast
+click,seen,bend,hard,continuous,main,smooth16,non_target_rms_over_height,,-0.023097240053749715,-0.03353763780464985,-0.013919682929151966,55,470,3,1,Frozen paired object-bootstrap contrast
+click,seen,bend,hard,continuous,main,pointsam_mask,completion,,-0.01721199266243498,-0.0684957929398836,0.03029282256583032,55,470,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+click,seen,bend,hard,continuous,main,pointsam_mask,target_nrmse,,0.0007437269511204216,-0.0539579900418147,0.05746528207878736,55,470,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+click,seen,bend,hard,continuous,main,pointsam_mask,non_target_rms_over_height,,-0.0045396378093132935,-0.014441927351539915,0.0035751667960537705,55,470,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+click,seen,bend,hard,sensitivity_all_targets,main,raw,success_0,0.002,0.06559271688473368,0.03579192440865235,0.1009434640649189,55,470,3,1,Frozen paired object-bootstrap contrast
+click,seen,bend,hard,sensitivity_all_targets,main,raw,success_1,0.005,0.10190159798703215,0.06347698641260441,0.14397751558535873,55,470,3,1,Frozen paired object-bootstrap contrast
+click,seen,bend,hard,sensitivity_all_targets,main,raw,success_2,0.01,0.16797233134248976,0.11723992111670202,0.2196077388886991,55,470,3,1,Frozen paired object-bootstrap contrast
+click,seen,bend,hard,sensitivity_all_targets,main,raw,success_3,0.02,0.298951097515161,0.2295327268228782,0.3719204086216335,55,470,3,1,Frozen paired object-bootstrap contrast
+click,seen,bend,hard,sensitivity_all_targets,main,raw,success_4,0.05,0.4647712187117432,0.3884818817729402,0.5373148829948791,55,470,3,1,Frozen paired object-bootstrap contrast
+click,seen,bend,hard,sensitivity_all_targets,main,smooth16,success_0,0.002,0.019312816035505113,-0.000109360410830993,0.041601957070707074,55,470,3,1,Frozen paired object-bootstrap contrast
+click,seen,bend,hard,sensitivity_all_targets,main,smooth16,success_1,0.005,0.039109051869906215,0.01549012136420225,0.06534602191044767,55,470,3,1,Frozen paired object-bootstrap contrast
+click,seen,bend,hard,sensitivity_all_targets,main,smooth16,success_2,0.01,0.06900093412004212,0.03339377250863505,0.10720217099976435,55,470,3,1,Frozen paired object-bootstrap contrast
+click,seen,bend,hard,sensitivity_all_targets,main,smooth16,success_3,0.02,0.09835756911701081,0.05136969956567234,0.14734715549403324,55,470,3,1,Frozen paired object-bootstrap contrast
+click,seen,bend,hard,sensitivity_all_targets,main,smooth16,success_4,0.05,0.1256786247307111,0.05235361495583774,0.1969367409973394,55,470,3,1,Frozen paired object-bootstrap contrast
+click,seen,bend,hard,sensitivity_all_targets,main,pointsam_mask,success_0,0.002,-0.020794599341759586,-0.05670043483543646,0.012823282119428162,55,470,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+click,seen,bend,hard,sensitivity_all_targets,main,pointsam_mask,success_1,0.005,-0.008186949254333107,-0.0529195505803041,0.0341314828330321,55,470,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+click,seen,bend,hard,sensitivity_all_targets,main,pointsam_mask,success_2,0.01,0.006455334904818145,-0.039053561175092975,0.0528117519974726,55,470,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+click,seen,bend,hard,sensitivity_all_targets,main,pointsam_mask,success_3,0.02,0.07110594172919103,0.009924138700092826,0.13225630298901475,55,470,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+click,seen,bend,hard,sensitivity_all_targets,main,pointsam_mask,success_4,0.05,0.09387005448563696,0.031613638719304046,0.15612024117161666,55,470,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+click,seen,bend,hard,sensitivity_valid_only_diagnostic,main,raw,success_0,0.002,0.06559271688473368,0.03579192440865235,0.1009434640649189,55,470,3,1,Frozen paired object-bootstrap contrast
+click,seen,bend,hard,sensitivity_valid_only_diagnostic,main,raw,success_1,0.005,0.10190159798703215,0.06347698641260441,0.14397751558535873,55,470,3,1,Frozen paired object-bootstrap contrast
+click,seen,bend,hard,sensitivity_valid_only_diagnostic,main,raw,success_2,0.01,0.16797233134248976,0.11723992111670202,0.2196077388886991,55,470,3,1,Frozen paired object-bootstrap contrast
+click,seen,bend,hard,sensitivity_valid_only_diagnostic,main,raw,success_3,0.02,0.298951097515161,0.2295327268228782,0.3719204086216335,55,470,3,1,Frozen paired object-bootstrap contrast
+click,seen,bend,hard,sensitivity_valid_only_diagnostic,main,raw,success_4,0.05,0.4647712187117432,0.3884818817729402,0.5373148829948791,55,470,3,1,Frozen paired object-bootstrap contrast
+click,seen,bend,hard,sensitivity_valid_only_diagnostic,main,smooth16,success_0,0.002,0.019312816035505113,-0.000109360410830993,0.041601957070707074,55,470,3,1,Frozen paired object-bootstrap contrast
+click,seen,bend,hard,sensitivity_valid_only_diagnostic,main,smooth16,success_1,0.005,0.039109051869906215,0.01549012136420225,0.06534602191044767,55,470,3,1,Frozen paired object-bootstrap contrast
+click,seen,bend,hard,sensitivity_valid_only_diagnostic,main,smooth16,success_2,0.01,0.06900093412004212,0.03339377250863505,0.10720217099976435,55,470,3,1,Frozen paired object-bootstrap contrast
+click,seen,bend,hard,sensitivity_valid_only_diagnostic,main,smooth16,success_3,0.02,0.09835756911701081,0.05136969956567234,0.14734715549403324,55,470,3,1,Frozen paired object-bootstrap contrast
+click,seen,bend,hard,sensitivity_valid_only_diagnostic,main,smooth16,success_4,0.05,0.1256786247307111,0.05235361495583774,0.1969367409973394,55,470,3,1,Frozen paired object-bootstrap contrast
+click,seen,bend,hard,sensitivity_valid_only_diagnostic,main,pointsam_mask,success_0,0.002,-0.020794599341759586,-0.05670043483543646,0.012823282119428162,55,470,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+click,seen,bend,hard,sensitivity_valid_only_diagnostic,main,pointsam_mask,success_1,0.005,-0.008186949254333107,-0.0529195505803041,0.0341314828330321,55,470,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+click,seen,bend,hard,sensitivity_valid_only_diagnostic,main,pointsam_mask,success_2,0.01,0.006455334904818145,-0.039053561175092975,0.0528117519974726,55,470,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+click,seen,bend,hard,sensitivity_valid_only_diagnostic,main,pointsam_mask,success_3,0.02,0.07110594172919103,0.009924138700092826,0.13225630298901475,55,470,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+click,seen,bend,hard,sensitivity_valid_only_diagnostic,main,pointsam_mask,success_4,0.05,0.09387005448563696,0.031613638719304046,0.15612024117161666,55,470,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+click,unseen,stretch,soft,continuous,main,raw,completion,,0.19457920935149847,0.16500366777883269,0.22387751321812488,100,677,3,1,Frozen paired object-bootstrap contrast
+click,unseen,stretch,soft,continuous,main,raw,target_nrmse,,-0.2662908841350715,-0.2920699346833618,-0.24019966759290862,100,677,3,1,Frozen paired object-bootstrap contrast
+click,unseen,stretch,soft,continuous,main,raw,non_target_rms_over_height,,0.0018203507552483021,-0.0005756735539559165,0.004090221115453987,100,677,3,1,Frozen paired object-bootstrap contrast
+click,unseen,stretch,soft,continuous,main,smooth16,completion,,-0.08921402079945817,-0.12541080268195523,-0.05145245355872044,100,677,3,1,Frozen paired object-bootstrap contrast
+click,unseen,stretch,soft,continuous,main,smooth16,target_nrmse,,0.058799527861343195,0.022771802373654226,0.09352249557125825,100,677,3,1,Frozen paired object-bootstrap contrast
+click,unseen,stretch,soft,continuous,main,smooth16,non_target_rms_over_height,,-0.012502875441637494,-0.01583256769175966,-0.00934366768346676,100,677,3,1,Frozen paired object-bootstrap contrast
+click,unseen,stretch,soft,continuous,main,pointsam_mask,completion,,-0.2294280327260175,-0.25371105310333375,-0.20335361121223347,100,677,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+click,unseen,stretch,soft,continuous,main,pointsam_mask,target_nrmse,,0.2652075699921702,0.2390782719825476,0.2895269671106939,100,677,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+click,unseen,stretch,soft,continuous,main,pointsam_mask,non_target_rms_over_height,,-0.017658078538093158,-0.0200050989937451,-0.015347399510529049,100,677,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+click,unseen,stretch,soft,sensitivity_all_targets,main,raw,success_0,0.002,-0.004865606615606616,-0.02150517676767677,0.013167704517704519,100,678,3,1,Frozen paired object-bootstrap contrast
+click,unseen,stretch,soft,sensitivity_all_targets,main,raw,success_1,0.005,0.028519184519184525,0.0034793456543456554,0.056983632571132536,100,678,3,1,Frozen paired object-bootstrap contrast
+click,unseen,stretch,soft,sensitivity_all_targets,main,raw,success_2,0.01,0.09883806933806935,0.0662078386890887,0.13359610088985086,100,678,3,1,Frozen paired object-bootstrap contrast
+click,unseen,stretch,soft,sensitivity_all_targets,main,raw,success_3,0.02,0.17163317238317238,0.13921021871646874,0.20651418072668068,100,678,3,1,Frozen paired object-bootstrap contrast
+click,unseen,stretch,soft,sensitivity_all_targets,main,raw,success_4,0.05,0.28417563917563915,0.24176310448810448,0.32910013296888296,100,678,3,1,Frozen paired object-bootstrap contrast
+click,unseen,stretch,soft,sensitivity_all_targets,main,smooth16,success_0,0.002,0.009909645909645909,-0.0029376984126984144,0.024332783882783874,100,678,3,1,Frozen paired object-bootstrap contrast
+click,unseen,stretch,soft,sensitivity_all_targets,main,smooth16,success_1,0.005,0.03097087172087172,0.004681346200096201,0.06104261664261663,100,678,3,1,Frozen paired object-bootstrap contrast
+click,unseen,stretch,soft,sensitivity_all_targets,main,smooth16,success_2,0.01,0.056522149147149134,0.029890691946941935,0.08335110537610535,100,678,3,1,Frozen paired object-bootstrap contrast
+click,unseen,stretch,soft,sensitivity_all_targets,main,smooth16,success_3,0.02,0.08991731879231879,0.055956025687275694,0.12476108463295962,100,678,3,1,Frozen paired object-bootstrap contrast
+click,unseen,stretch,soft,sensitivity_all_targets,main,smooth16,success_4,0.05,0.04315330040330039,-0.010315455377955396,0.09773902717652715,100,678,3,1,Frozen paired object-bootstrap contrast
+click,unseen,stretch,soft,sensitivity_all_targets,main,pointsam_mask,success_0,0.002,0.009742979242979241,-0.003271978021978022,0.02440222832722832,100,678,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+click,unseen,stretch,soft,sensitivity_all_targets,main,pointsam_mask,success_1,0.005,0.04569919894919895,0.020953340178340184,0.07302310027935026,100,678,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+click,unseen,stretch,soft,sensitivity_all_targets,main,pointsam_mask,success_2,0.01,0.0933641821141821,0.06437719572094572,0.12320395715395713,100,678,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+click,unseen,stretch,soft,sensitivity_all_targets,main,pointsam_mask,success_3,0.02,0.1261045482295482,0.09017450454637954,0.16238984892422392,100,678,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+click,unseen,stretch,soft,sensitivity_all_targets,main,pointsam_mask,success_4,0.05,-0.12660453897953897,-0.19486326809764304,-0.059739001739001735,100,678,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+click,unseen,stretch,soft,sensitivity_valid_only_diagnostic,main,raw,success_0,0.002,-0.004865606615606616,-0.02150517676767677,0.013167704517704519,100,677,3,1,Frozen paired object-bootstrap contrast
+click,unseen,stretch,soft,sensitivity_valid_only_diagnostic,main,raw,success_1,0.005,0.028519184519184525,0.0034793456543456554,0.056983632571132536,100,677,3,1,Frozen paired object-bootstrap contrast
+click,unseen,stretch,soft,sensitivity_valid_only_diagnostic,main,raw,success_2,0.01,0.09896505346505347,0.06647631581381579,0.13368449837199836,100,677,3,1,Frozen paired object-bootstrap contrast
+click,unseen,stretch,soft,sensitivity_valid_only_diagnostic,main,raw,success_3,0.02,0.17177602952602952,0.13941235870610869,0.20674453717578714,100,677,3,1,Frozen paired object-bootstrap contrast
+click,unseen,stretch,soft,sensitivity_valid_only_diagnostic,main,raw,success_4,0.05,0.28431849631849626,0.24195938644688644,0.32930394906019894,100,677,3,1,Frozen paired object-bootstrap contrast
+click,unseen,stretch,soft,sensitivity_valid_only_diagnostic,main,smooth16,success_0,0.002,0.009909645909645909,-0.0029376984126984144,0.024332783882783874,100,677,3,1,Frozen paired object-bootstrap contrast
+click,unseen,stretch,soft,sensitivity_valid_only_diagnostic,main,smooth16,success_1,0.005,0.03097087172087172,0.004681346200096201,0.06104261664261663,100,677,3,1,Frozen paired object-bootstrap contrast
+click,unseen,stretch,soft,sensitivity_valid_only_diagnostic,main,smooth16,success_2,0.01,0.05664913327413326,0.030138791301291303,0.08352493686868685,100,677,3,1,Frozen paired object-bootstrap contrast
+click,unseen,stretch,soft,sensitivity_valid_only_diagnostic,main,smooth16,success_3,0.02,0.09001255688755688,0.05603180731305731,0.124797046009546,100,677,3,1,Frozen paired object-bootstrap contrast
+click,unseen,stretch,soft,sensitivity_valid_only_diagnostic,main,smooth16,success_4,0.05,0.04320091945091944,-0.010236610149110151,0.09792831289081286,100,677,3,1,Frozen paired object-bootstrap contrast
+click,unseen,stretch,soft,sensitivity_valid_only_diagnostic,main,pointsam_mask,success_0,0.002,0.009742979242979241,-0.003271978021978022,0.02440222832722832,100,677,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+click,unseen,stretch,soft,sensitivity_valid_only_diagnostic,main,pointsam_mask,success_1,0.005,0.04569919894919895,0.020953340178340184,0.07302310027935026,100,677,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+click,unseen,stretch,soft,sensitivity_valid_only_diagnostic,main,pointsam_mask,success_2,0.01,0.09344354719354718,0.06440946645946645,0.12328348387723384,100,677,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+click,unseen,stretch,soft,sensitivity_valid_only_diagnostic,main,pointsam_mask,success_3,0.02,0.12615216727716724,0.09031617121304622,0.1623907864126614,100,677,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+click,unseen,stretch,soft,sensitivity_valid_only_diagnostic,main,pointsam_mask,success_4,0.05,-0.12689025326525324,-0.19506645819458315,-0.06006789842102344,100,677,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+click,unseen,stretch,hard,continuous,main,raw,completion,,0.26428868273640976,0.23374984563300913,0.2946867774855296,100,677,3,1,Frozen paired object-bootstrap contrast
+click,unseen,stretch,hard,continuous,main,raw,target_nrmse,,-0.28562911234173305,-0.3144415570006439,-0.25730984227100695,100,677,3,1,Frozen paired object-bootstrap contrast
+click,unseen,stretch,hard,continuous,main,raw,non_target_rms_over_height,,0.007300955776363942,0.005067401497858209,0.009428893808510263,100,677,3,1,Frozen paired object-bootstrap contrast
+click,unseen,stretch,hard,continuous,main,smooth16,completion,,-0.08777252712224354,-0.11866891050916155,-0.05601219517733463,100,677,3,1,Frozen paired object-bootstrap contrast
+click,unseen,stretch,hard,continuous,main,smooth16,target_nrmse,,0.07815568267883516,0.04126437311605969,0.11328273697197072,100,677,3,1,Frozen paired object-bootstrap contrast
+click,unseen,stretch,hard,continuous,main,smooth16,non_target_rms_over_height,,-0.009199848807895213,-0.012195441396036004,-0.006402035381315949,100,677,3,1,Frozen paired object-bootstrap contrast
+click,unseen,stretch,hard,continuous,main,pointsam_mask,completion,,-0.12658424785880423,-0.15347513962712991,-0.09795362759124494,100,677,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+click,unseen,stretch,hard,continuous,main,pointsam_mask,target_nrmse,,0.1349830804632467,0.1030526256438732,0.1651431470946531,100,677,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+click,unseen,stretch,hard,continuous,main,pointsam_mask,non_target_rms_over_height,,-0.002132384522121965,-0.005139322243378056,0.0009530480073187653,100,677,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+click,unseen,stretch,hard,sensitivity_all_targets,main,raw,success_0,0.002,0.0061406093906093894,-0.012583450577200577,0.02722242063492063,100,678,3,1,Frozen paired object-bootstrap contrast
+click,unseen,stretch,hard,sensitivity_all_targets,main,raw,success_1,0.005,0.026308256558256558,0.002203937960187964,0.052717028804528776,100,678,3,1,Frozen paired object-bootstrap contrast
+click,unseen,stretch,hard,sensitivity_all_targets,main,raw,success_2,0.01,0.0917246965996966,0.05782790323102823,0.12848289916102418,100,678,3,1,Frozen paired object-bootstrap contrast
+click,unseen,stretch,hard,sensitivity_all_targets,main,raw,success_3,0.02,0.2182896362896363,0.18331699434824436,0.2552455088892589,100,678,3,1,Frozen paired object-bootstrap contrast
+click,unseen,stretch,hard,sensitivity_all_targets,main,raw,success_4,0.05,0.4267765984015984,0.3863742418461169,0.46642846840659336,100,678,3,1,Frozen paired object-bootstrap contrast
+click,unseen,stretch,hard,sensitivity_all_targets,main,smooth16,success_0,0.002,0.02576434676434676,0.006063156288156288,0.052841391941391945,100,678,3,1,Frozen paired object-bootstrap contrast
+click,unseen,stretch,hard,sensitivity_all_targets,main,smooth16,success_1,0.005,0.02364089614089614,0.0019854668479668477,0.047585148185148154,100,678,3,1,Frozen paired object-bootstrap contrast
+click,unseen,stretch,hard,sensitivity_all_targets,main,smooth16,success_2,0.01,0.022859672734672723,7.331626706626601e-05,0.04796831420893917,100,678,3,1,Frozen paired object-bootstrap contrast
+click,unseen,stretch,hard,sensitivity_all_targets,main,smooth16,success_3,0.02,0.048080623080623094,0.02265905483405482,0.07360468721093717,100,678,3,1,Frozen paired object-bootstrap contrast
+click,unseen,stretch,hard,sensitivity_all_targets,main,smooth16,success_4,0.05,0.06151613664113663,0.028066876410626416,0.09421628094128091,100,678,3,1,Frozen paired object-bootstrap contrast
+click,unseen,stretch,hard,sensitivity_all_targets,main,pointsam_mask,success_0,0.002,-0.0020689865689865698,-0.023077915140415142,0.018716926129426128,100,678,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+click,unseen,stretch,hard,sensitivity_all_targets,main,pointsam_mask,success_1,0.005,0.011750175750175748,-0.011916390091390094,0.0365778647278647,100,678,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+click,unseen,stretch,hard,sensitivity_all_targets,main,pointsam_mask,success_2,0.01,0.059275631775631776,0.02938305398305398,0.09099175500425498,100,678,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+click,unseen,stretch,hard,sensitivity_all_targets,main,pointsam_mask,success_3,0.02,0.10423947811447812,0.06338799233174233,0.14552164085914082,100,678,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+click,unseen,stretch,hard,sensitivity_all_targets,main,pointsam_mask,success_4,0.05,-0.004856962481962487,-0.05875391830391833,0.048458955280830246,100,678,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+click,unseen,stretch,hard,sensitivity_valid_only_diagnostic,main,raw,success_0,0.002,0.0061406093906093894,-0.012583450577200577,0.02722242063492063,100,677,3,1,Frozen paired object-bootstrap contrast
+click,unseen,stretch,hard,sensitivity_valid_only_diagnostic,main,raw,success_1,0.005,0.026308256558256558,0.002203937960187964,0.052717028804528776,100,677,3,1,Frozen paired object-bootstrap contrast
+click,unseen,stretch,hard,sensitivity_valid_only_diagnostic,main,raw,success_2,0.01,0.09180406167906169,0.05790883757446257,0.12864162931975434,100,677,3,1,Frozen paired object-bootstrap contrast
+click,unseen,stretch,hard,sensitivity_valid_only_diagnostic,main,raw,success_3,0.02,0.21865471565471564,0.18343883061383062,0.25559357263107263,100,677,3,1,Frozen paired object-bootstrap contrast
+click,unseen,stretch,hard,sensitivity_valid_only_diagnostic,main,raw,success_4,0.05,0.4271575507825508,0.3868492824305324,0.46713295234857727,100,677,3,1,Frozen paired object-bootstrap contrast
+click,unseen,stretch,hard,sensitivity_valid_only_diagnostic,main,smooth16,success_0,0.002,0.02576434676434676,0.006063156288156288,0.052841391941391945,100,677,3,1,Frozen paired object-bootstrap contrast
+click,unseen,stretch,hard,sensitivity_valid_only_diagnostic,main,smooth16,success_1,0.005,0.02364089614089614,0.0019854668479668477,0.047585148185148154,100,677,3,1,Frozen paired object-bootstrap contrast
+click,unseen,stretch,hard,sensitivity_valid_only_diagnostic,main,smooth16,success_2,0.01,0.022843799718799705,7.252261627261547e-05,0.04796791738354235,100,677,3,1,Frozen paired object-bootstrap contrast
+click,unseen,stretch,hard,sensitivity_valid_only_diagnostic,main,smooth16,success_3,0.02,0.04825522625522627,0.0227320492007992,0.07372983613608614,100,677,3,1,Frozen paired object-bootstrap contrast
+click,unseen,stretch,hard,sensitivity_valid_only_diagnostic,main,smooth16,success_4,0.05,0.06165899378399378,0.02809084237521738,0.0944190022940023,100,677,3,1,Frozen paired object-bootstrap contrast
+click,unseen,stretch,hard,sensitivity_valid_only_diagnostic,main,pointsam_mask,success_0,0.002,-0.0020689865689865698,-0.023077915140415142,0.018716926129426128,100,677,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+click,unseen,stretch,hard,sensitivity_valid_only_diagnostic,main,pointsam_mask,success_1,0.005,0.011750175750175748,-0.011916390091390094,0.0365778647278647,100,677,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+click,unseen,stretch,hard,sensitivity_valid_only_diagnostic,main,pointsam_mask,success_2,0.01,0.059307377807377805,0.02938610579235579,0.09100391437266434,100,677,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+click,unseen,stretch,hard,sensitivity_valid_only_diagnostic,main,pointsam_mask,success_3,0.02,0.10446170033670032,0.06381456159581157,0.14574364778739776,100,677,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+click,unseen,stretch,hard,sensitivity_valid_only_diagnostic,main,pointsam_mask,success_4,0.05,-0.004904581529581535,-0.058799743659118664,0.048458955280830246,100,677,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+click,unseen,bend,soft,continuous,main,raw,completion,,0.1925969817046453,0.160908359922009,0.22341935377828825,100,677,3,1,Frozen paired object-bootstrap contrast
+click,unseen,bend,soft,continuous,main,raw,target_nrmse,,-0.2687941155572254,-0.29577863747835,-0.24165260360870763,100,677,3,1,Frozen paired object-bootstrap contrast
+click,unseen,bend,soft,continuous,main,raw,non_target_rms_over_height,,0.00036176199254016724,-0.005620855504315564,0.005980732501753617,100,677,3,1,Frozen paired object-bootstrap contrast
+click,unseen,bend,soft,continuous,main,smooth16,completion,,-0.09119425854983892,-0.127085123878813,-0.05309820436467751,100,677,3,1,Frozen paired object-bootstrap contrast
+click,unseen,bend,soft,continuous,main,smooth16,target_nrmse,,0.06242438151744634,0.025949838828368387,0.09783527595611792,100,677,3,1,Frozen paired object-bootstrap contrast
+click,unseen,bend,soft,continuous,main,smooth16,non_target_rms_over_height,,-0.0292172376465666,-0.03864967911633847,-0.02055547433740247,100,677,3,1,Frozen paired object-bootstrap contrast
+click,unseen,bend,soft,continuous,main,pointsam_mask,completion,,-0.2275600626311728,-0.25243885254849363,-0.20089545298876074,100,677,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+click,unseen,bend,soft,continuous,main,pointsam_mask,target_nrmse,,0.26146728612519365,0.23422622107977847,0.2860937847297292,100,677,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+click,unseen,bend,soft,continuous,main,pointsam_mask,non_target_rms_over_height,,-0.027735551785893507,-0.033536022293477415,-0.022252489062697094,100,677,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+click,unseen,bend,soft,sensitivity_all_targets,main,raw,success_0,0.002,0.0071630869130869124,-0.008126757964257962,0.024501317432567428,100,678,3,1,Frozen paired object-bootstrap contrast
+click,unseen,bend,soft,sensitivity_all_targets,main,raw,success_1,0.005,0.04529178691678692,0.017278330350205352,0.07777693001443,100,678,3,1,Frozen paired object-bootstrap contrast
+click,unseen,bend,soft,sensitivity_all_targets,main,raw,success_2,0.01,0.08571872571872571,0.05593619366744368,0.11923764499389498,100,678,3,1,Frozen paired object-bootstrap contrast
+click,unseen,bend,soft,sensitivity_all_targets,main,raw,success_3,0.02,0.14718938931438932,0.11356484036796537,0.18452386907074403,100,678,3,1,Frozen paired object-bootstrap contrast
+click,unseen,bend,soft,sensitivity_all_targets,main,raw,success_4,0.05,0.24180145317645316,0.20075512092074588,0.28570706400081386,100,678,3,1,Frozen paired object-bootstrap contrast
+click,unseen,bend,soft,sensitivity_all_targets,main,smooth16,success_0,0.002,0.020355006105006103,0.006914285714285714,0.036717109279609264,100,678,3,1,Frozen paired object-bootstrap contrast
+click,unseen,bend,soft,sensitivity_all_targets,main,smooth16,success_1,0.005,0.049834133459133456,0.02098390105265106,0.08290376278813778,100,678,3,1,Frozen paired object-bootstrap contrast
+click,unseen,bend,soft,sensitivity_all_targets,main,smooth16,success_2,0.01,0.046206127206127205,0.016685801004551006,0.07582333569208566,100,678,3,1,Frozen paired object-bootstrap contrast
+click,unseen,bend,soft,sensitivity_all_targets,main,smooth16,success_3,0.02,0.0713410015910016,0.03676266626891627,0.10610205673955676,100,678,3,1,Frozen paired object-bootstrap contrast
+click,unseen,bend,soft,sensitivity_all_targets,main,smooth16,success_4,0.05,0.0753719104969105,0.032631643934768924,0.11877600189162688,100,678,3,1,Frozen paired object-bootstrap contrast
+click,unseen,bend,soft,sensitivity_all_targets,main,pointsam_mask,success_0,0.002,0.020105006105006103,0.004834768009768009,0.03710509768009767,100,678,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+click,unseen,bend,soft,sensitivity_all_targets,main,pointsam_mask,success_1,0.005,0.05902857790357789,0.031568405321530324,0.0904462808025308,100,678,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+click,unseen,bend,soft,sensitivity_all_targets,main,pointsam_mask,success_2,0.01,0.08610381285381286,0.05784353771228771,0.11582580775705774,100,678,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+click,unseen,bend,soft,sensitivity_all_targets,main,pointsam_mask,success_3,0.02,0.10721815221815223,0.0706387781200281,0.1458690247252747,100,678,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+click,unseen,bend,soft,sensitivity_all_targets,main,pointsam_mask,success_4,0.05,-0.05452907740407741,-0.11746485158360158,0.00810542247104738,100,678,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+click,unseen,bend,soft,sensitivity_valid_only_diagnostic,main,raw,success_0,0.002,0.0071630869130869124,-0.008126757964257962,0.024501317432567428,100,677,3,1,Frozen paired object-bootstrap contrast
+click,unseen,bend,soft,sensitivity_valid_only_diagnostic,main,raw,success_1,0.005,0.04529178691678692,0.017278330350205352,0.07777693001443,100,677,3,1,Frozen paired object-bootstrap contrast
+click,unseen,bend,soft,sensitivity_valid_only_diagnostic,main,raw,success_2,0.01,0.08586158286158285,0.05604548576423577,0.11926883255633254,100,677,3,1,Frozen paired object-bootstrap contrast
+click,unseen,bend,soft,sensitivity_valid_only_diagnostic,main,raw,success_3,0.02,0.14733224645724646,0.1136524248899249,0.18473039842102335,100,677,3,1,Frozen paired object-bootstrap contrast
+click,unseen,bend,soft,sensitivity_valid_only_diagnostic,main,raw,success_4,0.05,0.2419443103193103,0.2008852891321641,0.28581151152088635,100,677,3,1,Frozen paired object-bootstrap contrast
+click,unseen,bend,soft,sensitivity_valid_only_diagnostic,main,smooth16,success_0,0.002,0.020355006105006103,0.006914285714285714,0.036717109279609264,100,677,3,1,Frozen paired object-bootstrap contrast
+click,unseen,bend,soft,sensitivity_valid_only_diagnostic,main,smooth16,success_1,0.005,0.049834133459133456,0.02098390105265106,0.08290376278813778,100,677,3,1,Frozen paired object-bootstrap contrast
+click,unseen,bend,soft,sensitivity_valid_only_diagnostic,main,smooth16,success_2,0.01,0.04634898434898435,0.01678187090687091,0.07609384342509343,100,677,3,1,Frozen paired object-bootstrap contrast
+click,unseen,bend,soft,sensitivity_valid_only_diagnostic,main,smooth16,success_3,0.02,0.07138862063862064,0.036789010064010065,0.10610324721574722,100,677,3,1,Frozen paired object-bootstrap contrast
+click,unseen,bend,soft,sensitivity_valid_only_diagnostic,main,smooth16,success_4,0.05,0.07532429144929145,0.032538786791911786,0.11877600189162688,100,677,3,1,Frozen paired object-bootstrap contrast
+click,unseen,bend,soft,sensitivity_valid_only_diagnostic,main,pointsam_mask,success_0,0.002,0.020105006105006103,0.004834768009768009,0.03710509768009767,100,677,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+click,unseen,bend,soft,sensitivity_valid_only_diagnostic,main,pointsam_mask,success_1,0.005,0.05902857790357789,0.031568405321530324,0.0904462808025308,100,677,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+click,unseen,bend,soft,sensitivity_valid_only_diagnostic,main,pointsam_mask,success_2,0.01,0.08624666999667,0.0578979168979169,0.11588717301217298,100,677,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+click,unseen,bend,soft,sensitivity_valid_only_diagnostic,main,pointsam_mask,success_3,0.02,0.10726577126577128,0.070710838004588,0.14591545329670327,100,677,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+click,unseen,bend,soft,sensitivity_valid_only_diagnostic,main,pointsam_mask,success_4,0.05,-0.0548147916897917,-0.11789266312391315,0.007837314884189798,100,677,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+click,unseen,bend,hard,continuous,main,raw,completion,,0.2606248112889036,0.22866553982667076,0.29197115337431323,100,677,3,1,Frozen paired object-bootstrap contrast
+click,unseen,bend,hard,continuous,main,raw,target_nrmse,,-0.2889092167593676,-0.3188942269612867,-0.25956989998016833,100,677,3,1,Frozen paired object-bootstrap contrast
+click,unseen,bend,hard,continuous,main,raw,non_target_rms_over_height,,0.011471306820418256,0.0054737025611901234,0.01736820744697638,100,677,3,1,Frozen paired object-bootstrap contrast
+click,unseen,bend,hard,continuous,main,smooth16,completion,,-0.09402515840912117,-0.1249139640740738,-0.062352797837406604,100,677,3,1,Frozen paired object-bootstrap contrast
+click,unseen,bend,hard,continuous,main,smooth16,target_nrmse,,0.0839530301153198,0.04699302592372893,0.11925986493319006,100,677,3,1,Frozen paired object-bootstrap contrast
+click,unseen,bend,hard,continuous,main,smooth16,non_target_rms_over_height,,-0.022386246007966244,-0.029742861349615724,-0.015584290851467834,100,677,3,1,Frozen paired object-bootstrap contrast
+click,unseen,bend,hard,continuous,main,pointsam_mask,completion,,-0.12583769812594983,-0.1535920133344768,-0.09587213804436075,100,677,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+click,unseen,bend,hard,continuous,main,pointsam_mask,target_nrmse,,0.1323265262100475,0.09920146374178954,0.16343541885827126,100,677,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+click,unseen,bend,hard,continuous,main,pointsam_mask,non_target_rms_over_height,,0.008319072613964092,-0.0007448652164369803,0.018200913412441892,100,677,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+click,unseen,bend,hard,sensitivity_all_targets,main,raw,success_0,0.002,0.013645086395086395,-0.004173278573278573,0.03395433201058198,100,678,3,1,Frozen paired object-bootstrap contrast
+click,unseen,bend,hard,sensitivity_all_targets,main,raw,success_1,0.005,0.04403835978835979,0.019882001563251567,0.07219769420394416,100,678,3,1,Frozen paired object-bootstrap contrast
+click,unseen,bend,hard,sensitivity_all_targets,main,raw,success_2,0.01,0.10340335127835126,0.07002155252155252,0.13877812349687346,100,678,3,1,Frozen paired object-bootstrap contrast
+click,unseen,bend,hard,sensitivity_all_targets,main,raw,success_3,0.02,0.18100653050653048,0.14707436383061384,0.2169567904317904,100,678,3,1,Frozen paired object-bootstrap contrast
+click,unseen,bend,hard,sensitivity_all_targets,main,raw,success_4,0.05,0.33029550542050534,0.28978373582436084,0.3726377373783623,100,678,3,1,Frozen paired object-bootstrap contrast
+click,unseen,bend,hard,sensitivity_all_targets,main,smooth16,success_0,0.002,0.01949104599104599,0.005616376678876677,0.03659998982498981,100,678,3,1,Frozen paired object-bootstrap contrast
+click,unseen,bend,hard,sensitivity_all_targets,main,smooth16,success_1,0.005,0.02528308728308728,0.005990818903318903,0.04755456950456949,100,678,3,1,Frozen paired object-bootstrap contrast
+click,unseen,bend,hard,sensitivity_all_targets,main,smooth16,success_2,0.01,0.030416282791282796,0.006366996776371784,0.05472593136030635,100,678,3,1,Frozen paired object-bootstrap contrast
+click,unseen,bend,hard,sensitivity_all_targets,main,smooth16,success_3,0.02,0.04245660820660821,0.02177033707033707,0.06442308386058383,100,678,3,1,Frozen paired object-bootstrap contrast
+click,unseen,bend,hard,sensitivity_all_targets,main,smooth16,success_4,0.05,0.048009916009916,0.018845414539164534,0.0781210537148037,100,678,3,1,Frozen paired object-bootstrap contrast
+click,unseen,bend,hard,sensitivity_all_targets,main,pointsam_mask,success_0,0.002,0.00195991045991046,-0.0219290293040293,0.026703973341473328,100,678,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+click,unseen,bend,hard,sensitivity_all_targets,main,pointsam_mask,success_1,0.005,0.0281521349021349,-0.0012218635531135533,0.05818544996669995,100,678,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+click,unseen,bend,hard,sensitivity_all_targets,main,pointsam_mask,success_2,0.01,0.05681596644096644,0.02675501015188515,0.08863506620694121,100,678,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+click,unseen,bend,hard,sensitivity_all_targets,main,pointsam_mask,success_3,0.02,0.051999981499981515,0.011406794594294611,0.09432011738261738,100,678,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+click,unseen,bend,hard,sensitivity_all_targets,main,pointsam_mask,success_4,0.05,-0.04089313926813927,-0.09237837370962373,0.012209105246605229,100,678,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+click,unseen,bend,hard,sensitivity_valid_only_diagnostic,main,raw,success_0,0.002,0.013645086395086395,-0.004173278573278573,0.03395433201058198,100,677,3,1,Frozen paired object-bootstrap contrast
+click,unseen,bend,hard,sensitivity_valid_only_diagnostic,main,raw,success_1,0.005,0.04403835978835979,0.019882001563251567,0.07219769420394416,100,677,3,1,Frozen paired object-bootstrap contrast
+click,unseen,bend,hard,sensitivity_valid_only_diagnostic,main,raw,success_2,0.01,0.10349858937358936,0.07020924156861658,0.13884354499667,100,677,3,1,Frozen paired object-bootstrap contrast
+click,unseen,bend,hard,sensitivity_valid_only_diagnostic,main,raw,success_3,0.02,0.18130811780811784,0.1471584043271543,0.21720947478447478,100,677,3,1,Frozen paired object-bootstrap contrast
+click,unseen,bend,hard,sensitivity_valid_only_diagnostic,main,raw,success_4,0.05,0.3306764578014577,0.29017468839031335,0.3730282828282828,100,677,3,1,Frozen paired object-bootstrap contrast
+click,unseen,bend,hard,sensitivity_valid_only_diagnostic,main,smooth16,success_0,0.002,0.01949104599104599,0.005616376678876677,0.03659998982498981,100,677,3,1,Frozen paired object-bootstrap contrast
+click,unseen,bend,hard,sensitivity_valid_only_diagnostic,main,smooth16,success_1,0.005,0.02528308728308728,0.005990818903318903,0.04755456950456949,100,677,3,1,Frozen paired object-bootstrap contrast
+click,unseen,bend,hard,sensitivity_valid_only_diagnostic,main,smooth16,success_2,0.01,0.030416282791282796,0.006366996776371784,0.05472593136030635,100,677,3,1,Frozen paired object-bootstrap contrast
+click,unseen,bend,hard,sensitivity_valid_only_diagnostic,main,smooth16,success_3,0.02,0.04256771931771932,0.021830740555740552,0.06453312752062752,100,677,3,1,Frozen paired object-bootstrap contrast
+click,unseen,bend,hard,sensitivity_valid_only_diagnostic,main,smooth16,success_4,0.05,0.0482003922003922,0.018845653420653415,0.0783836131461131,100,677,3,1,Frozen paired object-bootstrap contrast
+click,unseen,bend,hard,sensitivity_valid_only_diagnostic,main,pointsam_mask,success_0,0.002,0.00195991045991046,-0.0219290293040293,0.026703973341473328,100,677,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+click,unseen,bend,hard,sensitivity_valid_only_diagnostic,main,pointsam_mask,success_1,0.005,0.0281521349021349,-0.0012218635531135533,0.05818544996669995,100,677,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+click,unseen,bend,hard,sensitivity_valid_only_diagnostic,main,pointsam_mask,success_2,0.01,0.056911204536204546,0.026880615564990572,0.0887303043021793,100,677,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+click,unseen,bend,hard,sensitivity_valid_only_diagnostic,main,pointsam_mask,success_3,0.02,0.05215871165871167,0.011410762848262864,0.09436607859732861,100,677,3,1,Descriptive mean/CI only; no Point-SAM superiority claim
+click,unseen,bend,hard,sensitivity_valid_only_diagnostic,main,pointsam_mask,success_4,0.05,-0.040940758315758316,-0.09247480228105232,0.012141578907203894,100,677,3,1,Descriptive mean/CI only; no Point-SAM superiority claim

@@ -1,0 +1,17 @@
+{
+  "utc": "2026-12-09T00:33:02.154521+00:00",
+  "head": "14802663ed9a1e37dde2a9388ebfc690a598eb93",
+  "git_status_porcelain": "",
+  "host": "ip-10-135-94-231.us-east-2.compute.internal",
+  "platform": "Linux-6.1.190-237.442.amzn2023.x86_64-x86_64-with-glibc2.34",
+  "python": "3.12.16",
+  "numpy": "1.26.4",
+  "scipy": "1.15.3",
+  "logical_job_path": "/home/cloudshell-user/segvote_supplement_20261208",
+  "real_job_path": "/tmp/segvote_supplement_20261208",
+  "disk": "Filesystem      Size  Used Avail Use% Mounted on\noverlay          16G  5.8G  9.1G  39% /",
+  "test_paths_absent": true,
+  "note": "Home storage was low; registered job path symlinks to ephemeral /tmp. All results will be downloaded before session closure. AWS seen-val rehearsal skipped by direct user instruction.",
+  "aws_identity_redacted": "Authenticated AWS account identity captured in the local original preflight; account identifiers omitted from publication.",
+  "original_preflight_sha256": "3a9270e74e37bb48a1a2fd6f4f73f8b344e8a8993ea4ccf4d67db97017dc350a"
+}

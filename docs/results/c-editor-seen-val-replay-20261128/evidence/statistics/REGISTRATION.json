@@ -1,0 +1,95 @@
+{
+  "schema": "srepair_c_seen_val_editor_statistics_registration_v1",
+  "created_utc": "2026-11-28T17:26:57.808853+00:00",
+  "status": "fixed before this audit opens saved row metric values; aggregate means had already been reported by A",
+  "scope": "Post-training development-set analysis only; not held-out success or new model/solver execution.",
+  "method_names": [
+    "C4",
+    "A",
+    "B"
+  ],
+  "expected_objects": 55,
+  "expected_valid_targets": 459,
+  "repair_input_seeds": [
+    0,
+    1,
+    2
+  ],
+  "editing_seeds": [
+    0,
+    1,
+    2
+  ],
+  "drags": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "c4_lambda_h": 100,
+  "c4_lambda_a": 1,
+  "c4_freeze_sha256": "e66e32f2795c139fc0c5c03b7d720034226ca0192b0071ea7a7c8bd6e53ae382",
+  "bootstrap": {
+    "draws": 5000,
+    "generator": "numpy.random.Generator(PCG64(0))",
+    "seed": 0,
+    "unit": "object, independently within each category",
+    "pairing": "The same sampled object indices for all methods, comparisons and metrics.",
+    "interval": "two-sided percentile 95%, np.quantile method linear",
+    "fixed_conditions": "Drags and repair/editing seeds are averaged, never resampled."
+  },
+  "aggregation": [
+    "drags within target",
+    "targets within object and seed combination",
+    "repair-input seeds within object and editing seed",
+    "editing seeds within object",
+    "objects within category",
+    "equal categories"
+  ],
+  "comparisons": [
+    {
+      "difference": "B-C4",
+      "role": "primary"
+    },
+    {
+      "difference": "A-C4",
+      "role": "secondary"
+    },
+    {
+      "difference": "A-B",
+      "role": "descriptive"
+    }
+  ],
+  "primary_metric": "balanced_error",
+  "quality_guards": [
+    "target_error",
+    "far_background_displacement",
+    "completion_deviation",
+    "local_distortion"
+  ],
+  "diagnostics": [
+    "completion",
+    "background_error"
+  ],
+  "direction": "All primary/guard metrics lower is better. Signed completion is diagnostic.",
+  "interpretation": "Report all paired intervals. A primary upper bound below zero plus no guard lower bound above zero is only a development-set pattern. Failure to detect worse is not non-inferiority. No multiplicity correction or held-out claim.",
+  "completeness": "Use the accepted PLAN common validity population; all methods must have every registered condition. No method-specific removal or reweighting.",
+  "source_paths": {
+    "aws_runs": "outputs/c_editor_replay_20261128/extracted/edit_runs",
+    "c4_run": "/Users/twentee/Documents/Codex/2026-11-20/genj/work/selection-repair-c-edit-v4-20261127/outputs/c_lambda_selection_20261127/run"
+  },
+  "model_or_solver_execution": false,
+  "new_heldout_access": false
+}

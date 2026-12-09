@@ -1,0 +1,288 @@
+{
+  "status": "saved_summary_consistency_and_statistics_code_review_pass",
+  "head": "6e4a675ae9b4f97ea03d1c1c43348d5e96e1739d",
+  "objects": 55,
+  "targets": {
+    "text": 239,
+    "click": 460
+  },
+  "thresholds": {
+    "text": {
+      "raw": 0.5,
+      "smooth16": 0.5,
+      "segvote": 0.5,
+      "segvote_oracle": 0.6,
+      "repair": {
+        "seed0": 0.2,
+        "seed1": 0.3,
+        "seed2": 0.3
+      }
+    },
+    "click": {
+      "raw": 0.1,
+      "smooth16": 0.3,
+      "segvote": 0.3,
+      "segvote_oracle": 0.4,
+      "repair": {
+        "seed0": 0.4,
+        "seed1": 0.3,
+        "seed2": 0.2
+      }
+    }
+  },
+  "paired_summary_rows": [
+    {
+      "protocol": "text",
+      "comparison": "segvote-raw",
+      "difference_pp": 3.355845039078874,
+      "ci95_pp": [
+        1.535217554534591,
+        5.330384407984803
+      ],
+      "category_differences_pp": {
+        "Bookcase": 6.051758849367182,
+        "Chair": 0.47416029291671485,
+        "Lamp": 3.272035809460229,
+        "Mug": 11.94043843320857,
+        "Sofa": -2.8457821899448965,
+        "Table": 1.2424590394654424
+      }
+    },
+    {
+      "protocol": "text",
+      "comparison": "segvote-smooth16",
+      "difference_pp": -0.1322412822015715,
+      "ci95_pp": [
+        -1.5734571316432813,
+        1.333435239065765
+      ],
+      "category_differences_pp": {
+        "Bookcase": 5.00766204854841,
+        "Chair": -0.8647395157555925,
+        "Lamp": -1.0698919664032418,
+        "Mug": 1.101412652462238,
+        "Sofa": -2.9313757787531514,
+        "Table": -2.0365151333080904
+      }
+    },
+    {
+      "protocol": "text",
+      "comparison": "repair-segvote",
+      "difference_pp": 4.105257869155101,
+      "ci95_pp": [
+        0.8605049147548208,
+        7.34111671496403
+      ],
+      "category_differences_pp": {
+        "Bookcase": -3.396449801317082,
+        "Chair": 2.5597499061209787,
+        "Lamp": -0.8262218037885529,
+        "Mug": 19.799895150938767,
+        "Sofa": 3.3915317182321276,
+        "Table": 3.103042044744373
+      }
+    },
+    {
+      "protocol": "text",
+      "comparison": "repair-smooth16",
+      "difference_pp": 3.97301658695353,
+      "ci95_pp": [
+        1.5136036809516624,
+        6.324773973159006
+      ],
+      "category_differences_pp": {
+        "Bookcase": 1.6112122472313268,
+        "Chair": 1.6950103903653861,
+        "Lamp": -1.896113770191795,
+        "Mug": 20.901307803401004,
+        "Sofa": 0.4601559394789757,
+        "Table": 1.066526911436282
+      }
+    },
+    {
+      "protocol": "text",
+      "comparison": "segvote_oracle-segvote",
+      "difference_pp": 10.929524184821181,
+      "ci95_pp": [
+        5.428779131575055,
+        15.811626108679011
+      ],
+      "category_differences_pp": {
+        "Bookcase": 9.235031288557577,
+        "Chair": 9.002132128542138,
+        "Lamp": -3.031295953005659,
+        "Mug": 24.216167176013652,
+        "Sofa": 18.867244499211164,
+        "Table": 7.287865969608213
+      }
+    },
+    {
+      "protocol": "text",
+      "comparison": "segvote_oracle-repair",
+      "difference_pp": 6.824266315666079,
+      "ci95_pp": [
+        3.6960485023717427,
+        9.708347420427224
+      ],
+      "category_differences_pp": {
+        "Bookcase": 12.631481089874658,
+        "Chair": 6.44238222242116,
+        "Lamp": -2.205074149217106,
+        "Mug": 4.41627202507489,
+        "Sofa": 15.475712780979034,
+        "Table": 4.184823924863841
+      }
+    },
+    {
+      "protocol": "click",
+      "comparison": "segvote-raw",
+      "difference_pp": 11.691057014284151,
+      "ci95_pp": [
+        9.246602462580679,
+        14.17199599486651
+      ],
+      "category_differences_pp": {
+        "Bookcase": -1.387822296092775,
+        "Chair": 6.192269570909426,
+        "Lamp": 20.391793682981017,
+        "Mug": 38.23306553848481,
+        "Sofa": -9.298447405719507,
+        "Table": 16.015482995141937
+      }
+    },
+    {
+      "protocol": "click",
+      "comparison": "segvote-smooth16",
+      "difference_pp": -3.4030758527714746,
+      "ci95_pp": [
+        -5.581062469973803,
+        -1.2828430672014572
+      ],
+      "category_differences_pp": {
+        "Bookcase": -6.362153131801593,
+        "Chair": -6.1471630436186455,
+        "Lamp": -0.7785880069686185,
+        "Mug": 11.055587317425882,
+        "Sofa": -12.239252424966697,
+        "Table": -5.946885826699178
+      }
+    },
+    {
+      "protocol": "click",
+      "comparison": "repair-segvote",
+      "difference_pp": 12.446953688529204,
+      "ci95_pp": [
+        9.676565213628168,
+        15.124198884024459
+      ],
+      "category_differences_pp": {
+        "Bookcase": 9.69000986780428,
+        "Chair": 13.908310026496618,
+        "Lamp": 12.92089355099989,
+        "Mug": 9.020933119700626,
+        "Sofa": 20.172343647562375,
+        "Table": 8.969231918611433
+      }
+    },
+    {
+      "protocol": "click",
+      "comparison": "repair-smooth16",
+      "difference_pp": 9.043877835757728,
+      "ci95_pp": [
+        6.46417427165527,
+        11.381475325319697
+      ],
+      "category_differences_pp": {
+        "Bookcase": 3.327856736002687,
+        "Chair": 7.761146982877974,
+        "Lamp": 12.142305544031274,
+        "Mug": 20.076520437126504,
+        "Sofa": 7.933091222595677,
+        "Table": 3.0223460919122545
+      }
+    },
+    {
+      "protocol": "click",
+      "comparison": "segvote_oracle-segvote",
+      "difference_pp": 23.121356412755432,
+      "ci95_pp": [
+        19.883449809257787,
+        26.388274917060162
+      ],
+      "category_differences_pp": {
+        "Bookcase": 21.87532525267416,
+        "Chair": 23.737310286828514,
+        "Lamp": 22.587470354646594,
+        "Mug": 22.32349317569317,
+        "Sofa": 31.390689065203276,
+        "Table": 16.813850341486884
+      }
+    },
+    {
+      "protocol": "click",
+      "comparison": "segvote_oracle-repair",
+      "difference_pp": 10.674402724226228,
+      "ci95_pp": [
+        6.958338160127851,
+        14.681827836090672
+      ],
+      "category_differences_pp": {
+        "Bookcase": 12.18531538486988,
+        "Chair": 9.829000260331897,
+        "Lamp": 9.666576803646706,
+        "Mug": 13.302560055992544,
+        "Sofa": 11.218345417640897,
+        "Table": 7.844618422875451
+      }
+    }
+  ],
+  "train_selection": {
+    "objects": 290,
+    "chosen": {
+      "max_angle_deg": 10.0,
+      "max_curvature": 0.1
+    },
+    "objective": 0.40362329029666777,
+    "candidate_count": 12,
+    "boundary_note": "angle10 is lower grid edge; curvature0.1 is upper grid edge"
+  },
+  "saved_segment_count_medians": {
+    "geometric": 45,
+    "oracle_partition": 8
+  },
+  "frozen_statistics_source_sha256": {
+    "src/srepair/eval/stats.py": "02fad5ec37a7efd91aaf4247ea6055c9e67744a081f04127ae5994b15fd343f2",
+    "src/srepair/eval/calibrate.py": "221a26f420fe8d2dfea8d3b2ee99530fe91dd6e9696dc9470db85b5ccaa00db9",
+    "src/srepair/eval/evaluate.py": "4845dfb93349200a0917081f44b4da54a376a84897c7f91214d67858c57cf380",
+    "src/srepair/model/experiment.py": "7e9559aeb920cd7b37cf854504e29883aedb77a660912fb4eeea35d07700d320"
+  },
+  "uncertainty_scope": {
+    "paired_within_category_object_bootstrap": true,
+    "seeds_averaged_before_bootstrap": true,
+    "targets_averaged_within_objects": true,
+    "categories_equal_weight": true,
+    "bootstrap_defaults_from_code": {
+      "num_resamples": 5000,
+      "alpha": 0.05,
+      "seed": 20261125
+    },
+    "selected_thresholds_refit_inside_bootstrap": false,
+    "selection_optimism_removed": false,
+    "ci_endpoints_independently_recomputed": false,
+    "reason_not_recomputed": "Task restricted review to saved tables/JSON; no fresh resampling requested",
+    "row_level_val_probability_identity_independently_verified": false
+  },
+  "sources_sha256": {
+    "docs/results/segment-vote-val-20261208/comparison_val.json": "c630dbc4ca25e8f0983a0ad0bdc9099aaf8913a8dfe8059db5666b56cc51003f",
+    "docs/results/segment-vote-val-20261208/angle_selection_train.json": "60dd1ec0b784e34ea2e306c3f8cc0449d875873d566de79a9ca7852480f814b1",
+    "docs/results/segment-vote-val-20261208/segvote_run.json": "383a4b3e0f49ce77cf6cb7968e2be9b809e49a1733451da2a0e71e34db212505",
+    "docs/results/segment-vote-val-20261208/segvote_oracle_run.json": "6510e8cc0a03483e461574d5ae5d141fc4e2d0577e6645bddbfcb6d75fdd797d",
+    "scripts/compare_segment_vote_val.py": "4ddcb1408729bb479d147ac61ce7aca46bf936ab16f1eecf8536bbd780343995",
+    "scripts/run_segment_vote.py": "a199d0f4559f72262d8d1327922083218dc542ef639a8865e243e9e54cbb6997",
+    "src/srepair/baselines/segment_vote.py": "1742c9e56ad1bbdcee6a6408d9ac6d1786b4f344ddc6b4a71fc1cd6563fee4bb"
+  },
+  "new_test_access": false,
+  "arrays_loaded": false,
+  "new_model_inference": false,
+  "new_resampling": false
+}

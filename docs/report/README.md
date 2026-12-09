@@ -1,5 +1,9 @@
 # Final report assembly — C / Yunxiang
 
+> **Drafting material (2026-11-27).** These are the text blocks, captions and
+> provenance notes prepared while the report was written. The submitted final
+> report is the authority where the two differ.
+
 Prepared on 2026-11-27 from saved, already published results only. This delivery
 contains report text, captions, provenance and a static demo integration review.
 It does not execute experiments, reopen original test objects, change a setting,

@@ -1,5 +1,13 @@
 # Handoff setup
 
+> **Historical document (2026-11-24).** This guide installed the first dataset
+> handoff and the early experiment archive for teammates. The text below is kept
+> as written. Its branch name, release downloads, `docs/a_handoff.txt` reference
+> and Point-SAM status are out of date: work now happens on `main`, and
+> `src/srepair/baselines/pointsam_adapter.py` is a complete adapter. The final
+> results use the simulator v2.1 dataset, not the dataset installed here. For the
+> current setup, see the [README](../../README.md).
+
 Use branch `xinyi0716/data-experiments-handoff`. Run all commands from the repository root. Python 3.11+ is recommended; archive extraction requires the standard-library `data` tar filter (available in current Python 3.11 patch releases and 3.12+).
 
 ## Download and install

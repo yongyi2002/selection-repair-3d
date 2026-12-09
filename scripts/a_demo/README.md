@@ -59,10 +59,18 @@ The registered seed-0 checkpoints and pretrained weight hashes are checked.
 
 ## Setup
 
-Use the team's inference environment with Flask, Pillow, SciPy, NumPy,
-PyTorch/torchvision, transformers and official Segment Anything installed.
-The development environment used Python 3.13, torch 2.10.0, torchvision 0.25.0
-and transformers 5.3.0 on CPU. This is a local demo, not a production service.
+Install the demo dependencies into a fresh environment from the repository root:
+
+```bash
+python -m venv .venv-demo
+source .venv-demo/bin/activate
+pip install -r envs/requirements-demo.txt
+```
+
+The file lists Flask, Pillow, SciPy, NumPy, PyTorch/torchvision, transformers
+and official Segment Anything. The development environment used Python 3.13,
+torch 2.10.0, torchvision 0.25.0 and transformers 5.3.0 on CPU. This is a local
+demo, not a production service.
 
 1. Obtain the accepted simulator v2.1 data and the B checkpoint packages.
 2. Keep each checkpoint next to its original `pca.npz` and `pca.json`.

@@ -32,7 +32,7 @@ Prefixes in file names mark the owning role during the project:
 
 | Document | What it is |
 |---|---|
-| [handoff/SETUP.md](handoff/SETUP.md) | Dataset installation and environment setup |
+| [handoff/SETUP.md](handoff/SETUP.md) | Historical (2026-11-24): installing the first dataset handoff |
 | [handoff/EXPERIMENT_REPORT.md](handoff/EXPERIMENT_REPORT.md) | Dataset construction and early experiment report |
 | [prompt_rerun_v2.md](prompt_rerun_v2.md) | Real-prompt (V2) rerun: threshold rules and query mapping |
 | [proposals/query_text_v2.md](proposals/query_text_v2.md) | Text query table review |

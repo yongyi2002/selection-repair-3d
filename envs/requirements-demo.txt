@@ -1,0 +1,11 @@
+# Interactive demo (scripts/a_demo) on CPU. Tested with CPython 3.13 on macOS arm64.
+# Install in a separate environment: pip install -r envs/requirements-demo.txt
+numpy
+scipy
+Pillow
+flask
+torch==2.10.0
+torchvision==0.25.0
+transformers==5.3.0
+# Official Segment Anything source, pinned to a commit of its main branch.
+segment-anything @ git+https://github.com/facebookresearch/segment-anything.git@dca509fe793f601edb92606367a655c15ac00fdf

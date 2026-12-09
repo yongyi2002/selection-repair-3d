@@ -146,16 +146,25 @@ The demo and teacher scripts carry their own tests next to them
 
 ## Data and checkpoints
 
-Data, checkpoints and per-point prediction archives are not part of this
-public repository. The objects come from PartNeXt, whose meshes are drawn from
-other datasets with their own terms, so we do not redistribute them. The
-archives are kept with SHA-256 checksums in the team's private development
-repository; every result folder under `docs/results/` records the names and
-hashes of the archives it used.
+The dataset, model checkpoints and per-point prediction archives are not yet
+included in this public repository. The team keeps them, with SHA-256
+checksums, in its private development repository; contact the authors for
+access. Every result folder under `docs/results/` records the names and hashes
+of the archives it used.
 
-- To build the dataset yourself, obtain PartNeXt and follow
-  [docs/handoff/SETUP.md](docs/handoff/SETUP.md); `scripts/install_handoff.py`
-  installs prepared archives into the expected layout.
+The dataset was built from two public Hugging Face datasets released under
+CC BY 4.0: annotations from
+[AuWang/PartNeXt](https://huggingface.co/datasets/AuWang/PartNeXt) at revision
+`2723a6430a612203f514e560bfd6e86d47399b12` and meshes from
+[AuWang/PartNeXt_mesh](https://huggingface.co/datasets/AuWang/PartNeXt_mesh) at
+revision `62f25b9b9313713f5ff854701b0f0446a096c51f`.
+`scripts/fetch_partnext_index.py` downloads the pinned annotation index. The
+preprocessing stages (rendering, 2D prompts, lifting, DINOv2 features and the
+click simulator) are in `src/srepair/preprocess/`. The rebuild ran in the team's
+own workspace and is not packaged as a single command.
+
+[docs/handoff/SETUP.md](docs/handoff/SETUP.md) is a historical guide for
+installing the team's first prepared archives.
 
 Validate every object folder before use:
 
@@ -196,6 +205,7 @@ objects. It shows prompt generation, repair, mesh display and a drag
 comparison of the five editors.
 
 ```bash
+pip install -r envs/requirements-demo.txt
 python scripts/a_demo/serve.py --config /path/to/local-paths.json --port 8768
 ```
 
